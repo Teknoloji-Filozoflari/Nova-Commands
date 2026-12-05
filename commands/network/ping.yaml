@@ -83,6 +83,18 @@ examples:
     tr: Tek paket gönderir, 2 saniyede yanıt gelmezse vazgeçer. Betiklerde işe yarar.
     en: Sends one packet and gives up after 2 seconds. Handy in scripts.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Test-Connection example.com -Count 4"
+  explanation:
+    tr: "Sunucuya 4 ping atar."
+    en: "Sends 4 pings to the host."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - ip
 - traceroute
@@ -91,9 +103,13 @@ intent:
   tr:
   - ağ testi
   - ping at
+  - internet çalışıyor mu
+  - sunucuya ulaşılıyor mu
   en:
   - ping host
   - check connectivity
+  - is the internet working
+  - is a server reachable
 verification:
   status: reviewed
   sources:

@@ -90,15 +90,40 @@ examples:
     tr: Dosyayı Documents altına taşır.
     en: Moves the file into Documents.
   risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Move-Item -Path eski.txt -Destination yeni.txt"
+  explanation:
+    tr: "Dosyayı taşır ya da yeniden adlandırır."
+    en: "Moves or renames the file."
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - cp
 intent:
   tr:
   - dosya taşı
   - yeniden adlandır
+  - dosyayı yeniden adlandır
+  - dosya adını değiştir
   en:
   - move file
   - rename file
+  - move a file
+  - rename a file
+practice:
+- task:
+    tr: eski.txt dosyasının adını arsiv.txt yap.
+    en: Rename eski.txt to arsiv.txt.
+  solution: mv eski.txt arsiv.txt
+  check:
+    kind: contains
+    path: arsiv.txt
+    text: silinecek
 verification:
   status: reviewed
   sources:

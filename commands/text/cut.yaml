@@ -98,6 +98,16 @@ intent:
   en:
   - cut column
   - select field
+practice:
+- task:
+    tr: veri.csv dosyasının ilk sütununu adlar.txt dosyasına yaz.
+    en: Write the first column of veri.csv to adlar.txt.
+  solution: cut -d, -f1 veri.csv > adlar.txt
+  check:
+    kind: contains
+    path: adlar.txt
+    text: zeynep
+    absent: izmir
 verification:
   status: reviewed
   sources:

@@ -111,9 +111,13 @@ intent:
   tr:
   - ffmpeg dönüştür
   - video encode
+  - videoyu dönüştür
+  - videodan ses çıkar
   en:
   - ffmpeg convert
   - encode video
+  - convert a video
+  - extract audio from video
 documentation:
 - https://ffmpeg.org/ffmpeg.html
 sources:

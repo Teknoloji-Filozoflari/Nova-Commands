@@ -80,15 +80,30 @@ examples:
     tr: Dosya kısmen indiyse kaldığı yerden sürdürür.
     en: Continues from where a partial download stopped.
   risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Invoke-WebRequest -Uri https://example.com/dosya.zip -OutFile dosya.zip"
+  explanation:
+    tr: "Dosyayı indirip kaydeder."
+    en: "Downloads and saves the file."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - curl
 intent:
   tr:
   - wget ile indir
   - dosya indir
+  - internetten indir
   en:
   - download file wget
   - wget url
+  - download a file
+  - download from the internet
 verification:
   status: reviewed
   sources:

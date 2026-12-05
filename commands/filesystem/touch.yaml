@@ -86,6 +86,18 @@ examples:
     tr: Dosyanın içeriğine dokunmadan değiştirilme zamanını şimdiye çeker.
     en: Sets the modification time to now without changing the content.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "New-Item -ItemType File -Path notlar.txt"
+  explanation:
+    tr: "Boş bir dosya oluşturur."
+    en: "Creates an empty file."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - mkdir
 - stat
@@ -96,6 +108,15 @@ intent:
   en:
   - create empty file
   - update timestamp
+  - create an empty file
+practice:
+- task:
+    tr: bos.txt adında boş bir dosya oluştur.
+    en: Create an empty file named bos.txt.
+  solution: touch bos.txt
+  check:
+    kind: exists
+    path: bos.txt
 verification:
   status: reviewed
   sources:

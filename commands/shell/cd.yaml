@@ -50,6 +50,18 @@ examples:
     tr: Bir üst dizine çıkar.
     en: Goes up one level.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Set-Location C:\\Users"
+  explanation:
+    tr: "Klasöre geçer; PowerShell'de cd de çalışır."
+    en: "Changes folder; cd also works in PowerShell."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - pwd
 intent:

@@ -92,15 +92,33 @@ examples:
     tr: Ev klasöründeki alt klasörleri boyuta göre sıralar, en büyük 5'i gösterir.
     en: Sorts the folders in your home by size and shows the 5 largest.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "(Get-ChildItem proje -Recurse | Measure-Object Length -Sum).Sum / 1MB"
+  explanation:
+    tr: "proje klasörünün toplam boyutu (MB)."
+    en: "Total size of the proje folder in MB."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - df
 intent:
   tr:
   - klasör boyutu
   - ne kadar yer
+  - klasör ne kadar yer kaplıyor
+  - en büyük klasörler
+  - disk neden dolu
   en:
   - folder size
   - disk usage directory
+  - how big is a folder
+  - biggest folders
+  - what fills my disk
 verification:
   status: verified
   sources:

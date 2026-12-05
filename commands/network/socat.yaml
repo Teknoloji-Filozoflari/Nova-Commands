@@ -7,10 +7,8 @@ summary:
   tr: İki veri akışını birbirine bağlar.
   en: Relays data between two streams.
 description:
-  tr: 'nc''nin gelişmiş hâli: TCP, UDP, Unix soket, dosya veya terminal gibi iki uç arasında veri aktarır. Port
-    yönlendirme ve soket testi için.'
-  en: 'An advanced nc: relays data between two endpoints such as TCP, UDP, Unix sockets, files or terminals. Useful
-    for port forwarding and socket testing.'
+  tr: 'nc''nin gelişmiş hâli: TCP, UDP, Unix soket, dosya veya terminal gibi iki uç arasında veri aktarır. Port yönlendirme ve soket testi için.'
+  en: 'An advanced nc: relays data between two endpoints such as TCP, UDP, Unix sockets, files or terminals. Useful for port forwarding and socket testing.'
 tags:
 - network
 - socket
@@ -58,17 +56,17 @@ flags:
   meaning:
     tr: Ayrıntılı çıktı.
     en: Verbose output.
-  verified: false
+  verified: true
 - flag: -d
   meaning:
     tr: Hata ayıklama mesajları (tekrarla artar).
     en: Debug messages (repeat for more).
-  verified: false
+  verified: true
 - flag: -u
   meaning:
     tr: 'Tek yönlü: yalnızca soldan sağa aktar.'
     en: 'Unidirectional: only left to right.'
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Port yönlendir
@@ -78,6 +76,7 @@ examples:
     tr: 8080'e gelen her bağlantıyı yerel 80 portuna aktarır.
     en: Forwards every connection on 8080 to local port 80.
   risk: caution
+  difficulty: intermediate
 - title:
     tr: Unix sokete bağlan
     en: Talk to a Unix socket
@@ -86,6 +85,7 @@ examples:
     tr: Terminalden yazdıklarını sokete gönderir, cevabı gösterir.
     en: Sends what you type to the socket and shows the reply.
   risk: safe
+  difficulty: advanced
 - title:
     tr: Sunucuya bağlan
     en: Connect to a server
@@ -94,6 +94,7 @@ examples:
     tr: Ham TCP bağlantısı açar; HTTP isteğini elle yazabilirsin.
     en: Opens a raw TCP connection; you can type an HTTP request by hand.
   risk: safe
+  difficulty: advanced
 related:
 - nc
 - ss
@@ -108,11 +109,13 @@ intent:
   - test a socket
   - socat
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 socat
   - http://www.dest-unreach.org/socat/doc/socat.html
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: Flags checked with socat -h; examples checked for syntax on Ubuntu 24.04 (gdb 15, GNU parallel 20231122, ltrace 0.7, socat 1.8, util-linux 2.39, acl 2.3, cron). Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - networking

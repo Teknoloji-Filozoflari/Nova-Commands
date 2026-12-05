@@ -68,6 +68,18 @@ examples:
     tr: Ortam değişkeninin içeriğini yazdırır.
     en: Prints the contents of an environment variable.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Write-Output \"Merhaba\""
+  explanation:
+    tr: "Metni yazar; echo da Write-Output'un kısa adıdır."
+    en: "Prints text; echo is an alias of Write-Output."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 intent:
   tr:
   - ekrana yaz
@@ -75,6 +87,15 @@ intent:
   en:
   - print text
   - echo string
+practice:
+- task:
+    tr: '''Merhaba Nova'' yazısını selam.txt dosyasına yaz.'
+    en: Write 'Merhaba Nova' into selam.txt.
+  solution: echo 'Merhaba Nova' > selam.txt
+  check:
+    kind: contains
+    path: selam.txt
+    text: Merhaba Nova
 verification:
   status: verified
   sources:

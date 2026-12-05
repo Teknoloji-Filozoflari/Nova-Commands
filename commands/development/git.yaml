@@ -155,12 +155,16 @@ intent:
   - repo klonla
   - git diff
   - dal listele
+  - kodu sürümle
+  - değişiklikleri kaydet
   en:
   - git status
   - commit history
   - clone repo
   - git diff
   - list branches
+  - version my code
+  - save changes
 verification:
   status: reviewed
   sources:

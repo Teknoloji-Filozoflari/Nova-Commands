@@ -74,15 +74,29 @@ examples:
     tr: Dosyayı sayfa sayfa açar ve satır numaralarını gösterir; / ile ara, q ile çık.
     en: Opens the file page by page with line numbers; / searches, q quits.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Content uzun.log | Out-Host -Paging"
+  explanation:
+    tr: "Uzun çıktıyı sayfa sayfa gösterir."
+    en: "Shows long output page by page."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - cat
 intent:
   tr:
   - sayfa sayfa oku
   - log incele
+  - uzun dosyayı sayfa sayfa oku
   en:
   - page through file
   - view log
+  - read a long file page by page
 verification:
   status: reviewed
   sources:

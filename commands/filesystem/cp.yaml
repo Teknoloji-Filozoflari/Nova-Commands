@@ -100,6 +100,18 @@ examples:
     tr: Özellikleri koruyarak dizini kopyalar.
     en: Copies a directory preserving attributes.
   risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Copy-Item -Path rapor.txt -Destination yedek\\"
+  explanation:
+    tr: "Dosyayı yedek klasörüne kopyalar; klasör için -Recurse ekle."
+    en: "Copies the file into yedek; add -Recurse for folders."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - mv
 - rsync
@@ -107,9 +119,31 @@ intent:
   tr:
   - dosya kopyala
   - klasör kopyala
+  - klasörü kopyala
   en:
   - copy file
   - copy directory
+  - copy a file
+  - copy a folder
+practice:
+- task:
+    tr: notlar.txt dosyasını notlar-yedek.txt adıyla kopyala.
+    en: Copy notlar.txt to notlar-yedek.txt.
+  solution: cp notlar.txt notlar-yedek.txt
+  check:
+    kind: contains
+    path: notlar-yedek.txt
+    text: merhaba
+- task:
+    tr: proje klasörünü içindekilerle birlikte proje-kopya olarak kopyala.
+    en: Copy the proje folder with its contents to proje-kopya.
+  hint:
+    tr: Klasör kopyalamak için -r gerekir.
+    en: Copying a folder needs -r.
+  solution: cp -r proje proje-kopya
+  check:
+    kind: exists
+    path: proje-kopya/src/main.rs
 verification:
   status: reviewed
   sources:

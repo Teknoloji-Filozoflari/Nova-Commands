@@ -98,6 +98,18 @@ examples:
   warnings:
   - tr: Özyinelemeli silme kalıcıdır; `-rf` kullanmadan önce yolu iki kez kontrol edin.
     en: Recursive delete is permanent; double-check the path before using `-rf`.
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Remove-Item -Path eski.txt -WhatIf"
+  explanation:
+    tr: "-WhatIf neyin silineceğini gösterir; emin olunca -WhatIf'i kaldır."
+    en: "-WhatIf shows what would be deleted; drop it when you are sure."
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - mv
 intent:
@@ -107,6 +119,26 @@ intent:
   en:
   - delete file
   - remove directory
+  - delete a file
+  - remove a folder
+practice:
+- task:
+    tr: eski.txt dosyasını sil.
+    en: Delete eski.txt.
+  solution: rm eski.txt
+  check:
+    kind: missing
+    path: eski.txt
+- task:
+    tr: Boş olan fotograflar/eski klasörünü sil.
+    en: Remove the empty folder fotograflar/eski.
+  hint:
+    tr: Boş klasör için rmdir yeterli; rm -r de olur.
+    en: rmdir is enough for an empty folder; rm -r works too.
+  solution: rmdir fotograflar/eski
+  check:
+    kind: missing
+    path: fotograflar/eski
 verification:
   status: reviewed
   sources:

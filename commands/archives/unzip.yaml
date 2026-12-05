@@ -77,6 +77,18 @@ examples:
     tr: Arşivdeki dosyaları ve boyutlarını listeler, hiçbir şey yazmaz.
     en: Lists the files and sizes in the archive without writing anything.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Expand-Archive -Path proje.zip -DestinationPath proje"
+  explanation:
+    tr: "Zip dosyasını klasöre açar."
+    en: "Extracts the zip into a folder."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - zip
 - tar
@@ -84,9 +96,14 @@ intent:
   tr:
   - zip aç
   - unzip
+  - zip dosyasını çıkar
+  - arşivi çıkart
   en:
   - unzip file
   - extract zip
+  - open zip
+  - extract zip file
+  - unzip archive
 verification:
   status: reviewed
   sources:

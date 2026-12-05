@@ -30,6 +30,10 @@ package_refs:
   distributions:
   - debian
   - ubuntu
+- manager: dnf
+  package: util-linux
+  distributions:
+  - fedora
 install_notes:
   tr: 'Arch: pacman -S util-linux
 
@@ -46,12 +50,12 @@ flags:
   meaning:
     tr: Çekirdekleri liste olarak ver (ör. 0,2-3).
     en: Give cores as a list (e.g. 0,2-3).
-  verified: false
+  verified: true
 - flag: -p
   meaning:
     tr: Çalışan PID üzerinde işlem yap.
     en: Operate on a running PID.
-  verified: false
+  verified: true
 examples:
 - title:
     tr: İki çekirdekte çalıştır
@@ -61,6 +65,7 @@ examples:
     tr: app yalnızca 0 ve 1 numaralı çekirdekleri kullanır.
     en: app only uses cores 0 and 1.
   risk: safe
+  difficulty: intermediate
 - title:
     tr: Mevcut ayarı gör
     en: Show current affinity
@@ -69,6 +74,8 @@ examples:
     tr: PID 1234'ün izinli çekirdeklerini gösterir.
     en: Shows the allowed cores of PID 1234.
   risk: safe
+  difficulty: advanced
+  output: 'pid 1234''s current affinity list: 0-3'
 related:
 - nice
 - renice
@@ -83,10 +90,12 @@ intent:
   - cpu affinity
   - taskset
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 taskset
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: Examples run on Ubuntu 24.04 (gdb 15, GNU parallel 20231122, ltrace 0.7, socat 1.8, util-linux 2.39, acl 2.3, cron). Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - processes

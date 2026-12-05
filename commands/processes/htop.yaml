@@ -79,9 +79,13 @@ intent:
   tr:
   - htop süreç
   - cpu izle
+  - işlemciyi ne kullanıyor
+  - bellek kullanımı canlı
   en:
   - htop processes
   - monitor cpu
+  - what is using the cpu
+  - live memory usage
 verification:
   status: reviewed
   sources:

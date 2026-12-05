@@ -408,6 +408,14 @@
         }
       }
     },
+    "practice": {
+      "type": "array",
+      "maxItems": 8,
+      "description": "Optional short exercises for Nova's practice mode. Run only inside a throwaway sandbox folder seeded with the files listed in docs/practice.md; check paths are relative to that folder.",
+      "items": {
+        "$ref": "#/$defs/practiceExercise"
+      }
+    },
     "verification": {
       "type": "object",
       "additionalProperties": false,
@@ -787,6 +795,68 @@
         "output_note": {
           "$ref": "#/$defs/localizedShort",
           "description": "Optional bilingual note about output, e.g. that the command prints nothing on success."
+        }
+      }
+    },
+    "practiceExercise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "task",
+        "solution",
+        "check"
+      ],
+      "properties": {
+        "task": {
+          "$ref": "#/$defs/localizedLong"
+        },
+        "hint": {
+          "$ref": "#/$defs/localizedLong"
+        },
+        "solution": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "check": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "path"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "exists",
+                "dir",
+                "missing",
+                "contains",
+                "executable",
+                "symlink"
+              ]
+            },
+            "path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._][A-Za-z0-9._/-]*$",
+              "description": "Relative to the sandbox; no leading / and no .. segments."
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "description": "For kind=contains: text that must appear in the file."
+            },
+            "absent": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "description": "For kind=contains: text that must not appear in the file."
+            }
+          }
         }
       }
     }

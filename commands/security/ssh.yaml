@@ -149,6 +149,18 @@ examples:
     en: Runs the command on the server without a session and brings back its output.
   risk: caution
   difficulty: intermediate
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "ssh kullanici@sunucu"
+  explanation:
+    tr: "Windows 10+ içinde OpenSSH istemcisi gelir; kullanım aynıdır."
+    en: "Windows 10+ ships the OpenSSH client; usage is the same."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - ssh-keygen
 - scp
@@ -162,11 +174,15 @@ intent:
   - uzak sunucu
   - ssh port
   - anahtar ile ssh
+  - uzak sunucuya bağlan
+  - sunucuya giriş yap
   en:
   - ssh connect
   - remote shell
   - ssh port
   - ssh with key
+  - connect to a remote server
+  - log in to a server
 verification:
   status: reviewed
   sources:

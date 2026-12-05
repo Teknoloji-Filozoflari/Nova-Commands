@@ -142,6 +142,18 @@ examples:
     en: 'Reorders the captured parts with \1 \2 \3: 2026-12-05 → 05.12.2026.'
   risk: safe
   difficulty: advanced
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "(Get-Content a.txt) -replace 'eski', 'yeni' | Set-Content a.txt"
+  explanation:
+    tr: "Dosyadaki 'eski' kelimelerini 'yeni' yapar."
+    en: "Replaces 'eski' with 'yeni' in the file."
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - awk
 - grep
@@ -150,9 +162,26 @@ intent:
   tr:
   - sed değiştir
   - metin değiştir
+  - metni değiştir
+  - dosyada bul ve değiştir
   en:
   - sed replace
   - stream edit
+  - replace text
+  - find and replace in a file
+practice:
+- task:
+    tr: notlar.txt içinde 'dünya' kelimesini 'Nova' ile değiştir (dosyanın kendisinde).
+    en: Replace 'dünya' with 'Nova' inside notlar.txt itself.
+  hint:
+    tr: -i dosyayı yerinde değiştirir.
+    en: -i edits the file in place.
+  solution: sed -i 's/dünya/Nova/g' notlar.txt
+  check:
+    kind: contains
+    path: notlar.txt
+    text: merhaba Nova
+    absent: dünya
 verification:
   status: reviewed
   sources:

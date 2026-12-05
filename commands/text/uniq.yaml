@@ -74,15 +74,46 @@ examples:
     tr: Her satırın kaç kez tekrarlandığını sayar, en sık olanı başa alır.
     en: Counts repeats of each line and puts the most frequent first.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Content isimler.txt | Sort-Object -Unique"
+  explanation:
+    tr: "Sıralar ve tekrar eden satırları atar."
+    en: "Sorts and drops duplicate lines."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - sort
 intent:
   tr:
   - tekrarlayan satır
   - benzersiz liste
+  - tekrar eden satırları kaldır
   en:
   - unique lines
   - remove duplicates
+  - remove duplicate lines
+practice:
+- task:
+    tr: isimler.txt içindeki tekrarları atıp tekil.txt dosyasına kaydet.
+    en: Drop duplicate names from isimler.txt and save to tekil.txt.
+  hint:
+    tr: uniq yalnızca yan yana tekrarları siler; önce sort.
+    en: uniq only removes adjacent duplicates; sort first.
+  solution: sort isimler.txt | uniq > tekil.txt
+  check:
+    kind: contains
+    path: tekil.txt
+    text: 'ali
+
+      ayşe'
+    absent: 'ali
+
+      ali'
 verification:
   status: reviewed
   sources:

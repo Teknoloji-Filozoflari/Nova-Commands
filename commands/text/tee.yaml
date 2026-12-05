@@ -70,15 +70,38 @@ examples:
     tr: Derleme çıktısını görürken build.log dosyasının sonuna da ekler.
     en: Shows the build output and appends it to build.log too.
   risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Process | Tee-Object -FilePath surecler.txt"
+  explanation:
+    tr: "Çıktıyı hem ekrana hem dosyaya yazar."
+    en: "Writes output both to screen and to a file."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - cat
 intent:
   tr:
   - çıktıyı dosyaya yaz
   - tee ile kaydet
+  - çıktıyı dosyaya da yaz
   en:
   - tee to file
   - save pipeline output
+  - save output to a file too
+practice:
+- task:
+    tr: '''deneme'' yazısını hem ekrana hem kayit.txt dosyasına yaz.'
+    en: Print 'deneme' to the screen and to kayit.txt at once.
+  solution: echo deneme | tee kayit.txt
+  check:
+    kind: contains
+    path: kayit.txt
+    text: deneme
 verification:
   status: reviewed
   sources:

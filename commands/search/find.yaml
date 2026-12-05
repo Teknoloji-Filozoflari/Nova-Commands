@@ -123,6 +123,18 @@ examples:
     en: See how many files would be affected before you add -delete.
   risk: safe
   difficulty: intermediate
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-ChildItem -Path . -Recurse -Filter *.txt"
+  explanation:
+    tr: "Alt klasörler dahil tüm .txt dosyalarını bulur."
+    en: "Finds every .txt file including subfolders."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - grep
 - locate
@@ -130,9 +142,25 @@ intent:
   tr:
   - dosya bul
   - isme göre ara
+  - dosya nerede
+  - dosyayı bul
+  - büyük dosyaları bul
+  - uzantıya göre bul
   en:
   - find files
   - search by name
+  - where is a file
+  - find large files
+  - find files by extension
+practice:
+- task:
+    tr: Tüm .jpg dosyalarını bul ve listeyi jpgler.txt dosyasına kaydet.
+    en: Find every .jpg file and save the list to jpgler.txt.
+  solution: find . -name '*.jpg' > jpgler.txt
+  check:
+    kind: contains
+    path: jpgler.txt
+    text: tatil2.jpg
 verification:
   status: reviewed
   sources:

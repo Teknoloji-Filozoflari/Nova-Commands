@@ -94,9 +94,13 @@ intent:
   tr:
   - diskleri listele
   - bölümler
+  - takılı diskleri göster
+  - usb bellek nerede
   en:
   - list disks
   - show partitions
+  - show disks
+  - where is my usb drive
 verification:
   status: verified
   sources:

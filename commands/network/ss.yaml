@@ -95,6 +95,18 @@ examples:
     tr: Şu an açık olan TCP bağlantılarını sayısal adreslerle listeler.
     en: Lists TCP connections that are open right now, with numeric addresses.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-NetTCPConnection -State Listen"
+  explanation:
+    tr: "Dinlemedeki TCP portları."
+    en: "TCP ports in listening state."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - ip
 - netstat
@@ -102,9 +114,13 @@ intent:
   tr:
   - açık portlar
   - kim dinliyor
+  - hangi port açık
+  - portu kim kullanıyor
   en:
   - listening ports
   - what is listening
+  - which ports are open
+  - what is using a port
 verification:
   status: reviewed
   sources:

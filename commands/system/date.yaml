@@ -73,15 +73,31 @@ examples:
     tr: Yedek dosyalarına ad vermek için kısa, sıralanabilir tarih üretir.
     en: Produces a short, sortable date for naming backups.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Date -Format \"yyyy-MM-dd HH:mm\""
+  explanation:
+    tr: "Tarih ve saati istenen biçimde yazar."
+    en: "Prints date and time in the given format."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - timedatectl
 intent:
   tr:
   - tarih saat
   - bugünün tarihi
+  - saat kaç
+  - tarihi göster
   en:
   - show date
   - current time
+  - what time is it
+  - show the date
 verification:
   status: verified
   sources:

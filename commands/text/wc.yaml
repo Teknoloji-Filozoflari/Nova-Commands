@@ -87,6 +87,18 @@ examples:
     tr: Dosyadaki kelime sayısını verir.
     en: Gives the number of words in the file.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Content notlar.txt | Measure-Object -Line -Word -Character"
+  explanation:
+    tr: "Satır, kelime ve karakter sayısı."
+    en: "Line, word and character count."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - cat
 - sort
@@ -94,9 +106,23 @@ intent:
   tr:
   - satır sayısı
   - kelime say
+  - satır say
   en:
   - count lines
   - word count
+  - count words
+practice:
+- task:
+    tr: isimler.txt kaç satır? Yalnızca sayıyı sayi.txt dosyasına yaz.
+    en: How many lines does isimler.txt have? Write only the number to sayi.txt.
+  hint:
+    tr: < ile verirsen wc dosya adını yazmaz.
+    en: Feed it with < and wc doesn't print the file name.
+  solution: wc -l < isimler.txt > sayi.txt
+  check:
+    kind: contains
+    path: sayi.txt
+    text: '6'
 verification:
   status: verified
   sources:

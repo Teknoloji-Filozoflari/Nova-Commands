@@ -119,9 +119,11 @@ intent:
   tr:
   - xargs ile çalıştır
   - find xargs
+  - her satır için komut çalıştır
   en:
   - xargs run
   - find xargs
+  - run a command for each line
 verification:
   status: reviewed
   sources:

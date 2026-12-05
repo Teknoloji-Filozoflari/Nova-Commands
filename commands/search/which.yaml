@@ -72,15 +72,29 @@ examples:
     tr: PATH'te aynı adı taşıyan tüm programları sırayla listeler; ilki çalışır.
     en: Lists every program with that name on PATH; the first one wins.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Command git"
+  explanation:
+    tr: "git komutunun nereden geldiğini gösterir."
+    en: "Shows where the git command comes from."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - whereis
 intent:
   tr:
   - komut yolu
   - where which
+  - komut nerede kurulu
   en:
   - which binary
   - find command path
+  - where is a command installed
 verification:
   status: verified
   sources:

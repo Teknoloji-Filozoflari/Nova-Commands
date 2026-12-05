@@ -92,6 +92,18 @@ examples:
     tr: Okunur boyutları (-h) büyükten küçüğe (-r) sıralar.
     en: Sorts human-readable sizes (-h) from largest to smallest (-r).
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Content isimler.txt | Sort-Object"
+  explanation:
+    tr: "Satırları alfabetik sıralar."
+    en: "Sorts lines alphabetically."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - uniq
 - wc
@@ -99,9 +111,23 @@ intent:
   tr:
   - satır sırala
   - listeyi sırala
+  - satırları sırala
   en:
   - sort lines
   - sort file
+practice:
+- task:
+    tr: isimler.txt dosyasını alfabetik sıralayıp sirali.txt dosyasına kaydet.
+    en: Sort isimler.txt alphabetically into sirali.txt.
+  solution: sort isimler.txt > sirali.txt
+  check:
+    kind: contains
+    path: sirali.txt
+    text: 'ali
+
+      ali
+
+      ayşe'
 verification:
   status: reviewed
   sources:

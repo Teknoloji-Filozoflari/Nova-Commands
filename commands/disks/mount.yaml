@@ -106,10 +106,14 @@ intent:
   - disk bağla
   - mount nedir
   - iso bağla
+  - diski bağla
+  - usb belleği bağla
   en:
   - mount disk
   - what is mounted
   - mount iso
+  - mount a disk
+  - mount a usb drive
 verification:
   status: reviewed
   sources:

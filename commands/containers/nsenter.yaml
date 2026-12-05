@@ -7,10 +7,8 @@ summary:
   tr: Bir sürecin namespace'ine girer.
   en: Enters another process's namespaces.
 description:
-  tr: Çalışan bir konteynerin ya da sürecin ağ, mount veya PID ortamına girip komut çalıştırır. Konteyner içinde
-    araç yokken hata ayıklamak için.
-  en: Runs a command inside the network, mount or PID view of a running container or process. Handy for debugging
-    when the container has no tools.
+  tr: Çalışan bir konteynerin ya da sürecin ağ, mount veya PID ortamına girip komut çalıştırır. Konteyner içinde araç yokken hata ayıklamak için.
+  en: Runs a command inside the network, mount or PID view of a running container or process. Handy for debugging when the container has no tools.
 tags:
 - namespace
 - container
@@ -32,6 +30,10 @@ package_refs:
   distributions:
   - debian
   - ubuntu
+- manager: dnf
+  package: util-linux
+  distributions:
+  - fedora
 install_notes:
   tr: 'Arch: pacman -S util-linux
 
@@ -50,22 +52,22 @@ flags:
   meaning:
     tr: Namespace'leri alınacak süreç.
     en: Process to take namespaces from.
-  verified: false
+  verified: true
 - flag: -n
   meaning:
     tr: Ağ namespace'ine gir.
     en: Enter the network namespace.
-  verified: false
+  verified: true
 - flag: -m
   meaning:
     tr: Mount namespace'ine gir.
     en: Enter the mount namespace.
-  verified: false
+  verified: true
 - flag: -a
   meaning:
     tr: Tüm namespace'lere gir.
     en: Enter all namespaces.
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Konteynerin ağına bak
@@ -75,6 +77,7 @@ examples:
     tr: PID 1234'ün gördüğü ağ arayüzlerini, hostun araçlarıyla gösterir.
     en: Shows the interfaces PID 1234 sees, using the host's tools.
   risk: safe
+  difficulty: intermediate
 - title:
     tr: Tamamen içeri gir
     en: Enter fully
@@ -83,6 +86,7 @@ examples:
     tr: Sürecin tüm namespace'lerinde kabuk açar.
     en: Opens a shell in all of the process's namespaces.
   risk: caution
+  difficulty: advanced
 related:
 - unshare
 - docker
@@ -97,10 +101,12 @@ intent:
   - nsenter
   - container network
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 nsenter
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: Flags checked in nsenter --help (util-linux 2.39). Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - containers

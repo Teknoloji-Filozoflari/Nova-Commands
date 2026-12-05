@@ -198,6 +198,18 @@ examples:
     en: Shows jobs scheduled by systemd instead of cron and when they run next.
   risk: safe
   difficulty: intermediate
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Service | Where-Object Status -eq Running"
+  explanation:
+    tr: "Çalışan Windows servisleri."
+    en: "Running Windows services."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - journalctl
 - systemd-analyze
@@ -215,11 +227,15 @@ intent:
   - systemd durum
   - failed birim
   - servis enable
+  - servisi yeniden başlat
+  - servis çalışıyor mu
   en:
   - start service
   - systemd status
   - failed units
   - service enabled
+  - restart a service
+  - is a service running
 verification:
   status: reviewed
   sources:

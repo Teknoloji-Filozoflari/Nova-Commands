@@ -78,6 +78,18 @@ examples:
     tr: Yalnızca hangi dosyaların farklı olduğunu söyler, satırları göstermez.
     en: Only reports which files differ, without showing lines.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Compare-Object (Get-Content a.txt) (Get-Content b.txt)"
+  explanation:
+    tr: "İki dosya arasındaki farklı satırlar."
+    en: "Lines that differ between the two files."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - git
 - patch
@@ -85,9 +97,22 @@ intent:
   tr:
   - dosya farkı
   - karşılaştır
+  - iki dosyayı karşılaştır
+  - dosyalar arasındaki fark
   en:
   - diff files
   - compare files
+  - compare two files
+  - difference between files
+practice:
+- task:
+    tr: a.txt ile b.txt arasındaki farkı fark.txt dosyasına kaydet.
+    en: Save the difference between a.txt and b.txt to fark.txt.
+  solution: diff a.txt b.txt > fark.txt
+  check:
+    kind: contains
+    path: fark.txt
+    text: muz
 verification:
   status: reviewed
   sources:

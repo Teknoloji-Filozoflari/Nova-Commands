@@ -43,15 +43,15 @@ targets. Trust-audit follow-up may bump the digest when warnings/status honesty 
 | Search entries | **414** |
 | OS / package-manager registry rows | **11** / **60** |
 | `schema_version` | **2** |
-| verification (commands) | verified **26** / reviewed **105** / draft **202** |
+| verification (commands) | verified **26** / reviewed **119** / draft **188** |
 | verification (concepts) | reviewed **1** / draft **30** (no fake `verified`) |
-| `content_sha256` | `a5b12986cc92bb75bad4c0d13fcffe78834300df9a82f61e359f88ac19dd2956` |
+| `content_sha256` | `3d206647cab84404b15eed704de7b4ff57e3e657aa3dc462ea77e99d809ad86a` |
 
 ```mermaid
 pie title Command verification.status (333)
   "verified" : 26
-  "reviewed" : 105
-  "draft" : 202
+  "reviewed" : 119
+  "draft" : 188
 ```
 
 Registry presence ≠ every command verified on that OS. Roadmap:

@@ -55,29 +55,29 @@ flags:
   meaning:
     tr: ACL kuralı ekle veya değiştir.
     en: Add or modify an ACL entry.
-  verified: false
+  verified: true
 - flag: -x
   takes_value: true
   value_name: ACL
   meaning:
     tr: ACL kuralını kaldır.
     en: Remove an ACL entry.
-  verified: false
+  verified: true
 - flag: -b
   meaning:
     tr: Tüm ek ACL kurallarını kaldır.
     en: Remove all extended ACL entries.
-  verified: false
+  verified: true
 - flag: -R
   meaning:
     tr: Alt dizinlere de uygula.
     en: Apply recursively.
-  verified: false
+  verified: true
 - flag: -d
   meaning:
     tr: Varsayılan ACL (yeni dosyalara miras).
     en: Default ACL (inherited by new files).
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Bir kullanıcıya okuma izni
@@ -87,6 +87,7 @@ examples:
     tr: Sahipliği değiştirmeden ayse'ye okuma izni verir.
     en: Gives ayse read access without changing ownership.
   risk: caution
+  difficulty: intermediate
 - title:
     tr: Dizine ve yeni dosyalara
     en: Directory and new files
@@ -95,6 +96,7 @@ examples:
     tr: ekip grubuna proje altında okuma/yazma verir; yeni dosyalar da bunu miras alır.
     en: Gives group ekip read/write under proje; new files inherit it.
   risk: caution
+  difficulty: advanced
 - title:
     tr: Kuralı geri al
     en: Undo an entry
@@ -103,6 +105,19 @@ examples:
     tr: ayse için eklenen kuralı siler.
     en: Removes the entry added for ayse.
   risk: caution
+  difficulty: advanced
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "icacls rapor.txt /grant ayse:R"
+  explanation:
+    tr: "ayse kullanıcısına okuma izni ekler."
+    en: "Adds read access for user ayse."
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - getfacl
 - chmod
@@ -117,10 +132,12 @@ intent:
   - grant one user access
   - setfacl
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 setfacl
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: All examples run on Ubuntu 24.04 (gdb 15, GNU parallel 20231122, ltrace 0.7, socat 1.8, util-linux 2.39, acl 2.3, cron). Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - permissions

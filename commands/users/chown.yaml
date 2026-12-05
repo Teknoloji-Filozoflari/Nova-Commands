@@ -79,9 +79,11 @@ intent:
   tr:
   - dosya sahibi değiştir
   - chown
+  - dosya sahibini değiştir
   en:
   - change owner
   - chown file
+  - change file owner
 verification:
   status: reviewed
   sources:

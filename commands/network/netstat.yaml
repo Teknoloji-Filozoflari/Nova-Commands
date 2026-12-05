@@ -61,6 +61,18 @@ examples:
     tr: Hangi portların bağlantı beklediğini listeler. Linux'ta yerine ss önerilir.
     en: Lists ports waiting for connections. On Linux, ss is the modern choice.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-NetTCPConnection -State Listen"
+  explanation:
+    tr: "Dinlemedeki TCP portları."
+    en: "TCP ports in listening state."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - get-nettcpconnection
 - netsh

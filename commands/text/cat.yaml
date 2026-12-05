@@ -78,6 +78,18 @@ examples:
     tr: Her satırın başına numara ekler.
     en: Adds a number in front of each line.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Content notlar.txt"
+  explanation:
+    tr: "Dosyanın içeriğini ekrana yazar."
+    en: "Prints the file contents."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - less
 - head
@@ -86,9 +98,21 @@ intent:
   tr:
   - dosya içeriği göster
   - cat ile oku
+  - dosyanın içeriğini göster
+  - dosyayı oku
   en:
   - show file contents
   - print file
+  - read a file
+practice:
+- task:
+    tr: a.txt ve b.txt dosyalarını birleştirip ikisi.txt dosyasına yaz.
+    en: Join a.txt and b.txt into ikisi.txt.
+  solution: cat a.txt b.txt > ikisi.txt
+  check:
+    kind: contains
+    path: ikisi.txt
+    text: muz
 verification:
   status: verified
   sources:

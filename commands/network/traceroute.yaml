@@ -90,6 +90,18 @@ examples:
     tr: DNS çözümlemeden IP hop’ları.
     en: IP hops without DNS.
   risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Test-NetConnection example.com -TraceRoute"
+  explanation:
+    tr: "Paketlerin geçtiği yönlendiricileri listeler."
+    en: "Lists the routers packets pass through."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - ping
 - mtr

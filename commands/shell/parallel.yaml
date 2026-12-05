@@ -7,8 +7,7 @@ summary:
   tr: Komutları paralel çalıştırır.
   en: Runs commands in parallel.
 description:
-  tr: GNU parallel, bir listedeki her öğe için komutu aynı anda birden çok çekirdekte çalıştırır. xargs'ın daha
-    güçlü hâli.
+  tr: GNU parallel, bir listedeki her öğe için komutu aynı anda birden çok çekirdekte çalıştırır. xargs'ın daha güçlü hâli.
   en: GNU parallel runs a command for each item of a list on several cores at once. A more powerful xargs.
 tags:
 - parallel
@@ -59,22 +58,22 @@ flags:
   meaning:
     tr: Aynı anda kaç iş çalışsın.
     en: How many jobs run at once.
-  verified: false
+  verified: true
 - flag: --dry-run
   meaning:
     tr: Çalıştırmadan, çalışacak komutları yaz.
     en: Print the commands without running them.
-  verified: false
+  verified: true
 - flag: --bar
   meaning:
     tr: İlerleme çubuğu göster.
     en: Show a progress bar.
-  verified: false
+  verified: true
 - flag: -k
   meaning:
     tr: Çıktıyı girdi sırasıyla tut.
     en: Keep output in input order.
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Önce kuru çalıştır
@@ -84,6 +83,7 @@ examples:
     tr: Her .log için çalışacak gzip komutunu yazar, hiçbir şeyi değiştirmez.
     en: Prints the gzip command for each .log without changing anything.
   risk: safe
+  difficulty: intermediate
 - title:
     tr: 4 işle sıkıştır
     en: Compress with 4 jobs
@@ -92,6 +92,7 @@ examples:
     tr: Dosyaları 4'er 4'er sıkıştırır ve ilerlemeyi gösterir.
     en: Compresses files four at a time and shows progress.
   risk: caution
+  difficulty: advanced
 - title:
     tr: Listeden oku
     en: Read from a list
@@ -100,6 +101,7 @@ examples:
     tr: Her satırdaki adresi {} yerine koyar ve 8 indirmeyi aynı anda yapar.
     en: Puts each line in place of {} and runs 8 downloads at once.
   risk: caution
+  difficulty: advanced
 related:
 - xargs
 - find
@@ -114,11 +116,13 @@ intent:
   - use all cores
   - batch processing
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 parallel
   - https://www.gnu.org/software/parallel/parallel_tutorial.html
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: All three examples run on Ubuntu 24.04 (gdb 15, GNU parallel 20231122, ltrace 0.7, socat 1.8, util-linux 2.39, acl 2.3, cron); first run may print a citation notice (silence with parallel --citation). Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - shell-pipes-redirection

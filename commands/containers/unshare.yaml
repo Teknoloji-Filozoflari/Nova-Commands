@@ -7,10 +7,8 @@ summary:
   tr: Yeni namespace'te komut çalıştırır.
   en: Runs a command in new namespaces.
 description:
-  tr: 'Konteynerlerin temel yapı taşı: komutu ayrı ağ, PID veya mount ortamında çalıştırır. Konteynerin nasıl çalıştığını
-    öğrenmek için ideal.'
-  en: 'The building block of containers: runs a command with its own network, PID or mount view. Great for learning
-    how containers work.'
+  tr: 'Konteynerlerin temel yapı taşı: komutu ayrı ağ, PID veya mount ortamında çalıştırır. Konteynerin nasıl çalıştığını öğrenmek için ideal.'
+  en: 'The building block of containers: runs a command with its own network, PID or mount view. Great for learning how containers work.'
 tags:
 - namespace
 - container
@@ -32,6 +30,10 @@ package_refs:
   distributions:
   - debian
   - ubuntu
+- manager: dnf
+  package: util-linux
+  distributions:
+  - fedora
 install_notes:
   tr: 'Arch: pacman -S util-linux
 
@@ -48,27 +50,27 @@ flags:
   meaning:
     tr: Mevcut kullanıcıyı namespace içinde root'a eşle.
     en: Map the current user to root inside.
-  verified: false
+  verified: true
 - flag: -n
   meaning:
     tr: Ayrı ağ namespace'i.
     en: New network namespace.
-  verified: false
+  verified: true
 - flag: -p
   meaning:
     tr: Ayrı PID namespace'i.
     en: New PID namespace.
-  verified: false
+  verified: true
 - flag: -f
   meaning:
     tr: Komuttan önce fork et (-p ile gerekli).
     en: Fork before running the program (needed with -p).
-  verified: false
+  verified: true
 - flag: -m
   meaning:
     tr: Ayrı mount namespace'i.
     en: New mount namespace.
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Ağsız kabuk
@@ -78,6 +80,7 @@ examples:
     tr: Bu kabukta yalnızca lo arayüzü vardır; internet yoktur.
     en: This shell only has the lo interface; no internet.
   risk: safe
+  difficulty: intermediate
 - title:
     tr: Kendi PID dünyası
     en: Own PID world
@@ -86,6 +89,7 @@ examples:
     tr: İçeride ps yazınca bash'in PID 1 olduğunu görürsün.
     en: Inside, ps shows bash as PID 1.
   risk: caution
+  difficulty: advanced
 related:
 - nsenter
 - podman
@@ -100,10 +104,12 @@ intent:
   - isolated shell
   - how containers work
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 unshare
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: Flags checked in unshare --help (util-linux 2.39); unshare -rn ran OK. Some distros (Ubuntu 24.04 AppArmor) can block unprivileged user namespaces. Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - containers

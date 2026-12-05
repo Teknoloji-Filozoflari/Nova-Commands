@@ -1,0 +1,23 @@
+{
+  "kind": "nova-practice-sandbox",
+  "version": 1,
+  "files": {
+    "notlar.txt": "merhaba dünya\nalışveriş: ekmek, süt\nmerhaba dünya\ntoplantı saat 10:00\n",
+    "isimler.txt": "zeynep\nali\nmehmet\nali\nayşe\nzeynep\n",
+    "app.log": "2026-12-05 09:00:01 INFO sunucu başladı\n2026-12-05 09:00:05 INFO bağlantı kabul edildi\n2026-12-05 09:01:12 ERROR veritabanına bağlanılamadı\n2026-12-05 09:02:00 WARN yavaş sorgu\n2026-12-05 09:03:30 ERROR zaman aşımı\n2026-12-05 09:04:00 INFO istek tamamlandı\n",
+    "veri.csv": "ad,sehir,yas\nayse,istanbul,29\nali,ankara,34\nzeynep,izmir,25\n",
+    "a.txt": "elma\narmut\nkiraz\n",
+    "b.txt": "elma\nmuz\nkiraz\n",
+    "eski.txt": "silinecek dosya\n",
+    "script.sh": "#!/bin/sh\necho \"Merhaba Nova\"\n",
+    ".gizli": "gizli ayar=1\n",
+    "proje/README.md": "# Proje\nDeneme projesi.\n",
+    "proje/src/main.rs": "fn main() {\n    println!(\"merhaba\");\n}\n",
+    "proje/src/util.rs": "pub fn topla(a: i32, b: i32) -> i32 {\n    a + b\n}\n",
+    "fotograflar/tatil1.jpg": "",
+    "fotograflar/tatil2.jpg": ""
+  },
+  "dirs": [
+    "fotograflar/eski"
+  ]
+}

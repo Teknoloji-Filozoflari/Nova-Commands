@@ -7,10 +7,8 @@ summary:
   tr: Kütüphane çağrılarını izler.
   en: Traces library calls.
 description:
-  tr: 'strace''in kardeşi: sistem çağrıları yerine programın libc gibi paylaşımlı kütüphanelere yaptığı çağrıları
-    (malloc, strlen…) gösterir.'
-  en: 'strace''s sibling: instead of syscalls it shows the calls a program makes into shared libraries such as libc
-    (malloc, strlen…).'
+  tr: 'strace''in kardeşi: sistem çağrıları yerine programın libc gibi paylaşımlı kütüphanelere yaptığı çağrıları (malloc, strlen…) gösterir.'
+  en: 'strace''s sibling: instead of syscalls it shows the calls a program makes into shared libraries such as libc (malloc, strlen…).'
 tags:
 - debug
 - trace
@@ -56,28 +54,28 @@ flags:
   meaning:
     tr: Çağrıları say ve özet tablo ver.
     en: Count calls and print a summary table.
-  verified: false
+  verified: true
 - flag: -p
   takes_value: true
   value_name: PID
   meaning:
     tr: Çalışan PID'ye bağlan.
     en: Attach to a running PID.
-  verified: false
+  verified: true
 - flag: -e
   takes_value: true
   value_name: FILTER
   meaning:
     tr: Hangi çağrıların izleneceğini seç.
     en: Choose which calls to trace.
-  verified: false
+  verified: true
 - flag: -o
   takes_value: true
   value_name: FILE
   meaning:
     tr: Çıktıyı dosyaya yaz.
     en: Write output to a file.
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Kütüphane çağrılarını izle
@@ -87,6 +85,7 @@ examples:
     tr: ls'in yaptığı her kütüphane çağrısını argümanlarıyla gösterir.
     en: Shows every library call ls makes, with its arguments.
   risk: safe
+  difficulty: intermediate
 - title:
     tr: Özet çıkar
     en: Summarize
@@ -95,6 +94,7 @@ examples:
     tr: Hangi fonksiyonun kaç kez çağrıldığını ve süresini tablo olarak verir.
     en: Prints a table of how often each function was called and how long it took.
   risk: safe
+  difficulty: advanced
 related:
 - strace
 - gdb
@@ -107,10 +107,12 @@ intent:
   - trace library calls
   - ltrace
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 ltrace
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: Flags and both examples run on Ubuntu 24.04 (gdb 15, GNU parallel 20231122, ltrace 0.7, socat 1.8, util-linux 2.39, acl 2.3, cron). Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - debugging

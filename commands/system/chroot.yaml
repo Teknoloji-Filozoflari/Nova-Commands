@@ -7,10 +7,8 @@ summary:
   tr: Kök dizini değiştirerek komut çalıştırır.
   en: Runs a command with a different root directory.
 description:
-  tr: Bir dizini / gibi göstererek içinde kabuk açar. Bozuk sistemi live USB'den onarmak (ör. önyükleyiciyi yeniden
-    kurmak) için kullanılır.
-  en: Runs a shell that sees a directory as /. Used to repair a broken system from a live USB, e.g. reinstalling
-    the bootloader.
+  tr: Bir dizini / gibi göstererek içinde kabuk açar. Bozuk sistemi live USB'den onarmak (ör. önyükleyiciyi yeniden kurmak) için kullanılır.
+  en: Runs a shell that sees a directory as /. Used to repair a broken system from a live USB, e.g. reinstalling the bootloader.
 tags:
 - root
 - rescue
@@ -58,7 +56,7 @@ flags:
   meaning:
     tr: Komutu bu kullanıcı:grup ile çalıştır.
     en: Run the command as USER:GROUP.
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Kurtarma kabuğu
@@ -68,6 +66,7 @@ examples:
     tr: /mnt'ye bağlanmış sistemin içinde kabuk açar; exit ile çıkılır.
     en: Opens a shell inside the system mounted at /mnt; leave with exit.
   risk: dangerous
+  difficulty: intermediate
 - title:
     tr: Tek komut
     en: Single command
@@ -76,6 +75,7 @@ examples:
     tr: Bağlı sistemin hangi dağıtım olduğunu gösterir.
     en: Shows which distribution the mounted system is.
   risk: caution
+  difficulty: advanced
 related:
 - mount
 - sudo
@@ -90,10 +90,12 @@ intent:
   - rescue a system
   - repair from live usb
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 8 chroot
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: --userspec checked in chroot --help (coreutils 9.4). For a full system, mount /proc, /sys and /dev first (arch-chroot does this). Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - linux-directory-structure

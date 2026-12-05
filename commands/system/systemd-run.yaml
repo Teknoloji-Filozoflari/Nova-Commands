@@ -7,8 +7,7 @@ summary:
   tr: Komutu geçici systemd birimi olarak çalıştırır.
   en: Runs a command as a transient systemd unit.
 description:
-  tr: Bir komutu servis gibi arka planda, kaynak sınırlarıyla veya ileri bir zamanda çalıştırır; günlükleri journalctl'de
-    toplanır.
+  tr: Bir komutu servis gibi arka planda, kaynak sınırlarıyla veya ileri bir zamanda çalıştırır; günlükleri journalctl'de toplanır.
   en: Runs a command like a service in the background, with resource limits or later in time; its logs land in journalctl.
 tags:
 - systemd
@@ -55,33 +54,33 @@ flags:
   meaning:
     tr: Kullanıcı yöneticisinde çalıştır (sudo gerekmez).
     en: Run in the user manager (no sudo).
-  verified: false
+  verified: true
 - flag: --scope
   meaning:
     tr: Servis yerine scope olarak, ön planda çalıştır.
     en: Run as a scope in the foreground instead of a service.
-  verified: false
+  verified: true
 - flag: -p
   takes_value: true
   value_name: NAME=VALUE
   meaning:
     tr: Birim özelliği ayarla (ör. MemoryMax=1G).
     en: Set a unit property (e.g. MemoryMax=1G).
-  verified: false
+  verified: true
 - flag: --unit
   takes_value: true
   value_name: NAME
   meaning:
     tr: Birime isim ver.
     en: Name the unit.
-  verified: false
+  verified: true
 - flag: --on-active
   takes_value: true
   value_name: SECONDS
   meaning:
     tr: Bu kadar saniye sonra başlat.
     en: Start after this many seconds.
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Bellek sınırıyla çalıştır
@@ -91,6 +90,7 @@ examples:
     tr: app 1 GB'tan fazla bellek kullanamaz.
     en: app can't use more than 1 GB of memory.
   risk: safe
+  difficulty: intermediate
 - title:
     tr: Arka planda iş
     en: Background job
@@ -99,6 +99,7 @@ examples:
     tr: 'Terminali kapatsan da sürer; günlük için: journalctl --user -u yedek'
     en: 'Keeps running after you close the terminal; logs: journalctl --user -u yedek'
   risk: caution
+  difficulty: advanced
 - title:
     tr: Gecikmeli çalıştır
     en: Run later
@@ -107,6 +108,7 @@ examples:
     tr: 10 dakika sonra bir kere çalışır.
     en: Runs once after 10 minutes.
   risk: safe
+  difficulty: advanced
 related:
 - systemctl
 - journalctl
@@ -121,10 +123,12 @@ intent:
   - memory limit
   - systemd-run
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 systemd-run
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: Flags checked in systemd-run --help (systemd 255); --user needs a user session (systemctl --user). Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - systemd
