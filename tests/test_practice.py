@@ -7,6 +7,7 @@ import json
 import os
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -58,6 +59,7 @@ def test_seed_paths_are_relative():
         assert not rel.startswith("/") and ".." not in rel.split("/")
 
 
+@pytest.mark.skipif(sys.platform == "win32", reason="practice runs in a POSIX shell")
 @pytest.mark.parametrize("cid,exercise", list(_exercises()))
 def test_practice_solution_passes_check(tmp_path: Path, cid: str, exercise: dict):
     check = exercise["check"]

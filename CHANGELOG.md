@@ -15,7 +15,7 @@ Dates are UTC merge days when known. Digests are `metadata/manifest.json`
 - Natural-language `intent` phrases (TR/EN) on 53 common commands for intent search.
 - New optional `practice` field (schema v2) + `metadata/practice-sandbox.json`
   seed + `tests/test_practice.py`; 29 exercises on 25 beginner commands
-  ([docs/practice.md](docs/practice.md)). Digest `3d206647cab84404b15eed704de7b4ff57e3e657aa3dc462ea77e99d809ad86a`.
+  ([docs/practice.md](docs/practice.md)). Digest `404288bd50b27a8e5fffd6758165948cdfa46ac9cd21a26fb8c18388a7c42a87`.
 
 - PDF-depth topic guides (Komut Rehberi): deepen permissions (rwx/octal tables, chmod/chown/chgrp/umask/visudo),
   terminal basics, pipes, path, find, processes, text, archives, networking; add

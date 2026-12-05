@@ -45,7 +45,7 @@ targets. Trust-audit follow-up may bump the digest when warnings/status honesty 
 | `schema_version` | **2** |
 | verification (commands) | verified **26** / reviewed **119** / draft **188** |
 | verification (concepts) | reviewed **1** / draft **30** (no fake `verified`) |
-| `content_sha256` | `3d206647cab84404b15eed704de7b4ff57e3e657aa3dc462ea77e99d809ad86a` |
+| `content_sha256` | `404288bd50b27a8e5fffd6758165948cdfa46ac9cd21a26fb8c18388a7c42a87` |
 
 ```mermaid
 pie title Command verification.status (333)

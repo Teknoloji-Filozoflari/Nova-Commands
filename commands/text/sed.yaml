@@ -171,15 +171,15 @@ intent:
   - find and replace in a file
 practice:
 - task:
-    tr: notlar.txt içinde 'dünya' kelimesini 'Nova' ile değiştir (dosyanın kendisinde).
-    en: Replace 'dünya' with 'Nova' inside notlar.txt itself.
+    tr: notlar.txt içindeki 'dünya' kelimelerini 'Nova' yapıp sonucu notlar-yeni.txt dosyasına yaz.
+    en: Replace 'dünya' with 'Nova' in notlar.txt and write the result to notlar-yeni.txt.
   hint:
-    tr: -i dosyayı yerinde değiştirir.
-    en: -i edits the file in place.
-  solution: sed -i 's/dünya/Nova/g' notlar.txt
+    tr: Sondaki g satırdaki her eşleşmeyi değiştirir. Dosyanın kendisini değiştirmek için GNU sed'de -i kullanılır.
+    en: The trailing g replaces every match on the line. GNU sed edits the file itself with -i.
+  solution: sed 's/dünya/Nova/g' notlar.txt > notlar-yeni.txt
   check:
     kind: contains
-    path: notlar.txt
+    path: notlar-yeni.txt
     text: merhaba Nova
     absent: dünya
 verification:
