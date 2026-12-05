@@ -37,6 +37,10 @@ package_refs:
   package: pciutils
   distributions:
   - fedora
+- manager: nix
+  package: pciutils
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S pciutils'
   en: 'Arch: pacman -S pciutils'

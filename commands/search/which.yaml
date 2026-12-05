@@ -55,6 +55,8 @@ examples:
     tr: Nerede?
     en: Where is it?
   command: which python3
+  output: |2-
+    /usr/bin/python3
   explanation:
     tr: python3 ikilisinin yolunu basar.
     en: Prints the python3 binary path.

@@ -66,6 +66,10 @@ package_refs:
   package: node
 - manager: winget
   package: OpenJS.NodeJS.LTS
+- manager: nix
+  package: nodejs
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S nodejs npm
@@ -85,6 +89,8 @@ examples:
     tr: Sürüm
     en: Version
   command: node -v
+  output: |2-
+    v22.11.0
   explanation:
     tr: Kurulu Node sürümünü yazar.
     en: Prints the installed Node version.
@@ -94,6 +100,8 @@ examples:
     tr: Tek satır çalıştır
     en: Evaluate one-liner
   command: node -e "console.log(2+2)"
+  output: |2-
+    4
   explanation:
     tr: Kısa JS ifadesini çalıştırır.
     en: Runs a short JS expression.

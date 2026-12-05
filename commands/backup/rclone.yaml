@@ -78,6 +78,10 @@ package_refs:
   package: rclone
   distributions:
   - fedora
+- manager: nix
+  package: rclone
+  distributions:
+  - nixos
 packages:
   arch: rclone
   debian: rclone

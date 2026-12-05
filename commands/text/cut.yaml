@@ -67,6 +67,11 @@ examples:
     tr: CSV ilk sütun
     en: First CSV column
   command: cut -d ',' -f 1 data.csv
+  output: |2-
+    ad
+    Ayşe
+    Mehmet
+    Zeynep
   explanation:
     tr: Virgülle ayrılmış ilk alanı alır.
     en: Takes the first comma-separated field.

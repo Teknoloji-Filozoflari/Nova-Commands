@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "kind": "nova-commands-bank",
-  "generated_at": "2026-12-05T10:26:49Z",
-  "content_sha256": "cb89c3fcbe24b5c837206be6fd2f0a272f0745dcf210fee2f7da78db701109f1",
+  "generated_at": "2026-12-05T10:43:23Z",
+  "content_sha256": "c85d15d71748d9c7adb893a42bdbc97bda986b0fb5f6d5554aa689941219fdea",
   "command_count": 333,
   "concept_count": 31,
   "task_count": 36,
@@ -117,6 +117,13 @@
           "package": "ansible",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "ansible",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -541,6 +548,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "gawk",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -948,6 +962,7 @@
             "en": "Version"
           },
           "command": "bash --version",
+          "output": "GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)",
           "explanation": {
             "tr": "Kurulu bash sürümü.",
             "en": "Installed bash version."
@@ -961,6 +976,7 @@
             "en": "Command string"
           },
           "command": "bash -c 'umask -S'",
+          "output": "u=rwx,g=rx,o=rx",
           "explanation": {
             "tr": "Geçici bash’te umask sembolik yazdırır.",
             "en": "Prints symbolic umask in a one-shot bash."
@@ -1513,6 +1529,13 @@
           "package": "borgbackup",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "borgbackup",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -2143,6 +2166,13 @@
           "distributions": [
             "arch"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "caddy",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "packages": {
@@ -2384,6 +2414,7 @@
             "en": "Show file"
           },
           "command": "cat /etc/os-release",
+          "output": "NAME=\"Arch Linux\"\nPRETTY_NAME=\"Arch Linux\"\nID=arch\nBUILD_ID=rolling\nHOME_URL=\"https://archlinux.org/\"",
           "explanation": {
             "tr": "os-release içeriğini basar.",
             "en": "Prints os-release."
@@ -2485,6 +2516,10 @@
             "en": "Go home"
           },
           "command": "cd",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Ev klasörüne geçer; pwd ile kontrol et.",
+            "en": "No output: it stays silent on success. Moves to your home folder; check with pwd."
+          },
           "explanation": {
             "tr": "Ev dizinine gider.",
             "en": "Changes to home."
@@ -2498,6 +2533,10 @@
             "en": "Parent"
           },
           "command": "cd ..",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Bir üst klasöre geçer.",
+            "en": "No output: it stays silent on success. Moves up one folder."
+          },
           "explanation": {
             "tr": "Bir üst dizine çıkar.",
             "en": "Goes up one level."
@@ -3298,6 +3337,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "cmake",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -3490,6 +3536,7 @@
             "en": "Version"
           },
           "command": "code --version",
+          "output": "1.96.0\n138f619c86f1199955d53b4166bef66ef252935c\nx64",
           "explanation": {
             "tr": "VS Code sürüm bilgisini yazar.",
             "en": "Prints VS Code version info."
@@ -4044,6 +4091,10 @@
             "en": "Copy a file"
           },
           "command": "cp notes.txt notes.bak",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. notes.bak oluşur.",
+            "en": "No output: it stays silent on success. notes.bak is created."
+          },
           "explanation": {
             "tr": "notes.txt dosyasını notes.bak olarak kopyalar.",
             "en": "Copies notes.txt to notes.bak."
@@ -4056,6 +4107,10 @@
             "en": "Copy directory"
           },
           "command": "cp -a project project-backup",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. project-backup/ klasörü oluşur.",
+            "en": "No output: it stays silent on success. A project-backup/ folder is created."
+          },
           "explanation": {
             "tr": "Özellikleri koruyarak dizini kopyalar.",
             "en": "Copies a directory preserving attributes."
@@ -4403,6 +4458,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "curl",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -4466,6 +4528,7 @@
             "en": "Headers"
           },
           "command": "curl -I https://example.com/",
+          "output": "HTTP/2 200\ncontent-type: text/html\ncontent-length: 1256\ndate: Sat, 05 Dec 2026 10:41:55 GMT",
           "explanation": {
             "tr": "Yanıt başlıklarını basar.",
             "en": "Prints response headers."
@@ -4621,6 +4684,7 @@
             "en": "First CSV column"
           },
           "command": "cut -d ',' -f 1 data.csv",
+          "output": "ad\nAyşe\nMehmet\nZeynep",
           "explanation": {
             "tr": "Virgülle ayrılmış ilk alanı alır.",
             "en": "Takes the first comma-separated field."
@@ -4893,6 +4957,7 @@
             "en": "ISO-like"
           },
           "command": "date -Iseconds",
+          "output": "2026-12-05T13:41:55+03:00",
           "explanation": {
             "tr": "ISO-8601 saniyeli çıktı (GNU).",
             "en": "ISO-8601 output with seconds (GNU)."
@@ -5225,6 +5290,13 @@
         {
           "manager": "winget",
           "package": "DenoLand.Deno"
+        },
+        {
+          "manager": "nix",
+          "package": "deno",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -5417,6 +5489,7 @@
             "en": "Summary"
           },
           "command": "df -h",
+          "output": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/nvme0n1p2  468G  121G  324G  28% /\ntmpfs           7.8G  1.2M  7.8G   1% /tmp\n/dev/nvme0n1p1  511M   92M  420M  18% /boot",
           "explanation": {
             "tr": "Disk doluluğu.",
             "en": "Disk usage summary."
@@ -6859,6 +6932,13 @@
         {
           "manager": "winget",
           "package": "DigitalOcean.Doctl"
+        },
+        {
+          "manager": "nix",
+          "package": "doctl",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -7544,6 +7624,7 @@
             "en": "Dir total"
           },
           "command": "du -sh ~/Downloads",
+          "output": "3.4G\t/home/ayse/Downloads",
           "explanation": {
             "tr": "Downloads boyutunu özetler.",
             "en": "Summarizes Downloads size."
@@ -7661,6 +7742,7 @@
             "en": "Print"
           },
           "command": "echo \"hello\"",
+          "output": "hello",
           "explanation": {
             "tr": "hello yazar.",
             "en": "Prints hello."
@@ -7781,6 +7863,13 @@
         {
           "manager": "homebrew",
           "package": "emacs"
+        },
+        {
+          "manager": "nix",
+          "package": "emacs",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -8530,6 +8619,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "ethtool",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "packages": {
@@ -8588,6 +8684,10 @@
             "en": "Extend PATH"
           },
           "command": "export PATH=\"$HOME/.local/bin:$PATH\"",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Yalnızca bu terminal oturumunda geçerlidir.",
+            "en": "No output: it stays silent on success. Applies to this terminal session only."
+          },
           "explanation": {
             "tr": "Kullanıcı bin yolunu PATH başına ekler.",
             "en": "Prepends user bin to PATH."
@@ -8830,6 +8930,13 @@
         {
           "manager": "winget",
           "package": "Gyan.FFmpeg"
+        },
+        {
+          "manager": "nix",
+          "package": "ffmpeg",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -8980,6 +9087,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "file",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "packages": {
@@ -9028,6 +9142,7 @@
             "en": "Type"
           },
           "command": "file /bin/ls",
+          "output": "/bin/ls: ELF 64-bit LSB pie executable, x86-64, dynamically linked, stripped",
           "explanation": {
             "tr": "ELF/executable vb. yazar.",
             "en": "Prints ELF/executable etc."
@@ -9054,6 +9169,7 @@
             "en": "Brief"
           },
           "command": "file -b script.sh",
+          "output": "Bourne-Again shell script, ASCII text executable",
           "explanation": {
             "tr": "Yalnız tür satırı.",
             "en": "Type line only."
@@ -10000,6 +10116,13 @@
             "tr": "AUR olabilir.",
             "en": "May be AUR."
           }
+        },
+        {
+          "manager": "nix",
+          "package": "flyctl",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -10161,6 +10284,7 @@
             "en": "Memory"
           },
           "command": "free -h",
+          "output": "               total        used        free      shared  buff/cache   available\nMem:            15Gi       4.1Gi       8.3Gi       312Mi       3.2Gi        11Gi\nSwap:          4.0Gi          0B       4.0Gi",
           "explanation": {
             "tr": "RAM/swap özeti.",
             "en": "RAM/swap summary."
@@ -10774,6 +10898,13 @@
           "package": "gdb",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "gdb",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -12713,6 +12844,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "acl",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -12904,6 +13042,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "gh",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "packages": {
@@ -12980,6 +13125,13 @@
           "package": "git",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "git",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -13257,6 +13409,13 @@
         {
           "manager": "winget",
           "package": "GoLang.Go"
+        },
+        {
+          "manager": "nix",
+          "package": "go",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -13597,6 +13756,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "gnupg",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -13934,6 +14100,7 @@
             "en": "Search in file"
           },
           "command": "grep -n TODO main.rs",
+          "output": "12:    // TODO: hata mesajını Türkçeleştir\n48:    // TODO: testi ekle",
           "explanation": {
             "tr": "TODO geçen satırları numarayla gösterir.",
             "en": "Shows TODO lines with numbers."
@@ -13947,6 +14114,7 @@
             "en": "Search tree"
           },
           "command": "grep -rn \"TODO\" src/",
+          "output": "src/main.rs:12:    // TODO: hata mesajını Türkçeleştir\nsrc/ui.rs:207:        // TODO: renkleri temadan al",
           "explanation": {
             "tr": "src altında özyinelemeli arar.",
             "en": "Recursively searches under src/."
@@ -14076,6 +14244,7 @@
             "en": "My groups"
           },
           "command": "groups",
+          "output": "ayse wheel docker",
           "explanation": {
             "tr": "Mevcut kullanıcının grupları.",
             "en": "Current user's groups."
@@ -14382,6 +14551,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "gzip",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "flags": [
@@ -14414,6 +14590,10 @@
             "en": "Compress"
           },
           "command": "gzip -k big.log",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. big.log.gz oluşur, -k sayesinde big.log da kalır.",
+            "en": "No output: it stays silent on success. big.log.gz is created; -k keeps big.log too."
+          },
           "explanation": {
             "tr": "big.log.gz üretir, kaynağı tutar.",
             "en": "Makes big.log.gz and keeps source."
@@ -14624,6 +14804,13 @@
         {
           "manager": "homebrew",
           "package": "helix"
+        },
+        {
+          "manager": "nix",
+          "package": "helix",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -15110,6 +15297,7 @@
             "en": "Show name"
           },
           "command": "hostname",
+          "output": "nova-box",
           "explanation": {
             "tr": "Geçerli hostname.",
             "en": "Current hostname."
@@ -15317,6 +15505,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "htop",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -15516,6 +15711,7 @@
             "en": "My ids"
           },
           "command": "id",
+          "output": "uid=1000(ayse) gid=1000(ayse) groups=1000(ayse),998(wheel)",
           "explanation": {
             "tr": "UID/GID ve gruplar.",
             "en": "UID/GID and groups."
@@ -15972,6 +16168,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "sysstat",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -16115,6 +16318,13 @@
           "package": "iotop",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "iotop",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -17455,6 +17665,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "jq",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -18021,6 +18238,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "kubectl",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "packages": {
@@ -18340,6 +18564,13 @@
           "package": "less",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "less",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -19013,6 +19244,7 @@
             "en": "Detailed list"
           },
           "command": "ls -lah",
+          "output": "total 24K\ndrwxr-xr-x  4 ayse ayse 4.0K Dec  5 10:12 .\ndrwxr-xr-x 18 ayse ayse 4.0K Dec  4 21:40 ..\n-rw-r--r--  1 ayse ayse  220 Dec  1 09:03 .bashrc\ndrwxr-xr-x  2 ayse ayse 4.0K Dec  5 10:12 notes\n-rw-r--r--  1 ayse ayse 1.2K Dec  5 09:58 README.md",
           "explanation": {
             "tr": "Gizli dosyalar, insan okunur boyutlar, uzun biçim.",
             "en": "Hidden files, human sizes, long format."
@@ -19026,6 +19258,7 @@
             "en": "One directory"
           },
           "command": "ls /var/log",
+          "output": "Xorg.0.log  btmp  journal  lastlog  pacman.log  wtmp",
           "explanation": {
             "tr": "Belirtilen yolun içeriğini listeler.",
             "en": "Lists the given path."
@@ -19411,6 +19644,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "lsof",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -19564,6 +19804,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "pciutils",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -19685,6 +19932,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "usbutils",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -19782,6 +20036,13 @@
           "package": "ltrace",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "ltrace",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -19940,6 +20201,13 @@
           "package": "make",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "gnumake",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -20258,6 +20526,10 @@
             "en": "One directory"
           },
           "command": "mkdir projects",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. projects/ klasörü oluşur.",
+            "en": "No output: it stays silent on success. A projects/ folder is created."
+          },
           "explanation": {
             "tr": "projects dizinini oluşturur.",
             "en": "Creates projects/."
@@ -20270,6 +20542,10 @@
             "en": "Nested path"
           },
           "command": "mkdir -p ~/src/nova/notes",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Eksik ara klasörler de oluşur.",
+            "en": "No output: it stays silent on success. Missing parent folders are created too."
+          },
           "explanation": {
             "tr": "Eksik üst dizinlerle birlikte yolu oluşturur.",
             "en": "Creates the full path including parents."
@@ -21589,6 +21865,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "mtr",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "packages": {
@@ -21712,6 +21995,10 @@
             "en": "Rename"
           },
           "command": "mv old.txt new.txt",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Dosyanın adı new.txt olur.",
+            "en": "No output: it stays silent on success. The file is now named new.txt."
+          },
           "explanation": {
             "tr": "old.txt adını new.txt yapar.",
             "en": "Renames old.txt to new.txt."
@@ -21724,6 +22011,10 @@
             "en": "Move into directory"
           },
           "command": "mv report.pdf ~/Documents/",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Dosya Documents klasörüne taşınır.",
+            "en": "No output: it stays silent on success. The file moves to Documents."
+          },
           "explanation": {
             "tr": "Dosyayı Documents altına taşır.",
             "en": "Moves the file into Documents."
@@ -22916,6 +23207,13 @@
           "distributions": [
             "void"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "nftables",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -23335,6 +23633,13 @@
           "package": "nginx",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "nginx",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -24319,6 +24624,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "nmap",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "packages": {
@@ -24600,6 +24912,13 @@
         {
           "manager": "winget",
           "package": "OpenJS.NodeJS.LTS"
+        },
+        {
+          "manager": "nix",
+          "package": "nodejs",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -24614,6 +24933,7 @@
             "en": "Version"
           },
           "command": "node -v",
+          "output": "v22.11.0",
           "explanation": {
             "tr": "Kurulu Node sürümünü yazar.",
             "en": "Prints the installed Node version."
@@ -24627,6 +24947,7 @@
             "en": "Evaluate one-liner"
           },
           "command": "node -e \"console.log(2+2)\"",
+          "output": "4",
           "explanation": {
             "tr": "Kısa JS ifadesini çalıştırır.",
             "en": "Runs a short JS expression."
@@ -24829,6 +25150,7 @@
             "en": "Version"
           },
           "command": "npm -v",
+          "output": "10.9.0",
           "explanation": {
             "tr": "npm CLI sürümünü yazar.",
             "en": "Prints the npm CLI version."
@@ -25359,6 +25681,13 @@
         {
           "manager": "winget",
           "package": "Neovim.Neovim"
+        },
+        {
+          "manager": "nix",
+          "package": "neovim",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -25504,6 +25833,13 @@
           "package": "openssl",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "openssl",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -26258,6 +26594,13 @@
           "package": "parallel",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "parallel",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -27331,6 +27674,7 @@
             "en": "nginx PIDs"
           },
           "command": "pgrep -a nginx",
+          "output": "811 nginx: master process /usr/bin/nginx\n812 nginx: worker process",
           "explanation": {
             "tr": "nginx süreçlerini listeler.",
             "en": "Lists nginx processes."
@@ -27608,6 +27952,7 @@
             "en": "Four packets"
           },
           "command": "ping -c 4 1.1.1.1",
+          "output": "PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.\n64 bytes from 1.1.1.1: icmp_seq=1 ttl=58 time=12.4 ms\n64 bytes from 1.1.1.1: icmp_seq=2 ttl=58 time=11.9 ms\n64 bytes from 1.1.1.1: icmp_seq=3 ttl=58 time=12.1 ms\n64 bytes from 1.1.1.1: icmp_seq=4 ttl=58 time=12.0 ms\n\n--- 1.1.1.1 ping statistics ---\n4 packets transmitted, 4 received, 0% packet loss, time 3004ms",
           "explanation": {
             "tr": "Cloudflare DNS’e 4 ping.",
             "en": "Four pings to Cloudflare DNS."
@@ -27729,6 +28074,7 @@
             "en": "Version"
           },
           "command": "pip --version",
+          "output": "pip 24.3.1 from /usr/lib/python3.12/site-packages/pip (python 3.12)",
           "explanation": {
             "tr": "pip sürümü.",
             "en": "pip version."
@@ -29093,6 +29439,13 @@
           "distributions": [
             "alpine"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "podman",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -29615,6 +29968,7 @@
             "en": "Version"
           },
           "command": "prettier -v",
+          "output": "3.4.2",
           "explanation": {
             "tr": "Prettier sürümü.",
             "en": "Prettier version."
@@ -29856,6 +30210,7 @@
             "en": "Filter by name"
           },
           "command": "ps aux | grep nginx",
+          "output": "ayse      2214  0.0  0.0   6468  2240 pts/0    S+   10:44   0:00 grep nginx\nroot       811  0.0  0.1  11020  3012 ?        Ss   09:20   0:00 nginx: master process",
           "explanation": {
             "tr": "nginx geçen satırları gösterir (grep de eşleşebilir).",
             "en": "Shows lines containing nginx (may match grep itself)."
@@ -30301,6 +30656,7 @@
             "en": "Where am I?"
           },
           "command": "pwd",
+          "output": "/home/ayse/projeler",
           "explanation": {
             "tr": "Bulunduğunuz dizini yazdırır.",
             "en": "Prints your current directory."
@@ -30418,6 +30774,13 @@
           "package": "python3",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "python3",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -31178,6 +31541,13 @@
           "package": "rclone",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "rclone",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -32000,6 +32370,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "restic",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "packages": {
@@ -32076,6 +32453,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "ripgrep",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -32138,6 +32522,7 @@
             "en": "Search pattern"
           },
           "command": "rg TODO src/",
+          "output": "src/main.rs\n12:    // TODO: hata mesajını Türkçeleştir\n\nsrc/ui.rs\n207:        // TODO: renkleri temadan al",
           "explanation": {
             "tr": "src altında TODO ara.",
             "en": "Search TODO under src/."
@@ -32317,6 +32702,10 @@
             "en": "Remove file"
           },
           "command": "rm unused.log",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Dosya çöp kutusuna gitmez, doğrudan silinir.",
+            "en": "No output: it stays silent on success. The file skips the trash and is gone."
+          },
           "explanation": {
             "tr": "Tek bir dosyayı siler.",
             "en": "Removes a single file."
@@ -32979,6 +33368,13 @@
           "package": "rsync",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "rsync",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -34068,6 +34464,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "gnused",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "flags": [
@@ -34416,6 +34819,13 @@
           "package": "acl",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "acl",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -34998,6 +35408,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "socat",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -35297,6 +35714,7 @@
             "en": "Numeric sort"
           },
           "command": "sort -n numbers.txt",
+          "output": "2\n9\n10\n42\n100",
           "explanation": {
             "tr": "Sayı değerine göre sıralar.",
             "en": "Sorts by numeric value."
@@ -35393,6 +35811,13 @@
           "package": "sqlite",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "sqlite",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -36631,6 +37056,7 @@
             "en": "File info"
           },
           "command": "stat /etc/passwd",
+          "output": "  File: /etc/passwd\n  Size: 2792      \tBlocks: 8          IO Block: 4096   regular file\nAccess: (0644/-rw-r--r--)  Uid: (    0/    root)   Gid: (    0/    root)\nModify: 2026-11-20 10:56:47.000000000 +0300",
           "explanation": {
             "tr": "passwd dosyasının meta verisini gösterir.",
             "en": "Shows metadata for /etc/passwd."
@@ -36812,6 +37238,13 @@
           "package": "strace",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "strace",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -38655,6 +39088,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "gnutar",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "flags": [
@@ -38722,6 +39162,10 @@
             "en": "Extract gzip"
           },
           "command": "tar -xzf project.tar.gz",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. project/ klasörü oluşur.",
+            "en": "No output: it stays silent on success. A project/ folder appears."
+          },
           "explanation": {
             "tr": "tar.gz arşivini çıkarır.",
             "en": "Extracts a tar.gz archive."
@@ -38734,6 +39178,10 @@
             "en": "Create"
           },
           "command": "tar -czf backup.tar.gz notes/",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. backup.tar.gz oluşur. Dosya adlarını görmek için -v ekle.",
+            "en": "No output: it stays silent on success. backup.tar.gz is created. Add -v to list the files."
+          },
           "explanation": {
             "tr": "notes/ dizininden sıkıştırılmış arşiv.",
             "en": "Creates compressed archive from notes/."
@@ -39052,6 +39500,13 @@
           "package": "tcpdump",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "tcpdump",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -39685,6 +40140,13 @@
         {
           "manager": "homebrew",
           "package": "tmux"
+        },
+        {
+          "manager": "nix",
+          "package": "tmux",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "packages": {
@@ -39858,6 +40320,13 @@
             "tr": "Paket adı opentofu olabilir.",
             "en": "Package name may be opentofu."
           }
+        },
+        {
+          "manager": "nix",
+          "package": "opentofu",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -40162,6 +40631,10 @@
             "en": "Empty file"
           },
           "command": "touch README.md",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Dosya yoksa boş olarak oluşur.",
+            "en": "No output: it stays silent on success. An empty file is created if missing."
+          },
           "explanation": {
             "tr": "Yoksa boş README.md oluşturur.",
             "en": "Creates empty README.md if missing."
@@ -40256,6 +40729,13 @@
           "package": "traceroute",
           "distributions": [
             "fedora"
+          ]
+        },
+        {
+          "manager": "nix",
+          "package": "traceroute",
+          "distributions": [
+            "nixos"
           ]
         }
       ],
@@ -40404,6 +40884,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "tree",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -40437,6 +40924,7 @@
             "en": "Depth 2"
           },
           "command": "tree -L 2",
+          "output": ".\n├── README.md\n├── notes\n│   ├── fikirler.md\n│   └── todo.md\n└── src\n    └── main.rs\n\n3 directories, 4 files",
           "explanation": {
             "tr": "İki seviye ağaç.",
             "en": "Two-level tree."
@@ -41158,6 +41646,7 @@
             "en": "All"
           },
           "command": "uname -a",
+          "output": "Linux nova-box 6.12.4-arch1-1 #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux",
           "explanation": {
             "tr": "Özet sistem kimliği.",
             "en": "Summary system identity."
@@ -41276,6 +41765,7 @@
             "en": "Unique lines"
           },
           "command": "sort names.txt | uniq",
+          "output": "Ayşe\nMehmet\nZeynep",
           "explanation": {
             "tr": "Sıralayıp yinelenenleri atar.",
             "en": "Sorts then drops adjacent duplicates."
@@ -41516,6 +42006,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "unzip",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -41529,6 +42026,7 @@
             "en": "Extract"
           },
           "command": "unzip project.zip",
+          "output": "Archive:  project.zip\n   creating: project/\n  inflating: project/README.md\n  inflating: project/main.py",
           "explanation": {
             "tr": "Arşivi çalışma dizinine çıkarır.",
             "en": "Extracts into the working directory."
@@ -41734,6 +42232,7 @@
             "en": "Uptime"
           },
           "command": "uptime",
+          "output": " 13:41:55 up  3:22,  1 user,  load average: 0.42, 0.37, 0.31",
           "explanation": {
             "tr": "Sistem ne zamandır açık.",
             "en": "How long the system has been up."
@@ -42279,6 +42778,13 @@
             "tr": "Arch community/extra’da olabilir; yoksa resmi installer.",
             "en": "May be in Arch community/extra; else official installer."
           }
+        },
+        {
+          "manager": "nix",
+          "package": "uv",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -42634,6 +43140,13 @@
         {
           "manager": "homebrew",
           "package": "vim"
+        },
+        {
+          "manager": "nix",
+          "package": "vim",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -43510,6 +44023,7 @@
             "en": "Count lines"
           },
           "command": "wc -l file.txt",
+          "output": "128 file.txt",
           "explanation": {
             "tr": "Satır sayısını basar.",
             "en": "Prints line count."
@@ -43676,6 +44190,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "wget",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -43798,6 +44319,7 @@
             "en": "ls locations"
           },
           "command": "whereis ls",
+          "output": "ls: /usr/bin/ls /usr/share/man/man1/ls.1.gz",
           "explanation": {
             "tr": "ls için bilinen yolları listeler.",
             "en": "Lists known paths for ls."
@@ -43907,6 +44429,7 @@
             "en": "Where is it?"
           },
           "command": "which python3",
+          "output": "/usr/bin/python3",
           "explanation": {
             "tr": "python3 ikilisinin yolunu basar.",
             "en": "Prints the python3 binary path."
@@ -44055,6 +44578,7 @@
             "en": "Sessions"
           },
           "command": "who",
+          "output": "ayse     tty1         2026-12-05 10:19",
           "explanation": {
             "tr": "Aktif oturumları listeler.",
             "en": "Lists active sessions."
@@ -44081,6 +44605,7 @@
             "en": "Boot"
           },
           "command": "who -b",
+          "output": "         system boot  2026-12-05 10:19",
           "explanation": {
             "tr": "Son açılış zamanı.",
             "en": "Last boot time."
@@ -44187,6 +44712,7 @@
             "en": "Who am I?"
           },
           "command": "whoami",
+          "output": "ayse",
           "explanation": {
             "tr": "Kullanıcı adınız.",
             "en": "Your username."
@@ -45314,6 +45840,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "xz",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -45757,6 +46290,13 @@
           "distributions": [
             "fedora"
           ]
+        },
+        {
+          "manager": "nix",
+          "package": "zip",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "install_notes": {
@@ -45770,6 +46310,7 @@
             "en": "Zip a folder"
           },
           "command": "zip -r project.zip project/",
+          "output": "  adding: project/ (stored 0%)\n  adding: project/README.md (deflated 41%)\n  adding: project/main.py (deflated 55%)",
           "explanation": {
             "tr": "project dizinini zip’ler.",
             "en": "Zips the project directory."
@@ -45991,6 +46532,13 @@
         {
           "manager": "homebrew",
           "package": "zsh"
+        },
+        {
+          "manager": "nix",
+          "package": "zsh",
+          "distributions": [
+            "nixos"
+          ]
         }
       ],
       "packages": {
@@ -46038,6 +46586,7 @@
             "en": "Version"
           },
           "command": "zsh --version",
+          "output": "zsh 5.9 (x86_64-pc-linux-gnu)",
           "explanation": {
             "tr": "Kurulu zsh sürümü.",
             "en": "Installed zsh version."

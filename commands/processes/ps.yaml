@@ -68,6 +68,9 @@ examples:
     tr: İsme filtre
     en: Filter by name
   command: ps aux | grep nginx
+  output: |2-
+    ayse      2214  0.0  0.0   6468  2240 pts/0    S+   10:44   0:00 grep nginx
+    root       811  0.0  0.1  11020  3012 ?        Ss   09:20   0:00 nginx: master process
   explanation:
     tr: nginx geçen satırları gösterir (grep de eşleşebilir).
     en: Shows lines containing nginx (may match grep itself).

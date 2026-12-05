@@ -38,6 +38,10 @@ package_refs:
   package: socat
   distributions:
   - fedora
+- manager: nix
+  package: socat
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S socat
 

@@ -81,6 +81,10 @@ package_refs:
   package: mtr
   distributions:
   - fedora
+- manager: nix
+  package: mtr
+  distributions:
+  - nixos
 packages:
   arch: mtr
   debian: mtr

@@ -72,6 +72,9 @@ examples:
     tr: Yeniden adlandır
     en: Rename
   command: mv old.txt new.txt
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Dosyanın adı new.txt olur.'
+    en: 'No output: it stays silent on success. The file is now named new.txt.'
   explanation:
     tr: old.txt adını new.txt yapar.
     en: Renames old.txt to new.txt.
@@ -80,6 +83,9 @@ examples:
     tr: Taşı
     en: Move into directory
   command: mv report.pdf ~/Documents/
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Dosya Documents klasörüne taşınır.'
+    en: 'No output: it stays silent on success. The file moves to Documents.'
   explanation:
     tr: Dosyayı Documents altına taşır.
     en: Moves the file into Documents.

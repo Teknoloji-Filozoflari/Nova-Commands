@@ -51,6 +51,8 @@ examples:
     tr: Yazdır
     en: Print
   command: echo "hello"
+  output: |2-
+    hello
   explanation:
     tr: hello yazar.
     en: Prints hello.

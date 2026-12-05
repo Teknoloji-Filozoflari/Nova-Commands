@@ -55,6 +55,12 @@ examples:
     tr: Dosya göster
     en: Show file
   command: cat /etc/os-release
+  output: |2-
+    NAME="Arch Linux"
+    PRETTY_NAME="Arch Linux"
+    ID=arch
+    BUILD_ID=rolling
+    HOME_URL="https://archlinux.org/"
   explanation:
     tr: os-release içeriğini basar.
     en: Prints os-release.

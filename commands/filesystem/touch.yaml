@@ -68,6 +68,9 @@ examples:
     tr: Boş dosya
     en: Empty file
   command: touch README.md
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Dosya yoksa boş olarak oluşur.'
+    en: 'No output: it stays silent on success. An empty file is created if missing.'
   explanation:
     tr: Yoksa boş README.md oluşturur.
     en: Creates empty README.md if missing.

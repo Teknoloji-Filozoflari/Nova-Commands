@@ -65,6 +65,9 @@ examples:
     tr: Tek dizin
     en: One directory
   command: mkdir projects
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. projects/ klasörü oluşur.'
+    en: 'No output: it stays silent on success. A projects/ folder is created.'
   explanation:
     tr: projects dizinini oluşturur.
     en: Creates projects/.
@@ -73,6 +76,9 @@ examples:
     tr: İç içe
     en: Nested path
   command: mkdir -p ~/src/nova/notes
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Eksik ara klasörler de oluşur.'
+    en: 'No output: it stays silent on success. Missing parent folders are created too.'
   explanation:
     tr: Eksik üst dizinlerle birlikte yolu oluşturur.
     en: Creates the full path including parents.

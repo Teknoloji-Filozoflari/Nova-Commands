@@ -82,6 +82,10 @@ package_refs:
   package: gh
   distributions:
   - fedora
+- manager: nix
+  package: gh
+  distributions:
+  - nixos
 packages:
   arch: github-cli
   debian: gh

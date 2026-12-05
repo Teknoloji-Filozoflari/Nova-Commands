@@ -42,6 +42,10 @@ package_refs:
   package: lsof
   distributions:
   - fedora
+- manager: nix
+  package: lsof
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S lsof'
   en: 'Arch: pacman -S lsof'

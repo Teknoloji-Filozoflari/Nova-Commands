@@ -46,6 +46,8 @@ examples:
     tr: Benim gruplarım
     en: My groups
   command: groups
+  output: |2-
+    ayse wheel docker
   explanation:
     tr: Mevcut kullanıcının grupları.
     en: Current user's groups.

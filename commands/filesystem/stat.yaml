@@ -67,6 +67,11 @@ examples:
     tr: Dosya bilgisi
     en: File info
   command: stat /etc/passwd
+  output: |2-
+      File: /etc/passwd
+      Size: 2792      	Blocks: 8          IO Block: 4096   regular file
+    Access: (0644/-rw-r--r--)  Uid: (    0/    root)   Gid: (    0/    root)
+    Modify: 2026-11-20 10:56:47.000000000 +0300
   explanation:
     tr: passwd dosyasının meta verisini gösterir.
     en: Shows metadata for /etc/passwd.

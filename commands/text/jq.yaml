@@ -43,6 +43,10 @@ package_refs:
   package: jq
   distributions:
   - fedora
+- manager: nix
+  package: jq
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S jq

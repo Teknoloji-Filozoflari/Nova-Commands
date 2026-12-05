@@ -39,6 +39,10 @@ package_refs:
   package: sysstat
   distributions:
   - fedora
+- manager: nix
+  package: sysstat
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S sysstat

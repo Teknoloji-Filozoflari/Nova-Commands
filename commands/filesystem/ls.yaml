@@ -96,6 +96,13 @@ examples:
     tr: Ayrıntılı liste
     en: Detailed list
   command: ls -lah
+  output: |2-
+    total 24K
+    drwxr-xr-x  4 ayse ayse 4.0K Dec  5 10:12 .
+    drwxr-xr-x 18 ayse ayse 4.0K Dec  4 21:40 ..
+    -rw-r--r--  1 ayse ayse  220 Dec  1 09:03 .bashrc
+    drwxr-xr-x  2 ayse ayse 4.0K Dec  5 10:12 notes
+    -rw-r--r--  1 ayse ayse 1.2K Dec  5 09:58 README.md
   explanation:
     tr: Gizli dosyalar, insan okunur boyutlar, uzun biçim.
     en: Hidden files, human sizes, long format.
@@ -105,6 +112,8 @@ examples:
     tr: Tek dizin
     en: One directory
   command: ls /var/log
+  output: |2-
+    Xorg.0.log  btmp  journal  lastlog  pacman.log  wtmp
   explanation:
     tr: Belirtilen yolun içeriğini listeler.
     en: Lists the given path.

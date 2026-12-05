@@ -38,6 +38,10 @@ package_refs:
   package: file
   distributions:
   - fedora
+- manager: nix
+  package: file
+  distributions:
+  - nixos
 packages:
   arch: file
   debian: file
@@ -70,6 +74,8 @@ examples:
     tr: Tür
     en: Type
   command: file /bin/ls
+  output: |2-
+    /bin/ls: ELF 64-bit LSB pie executable, x86-64, dynamically linked, stripped
   explanation:
     tr: ELF/executable vb. yazar.
     en: Prints ELF/executable etc.
@@ -88,6 +94,8 @@ examples:
     tr: Kısa
     en: Brief
   command: file -b script.sh
+  output: |2-
+    Bourne-Again shell script, ASCII text executable
   explanation:
     tr: Yalnız tür satırı.
     en: Type line only.

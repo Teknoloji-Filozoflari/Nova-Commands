@@ -45,6 +45,8 @@ examples:
     tr: Kimim?
     en: Who am I?
   command: whoami
+  output: |2-
+    ayse
   explanation:
     tr: Kullanıcı adınız.
     en: Your username.

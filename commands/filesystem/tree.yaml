@@ -40,6 +40,10 @@ package_refs:
   package: tree
   distributions:
   - fedora
+- manager: nix
+  package: tree
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S tree
 
@@ -69,6 +73,16 @@ examples:
     tr: 2 seviye
     en: Depth 2
   command: tree -L 2
+  output: |2-
+    .
+    ├── README.md
+    ├── notes
+    │   ├── fikirler.md
+    │   └── todo.md
+    └── src
+        └── main.rs
+
+    3 directories, 4 files
   explanation:
     tr: İki seviye ağaç.
     en: Two-level tree.

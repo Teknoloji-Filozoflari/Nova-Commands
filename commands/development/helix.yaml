@@ -42,6 +42,10 @@ package_refs:
   - arch
 - manager: homebrew
   package: helix
+- manager: nix
+  package: helix
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S helix  (binary: hx)

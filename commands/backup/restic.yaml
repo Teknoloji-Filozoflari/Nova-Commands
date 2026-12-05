@@ -122,6 +122,10 @@ package_refs:
   package: restic
   distributions:
   - fedora
+- manager: nix
+  package: restic
+  distributions:
+  - nixos
 packages:
   arch: restic
   debian: restic

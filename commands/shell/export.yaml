@@ -31,6 +31,9 @@ examples:
     tr: PATH ekle
     en: Extend PATH
   command: export PATH="$HOME/.local/bin:$PATH"
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Yalnızca bu terminal oturumunda geçerlidir.'
+    en: 'No output: it stays silent on success. Applies to this terminal session only.'
   explanation:
     tr: Kullanıcı bin yolunu PATH başına ekler.
     en: Prepends user bin to PATH.

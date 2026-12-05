@@ -79,6 +79,8 @@ examples:
     tr: Sürüm
     en: Version
   command: bash --version
+  output: |2-
+    GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)
   explanation:
     tr: Kurulu bash sürümü.
     en: Installed bash version.
@@ -88,6 +90,8 @@ examples:
     tr: Komut dizesi
     en: Command string
   command: bash -c 'umask -S'
+  output: |2-
+    u=rwx,g=rx,o=rx
   explanation:
     tr: Geçici bash’te umask sembolik yazdırır.
     en: Prints symbolic umask in a one-shot bash.

@@ -77,6 +77,9 @@ examples:
     tr: Dosya sil
     en: Remove file
   command: rm unused.log
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Dosya çöp kutusuna gitmez, doğrudan silinir.'
+    en: 'No output: it stays silent on success. The file skips the trash and is gone.'
   explanation:
     tr: Tek bir dosyayı siler.
     en: Removes a single file.

@@ -39,6 +39,10 @@ package_refs:
   - fedora
 - manager: homebrew
   package: tmux
+- manager: nix
+  package: tmux
+  distributions:
+  - nixos
 packages:
   arch: tmux
   debian: tmux

@@ -55,6 +55,8 @@ examples:
     tr: Tümü
     en: All
   command: uname -a
+  output: |2-
+    Linux nova-box 6.12.4-arch1-1 #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
   explanation:
     tr: Özet sistem kimliği.
     en: Summary system identity.

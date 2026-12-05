@@ -81,6 +81,10 @@ package_refs:
   package: ansible
   distributions:
   - fedora
+- manager: nix
+  package: ansible
+  distributions:
+  - nixos
 packages:
   arch: ansible
   debian: ansible

@@ -71,6 +71,8 @@ examples:
     tr: Satır say
     en: Count lines
   command: wc -l file.txt
+  output: |2-
+    128 file.txt
   explanation:
     tr: Satır sayısını basar.
     en: Prints line count.

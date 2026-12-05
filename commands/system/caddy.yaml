@@ -68,6 +68,10 @@ package_refs:
   package: caddy
   distributions:
   - arch
+- manager: nix
+  package: caddy
+  distributions:
+  - nixos
 packages:
   arch: caddy
 install_notes:

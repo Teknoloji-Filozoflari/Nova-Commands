@@ -45,6 +45,10 @@ package_refs:
   package: git
   distributions:
   - fedora
+- manager: nix
+  package: git
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S git
 

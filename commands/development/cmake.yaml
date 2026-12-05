@@ -42,6 +42,10 @@ package_refs:
   package: cmake
   distributions:
   - fedora
+- manager: nix
+  package: cmake
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S cmake

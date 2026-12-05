@@ -42,6 +42,10 @@ package_refs:
   package: ripgrep
   distributions:
   - fedora
+- manager: nix
+  package: ripgrep
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S ripgrep
@@ -91,6 +95,12 @@ examples:
     tr: Desen ara
     en: Search pattern
   command: rg TODO src/
+  output: |2-
+    src/main.rs
+    12:    // TODO: hata mesajını Türkçeleştir
+
+    src/ui.rs
+    207:        // TODO: renkleri temadan al
   explanation:
     tr: src altında TODO ara.
     en: Search TODO under src/.

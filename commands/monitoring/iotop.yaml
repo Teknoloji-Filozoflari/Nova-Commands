@@ -39,6 +39,10 @@ package_refs:
   package: iotop
   distributions:
   - fedora
+- manager: nix
+  package: iotop
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S iotop

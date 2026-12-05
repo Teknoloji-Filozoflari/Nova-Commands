@@ -79,6 +79,9 @@ examples:
     tr: Dosyada ara
     en: Search in file
   command: grep -n TODO main.rs
+  output: |2-
+    12:    // TODO: hata mesajını Türkçeleştir
+    48:    // TODO: testi ekle
   explanation:
     tr: TODO geçen satırları numarayla gösterir.
     en: Shows TODO lines with numbers.
@@ -88,6 +91,9 @@ examples:
     tr: Ağaçta ara
     en: Search tree
   command: grep -rn "TODO" src/
+  output: |2-
+    src/main.rs:12:    // TODO: hata mesajını Türkçeleştir
+    src/ui.rs:207:        // TODO: renkleri temadan al
   explanation:
     tr: src altında özyinelemeli arar.
     en: Recursively searches under src/.

@@ -39,6 +39,10 @@ package_refs:
   package: unzip
   distributions:
   - fedora
+- manager: nix
+  package: unzip
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S unzip'
   en: 'Arch: pacman -S unzip'
@@ -47,6 +51,11 @@ examples:
     tr: Çıkar
     en: Extract
   command: unzip project.zip
+  output: |2-
+    Archive:  project.zip
+       creating: project/
+      inflating: project/README.md
+      inflating: project/main.py
   explanation:
     tr: Arşivi çalışma dizinine çıkarır.
     en: Extracts into the working directory.

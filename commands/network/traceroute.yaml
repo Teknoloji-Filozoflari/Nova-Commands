@@ -42,6 +42,10 @@ package_refs:
   package: traceroute
   distributions:
   - fedora
+- manager: nix
+  package: traceroute
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S traceroute

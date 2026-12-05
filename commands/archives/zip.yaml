@@ -39,6 +39,10 @@ package_refs:
   package: zip
   distributions:
   - fedora
+- manager: nix
+  package: zip
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S zip unzip'
   en: 'Arch: pacman -S zip unzip'
@@ -47,6 +51,10 @@ examples:
     tr: Klasörü zipley
     en: Zip a folder
   command: zip -r project.zip project/
+  output: |2-
+      adding: project/ (stored 0%)
+      adding: project/README.md (deflated 41%)
+      adding: project/main.py (deflated 55%)
   explanation:
     tr: project dizinini zip’ler.
     en: Zips the project directory.

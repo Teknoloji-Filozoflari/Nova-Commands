@@ -43,6 +43,10 @@ package_refs:
   notes:
     tr: Arch community/extra’da olabilir; yoksa resmi installer.
     en: May be in Arch community/extra; else official installer.
+- manager: nix
+  package: uv
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Resmi: https://docs.astral.sh/uv/getting-started/installation/

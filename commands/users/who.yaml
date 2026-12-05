@@ -76,6 +76,8 @@ examples:
     tr: Oturumlar
     en: Sessions
   command: who
+  output: |2-
+    ayse     tty1         2026-12-05 10:19
   explanation:
     tr: Aktif oturumları listeler.
     en: Lists active sessions.
@@ -94,6 +96,8 @@ examples:
     tr: Boot
     en: Boot
   command: who -b
+  output: |2-
+             system boot  2026-12-05 10:19
   explanation:
     tr: Son açılış zamanı.
     en: Last boot time.

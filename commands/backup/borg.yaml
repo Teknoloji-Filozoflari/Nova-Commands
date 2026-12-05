@@ -93,6 +93,10 @@ package_refs:
   package: borgbackup
   distributions:
   - fedora
+- manager: nix
+  package: borgbackup
+  distributions:
+  - nixos
 packages:
   arch: borg
   debian: borgbackup

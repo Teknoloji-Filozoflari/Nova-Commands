@@ -41,6 +41,10 @@ package_refs:
   package: htop
   distributions:
   - fedora
+- manager: nix
+  package: htop
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S htop'
   en: 'Arch: pacman -S htop'
