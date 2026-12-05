@@ -1,0 +1,104 @@
+schema_version: 2
+id: ionice
+name: ionice
+kind: executable
+category: processes
+summary:
+  tr: Sürecin disk önceliğini ayarlar.
+  en: Sets a process's disk I/O priority.
+description:
+  tr: 'nice CPU içinse ionice disk içindir: yedekleme gibi ağır işlerin diski kilitlemesini önler.'
+  en: 'nice is for CPU, ionice is for disk: keeps heavy jobs like backups from hogging the disk.'
+tags:
+- io
+- priority
+- disk
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: util-linux
+  distributions:
+  - arch
+- manager: apt
+  package: util-linux
+  distributions:
+  - debian
+  - ubuntu
+install_notes:
+  tr: 'Arch: pacman -S util-linux
+
+    Debian/Ubuntu: apt install util-linux
+
+    Çoğu dağıtımda util-linux ile hazır gelir.'
+  en: 'Arch: pacman -S util-linux
+
+    Debian/Ubuntu: apt install util-linux
+
+    Ships with util-linux on most distributions.'
+flags:
+- flag: -c
+  takes_value: true
+  value_name: CLASS
+  meaning:
+    tr: 'Sınıf: 1 gerçek zamanlı, 2 normal, 3 boşta.'
+    en: 'Class: 1 realtime, 2 best-effort, 3 idle.'
+  verified: false
+- flag: -n
+  takes_value: true
+  value_name: LEVEL
+  meaning:
+    tr: Sınıf içi öncelik 0 (yüksek) - 7 (düşük).
+    en: Priority within class, 0 (high) to 7 (low).
+  verified: false
+- flag: -p
+  takes_value: true
+  value_name: PID
+  meaning:
+    tr: Çalışan PID üzerinde işlem yap.
+    en: Operate on running PIDs.
+  verified: false
+examples:
+- title:
+    tr: Boşta çalıştır
+    en: Run when idle
+  command: ionice -c3 rsync -a ~/ /yedek/
+  explanation:
+    tr: rsync diski yalnızca başka kimse kullanmazken kullanır.
+    en: rsync only uses the disk when nothing else needs it.
+  risk: caution
+- title:
+    tr: Önceliği gör
+    en: Show priority
+  command: ionice -p 1234
+  explanation:
+    tr: PID 1234'ün disk önceliğini yazar.
+    en: Prints the I/O priority of PID 1234.
+  risk: safe
+related:
+- nice
+- iotop
+- renice
+intent:
+  tr:
+  - disk önceliği
+  - yedek yavaşlatıyor
+  - ionice
+  en:
+  - disk priority
+  - backup slows system
+  - ionice
+verification:
+  status: draft
+  sources:
+  - man 1 ionice
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - processes
+  - storage

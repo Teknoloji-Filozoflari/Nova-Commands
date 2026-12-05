@@ -1,0 +1,120 @@
+schema_version: 2
+id: parallel
+name: parallel
+kind: executable
+category: shell
+summary:
+  tr: Komutları paralel çalıştırır.
+  en: Runs commands in parallel.
+description:
+  tr: GNU parallel, bir listedeki her öğe için komutu aynı anda birden çok çekirdekte çalıştırır. xargs'ın daha
+    güçlü hâli.
+  en: GNU parallel runs a command for each item of a list on several cores at once. A more powerful xargs.
+tags:
+- parallel
+- batch
+- xargs
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+- macos
+operating_systems:
+- linux
+- macos
+package_refs:
+- manager: pacman
+  package: parallel
+  distributions:
+  - arch
+- manager: apt
+  package: parallel
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: parallel
+  distributions:
+  - fedora
+install_notes:
+  tr: 'Arch: pacman -S parallel
+
+    Debian/Ubuntu: apt install parallel
+
+    Fedora: dnf install parallel'
+  en: 'Arch: pacman -S parallel
+
+    Debian/Ubuntu: apt install parallel
+
+    Fedora: dnf install parallel'
+flags:
+- flag: -j
+  takes_value: true
+  value_name: N
+  meaning:
+    tr: Aynı anda kaç iş çalışsın.
+    en: How many jobs run at once.
+  verified: false
+- flag: --dry-run
+  meaning:
+    tr: Çalıştırmadan, çalışacak komutları yaz.
+    en: Print the commands without running them.
+  verified: false
+- flag: --bar
+  meaning:
+    tr: İlerleme çubuğu göster.
+    en: Show a progress bar.
+  verified: false
+- flag: -k
+  meaning:
+    tr: Çıktıyı girdi sırasıyla tut.
+    en: Keep output in input order.
+  verified: false
+examples:
+- title:
+    tr: Önce kuru çalıştır
+    en: Dry run first
+  command: 'parallel --dry-run gzip ::: *.log'
+  explanation:
+    tr: Her .log için çalışacak gzip komutunu yazar, hiçbir şeyi değiştirmez.
+    en: Prints the gzip command for each .log without changing anything.
+  risk: safe
+- title:
+    tr: 4 işle sıkıştır
+    en: Compress with 4 jobs
+  command: 'parallel -j4 --bar gzip ::: *.log'
+  explanation:
+    tr: Dosyaları 4'er 4'er sıkıştırır ve ilerlemeyi gösterir.
+    en: Compresses files four at a time and shows progress.
+  risk: caution
+- title:
+    tr: Listeden oku
+    en: Read from a list
+  command: cat urls.txt | parallel -j8 curl -sO {}
+  explanation:
+    tr: Her satırdaki adresi {} yerine koyar ve 8 indirmeyi aynı anda yapar.
+    en: Puts each line in place of {} and runs 8 downloads at once.
+  risk: caution
+related:
+- xargs
+- find
+- gzip
+intent:
+  tr:
+  - paralel çalıştır
+  - çok çekirdek
+  - toplu işlem
+  en:
+  - run in parallel
+  - use all cores
+  - batch processing
+verification:
+  status: draft
+  sources:
+  - man 1 parallel
+  - https://www.gnu.org/software/parallel/parallel_tutorial.html
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - shell-pipes-redirection

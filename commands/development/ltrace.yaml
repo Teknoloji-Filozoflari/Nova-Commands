@@ -1,0 +1,112 @@
+schema_version: 2
+id: ltrace
+name: ltrace
+kind: executable
+category: development
+summary:
+  tr: Kütüphane çağrılarını izler.
+  en: Traces library calls.
+description:
+  tr: 'strace''in kardeşi: sistem çağrıları yerine programın libc gibi paylaşımlı kütüphanelere yaptığı çağrıları
+    (malloc, strlen…) gösterir.'
+  en: 'strace''s sibling: instead of syscalls it shows the calls a program makes into shared libraries such as libc
+    (malloc, strlen…).'
+tags:
+- debug
+- trace
+- library
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: ltrace
+  distributions:
+  - arch
+- manager: apt
+  package: ltrace
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: ltrace
+  distributions:
+  - fedora
+install_notes:
+  tr: 'Arch: pacman -S ltrace
+
+    Debian/Ubuntu: apt install ltrace
+
+    Fedora: dnf install ltrace'
+  en: 'Arch: pacman -S ltrace
+
+    Debian/Ubuntu: apt install ltrace
+
+    Fedora: dnf install ltrace'
+flags:
+- flag: -c
+  meaning:
+    tr: Çağrıları say ve özet tablo ver.
+    en: Count calls and print a summary table.
+  verified: false
+- flag: -p
+  takes_value: true
+  value_name: PID
+  meaning:
+    tr: Çalışan PID'ye bağlan.
+    en: Attach to a running PID.
+  verified: false
+- flag: -e
+  takes_value: true
+  value_name: FILTER
+  meaning:
+    tr: Hangi çağrıların izleneceğini seç.
+    en: Choose which calls to trace.
+  verified: false
+- flag: -o
+  takes_value: true
+  value_name: FILE
+  meaning:
+    tr: Çıktıyı dosyaya yaz.
+    en: Write output to a file.
+  verified: false
+examples:
+- title:
+    tr: Kütüphane çağrılarını izle
+    en: Trace library calls
+  command: ltrace ls /tmp
+  explanation:
+    tr: ls'in yaptığı her kütüphane çağrısını argümanlarıyla gösterir.
+    en: Shows every library call ls makes, with its arguments.
+  risk: safe
+- title:
+    tr: Özet çıkar
+    en: Summarize
+  command: ltrace -c ls /tmp
+  explanation:
+    tr: Hangi fonksiyonun kaç kez çağrıldığını ve süresini tablo olarak verir.
+    en: Prints a table of how often each function was called and how long it took.
+  risk: safe
+related:
+- strace
+- gdb
+- lsof
+intent:
+  tr:
+  - kütüphane çağrısı izle
+  - ltrace
+  en:
+  - trace library calls
+  - ltrace
+verification:
+  status: draft
+  sources:
+  - man 1 ltrace
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - debugging

@@ -1,0 +1,122 @@
+schema_version: 2
+id: setfacl
+name: setfacl
+kind: executable
+category: users
+summary:
+  tr: Dosyaya ayrıntılı (ACL) izin verir.
+  en: Sets fine-grained (ACL) file permissions.
+description:
+  tr: chmod'un sahip/grup/diğer modeli yetmediğinde belirli bir kullanıcıya veya gruba ayrıca izin tanımlar.
+  en: When chmod's owner/group/other model is not enough, grants permissions to a specific user or group.
+tags:
+- acl
+- permissions
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: acl
+  distributions:
+  - arch
+- manager: apt
+  package: acl
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: acl
+  distributions:
+  - fedora
+install_notes:
+  tr: 'Arch: pacman -S acl
+
+    Debian/Ubuntu: apt install acl
+
+    Fedora: dnf install acl'
+  en: 'Arch: pacman -S acl
+
+    Debian/Ubuntu: apt install acl
+
+    Fedora: dnf install acl'
+flags:
+- flag: -m
+  takes_value: true
+  value_name: ACL
+  meaning:
+    tr: ACL kuralı ekle veya değiştir.
+    en: Add or modify an ACL entry.
+  verified: false
+- flag: -x
+  takes_value: true
+  value_name: ACL
+  meaning:
+    tr: ACL kuralını kaldır.
+    en: Remove an ACL entry.
+  verified: false
+- flag: -b
+  meaning:
+    tr: Tüm ek ACL kurallarını kaldır.
+    en: Remove all extended ACL entries.
+  verified: false
+- flag: -R
+  meaning:
+    tr: Alt dizinlere de uygula.
+    en: Apply recursively.
+  verified: false
+- flag: -d
+  meaning:
+    tr: Varsayılan ACL (yeni dosyalara miras).
+    en: Default ACL (inherited by new files).
+  verified: false
+examples:
+- title:
+    tr: Bir kullanıcıya okuma izni
+    en: Give one user read access
+  command: setfacl -m u:ayse:r rapor.txt
+  explanation:
+    tr: Sahipliği değiştirmeden ayse'ye okuma izni verir.
+    en: Gives ayse read access without changing ownership.
+  risk: caution
+- title:
+    tr: Dizine ve yeni dosyalara
+    en: Directory and new files
+  command: setfacl -R -m d:g:ekip:rwX proje/
+  explanation:
+    tr: ekip grubuna proje altında okuma/yazma verir; yeni dosyalar da bunu miras alır.
+    en: Gives group ekip read/write under proje; new files inherit it.
+  risk: caution
+- title:
+    tr: Kuralı geri al
+    en: Undo an entry
+  command: setfacl -x u:ayse rapor.txt
+  explanation:
+    tr: ayse için eklenen kuralı siler.
+    en: Removes the entry added for ayse.
+  risk: caution
+related:
+- getfacl
+- chmod
+- chown
+intent:
+  tr:
+  - acl izin
+  - tek kullanıcıya izin ver
+  - setfacl
+  en:
+  - acl permission
+  - grant one user access
+  - setfacl
+verification:
+  status: draft
+  sources:
+  - man 1 setfacl
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - permissions

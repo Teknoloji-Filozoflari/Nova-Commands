@@ -1,0 +1,110 @@
+schema_version: 2
+id: unshare
+name: unshare
+kind: executable
+category: containers
+summary:
+  tr: Yeni namespace'te komut çalıştırır.
+  en: Runs a command in new namespaces.
+description:
+  tr: 'Konteynerlerin temel yapı taşı: komutu ayrı ağ, PID veya mount ortamında çalıştırır. Konteynerin nasıl çalıştığını
+    öğrenmek için ideal.'
+  en: 'The building block of containers: runs a command with its own network, PID or mount view. Great for learning
+    how containers work.'
+tags:
+- namespace
+- container
+- isolation
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: util-linux
+  distributions:
+  - arch
+- manager: apt
+  package: util-linux
+  distributions:
+  - debian
+  - ubuntu
+install_notes:
+  tr: 'Arch: pacman -S util-linux
+
+    Debian/Ubuntu: apt install util-linux
+
+    Çoğu dağıtımda util-linux ile hazır gelir.'
+  en: 'Arch: pacman -S util-linux
+
+    Debian/Ubuntu: apt install util-linux
+
+    Ships with util-linux on most distributions.'
+flags:
+- flag: -r
+  meaning:
+    tr: Mevcut kullanıcıyı namespace içinde root'a eşle.
+    en: Map the current user to root inside.
+  verified: false
+- flag: -n
+  meaning:
+    tr: Ayrı ağ namespace'i.
+    en: New network namespace.
+  verified: false
+- flag: -p
+  meaning:
+    tr: Ayrı PID namespace'i.
+    en: New PID namespace.
+  verified: false
+- flag: -f
+  meaning:
+    tr: Komuttan önce fork et (-p ile gerekli).
+    en: Fork before running the program (needed with -p).
+  verified: false
+- flag: -m
+  meaning:
+    tr: Ayrı mount namespace'i.
+    en: New mount namespace.
+  verified: false
+examples:
+- title:
+    tr: Ağsız kabuk
+    en: Shell without network
+  command: unshare -rn bash
+  explanation:
+    tr: Bu kabukta yalnızca lo arayüzü vardır; internet yoktur.
+    en: This shell only has the lo interface; no internet.
+  risk: safe
+- title:
+    tr: Kendi PID dünyası
+    en: Own PID world
+  command: sudo unshare -pf --mount-proc bash
+  explanation:
+    tr: İçeride ps yazınca bash'in PID 1 olduğunu görürsün.
+    en: Inside, ps shows bash as PID 1.
+  risk: caution
+related:
+- nsenter
+- podman
+- docker
+intent:
+  tr:
+  - namespace
+  - izole kabuk
+  - konteyner nasıl çalışır
+  en:
+  - namespace
+  - isolated shell
+  - how containers work
+verification:
+  status: draft
+  sources:
+  - man 1 unshare
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - containers
+  - processes

@@ -1,0 +1,119 @@
+schema_version: 2
+id: gdb
+name: gdb
+kind: executable
+category: development
+summary:
+  tr: GNU hata ayıklayıcı.
+  en: The GNU debugger.
+description:
+  tr: Bir programı adım adım çalıştırır, kesme noktası koyar, çöken programın nerede çöktüğünü (backtrace) gösterir.
+  en: Runs a program step by step, sets breakpoints and shows where a crashing program died (backtrace).
+tags:
+- debug
+- c
+- backtrace
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: gdb
+  distributions:
+  - arch
+- manager: apt
+  package: gdb
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: gdb
+  distributions:
+  - fedora
+install_notes:
+  tr: 'Arch: pacman -S gdb
+
+    Debian/Ubuntu: apt install gdb
+
+    Fedora: dnf install gdb'
+  en: 'Arch: pacman -S gdb
+
+    Debian/Ubuntu: apt install gdb
+
+    Fedora: dnf install gdb'
+flags:
+- flag: --args
+  meaning:
+    tr: Programdan sonraki argümanları programa ilet.
+    en: Pass the arguments after the program to it.
+  verified: false
+- flag: -p
+  takes_value: true
+  value_name: PID
+  meaning:
+    tr: Çalışan PID'ye bağlan.
+    en: Attach to a running PID.
+  verified: false
+- flag: -ex
+  takes_value: true
+  value_name: CMD
+  meaning:
+    tr: Başlarken bu gdb komutunu çalıştır.
+    en: Run this gdb command at startup.
+  verified: false
+- flag: --batch
+  meaning:
+    tr: Komutları çalıştır ve çık.
+    en: Run the commands and exit.
+  verified: false
+examples:
+- title:
+    tr: Argümanlı programı aç
+    en: Debug a program with arguments
+  command: gdb --args ./app --port 8080
+  explanation:
+    tr: gdb içinde `run` yazınca program bu argümanlarla başlar.
+    en: Typing `run` inside gdb starts the program with these arguments.
+  risk: safe
+- title:
+    tr: Çökme yerini göster
+    en: Show where it crashed
+  command: gdb -batch -ex run -ex bt --args ./app
+  explanation:
+    tr: Programı çalıştırır, çökerse çağrı yığınını (bt) yazar ve çıkar.
+    en: Runs the program and prints the call stack (bt) if it crashes, then exits.
+  risk: safe
+- title:
+    tr: Çalışan sürece bağlan
+    en: Attach to a running process
+  command: sudo gdb -p 1234
+  explanation:
+    tr: PID 1234'ü durdurup incelemeye alır; çıkınca `detach` ile bırak.
+    en: Pauses PID 1234 for inspection; release it with `detach` before quitting.
+  risk: caution
+related:
+- strace
+- gcc
+- make
+intent:
+  tr:
+  - gdb debug
+  - program neden çöktü
+  - backtrace al
+  en:
+  - gdb debug
+  - why did my program crash
+  - get a backtrace
+verification:
+  status: draft
+  sources:
+  - man 1 gdb
+  - https://sourceware.org/gdb/current/onlinedocs/gdb/
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - debugging
