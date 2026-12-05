@@ -52,11 +52,31 @@ examples:
     tr: Paketlerle kabuk
     en: Shell with packages
   command: nix-shell -p python3
+  output_note:
+    tr: Paketler indirilir, sonra içinde python3 olan yeni bir kabuk açılır; exit ile çıkılır.
+    en: Packages are fetched, then a new shell with python3 opens; exit leaves it.
   explanation:
     tr: python3 içeren geçici kabuk (klasik).
     en: Ephemeral shell with python3 (classic).
   risk: safe
   requires_elevated: false
+- title:
+    tr: Tek komut çalıştır ve çık
+    en: Run one command and leave
+  command: nix-shell -p cowsay --run 'cowsay merhaba'
+  output: |2-
+     _________
+    < merhaba >
+     ---------
+            \   ^__^
+             \  (oo)\_______
+                (__)\       )\/\
+                    ||----w |
+                    ||     ||
+  explanation:
+    tr: Paketi geçici olarak getirir, komutu çalıştırır, kabuk açmadan çıkar.
+    en: Fetches the package temporarily, runs the command and exits without a shell.
+  risk: caution
 related:
 - nix
 - nix-env

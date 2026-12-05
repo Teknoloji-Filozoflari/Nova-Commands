@@ -54,6 +54,16 @@ examples:
     en: Prints your current directory.
   risk: safe
   difficulty: beginner
+- title:
+    tr: Gerçek yolu göster
+    en: Show the real path
+  command: pwd -P
+  output: |2-
+    /mnt/data/projeler
+  explanation:
+    tr: Sembolik bağlantıları çözerek klasörün gerçek yolunu yazar.
+    en: Prints the physical path with symbolic links resolved.
+  risk: safe
 related:
 - cd
 - ls

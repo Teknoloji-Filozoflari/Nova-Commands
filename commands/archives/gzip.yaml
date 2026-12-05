@@ -72,6 +72,17 @@ examples:
     tr: big.log.gz üretir, kaynağı tutar.
     en: Makes big.log.gz and keeps source.
   risk: caution
+- title:
+    tr: Sıkıştırılmış dosyayı aç
+    en: Decompress a file
+  command: gzip -d big.log.gz
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. big.log geri gelir, .gz dosyası silinir.'
+    en: 'No output: it stays silent on success. big.log is restored; the .gz file is removed.'
+  explanation:
+    tr: big.log.gz dosyasını açar ve big.log olarak bırakır.
+    en: Decompresses big.log.gz back to big.log.
+  risk: caution
 related:
 - tar
 - xz

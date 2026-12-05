@@ -62,6 +62,18 @@ examples:
     en: Legacy profile path — prefer `nix profile install` when possible.
   risk: caution
   requires_elevated: false
+- title:
+    tr: Kurulu paketleri listele
+    en: List installed packages
+  command: nix-env -q
+  output: |2-
+    curl-8.11.0
+    htop-3.3.0
+    ripgrep-14.1.1
+  explanation:
+    tr: Kullanıcı profilindeki nix paketlerini listeler.
+    en: Lists the nix packages in your user profile.
+  risk: safe
 related:
 - nix
 - nix-shell

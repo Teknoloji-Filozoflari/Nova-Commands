@@ -53,10 +53,24 @@ examples:
     tr: Aç
     en: Open
   command: htop
+  output_note:
+    tr: Renkli, tam ekran canlı tablo açılır; F10 veya q ile çıkılır.
+    en: Opens a colourful live full-screen table; F10 or q quits.
   explanation:
     tr: Etkileşimli süreç listesi.
     en: Interactive process list.
   risk: safe
+- title:
+    tr: Yalnızca bir kullanıcının süreçleri
+    en: Only one user's processes
+  command: htop -u ayse
+  output_note:
+    tr: Tam ekran canlı tablo açılır; q ile çıkılır.
+    en: Opens a live full-screen table; press q to quit.
+  explanation:
+    tr: Listeyi tek kullanıcıya daraltır; F9 ile seçili süreci sonlandırabilirsin.
+    en: Narrows the list to one user; F9 can kill the selected process.
+  risk: caution
 related:
 - top
 - ps

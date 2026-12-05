@@ -62,6 +62,18 @@ examples:
     tr: Sıralayıp yinelenenleri atar.
     en: Sorts then drops adjacent duplicates.
   risk: safe
+- title:
+    tr: Kaç kez geçtiğini say
+    en: Count how often each appears
+  command: sort access.txt | uniq -c | sort -rn
+  output: |2-
+         42 192.168.1.10
+         17 192.168.1.24
+          3 10.0.0.5
+  explanation:
+    tr: Her satırın kaç kez tekrarlandığını sayar, en sık olanı başa alır.
+    en: Counts repeats of each line and puts the most frequent first.
+  risk: safe
 related:
 - sort
 intent:

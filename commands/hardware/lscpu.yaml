@@ -43,9 +43,26 @@ examples:
     tr: CPU bilgisi
     en: CPU info
   command: lscpu
+  output: |2-
+    Architecture:             x86_64
+    CPU(s):                   16
+    Model name:               AMD Ryzen 7 7840U w/ Radeon 780M Graphics
+    Thread(s) per core:       2
+    Core(s) per socket:       8
   explanation:
     tr: İşlemci özeti.
     en: CPU summary.
+  risk: safe
+- title:
+    tr: Yalnızca model ve çekirdek sayısı
+    en: Just the model and core count
+  command: lscpu | grep -E 'Model name|^CPU\(s\)'
+  output: |2-
+    CPU(s):                  16
+    Model name:              AMD Ryzen 7 7840U w/ Radeon 780M Graphics
+  explanation:
+    tr: Uzun listeden yalnız işlemci modelini ve çekirdek sayısını süzer.
+    en: Filters the long list down to the CPU model and core count.
   risk: safe
 related:
 - lspci

@@ -53,9 +53,24 @@ examples:
     tr: Varsayılan hedef
     en: Default target
   command: make
+  output_note:
+    tr: Makefile'daki ilk hedefi çalıştırır; çalışan her komutu ve onun çıktısını yazar.
+    en: Runs the first target in the Makefile and prints each command plus its output.
   explanation:
     tr: İlk/varsayılan hedefi derler.
     en: Builds the default target.
+  risk: caution
+- title:
+    tr: Belirli bir hedefi çalıştır
+    en: Run a specific target
+  command: make test
+  output: |2-
+    cargo test --quiet
+    running 42 tests
+    test result: ok. 42 passed; 0 failed
+  explanation:
+    tr: Makefile'daki test hedefini çalıştırır; hangi komutların çalıştığını yazdırır.
+    en: Runs the test target from the Makefile and prints each command it runs.
   risk: caution
 related:
 - cmake

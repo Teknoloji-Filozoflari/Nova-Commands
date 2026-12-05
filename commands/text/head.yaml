@@ -56,9 +56,24 @@ examples:
     tr: İlk 20 satır
     en: First 20 lines
   command: head -n 20 app.log
+  output: |2-
+    2026-12-05 09:00:01 INFO  server started on :8080
+    2026-12-05 09:00:02 INFO  connected to database
+    2026-12-05 09:00:05 INFO  request GET / 200 4ms
   explanation:
     tr: Logun başını alır.
     en: Shows the beginning of a log.
+  risk: safe
+- title:
+    tr: Son satırları atla
+    en: Drop the last lines
+  command: head -n -2 list.txt
+  output: |2-
+    elma
+    armut
+  explanation:
+    tr: Son 2 satır hariç her şeyi yazar (GNU).
+    en: Prints everything except the last 2 lines (GNU).
   risk: safe
 related:
 - tail

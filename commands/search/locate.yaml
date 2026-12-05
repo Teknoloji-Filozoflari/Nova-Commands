@@ -71,6 +71,20 @@ examples:
     tr: Yollarda passwd geçen girdiler.
     en: Paths containing passwd.
   risk: safe
+- title:
+    tr: Büyük/küçük harf fark etmeden, ilk 5
+    en: Case-insensitive, first 5
+  command: locate -i -n 5 readme
+  output: |2-
+    /home/ayse/projeler/nova/README.md
+    /home/ayse/projeler/nova/README.tr.md
+    /usr/share/doc/bash/README
+    /usr/share/doc/git/README.md
+    /usr/share/doc/tmux/README
+  explanation:
+    tr: Veritabanında harf büyüklüğüne bakmadan arar ve ilk 5 sonucu verir.
+    en: Searches the database ignoring case and shows the first 5 hits.
+  risk: safe
 related:
 - find
 - which

@@ -51,6 +51,16 @@ examples:
     tr: Sistem ne zamandır açık.
     en: How long the system has been up.
   risk: safe
+- title:
+    tr: Okunur biçimde (Linux)
+    en: Human-friendly (Linux)
+  command: uptime -p
+  output: |2-
+    up 3 hours, 22 minutes
+  explanation:
+    tr: Makinenin ne kadar süredir açık olduğunu sade yazar.
+    en: Says how long the machine has been up in plain words.
+  risk: safe
 related:
 - top
 intent:

@@ -58,6 +58,16 @@ examples:
     en: Prints hello.
   risk: safe
   difficulty: beginner
+- title:
+    tr: Değişkenin değerini gör
+    en: See a variable's value
+  command: echo "$HOME"
+  output: |2-
+    /home/ayse
+  explanation:
+    tr: Ortam değişkeninin içeriğini yazdırır.
+    en: Prints the contents of an environment variable.
+  risk: safe
 intent:
   tr:
   - ekrana yaz

@@ -51,6 +51,16 @@ examples:
     tr: Kullanıcı adınız.
     en: Your username.
   risk: safe
+- title:
+    tr: sudo ile kim oluyorum?
+    en: Who am I under sudo?
+  command: sudo whoami
+  output: |2-
+    root
+  explanation:
+    tr: sudo'nun komutu root olarak çalıştırdığını doğrular.
+    en: Confirms that sudo runs the command as root.
+  risk: caution
 related:
 - id
 - groups

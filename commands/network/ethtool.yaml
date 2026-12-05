@@ -32,6 +32,18 @@ examples:
     en: Link speed/duplex for eth0 (iface name varies).
   risk: safe
   requires_elevated: true
+- title:
+    tr: Bağlantı hızına bak
+    en: Check link speed
+  command: ethtool eth0 | grep -E 'Speed|Duplex|Link detected'
+  output: |2-
+    	Speed: 1000Mb/s
+    	Duplex: Full
+    	Link detected: yes
+  explanation:
+    tr: Kablonun takılı olup olmadığını ve anlaşılan hızı gösterir.
+    en: Shows whether a cable is detected and the negotiated speed.
+  risk: safe
 intent:
   tr:
   - nic durumu

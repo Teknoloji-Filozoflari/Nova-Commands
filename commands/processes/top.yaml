@@ -46,9 +46,29 @@ examples:
     tr: İzle
     en: Watch
   command: top
+  output_note:
+    tr: Tam ekran canlı tablo açılır; q ile çıkılır.
+    en: Opens a live full-screen table; press q to quit.
   explanation:
     tr: Canlı süreç görünümü açar.
     en: Opens the live process view.
+  risk: safe
+- title:
+    tr: Tek seferlik anlık görüntü
+    en: One-shot snapshot
+  command: top -b -n 1 | head -n 12
+  output: |2-
+    top - 13:41:55 up  3:22,  1 user,  load average: 0.42, 0.37, 0.31
+    Tasks: 287 total,   1 running, 286 sleeping,   0 stopped,   0 zombie
+    %Cpu(s):  2.1 us,  0.8 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+    MiB Mem :  15681.2 total,   8496.4 free,   4203.0 used,   3291.5 buff/cache
+
+        PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+       1834 ayse      20   0 3912440 412300 121880 S   6.2   2.6   4:12.08 firefox
+        911 root      20   0  412812  98400  61220 S   1.0   0.6   1:02.44 Xorg
+  explanation:
+    tr: Canlı ekran yerine bir kez yazdırır; çıktıyı dosyaya ya da başka komuta verebilirsin.
+    en: Prints once instead of a live screen, so you can save or pipe it.
   risk: safe
 related:
 - htop

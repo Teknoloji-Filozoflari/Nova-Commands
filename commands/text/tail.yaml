@@ -65,9 +65,24 @@ examples:
     tr: Log takip
     en: Follow log
   command: tail -f /var/log/nginx/access.log
+  output: |2-
+    2026-12-05 13:41:50 "GET / HTTP/1.1" 200 612
+    2026-12-05 13:41:52 "GET /favicon.ico HTTP/1.1" 404 153
   explanation:
     tr: Yeni satırları canlı gösterir.
     en: Streams new lines as they appear.
+  risk: safe
+- title:
+    tr: Son 50 satır
+    en: Last 50 lines
+  command: tail -n 50 app.log
+  output: |2-
+    2026-12-05 13:41:50 INFO  request GET /health 200 2ms
+    2026-12-05 13:41:55 WARN  slow query 812ms
+    2026-12-05 13:41:55 INFO  request GET /api/users 200 815ms
+  explanation:
+    tr: Dosyanın sonunu bir kez yazar, izlemeye devam etmez.
+    en: Prints the end of the file once, without following it.
   risk: safe
 related:
 - head

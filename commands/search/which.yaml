@@ -61,6 +61,17 @@ examples:
     tr: python3 ikilisinin yolunu basar.
     en: Prints the python3 binary path.
   risk: safe
+- title:
+    tr: Tüm eşleşmeleri göster
+    en: Show every match
+  command: which -a python3
+  output: |2-
+    /home/ayse/.local/bin/python3
+    /usr/bin/python3
+  explanation:
+    tr: PATH'te aynı adı taşıyan tüm programları sırayla listeler; ilki çalışır.
+    en: Lists every program with that name on PATH; the first one wins.
+  risk: safe
 related:
 - whereis
 intent:

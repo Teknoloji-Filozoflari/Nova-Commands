@@ -66,6 +66,18 @@ examples:
     en: Prints os-release.
   risk: safe
   difficulty: beginner
+- title:
+    tr: Satır numaralarıyla göster
+    en: Show with line numbers
+  command: cat -n hosts.txt
+  output: |2-
+         1	127.0.0.1   localhost
+         2	::1         localhost
+         3	192.168.1.10 nas.local
+  explanation:
+    tr: Her satırın başına numara ekler.
+    en: Adds a number in front of each line.
+  risk: safe
 related:
 - less
 - head

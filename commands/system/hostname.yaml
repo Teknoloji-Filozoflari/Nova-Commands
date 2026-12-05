@@ -58,6 +58,16 @@ examples:
     tr: Geçerli hostname.
     en: Current hostname.
   risk: safe
+- title:
+    tr: IP adreslerini göster (Linux)
+    en: Show IP addresses (Linux)
+  command: hostname -I
+  output: |2-
+    192.168.1.24 172.17.0.1
+  explanation:
+    tr: Bu makinenin tüm IP adreslerini tek satırda yazar.
+    en: Prints all of this machine's IP addresses on one line.
+  risk: safe
 related:
 - hostnamectl
 - uname

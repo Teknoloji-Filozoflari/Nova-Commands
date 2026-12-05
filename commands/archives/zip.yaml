@@ -59,6 +59,16 @@ examples:
     tr: project dizinini zip’ler.
     en: Zips the project directory.
   risk: caution
+- title:
+    tr: Arşive dosya ekle
+    en: Add a file to an archive
+  command: zip project.zip notes.txt
+  output: |2-
+      adding: notes.txt (deflated 38%)
+  explanation:
+    tr: Var olan arşive notes.txt ekler; arşiv yoksa oluşturur.
+    en: Adds notes.txt to an existing archive, or creates it.
+  risk: caution
 related:
 - unzip
 - tar

@@ -48,6 +48,17 @@ examples:
     tr: 5 döngülük metin raporu (DNS çözmez).
     en: 5-cycle text report (no DNS).
   risk: safe
+- title:
+    tr: Sürekli izle
+    en: Watch continuously
+  command: mtr example.com
+  output_note:
+    tr: Tam ekran canlı tablo açılır; q ile çıkılır.
+    en: Opens a live full-screen table; press q to quit.
+  explanation:
+    tr: Etkileşimli ekranda her atlamadaki kaybı ve gecikmeyi canlı gösterir; q ile çık.
+    en: Shows loss and latency per hop live in an interactive screen; q quits.
+  risk: safe
 intent:
   tr:
   - yol izle
