@@ -33,7 +33,7 @@ Do not treat registry rows or `draft` YAML as “full platform support.”
 | Package managers | 60 |
 | Catalog `schema_version` | 2 |
 | commands verified / reviewed / draft | 26 / 105 / 188 |
-| `content_sha256` | `0611b69edcab8732c6465d1eca56f275face81bc0c5be75813d6e26ebe6f681c` |
+| `content_sha256` | `a5b12986cc92bb75bad4c0d13fcffe78834300df9a82f61e359f88ac19dd2956` |
 
 ## Done (honest)
 

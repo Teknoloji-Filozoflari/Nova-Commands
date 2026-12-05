@@ -128,6 +128,7 @@ examples:
     tr: Bu boot’taki error+.
     en: Errors+ for current boot.
   risk: safe
+  difficulty: beginner
   privilege: none
 - title:
     tr: Canlı
@@ -140,6 +141,7 @@ examples:
     tr: Yeni kayıtları takip eder.
     en: Follows new records.
   risk: safe
+  difficulty: beginner
   privilege: none
 - title:
     tr: Zaman aralığında ara

@@ -79,6 +79,7 @@ examples:
     tr: Boşlukla ayrılmış ilk alan.
     en: First whitespace field.
   risk: safe
+  difficulty: beginner
 - title:
     tr: CSV benzeri
     en: CSV-ish
@@ -91,6 +92,7 @@ examples:
     tr: Virgülle ayrılmış 2. alan.
     en: Comma-separated 2nd field.
   risk: safe
+  difficulty: beginner
 - title:
     tr: Sütun topla
     en: Sum a column
