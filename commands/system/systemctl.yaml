@@ -107,6 +107,13 @@ examples:
     tr: Durum
     en: Status
   command: systemctl status sshd
+  output: |2-
+    ● sshd.service - OpenSSH Daemon
+         Loaded: loaded (/usr/lib/systemd/system/sshd.service; enabled; preset: disabled)
+         Active: active (running) since Fri 2026-12-05 10:19:32 +03; 3h 22min ago
+       Main PID: 612 (sshd)
+          Tasks: 1 (limit: 18432)
+         Memory: 2.1M
   explanation:
     tr: sshd birim durumu (ad dağıtıma göre ssh/sshd).
     en: sshd unit status (name may be ssh/sshd).
@@ -118,6 +125,11 @@ examples:
     tr: Başarısızlar
     en: Failed
   command: systemctl --failed
+  output: |2-
+      UNIT            LOAD   ACTIVE SUB    DESCRIPTION
+    ● bluetooth.service loaded failed failed Bluetooth service
+
+    1 loaded units listed.
   explanation:
     tr: Başarısız birimler.
     en: Failed units.
@@ -128,6 +140,8 @@ examples:
     tr: Enable mi
     en: Enabled?
   command: systemctl is-enabled sshd
+  output: |2-
+    enabled
   explanation:
     tr: enabled/disabled/static…
     en: enabled/disabled/static…
@@ -138,6 +152,9 @@ examples:
     tr: Yeniden başlat
     en: Restart
   command: sudo systemctl restart nginx
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Servis yeniden başlar; durumunu systemctl status ile kontrol et.'
+    en: 'No output: it stays silent on success. The service restarts; check it with systemctl status.'
   explanation:
     tr: nginx’i yeniden başlatır (kesinti).
     en: Restarts nginx (brief outage).
@@ -145,6 +162,42 @@ examples:
   difficulty: intermediate
   requires_elevated: true
   privilege: elevated
+- title:
+    tr: Kendi servisini kalıcı aç
+    en: Enable and start your service now
+  command: sudo systemctl enable --now myapp.service
+  output: |2-
+    Created symlink '/etc/systemd/system/multi-user.target.wants/myapp.service' → '/etc/systemd/system/myapp.service'.
+  explanation:
+    tr: Servisi açılışta başlayacak şekilde etkinleştirir ve hemen başlatır.
+    en: Enables the service at boot and starts it right away.
+  risk: dangerous
+  difficulty: advanced
+- title:
+    tr: Birim dosyasını geçersiz kıl
+    en: Override a unit file
+  command: sudo systemctl edit nginx
+  output_note:
+    tr: Düzenleyici açılır; kaydedip çıkınca değişiklik etkinleşir (restart gerekebilir).
+    en: An editor opens; saving applies the drop-in (a restart may be needed).
+  explanation:
+    tr: Orijinal dosyaya dokunmadan override.conf açar; kaydedince systemd yeniden yüklenir.
+    en: Opens an override.conf without touching the original; saving reloads systemd.
+  risk: dangerous
+  difficulty: advanced
+- title:
+    tr: Zamanlayıcıları listele
+    en: List timers
+  command: systemctl list-timers --no-pager
+  output: |2-
+    NEXT                        LEFT     LAST                        PASSED  UNIT                 ACTIVATES
+    Sat 2026-12-06 00:00:00 +03 10h left Fri 2026-12-05 00:00:01 +03 13h ago logrotate.timer      logrotate.service
+    Sat 2026-12-06 09:12:30 +03 19h left Fri 2026-12-05 09:12:30 +03 4h ago  fstrim.timer         fstrim.service
+  explanation:
+    tr: cron yerine systemd ile zamanlanan işleri ve bir sonraki çalışma saatini gösterir.
+    en: Shows jobs scheduled by systemd instead of cron and when they run next.
+  risk: safe
+  difficulty: intermediate
 related:
 - journalctl
 - systemd-analyze

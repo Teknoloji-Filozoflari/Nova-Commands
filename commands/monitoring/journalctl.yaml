@@ -110,6 +110,10 @@ examples:
     tr: Servis log
     en: Unit log
   command: journalctl -u sshd -n 50 --no-pager
+  output: |2-
+    Dec 05 10:19:32 nova-box systemd[1]: Started OpenSSH Daemon.
+    Dec 05 10:19:32 nova-box sshd[612]: Server listening on 0.0.0.0 port 22.
+    Dec 05 12:41:07 nova-box sshd[3011]: Accepted publickey for ayse from 192.168.1.10 port 60412 ssh2: ED25519 SHA256:Xq3v…
   explanation:
     tr: sshd son 50 satır.
     en: Last 50 sshd lines.
@@ -129,11 +133,48 @@ examples:
     tr: Canlı
     en: Follow
   command: journalctl -f
+  output_note:
+    tr: Son satırları yazar ve yeni kayıt geldikçe eklemeye devam eder; Ctrl+C ile çıkılır.
+    en: Prints the latest lines and keeps adding new entries; Ctrl+C stops it.
   explanation:
     tr: Yeni kayıtları takip eder.
     en: Follows new records.
   risk: safe
   privilege: none
+- title:
+    tr: Zaman aralığında ara
+    en: Search a time window
+  command: journalctl -u nginx --since '1 hour ago' --grep 'error' --no-pager
+  output: |2-
+    Dec 05 13:02:11 nova-box nginx[811]: 2026/12/05 13:02:11 [error] 812#812: *41 connect() failed (111: Connection refused) while connecting to upstream
+  explanation:
+    tr: Son bir saatte nginx günlüklerinde 'error' geçen satırları getirir.
+    en: Pulls lines mentioning 'error' from nginx logs in the last hour.
+  risk: safe
+  difficulty: advanced
+- title:
+    tr: Önceki açılışın hataları
+    en: Errors from the previous boot
+  command: journalctl -b -1 -p err --no-pager
+  output: |2-
+    Dec 04 23:58:40 nova-box kernel: amdgpu 0000:04:00.0: [drm] *ERROR* flip_done timed out
+    Dec 04 23:58:52 nova-box systemd[1]: Failed to start Suspend.
+  explanation:
+    tr: Bir önceki açılıştaki (-b -1) hata seviyesindeki kayıtları gösterir; çökme sonrası işe yarar.
+    en: Shows error-level entries from the previous boot (-b -1); useful after a crash.
+  risk: safe
+  difficulty: advanced
+- title:
+    tr: Günlüklerin kapladığı yer
+    en: Space used by logs
+  command: journalctl --disk-usage
+  output: |2-
+    Archived and active journals take up 1.2G in the file system.
+  explanation:
+    tr: Sistem günlüklerinin diskte ne kadar yer tuttuğunu söyler. Temizlemek için --vacuum-time=2weeks.
+    en: Tells how much disk the journal uses. Clean up with --vacuum-time=2weeks.
+  risk: safe
+  difficulty: intermediate
 related:
 - systemctl
 - dmesg

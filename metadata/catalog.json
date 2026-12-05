@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "kind": "nova-commands-bank",
-  "generated_at": "2026-12-05T11:20:27Z",
-  "content_sha256": "cb78ed282823a64714eca6cb17a03da9014e9ebd1b853dea5d4d131aa06473f1",
+  "generated_at": "2026-12-05T11:29:03Z",
+  "content_sha256": "0611b69edcab8732c6465d1eca56f275face81bc0c5be75813d6e26ebe6f681c",
   "command_count": 333,
   "concept_count": 31,
   "task_count": 36,
@@ -590,6 +590,7 @@
             "en": "First column"
           },
           "command": "awk '{print $1}' file.txt",
+          "output": "192.168.1.10\n192.168.1.24\n10.0.0.5",
           "explanation": {
             "tr": "Boşlukla ayrılmış ilk alan.",
             "en": "First whitespace field."
@@ -602,11 +603,54 @@
             "en": "CSV-ish"
           },
           "command": "awk -F, '{print $2}' data.csv",
+          "output": "ad\nAyşe\nMehmet",
           "explanation": {
             "tr": "Virgülle ayrılmış 2. alan.",
             "en": "Comma-separated 2nd field."
           },
           "risk": "safe"
+        },
+        {
+          "title": {
+            "tr": "Sütun topla",
+            "en": "Sum a column"
+          },
+          "command": "awk -F, 'NR>1 {sum += $3} END {print sum}' sales.csv",
+          "output": "48250",
+          "explanation": {
+            "tr": "Başlık satırını atlar (NR>1), 3. sütunu toplar, en sonda (END) sonucu yazar.",
+            "en": "Skips the header (NR>1), adds up column 3 and prints the total at the END."
+          },
+          "risk": "safe",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Gruplara göre say",
+            "en": "Count per group"
+          },
+          "command": "awk '{count[$1]++} END {for (ip in count) print count[ip], ip}' access.log | sort -rn | head -n 3",
+          "output": "1204 192.168.1.10\n388 10.0.0.5\n97 192.168.1.24",
+          "explanation": {
+            "tr": "Her IP'nin kaç istek yaptığını bir dizide sayar, en çok isteyenleri gösterir.",
+            "en": "Counts requests per IP in an array and shows the busiest ones."
+          },
+          "risk": "safe",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Koşula göre süz",
+            "en": "Filter by a condition"
+          },
+          "command": "awk '$9 >= 500 {print $7, $9}' access.log",
+          "output": "/api/upload 502\n/api/report 500",
+          "explanation": {
+            "tr": "Durum kodu (9. alan) 500 ve üstü olan istekleri, adresleriyle birlikte listeler.",
+            "en": "Lists requests whose status (field 9) is 500 or higher, with their path."
+          },
+          "risk": "safe",
+          "difficulty": "advanced"
         }
       ],
       "related": [
@@ -9486,6 +9530,7 @@
             "en": "Search by name"
           },
           "command": "find ~ -name \"*.pdf\"",
+          "output": "/home/ayse/Documents/fatura-kasim.pdf\n/home/ayse/Downloads/rust-book.pdf",
           "explanation": {
             "tr": "Ev dizininde PDF arar.",
             "en": "Finds PDFs under home."
@@ -9499,11 +9544,57 @@
             "en": "Empty dirs"
           },
           "command": "find . -type d -empty",
+          "output": "./build/tmp\n./notes/arsiv",
           "explanation": {
             "tr": "Boş dizinleri listeler.",
             "en": "Lists empty directories."
           },
           "risk": "safe"
+        },
+        {
+          "title": {
+            "tr": "Bulduğuna komut uygula",
+            "en": "Run a command on each match"
+          },
+          "command": "find . -name '*.sh' -exec chmod +x {} +",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Betikler çalıştırılabilir olur; ls -l ile x iznini görürsün.",
+            "en": "No output: it stays silent on success. The scripts become executable; ls -l shows the x bit."
+          },
+          "explanation": {
+            "tr": "Bulunan tüm .sh dosyalarını tek seferde chmod'a verir ({} + toplu çalıştırır).",
+            "en": "Hands every .sh file to chmod in one go ({} + batches them)."
+          },
+          "risk": "caution",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Büyük ve eski dosyalar",
+            "en": "Large, old files"
+          },
+          "command": "find ~ -type f -size +500M -mtime +90 -exec ls -lh {} \\;",
+          "output": "-rw-r--r-- 1 ayse ayse 4.0G Aug 12 21:40 /home/ayse/Downloads/ubuntu-24.04.iso\n-rw-r--r-- 1 ayse ayse 1.3G Jul 30 18:02 /home/ayse/Videos/tatil.mp4",
+          "explanation": {
+            "tr": "500 MB'tan büyük ve 90 günden eski dosyaları boyutlarıyla listeler.",
+            "en": "Lists files over 500 MB that are older than 90 days, with sizes."
+          },
+          "risk": "safe",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Silmeden önce say",
+            "en": "Count before deleting"
+          },
+          "command": "find /tmp -user $USER -name '*.tmp' -mtime +7 | wc -l",
+          "output": "23",
+          "explanation": {
+            "tr": "Silmeden önce kaç dosyanın etkileneceğini görürsün; sonra -delete ekleyebilirsin.",
+            "en": "See how many files would be affected before you add -delete."
+          },
+          "risk": "safe",
+          "difficulty": "intermediate"
         }
       ],
       "related": [
@@ -17808,6 +17899,7 @@
             "en": "Unit log"
           },
           "command": "journalctl -u sshd -n 50 --no-pager",
+          "output": "Dec 05 10:19:32 nova-box systemd[1]: Started OpenSSH Daemon.\nDec 05 10:19:32 nova-box sshd[612]: Server listening on 0.0.0.0 port 22.\nDec 05 12:41:07 nova-box sshd[3011]: Accepted publickey for ayse from 192.168.1.10 port 60412 ssh2: ED25519 SHA256:Xq3v…",
           "explanation": {
             "tr": "sshd son 50 satır.",
             "en": "Last 50 sshd lines."
@@ -17835,12 +17927,58 @@
             "en": "Follow"
           },
           "command": "journalctl -f",
+          "output_note": {
+            "tr": "Son satırları yazar ve yeni kayıt geldikçe eklemeye devam eder; Ctrl+C ile çıkılır.",
+            "en": "Prints the latest lines and keeps adding new entries; Ctrl+C stops it."
+          },
           "explanation": {
             "tr": "Yeni kayıtları takip eder.",
             "en": "Follows new records."
           },
           "risk": "safe",
           "privilege": "none"
+        },
+        {
+          "title": {
+            "tr": "Zaman aralığında ara",
+            "en": "Search a time window"
+          },
+          "command": "journalctl -u nginx --since '1 hour ago' --grep 'error' --no-pager",
+          "output": "Dec 05 13:02:11 nova-box nginx[811]: 2026/12/05 13:02:11 [error] 812#812: *41 connect() failed (111: Connection refused) while connecting to upstream",
+          "explanation": {
+            "tr": "Son bir saatte nginx günlüklerinde 'error' geçen satırları getirir.",
+            "en": "Pulls lines mentioning 'error' from nginx logs in the last hour."
+          },
+          "risk": "safe",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Önceki açılışın hataları",
+            "en": "Errors from the previous boot"
+          },
+          "command": "journalctl -b -1 -p err --no-pager",
+          "output": "Dec 04 23:58:40 nova-box kernel: amdgpu 0000:04:00.0: [drm] *ERROR* flip_done timed out\nDec 04 23:58:52 nova-box systemd[1]: Failed to start Suspend.",
+          "explanation": {
+            "tr": "Bir önceki açılıştaki (-b -1) hata seviyesindeki kayıtları gösterir; çökme sonrası işe yarar.",
+            "en": "Shows error-level entries from the previous boot (-b -1); useful after a crash."
+          },
+          "risk": "safe",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Günlüklerin kapladığı yer",
+            "en": "Space used by logs"
+          },
+          "command": "journalctl --disk-usage",
+          "output": "Archived and active journals take up 1.2G in the file system.",
+          "explanation": {
+            "tr": "Sistem günlüklerinin diskte ne kadar yer tuttuğunu söyler. Temizlemek için --vacuum-time=2weeks.",
+            "en": "Tells how much disk the journal uses. Clean up with --vacuum-time=2weeks."
+          },
+          "risk": "safe",
+          "difficulty": "intermediate"
         }
       ],
       "related": [
@@ -35008,6 +35146,7 @@
             "en": "Replace print"
           },
           "command": "sed 's/foo/bar/' file.txt",
+          "output": "bar = 1\nbar_limit = 10",
           "explanation": {
             "tr": "İlk foo→bar; dosyayı yazmaz.",
             "en": "First foo→bar; stdout only."
@@ -35020,11 +35159,74 @@
             "en": "In place"
           },
           "command": "sed -i 's/foo/bar/g' file.txt",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Dosya yerinde değişir; geri almak için yedek yoktur.",
+            "en": "No output: it stays silent on success. The file changes in place; there is no backup to undo."
+          },
           "explanation": {
             "tr": "Dosyayı değiştirir — yedek alın.",
             "en": "Modifies file — keep a backup."
           },
           "risk": "caution"
+        },
+        {
+          "title": {
+            "tr": "Önce yedek al, sonra değiştir",
+            "en": "Back up, then edit in place"
+          },
+          "command": "sed -i.bak 's/^#Port 22/Port 2222/' sshd_config",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. sshd_config.bak yedeği oluşur; diff ile farkı görebilirsin.",
+            "en": "No output: it stays silent on success. A sshd_config.bak backup appears; compare with diff."
+          },
+          "explanation": {
+            "tr": "Dosyayı yerinde değiştirir ve eski hâlini sshd_config.bak olarak saklar.",
+            "en": "Edits the file in place and keeps the old version as sshd_config.bak."
+          },
+          "risk": "caution",
+          "difficulty": "intermediate"
+        },
+        {
+          "title": {
+            "tr": "Satır aralığı yazdır",
+            "en": "Print a range of lines"
+          },
+          "command": "sed -n '10,15p' app.log",
+          "output": "2026-12-05 09:00:10 INFO  cache warmed\n2026-12-05 09:00:11 INFO  worker 1 ready\n2026-12-05 09:00:11 INFO  worker 2 ready\n2026-12-05 09:00:12 WARN  config key 'timeout' deprecated\n2026-12-05 09:00:13 INFO  listening on :8080\n2026-12-05 09:00:15 INFO  request GET / 200 4ms",
+          "explanation": {
+            "tr": "Yalnızca 10. ile 15. satırlar arasını yazar (-n diğerlerini susturur).",
+            "en": "Prints only lines 10 to 15 (-n silences the rest)."
+          },
+          "risk": "safe",
+          "difficulty": "intermediate"
+        },
+        {
+          "title": {
+            "tr": "Yorum ve boş satırları sil",
+            "en": "Strip comments and blank lines"
+          },
+          "command": "sed -e '/^#/d' -e '/^$/d' nginx.conf",
+          "output": "worker_processes auto;\nevents {\n    worker_connections 1024;\n}",
+          "explanation": {
+            "tr": "# ile başlayan ve boş satırları atarak yalnız etkin ayarları gösterir. Dosya değişmez.",
+            "en": "Drops lines starting with # and empty lines to show only active settings. The file is untouched."
+          },
+          "risk": "safe",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Gruplarla yer değiştir",
+            "en": "Swap with capture groups"
+          },
+          "command": "sed -E 's/([0-9]{4})-([0-9]{2})-([0-9]{2})/\\3.\\2.\\1/' dates.txt",
+          "output": "05.12.2026\n24.11.2026",
+          "explanation": {
+            "tr": "Parantezle yakalanan parçaları \\1 \\2 \\3 ile yeniden dizer: 2026-12-05 → 05.12.2026.",
+            "en": "Reorders the captured parts with \\1 \\2 \\3: 2026-12-05 → 05.12.2026."
+          },
+          "risk": "safe",
+          "difficulty": "advanced"
         }
       ],
       "related": [
@@ -36731,6 +36933,7 @@
             "en": "Connect"
           },
           "command": "ssh user@host.example",
+          "output": "Welcome to Ubuntu 24.04.1 LTS (GNU/Linux 6.8.0-49-generic x86_64)\nLast login: Thu Dec  4 18:20:11 2026 from 192.168.1.24\nuser@host:~$",
           "explanation": {
             "tr": "Uzak oturum açar.",
             "en": "Opens a remote session."
@@ -36763,6 +36966,51 @@
           },
           "risk": "caution",
           "privilege": "user"
+        },
+        {
+          "title": {
+            "tr": "Yerel port yönlendirme (tünel)",
+            "en": "Local port forward (tunnel)"
+          },
+          "command": "ssh -N -L 5432:localhost:5432 ayse@db.example",
+          "output_note": {
+            "tr": "Çıktı yok; tünel açık kaldıkça terminal bekler. Ctrl+C ile kapanır.",
+            "en": "No output; the terminal waits while the tunnel is open. Ctrl+C closes it."
+          },
+          "explanation": {
+            "tr": "Sunucudaki PostgreSQL'e kendi bilgisayarındaki 5432 portundan erişirsin. -N komut çalıştırmaz, yalnız tünel açar.",
+            "en": "Reach the server's PostgreSQL on your own port 5432. -N runs no command, it only holds the tunnel."
+          },
+          "risk": "caution",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Atlama sunucusu üzerinden bağlan",
+            "en": "Connect through a jump host"
+          },
+          "command": "ssh -J ayse@bastion.example ayse@10.0.0.12",
+          "output": "Last login: Fri Dec  5 09:12:44 2026 from 10.0.0.2\nayse@app-01:~$",
+          "explanation": {
+            "tr": "Önce bastion sunucusuna, oradan iç ağdaki makineye tek komutla bağlanır.",
+            "en": "Hops through the bastion to the internal machine in one command."
+          },
+          "risk": "caution",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Uzakta tek komut çalıştır",
+            "en": "Run one remote command"
+          },
+          "command": "ssh ayse@sunucu.example 'df -h /'",
+          "output": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/sda1        78G   31G   44G  42% /",
+          "explanation": {
+            "tr": "Oturum açmadan komutu sunucuda çalıştırır ve çıktısını buraya getirir.",
+            "en": "Runs the command on the server without a session and brings back its output."
+          },
+          "risk": "caution",
+          "difficulty": "intermediate"
         }
       ],
       "related": [
@@ -38947,6 +39195,7 @@
             "en": "Status"
           },
           "command": "systemctl status sshd",
+          "output": "● sshd.service - OpenSSH Daemon\n     Loaded: loaded (/usr/lib/systemd/system/sshd.service; enabled; preset: disabled)\n     Active: active (running) since Fri 2026-12-05 10:19:32 +03; 3h 22min ago\n   Main PID: 612 (sshd)\n      Tasks: 1 (limit: 18432)\n     Memory: 2.1M",
           "explanation": {
             "tr": "sshd birim durumu (ad dağıtıma göre ssh/sshd).",
             "en": "sshd unit status (name may be ssh/sshd)."
@@ -38962,6 +39211,7 @@
             "en": "Failed"
           },
           "command": "systemctl --failed",
+          "output": "  UNIT            LOAD   ACTIVE SUB    DESCRIPTION\n● bluetooth.service loaded failed failed Bluetooth service\n\n1 loaded units listed.",
           "explanation": {
             "tr": "Başarısız birimler.",
             "en": "Failed units."
@@ -38976,6 +39226,7 @@
             "en": "Enabled?"
           },
           "command": "systemctl is-enabled sshd",
+          "output": "enabled",
           "explanation": {
             "tr": "enabled/disabled/static…",
             "en": "enabled/disabled/static…"
@@ -38990,6 +39241,10 @@
             "en": "Restart"
           },
           "command": "sudo systemctl restart nginx",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Servis yeniden başlar; durumunu systemctl status ile kontrol et.",
+            "en": "No output: it stays silent on success. The service restarts; check it with systemctl status."
+          },
           "explanation": {
             "tr": "nginx’i yeniden başlatır (kesinti).",
             "en": "Restarts nginx (brief outage)."
@@ -38998,6 +39253,51 @@
           "difficulty": "intermediate",
           "requires_elevated": true,
           "privilege": "elevated"
+        },
+        {
+          "title": {
+            "tr": "Kendi servisini kalıcı aç",
+            "en": "Enable and start your service now"
+          },
+          "command": "sudo systemctl enable --now myapp.service",
+          "output": "Created symlink '/etc/systemd/system/multi-user.target.wants/myapp.service' → '/etc/systemd/system/myapp.service'.",
+          "explanation": {
+            "tr": "Servisi açılışta başlayacak şekilde etkinleştirir ve hemen başlatır.",
+            "en": "Enables the service at boot and starts it right away."
+          },
+          "risk": "dangerous",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Birim dosyasını geçersiz kıl",
+            "en": "Override a unit file"
+          },
+          "command": "sudo systemctl edit nginx",
+          "output_note": {
+            "tr": "Düzenleyici açılır; kaydedip çıkınca değişiklik etkinleşir (restart gerekebilir).",
+            "en": "An editor opens; saving applies the drop-in (a restart may be needed)."
+          },
+          "explanation": {
+            "tr": "Orijinal dosyaya dokunmadan override.conf açar; kaydedince systemd yeniden yüklenir.",
+            "en": "Opens an override.conf without touching the original; saving reloads systemd."
+          },
+          "risk": "dangerous",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Zamanlayıcıları listele",
+            "en": "List timers"
+          },
+          "command": "systemctl list-timers --no-pager",
+          "output": "NEXT                        LEFT     LAST                        PASSED  UNIT                 ACTIVATES\nSat 2026-12-06 00:00:00 +03 10h left Fri 2026-12-05 00:00:01 +03 13h ago logrotate.timer      logrotate.service\nSat 2026-12-06 09:12:30 +03 19h left Fri 2026-12-05 09:12:30 +03 4h ago  fstrim.timer         fstrim.service",
+          "explanation": {
+            "tr": "cron yerine systemd ile zamanlanan işleri ve bir sonraki çalışma saatini gösterir.",
+            "en": "Shows jobs scheduled by systemd instead of cron and when they run next."
+          },
+          "risk": "safe",
+          "difficulty": "intermediate"
         }
       ],
       "related": [
@@ -45962,6 +46262,10 @@
             "en": "Find + delete (care)"
           },
           "command": "find . -name '*.tmp' -print0 | xargs -0 rm -f",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Eşleşen .tmp dosyaları silinir.",
+            "en": "No output: it stays silent on success. Matching .tmp files are deleted."
+          },
           "explanation": {
             "tr": "NUL güvenli silme; önce -print ile deneyin.",
             "en": "NUL-safe delete; dry-run with -print first."
@@ -45974,11 +46278,43 @@
             "en": "Echo lines"
           },
           "command": "printf 'a\\nb\\n' | xargs -n1 echo",
+          "output": "a\nb",
           "explanation": {
             "tr": "Her satırı ayrı argüman.",
             "en": "One arg per invocation."
           },
           "risk": "safe"
+        },
+        {
+          "title": {
+            "tr": "Paralel çalıştır",
+            "en": "Run in parallel"
+          },
+          "command": "ls *.png | xargs -P 4 -I{} convert {} -resize 50% small/{}",
+          "output_note": {
+            "tr": "Çıktı yok: başarılıysa sessiz kalır. Küçültülmüş kopyalar small/ klasörüne yazılır.",
+            "en": "No output: it stays silent on success. Smaller copies are written to small/."
+          },
+          "explanation": {
+            "tr": "Her dosyayı ayrı convert komutuna verir, aynı anda 4 iş çalıştırır. {} dosya adının yeridir.",
+            "en": "Feeds each file to its own convert, 4 at a time. {} is where the name goes."
+          },
+          "risk": "caution",
+          "difficulty": "advanced"
+        },
+        {
+          "title": {
+            "tr": "Önce ne yapacağını göster",
+            "en": "Show what it would run"
+          },
+          "command": "find . -name '*.log' -mtime +30 | xargs -t -n 1 echo rm",
+          "output": "echo rm ./logs/2026-10-01.log\nrm ./logs/2026-10-01.log\necho rm ./logs/2026-10-02.log\nrm ./logs/2026-10-02.log",
+          "explanation": {
+            "tr": "-t her komutu çalıştırmadan önce yazar; burada echo ile yalnızca deneme yapılır, hiçbir şey silinmez.",
+            "en": "-t prints each command first; echo makes it a dry run, nothing is deleted."
+          },
+          "risk": "safe",
+          "difficulty": "advanced"
         }
       ],
       "related": [

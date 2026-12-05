@@ -71,6 +71,10 @@ examples:
     tr: 1. sütun
     en: First column
   command: awk '{print $1}' file.txt
+  output: |2-
+    192.168.1.10
+    192.168.1.24
+    10.0.0.5
   explanation:
     tr: Boşlukla ayrılmış ilk alan.
     en: First whitespace field.
@@ -79,10 +83,50 @@ examples:
     tr: CSV benzeri
     en: CSV-ish
   command: awk -F, '{print $2}' data.csv
+  output: |2-
+    ad
+    Ayşe
+    Mehmet
   explanation:
     tr: Virgülle ayrılmış 2. alan.
     en: Comma-separated 2nd field.
   risk: safe
+- title:
+    tr: Sütun topla
+    en: Sum a column
+  command: awk -F, 'NR>1 {sum += $3} END {print sum}' sales.csv
+  output: |2-
+    48250
+  explanation:
+    tr: Başlık satırını atlar (NR>1), 3. sütunu toplar, en sonda (END) sonucu yazar.
+    en: Skips the header (NR>1), adds up column 3 and prints the total at the END.
+  risk: safe
+  difficulty: advanced
+- title:
+    tr: Gruplara göre say
+    en: Count per group
+  command: awk '{count[$1]++} END {for (ip in count) print count[ip], ip}' access.log | sort -rn | head -n 3
+  output: |2-
+    1204 192.168.1.10
+    388 10.0.0.5
+    97 192.168.1.24
+  explanation:
+    tr: Her IP'nin kaç istek yaptığını bir dizide sayar, en çok isteyenleri gösterir.
+    en: Counts requests per IP in an array and shows the busiest ones.
+  risk: safe
+  difficulty: advanced
+- title:
+    tr: Koşula göre süz
+    en: Filter by a condition
+  command: awk '$9 >= 500 {print $7, $9}' access.log
+  output: |2-
+    /api/upload 502
+    /api/report 500
+  explanation:
+    tr: Durum kodu (9. alan) 500 ve üstü olan istekleri, adresleriyle birlikte listeler.
+    en: Lists requests whose status (field 9) is 500 or higher, with their path.
+  risk: safe
+  difficulty: advanced
 related:
 - sed
 - cut

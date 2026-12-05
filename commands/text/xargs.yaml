@@ -65,6 +65,9 @@ examples:
     tr: Bul + sil (dikkat)
     en: Find + delete (care)
   command: find . -name '*.tmp' -print0 | xargs -0 rm -f
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Eşleşen .tmp dosyaları silinir.'
+    en: 'No output: it stays silent on success. Matching .tmp files are deleted.'
   explanation:
     tr: NUL güvenli silme; önce -print ile deneyin.
     en: NUL-safe delete; dry-run with -print first.
@@ -73,10 +76,39 @@ examples:
     tr: Satır satır echo
     en: Echo lines
   command: printf 'a\nb\n' | xargs -n1 echo
+  output: |2-
+    a
+    b
   explanation:
     tr: Her satırı ayrı argüman.
     en: One arg per invocation.
   risk: safe
+- title:
+    tr: Paralel çalıştır
+    en: Run in parallel
+  command: ls *.png | xargs -P 4 -I{} convert {} -resize 50% small/{}
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Küçültülmüş kopyalar small/ klasörüne yazılır.'
+    en: 'No output: it stays silent on success. Smaller copies are written to small/.'
+  explanation:
+    tr: Her dosyayı ayrı convert komutuna verir, aynı anda 4 iş çalıştırır. {} dosya adının yeridir.
+    en: Feeds each file to its own convert, 4 at a time. {} is where the name goes.
+  risk: caution
+  difficulty: advanced
+- title:
+    tr: Önce ne yapacağını göster
+    en: Show what it would run
+  command: find . -name '*.log' -mtime +30 | xargs -t -n 1 echo rm
+  output: |2-
+    echo rm ./logs/2026-10-01.log
+    rm ./logs/2026-10-01.log
+    echo rm ./logs/2026-10-02.log
+    rm ./logs/2026-10-02.log
+  explanation:
+    tr: -t her komutu çalıştırmadan önce yazar; burada echo ile yalnızca deneme yapılır, hiçbir şey silinmez.
+    en: -t prints each command first; echo makes it a dry run, nothing is deleted.
+  risk: safe
+  difficulty: advanced
 related:
 - find
 - grep
