@@ -48,13 +48,27 @@ examples:
     tr: Daha önce yazdığın ssh komutlarını numaralarıyla bulur; !numara ile tekrar çalıştırırsın.
     en: Finds ssh commands you typed before; rerun one with !number.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-History"
+  explanation:
+    tr: "Bu oturumda yazdığın komutlar."
+    en: "Commands typed in this session."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 intent:
   tr:
   - komut geçmişi
   - önceki komutlar
+  - önceki komutları göster
   en:
   - command history
   - previous commands
+  - show previous commands
 verification:
   status: reviewed
   sources:

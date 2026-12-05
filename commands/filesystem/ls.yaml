@@ -118,6 +118,18 @@ examples:
     tr: Belirtilen yolun içeriğini listeler.
     en: Lists the given path.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-ChildItem -Force"
+  explanation:
+    tr: "Gizli dosyalar dahil klasörü listeler. Kısa adları: ls, dir."
+    en: "Lists the folder including hidden files. Short names: ls, dir."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - tree
 - find
@@ -130,10 +142,27 @@ intent:
   - dosya listele
   - klasör içeriği
   - dizin listele
+  - klasörde ne var
+  - dosyaları listele
+  - gizli dosyaları göster
   en:
   - list files
   - list directory
   - show folder contents
+  - show hidden files
+  - what is in this folder
+practice:
+- task:
+    tr: Gizli dosyalar dahil her şeyi listele ve sonucu liste.txt dosyasına kaydet.
+    en: List everything including hidden files and save it to liste.txt.
+  hint:
+    tr: -a gizli dosyaları gösterir; > çıktıyı dosyaya yazar.
+    en: -a shows hidden files; > writes output to a file.
+  solution: ls -la > liste.txt
+  check:
+    kind: contains
+    path: liste.txt
+    text: .gizli
 verification:
   status: verified
   sources:

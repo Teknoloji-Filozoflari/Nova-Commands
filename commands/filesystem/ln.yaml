@@ -88,15 +88,39 @@ examples:
     tr: Sembolik bağlantının hedefini ok ile gösterir.
     en: Shows the target of a symbolic link after an arrow.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "New-Item -ItemType SymbolicLink -Path kisayol -Target C:\\proje"
+  explanation:
+    tr: "Sembolik bağ oluşturur (yönetici ya da Geliştirici Modu gerekir)."
+    en: "Creates a symbolic link (needs admin or Developer Mode)."
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - cp
 intent:
   tr:
   - sembolik bağ
   - symlink oluştur
+  - kısayol oluştur
+  - sembolik bağ oluştur
   en:
   - create symlink
   - make symbolic link
+  - create a shortcut
+  - create a symlink
+practice:
+- task:
+    tr: notlar.txt için kisayol adında bir sembolik bağ oluştur.
+    en: Create a symbolic link named kisayol pointing to notlar.txt.
+  solution: ln -s notlar.txt kisayol
+  check:
+    kind: symlink
+    path: kisayol
 verification:
   status: reviewed
   sources:

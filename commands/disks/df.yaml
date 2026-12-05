@@ -75,6 +75,18 @@ examples:
     tr: Yalnızca ev klasörünün bulunduğu bölümü gösterir.
     en: Shows only the filesystem that holds your home folder.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-PSDrive -PSProvider FileSystem"
+  explanation:
+    tr: "Sürücülerin dolu ve boş alanı."
+    en: "Used and free space per drive."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - du
 - lsblk
@@ -82,9 +94,13 @@ intent:
   tr:
   - disk dolu mu
   - boş alan
+  - diskte ne kadar yer kaldı
+  - disk doluluğu
   en:
   - disk space
   - free space
+  - how much disk space is left
+  - disk usage
 verification:
   status: verified
   sources:

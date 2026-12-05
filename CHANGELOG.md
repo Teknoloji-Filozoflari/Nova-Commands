@@ -6,6 +6,17 @@ Dates are UTC merge days when known. Digests are `metadata/manifest.json`
 
 ## Unreleased
 
+- Review the 14 advanced commands (gdb, perf, ltrace, socat, parallel, chroot,
+  unshare, nsenter, setfacl, getfacl, crontab, taskset, ionice, systemd-run):
+  flags and examples run on Ubuntu 24.04, status `draft` → `reviewed`; Ubuntu
+  perf package (`linux-tools-generic`) and Fedora util-linux refs added.
+- PowerShell equivalents ("Windows'ta (PowerShell)" example, `shell: powershell`,
+  `platforms: [windows]`) on 53 everyday Linux commands.
+- Natural-language `intent` phrases (TR/EN) on 53 common commands for intent search.
+- New optional `practice` field (schema v2) + `metadata/practice-sandbox.json`
+  seed + `tests/test_practice.py`; 29 exercises on 25 beginner commands
+  ([docs/practice.md](docs/practice.md)). Digest `404288bd50b27a8e5fffd6758165948cdfa46ac9cd21a26fb8c18388a7c42a87`.
+
 - PDF-depth topic guides (Komut Rehberi): deepen permissions (rwx/octal tables, chmod/chown/chgrp/umask/visudo),
   terminal basics, pipes, path, find, processes, text, archives, networking; add
   **Linux dizin yapısı** (`linux-directory-structure`). Paragraph-friendly `body`

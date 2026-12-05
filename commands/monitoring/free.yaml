@@ -70,6 +70,18 @@ examples:
     tr: Belleği MiB cinsinden yazar ve Ctrl+C'ye kadar 2 saniyede bir yeniler.
     en: Prints memory in MiB and refreshes every 2 seconds until Ctrl+C.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory, TotalVisibleMemorySize"
+  explanation:
+    tr: "Boş ve toplam bellek (KB)."
+    en: "Free and total memory (KB)."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - top
 - vmstat
@@ -77,9 +89,12 @@ intent:
   tr:
   - ram kullanımı
   - bellek boş mu
+  - ne kadar bellek boş
   en:
   - memory usage
   - free ram
+  - how much memory is free
+  - ram usage
 verification:
   status: verified
   sources:

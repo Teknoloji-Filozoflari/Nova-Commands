@@ -30,6 +30,10 @@ package_refs:
   distributions:
   - debian
   - ubuntu
+- manager: dnf
+  package: util-linux
+  distributions:
+  - fedora
 install_notes:
   tr: 'Arch: pacman -S util-linux
 
@@ -48,21 +52,21 @@ flags:
   meaning:
     tr: 'Sınıf: 1 gerçek zamanlı, 2 normal, 3 boşta.'
     en: 'Class: 1 realtime, 2 best-effort, 3 idle.'
-  verified: false
+  verified: true
 - flag: -n
   takes_value: true
   value_name: LEVEL
   meaning:
     tr: Sınıf içi öncelik 0 (yüksek) - 7 (düşük).
     en: Priority within class, 0 (high) to 7 (low).
-  verified: false
+  verified: true
 - flag: -p
   takes_value: true
   value_name: PID
   meaning:
     tr: Çalışan PID üzerinde işlem yap.
     en: Operate on running PIDs.
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Boşta çalıştır
@@ -72,6 +76,7 @@ examples:
     tr: rsync diski yalnızca başka kimse kullanmazken kullanır.
     en: rsync only uses the disk when nothing else needs it.
   risk: caution
+  difficulty: intermediate
 - title:
     tr: Önceliği gör
     en: Show priority
@@ -80,6 +85,8 @@ examples:
     tr: PID 1234'ün disk önceliğini yazar.
     en: Prints the I/O priority of PID 1234.
   risk: safe
+  difficulty: advanced
+  output: 'none: prio 0'
 related:
 - nice
 - iotop
@@ -94,10 +101,12 @@ intent:
   - backup slows system
   - ionice
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 ionice
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: 'Examples run on Ubuntu 24.04 (gdb 15, GNU parallel 20231122, ltrace 0.7, socat 1.8, util-linux 2.39, acl 2.3, cron); ionice -p prints e.g. ''none: prio 0''. Arch/Fedora package names not machine-checked.'
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - processes

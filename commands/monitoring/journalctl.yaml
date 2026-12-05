@@ -177,6 +177,18 @@ examples:
     en: Tells how much disk the journal uses. Clean up with --vacuum-time=2weeks.
   risk: safe
   difficulty: intermediate
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-WinEvent -LogName System -MaxEvents 20"
+  explanation:
+    tr: "Sistem günlüğünün son 20 kaydı."
+    en: "Last 20 entries of the System log."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - systemctl
 - dmesg
@@ -186,11 +198,15 @@ intent:
   - journal oku
   - systemd hata
   - boot log
+  - sistem günlüklerine bak
+  - servis neden çöktü
   en:
   - service logs
   - read journal
   - systemd errors
   - boot log
+  - read system logs
+  - why did a service fail
 verification:
   status: reviewed
   sources:

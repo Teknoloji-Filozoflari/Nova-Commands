@@ -98,6 +98,18 @@ examples:
     tr: src altında özyinelemeli arar.
     en: Recursively searches under src/.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Select-String -Path *.log -Pattern \"ERROR\""
+  explanation:
+    tr: "Günlük dosyalarında ERROR geçen satırları bulur."
+    en: "Finds lines containing ERROR in log files."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - find
 - rg
@@ -105,9 +117,37 @@ intent:
   tr:
   - metin ara
   - dosyada kelime bul
+  - metin içinde ara
+  - dosyalarda kelime ara
+  - günlükte hata ara
   en:
   - search text
   - find string in files
+  - search inside files
+  - find text in files
+  - search logs for errors
+practice:
+- task:
+    tr: app.log içindeki ERROR satırlarını hatalar.txt dosyasına kaydet.
+    en: Save the ERROR lines of app.log to hatalar.txt.
+  solution: grep ERROR app.log > hatalar.txt
+  check:
+    kind: contains
+    path: hatalar.txt
+    text: zaman aşımı
+    absent: INFO
+- task:
+    tr: proje klasöründe 'fn' geçen dosyaların adlarını dosyalar.txt dosyasına yaz.
+    en: Write the names of files under proje that contain 'fn' to dosyalar.txt.
+  hint:
+    tr: -r alt klasörlere iner, -l yalnızca dosya adını yazar.
+    en: -r goes into subfolders, -l prints only file names.
+  solution: grep -rl fn proje > dosyalar.txt
+  check:
+    kind: contains
+    path: dosyalar.txt
+    text: main.rs
+    absent: README
 verification:
   status: reviewed
   sources:

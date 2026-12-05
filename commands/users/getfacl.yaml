@@ -53,12 +53,12 @@ flags:
   meaning:
     tr: Alt dizinleri de listele.
     en: List recursively.
-  verified: false
+  verified: true
 - flag: -p
   meaning:
     tr: Baştaki / işaretini silme.
     en: Don't strip the leading /.
-  verified: false
+  verified: true
 examples:
 - title:
     tr: İzinleri gör
@@ -68,6 +68,7 @@ examples:
     tr: Sahip, grup ve ek kullanıcı/grup izinlerini listeler.
     en: Lists owner, group and extra user/group permissions.
   risk: safe
+  difficulty: intermediate
 - title:
     tr: Yedekle ve geri yükle
     en: Back up and restore
@@ -76,6 +77,19 @@ examples:
     tr: İzinleri dosyaya yazar; sonra aynı izinleri geri uygular.
     en: Saves permissions to a file, then applies them back.
   risk: caution
+  difficulty: advanced
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Acl rapor.txt | Format-List"
+  explanation:
+    tr: "Dosyanın sahibi ve erişim listesi."
+    en: "Owner and access list of the file."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - setfacl
 - ls
@@ -88,10 +102,12 @@ intent:
   - show acl
   - getfacl
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 getfacl
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: All examples incl. --restore run on Ubuntu 24.04 (gdb 15, GNU parallel 20231122, ltrace 0.7, socat 1.8, util-linux 2.39, acl 2.3, cron). Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - permissions

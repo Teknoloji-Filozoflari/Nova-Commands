@@ -97,9 +97,13 @@ intent:
   tr:
   - scp ile kopyala
   - ssh dosya gönder
+  - sunucuya dosya gönder
+  - sunucudan dosya al
   en:
   - scp copy file
   - ssh send file
+  - copy a file to a server
+  - copy a file from a server
 verification:
   status: reviewed
   sources:

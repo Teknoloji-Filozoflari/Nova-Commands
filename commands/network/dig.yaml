@@ -88,6 +88,18 @@ examples:
     tr: Cloudflare DNS üzerinden sorgu.
     en: Query via Cloudflare DNS.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Resolve-DnsName example.com"
+  explanation:
+    tr: "Alan adının DNS kayıtlarını sorgular."
+    en: "Looks up the DNS records of the domain."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - host
 - resolvectl

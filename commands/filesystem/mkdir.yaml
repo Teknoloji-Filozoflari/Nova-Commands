@@ -83,15 +83,41 @@ examples:
     tr: Eksik üst dizinlerle birlikte yolu oluşturur.
     en: Creates the full path including parents.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "New-Item -ItemType Directory -Path proje"
+  explanation:
+    tr: "proje adında yeni klasör açar."
+    en: "Creates a new folder named proje."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - touch
 intent:
   tr:
   - klasör oluştur
   - dizin yap
+  - yeni dizin aç
   en:
   - make directory
   - create folder
+  - create a folder
+  - make a directory
+practice:
+- task:
+    tr: yedek/2026 klasörünü tek komutla oluştur.
+    en: Create the folder yedek/2026 with one command.
+  hint:
+    tr: -p eksik üst klasörleri de açar.
+    en: -p also creates missing parent folders.
+  solution: mkdir -p yedek/2026
+  check:
+    kind: dir
+    path: yedek/2026
 verification:
   status: verified
   sources:

@@ -70,6 +70,18 @@ examples:
     tr: Canlı ekran yerine bir kez yazdırır; çıktıyı dosyaya ya da başka komuta verebilirsin.
     en: Prints once instead of a live screen, so you can save or pipe it.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Process | Sort-Object CPU -Descending | Select-Object -First 15"
+  explanation:
+    tr: "Anlık bir top görüntüsü; canlı izleme için Görev Yöneticisi."
+    en: "A one-off top view; use Task Manager for live view."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - htop
 - ps
@@ -77,9 +89,13 @@ intent:
   tr:
   - cpu kullanımı
   - canlı süreç
+  - işlemciyi ne kullanıyor
+  - bilgisayar neden yavaş
   en:
   - cpu usage
   - live processes
+  - what is using the cpu
+  - why is my computer slow
 verification:
   status: reviewed
   sources:

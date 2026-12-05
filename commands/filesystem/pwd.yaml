@@ -64,6 +64,18 @@ examples:
     tr: Sembolik bağlantıları çözerek klasörün gerçek yolunu yazar.
     en: Prints the physical path with symbolic links resolved.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Location"
+  explanation:
+    tr: "Bulunduğun klasörün yolunu yazar."
+    en: "Prints the current folder path."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - cd
 - ls

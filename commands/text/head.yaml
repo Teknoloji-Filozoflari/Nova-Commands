@@ -75,6 +75,18 @@ examples:
     tr: Son 2 satır hariç her şeyi yazar (GNU).
     en: Prints everything except the last 2 lines (GNU).
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Content app.log -TotalCount 10"
+  explanation:
+    tr: "Dosyanın ilk 10 satırı."
+    en: "First 10 lines of the file."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - tail
 - cat
@@ -82,9 +94,21 @@ intent:
   tr:
   - dosyanın başı
   - ilk satırlar
+  - ilk satırları göster
   en:
   - first lines
   - head of file
+  - show first lines
+practice:
+- task:
+    tr: app.log dosyasının ilk 2 satırını ilk.txt dosyasına kaydet.
+    en: Save the first 2 lines of app.log to ilk.txt.
+  solution: head -n 2 app.log > ilk.txt
+  check:
+    kind: contains
+    path: ilk.txt
+    text: sunucu başladı
+    absent: ERROR
 verification:
   status: verified
   sources:

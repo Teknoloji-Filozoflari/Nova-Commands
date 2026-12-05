@@ -7,8 +7,7 @@ summary:
   tr: Zamanlanmış görevleri yönetir.
   en: Manages scheduled jobs.
 description:
-  tr: Komutları belirli zamanlarda (her gün 03:00, her 5 dakikada bir…) otomatik çalıştırmak için kullanıcının cron
-    tablosunu düzenler.
+  tr: Komutları belirli zamanlarda (her gün 03:00, her 5 dakikada bir…) otomatik çalıştırmak için kullanıcının cron tablosunu düzenler.
   en: Edits your cron table to run commands automatically at set times (every day at 03:00, every 5 minutes…).
 tags:
 - cron
@@ -57,24 +56,24 @@ flags:
   meaning:
     tr: Mevcut tabloyu listele.
     en: List the current table.
-  verified: false
+  verified: true
 - flag: -e
   meaning:
     tr: Tabloyu editörde düzenle.
     en: Edit the table in your editor.
-  verified: false
+  verified: true
 - flag: -r
   meaning:
     tr: Tüm tabloyu sil.
     en: Remove the whole table.
-  verified: false
+  verified: true
 - flag: -u
   takes_value: true
   value_name: USER
   meaning:
     tr: Başka kullanıcının tablosu (root gerekir).
     en: Another user's table (needs root).
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Görevleri listele
@@ -84,6 +83,8 @@ examples:
     tr: Zamanlanmış görevlerini gösterir.
     en: Shows your scheduled jobs.
   risk: safe
+  difficulty: intermediate
+  output: 0 3 * * * ~/yedek.sh
 - title:
     tr: Görev ekle
     en: Add a job
@@ -92,6 +93,7 @@ examples:
     tr: Editör açılır; ör. `0 3 * * * ~/yedek.sh` satırı her gece 03:00'te çalışır.
     en: Opens an editor; e.g. the line `0 3 * * * ~/yedek.sh` runs every night at 03:00.
   risk: caution
+  difficulty: advanced
 - title:
     tr: Tabloyu yedekle
     en: Back up the table
@@ -100,6 +102,19 @@ examples:
     tr: -r ile silmeden önce yedek almak iyi bir alışkanlıktır.
     en: A good habit before ever using -r.
   risk: safe
+  difficulty: advanced
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-ScheduledTask | Where-Object State -eq Ready"
+  explanation:
+    tr: "Zamanlanmış görevleri listeler (crontab -l karşılığı)."
+    en: "Lists scheduled tasks (like crontab -l)."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - systemctl
 - systemd-run
@@ -109,16 +124,22 @@ intent:
   - zamanlanmış görev
   - cron
   - her gün çalıştır
+  - komutu her gün çalıştır
+  - zamanlanmış görev ekle
   en:
   - scheduled job
   - cron
   - run every day
+  - run a command every day
+  - schedule a job
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 crontab
   - man 5 crontab
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: Flags checked in crontab man page; crontab -l prints 'no crontab for USER' when empty. Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - systemd

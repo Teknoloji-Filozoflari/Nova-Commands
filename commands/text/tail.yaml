@@ -84,6 +84,18 @@ examples:
     tr: Dosyanın sonunu bir kez yazar, izlemeye devam etmez.
     en: Prints the end of the file once, without following it.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Content app.log -Tail 20 -Wait"
+  explanation:
+    tr: "Son 20 satırı gösterir ve yeni satırları izler (tail -f gibi)."
+    en: "Shows the last 20 lines and follows new ones (like tail -f)."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - head
 - less
@@ -92,9 +104,23 @@ intent:
   tr:
   - log takip
   - dosyanın sonu
+  - günlüğü canlı izle
+  - son satırları göster
   en:
   - follow log
   - tail file
+  - follow a log live
+  - show last lines
+practice:
+- task:
+    tr: app.log dosyasının yalnızca son satırını son.txt dosyasına kaydet.
+    en: Save only the last line of app.log to son.txt.
+  solution: tail -n 1 app.log > son.txt
+  check:
+    kind: contains
+    path: son.txt
+    text: istek tamamlandı
+    absent: zaman aşımı
 verification:
   status: verified
   sources:

@@ -71,6 +71,18 @@ examples:
     tr: Çalışan çekirdeğin sürümünü yazar.
     en: Prints the version of the running kernel.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-ComputerInfo -Property OsName, OsVersion"
+  explanation:
+    tr: "Windows sürümü."
+    en: "Windows version."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - hostnamectl
 - hostname
@@ -78,9 +90,11 @@ intent:
   tr:
   - çekirdek sürümü
   - mimari nedir
+  - çekirdek sürümü ne
   en:
   - kernel version
   - machine arch
+  - which kernel version
 verification:
   status: verified
   sources:

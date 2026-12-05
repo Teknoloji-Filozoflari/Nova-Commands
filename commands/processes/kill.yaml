@@ -73,6 +73,18 @@ examples:
     tr: SIGKILL; veri kaybı riski.
     en: SIGKILL; risk of data loss.
   risk: dangerous
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Stop-Process -Id 1234"
+  explanation:
+    tr: "PID 1234 sürecini kapatır."
+    en: "Stops process PID 1234."
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - pkill
 - ps
@@ -80,9 +92,13 @@ intent:
   tr:
   - süreci öldür
   - process sonlandır
+  - programı kapat
+  - donan süreci öldür
   en:
   - kill process
   - stop pid
+  - stop a program
+  - kill a frozen process
 verification:
   status: reviewed
   sources:

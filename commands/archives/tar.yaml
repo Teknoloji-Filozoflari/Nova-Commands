@@ -108,6 +108,18 @@ examples:
     tr: notes/ dizininden sıkıştırılmış arşiv.
     en: Creates compressed archive from notes/.
   risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "tar -czf yedek.tar.gz proje"
+  explanation:
+    tr: "Windows 10+ içinde tar.exe vardır; aynı bayraklar çalışır."
+    en: "Windows 10+ ships tar.exe; the same flags work."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - gzip
 - xz
@@ -116,9 +128,29 @@ intent:
   tr:
   - tar aç
   - arşiv oluştur
+  - dosya sıkıştır
+  - klasörü sıkıştır
+  - arşiv aç
+  - tar.gz aç
+  - yedek arşivi oluştur
   en:
   - extract tar
   - create archive
+  - compress files
+  - compress a folder
+  - extract tar.gz
+  - unpack archive
+practice:
+- task:
+    tr: proje klasörünü proje.tar.gz adıyla sıkıştırılmış arşive koy.
+    en: Pack the proje folder into a compressed proje.tar.gz.
+  hint:
+    tr: 'c: oluştur, z: gzip, f: dosya adı.'
+    en: 'c: create, z: gzip, f: file name.'
+  solution: tar -czf proje.tar.gz proje
+  check:
+    kind: exists
+    path: proje.tar.gz
 verification:
   status: reviewed
   sources:

@@ -104,15 +104,33 @@ examples:
     en: Prints response headers.
   risk: safe
   difficulty: beginner
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Invoke-WebRequest https://example.com -OutFile sayfa.html"
+  explanation:
+    tr: "Sayfayı indirir. Windows 10+ ile gelen curl.exe de aynı bayraklarla çalışır."
+    en: "Downloads the page. curl.exe shipped with Windows 10+ takes the usual flags too."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - wget
 intent:
   tr:
   - http isteği
   - dosya indir curl
+  - web sayfası indir
+  - api isteği gönder
+  - dosya indir
   en:
   - http request
   - download with curl
+  - download a web page
+  - send an api request
+  - download a file
 verification:
   status: reviewed
   sources:

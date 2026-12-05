@@ -90,9 +90,21 @@ intent:
   tr:
   - gzip sıkıştır
   - gz aç
+  - dosya sıkıştır
+  - gz dosyasını aç
   en:
   - gzip compress
   - decompress gz
+  - compress a file
+  - shrink file size
+practice:
+- task:
+    tr: app.log dosyasını gzip ile sıkıştır.
+    en: Compress app.log with gzip.
+  solution: gzip app.log
+  check:
+    kind: exists
+    path: app.log.gz
 verification:
   status: reviewed
   sources:

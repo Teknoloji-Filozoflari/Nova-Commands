@@ -137,9 +137,23 @@ intent:
   tr:
   - awk sütun
   - alan işle
+  - sütun seç
+  - belirli sütunu yazdır
   en:
   - awk column
   - field processing
+  - pick a column
+  - print a column
+practice:
+- task:
+    tr: veri.csv dosyasından yalnızca şehir sütununu (başlık hariç) sehirler.txt dosyasına yaz.
+    en: Write only the city column of veri.csv (no header) to sehirler.txt.
+  solution: awk -F, 'NR>1 {print $2}' veri.csv > sehirler.txt
+  check:
+    kind: contains
+    path: sehirler.txt
+    text: ankara
+    absent: ayse
 verification:
   status: reviewed
   sources:

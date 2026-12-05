@@ -44,15 +44,15 @@ dürüstlüğü digest’i güncelleyebilir.
 | OS kaydı | **11** |
 | Paket yöneticisi kaydı | **60** |
 | `schema_version` | **2** |
-| `verification` (komut) | verified **26** / reviewed **105** / draft **202** |
+| `verification` (komut) | verified **26** / reviewed **119** / draft **188** |
 | `verification` (konsept) | reviewed **1** / draft **30** (sahte `verified` yok) |
-| `content_sha256` | `a5b12986cc92bb75bad4c0d13fcffe78834300df9a82f61e359f88ac19dd2956` |
+| `content_sha256` | `404288bd50b27a8e5fffd6758165948cdfa46ac9cd21a26fb8c18388a7c42a87` |
 
 ```mermaid
 pie title Komut verification.status (333)
   "verified" : 26
-  "reviewed" : 105
-  "draft" : 202
+  "reviewed" : 119
+  "draft" : 188
 ```
 
 Kayıt defterinde bir OS/PM id’si olması, o platformda her komutun doğrulandığı

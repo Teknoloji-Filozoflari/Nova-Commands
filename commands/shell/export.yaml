@@ -50,6 +50,18 @@ examples:
     tr: Alt süreçlere geçen değişkenleri bash biçiminde gösterir.
     en: Shows the variables passed to child processes, in bash syntax.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "$env:EDITOR = \"code\""
+  explanation:
+    tr: "Bu oturum için ortam değişkeni ayarlar."
+    en: "Sets an environment variable for this session."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - env
 intent:

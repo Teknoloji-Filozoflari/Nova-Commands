@@ -69,6 +69,18 @@ examples:
     tr: Var olan arşive notes.txt ekler; arşiv yoksa oluşturur.
     en: Adds notes.txt to an existing archive, or creates it.
   risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Compress-Archive -Path proje -DestinationPath proje.zip"
+  explanation:
+    tr: "Klasörü zip olarak sıkıştırır."
+    en: "Compresses the folder into a zip."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - unzip
 - tar
@@ -76,9 +88,21 @@ intent:
   tr:
   - zip oluştur
   - klasörü sıkıştır
+  - dosyaları zip yap
+  - zip ile sıkıştır
   en:
   - create zip
   - zip folder
+  - compress to zip
+  - make a zip file
+practice:
+- task:
+    tr: proje klasörünü proje.zip olarak sıkıştır.
+    en: Zip the proje folder into proje.zip.
+  solution: zip -r proje.zip proje
+  check:
+    kind: exists
+    path: proje.zip
 verification:
   status: reviewed
   sources:

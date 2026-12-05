@@ -85,6 +85,18 @@ examples:
     en: Removes write from group and others.
   risk: caution
   difficulty: intermediate
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "icacls rapor.txt /grant ayse:R"
+  explanation:
+    tr: "Windows'ta izinler ACL ile verilir: ayse'ye okuma izni."
+    en: "Windows uses ACLs: grants ayse read access."
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - chown
 - ls
@@ -92,9 +104,22 @@ intent:
   tr:
   - izin değiştir
   - chmod 755
+  - dosyayı çalıştırılabilir yap
+  - izin ver
+  - erişim izni değiştir
   en:
   - change permissions
   - chmod file
+  - make a file executable
+  - change file permissions
+practice:
+- task:
+    tr: script.sh dosyasını çalıştırılabilir yap, sonra ./script.sh ile dene.
+    en: Make script.sh executable, then try it with ./script.sh.
+  solution: chmod +x script.sh
+  check:
+    kind: executable
+    path: script.sh
 verification:
   status: reviewed
   sources:

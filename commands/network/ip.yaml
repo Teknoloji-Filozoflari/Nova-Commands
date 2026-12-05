@@ -105,6 +105,18 @@ examples:
   risk: safe
   privilege: none
   requires_elevated: false
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-NetIPAddress -AddressFamily IPv4"
+  explanation:
+    tr: "Ağ arayüzlerinin IPv4 adresleri."
+    en: "IPv4 addresses of network interfaces."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - ss
 - ping
@@ -116,11 +128,15 @@ intent:
   - ağ arayüzü
   - rota tablosu
   - iproute2
+  - ip adresim ne
+  - ağ arayüzlerini göster
   en:
   - show ip address
   - list interfaces
   - routing table
   - iproute2
+  - what is my ip address
+  - show network interfaces
 verification:
   status: reviewed
   sources:

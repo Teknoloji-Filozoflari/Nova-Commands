@@ -75,6 +75,18 @@ examples:
     tr: nginx geçen satırları gösterir (grep de eşleşebilir).
     en: Shows lines containing nginx (may match grep itself).
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Get-Process | Sort-Object CPU -Descending | Select-Object -First 10"
+  explanation:
+    tr: "En çok CPU kullanan 10 süreç."
+    en: "Top 10 processes by CPU."
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - top
 - pgrep
@@ -83,6 +95,8 @@ intent:
   tr:
   - süreç listele
   - çalışan programlar
+  - çalışan programları göster
+  - hangi süreçler çalışıyor
   en:
   - list processes
   - show running programs

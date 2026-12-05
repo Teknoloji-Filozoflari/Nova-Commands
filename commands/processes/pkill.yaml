@@ -94,6 +94,18 @@ examples:
     tr: Bilinen sinyal adları.
     en: Known signal names.
   risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: "Stop-Process -Name notepad"
+  explanation:
+    tr: "Adı notepad olan tüm süreçleri kapatır."
+    en: "Stops all processes named notepad."
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
 related:
 - pgrep
 - kill

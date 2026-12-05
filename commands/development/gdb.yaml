@@ -54,26 +54,26 @@ flags:
   meaning:
     tr: Programdan sonraki argümanları programa ilet.
     en: Pass the arguments after the program to it.
-  verified: false
+  verified: true
 - flag: -p
   takes_value: true
   value_name: PID
   meaning:
     tr: Çalışan PID'ye bağlan.
     en: Attach to a running PID.
-  verified: false
+  verified: true
 - flag: -ex
   takes_value: true
   value_name: CMD
   meaning:
     tr: Başlarken bu gdb komutunu çalıştır.
     en: Run this gdb command at startup.
-  verified: false
+  verified: true
 - flag: --batch
   meaning:
     tr: Komutları çalıştır ve çık.
     en: Run the commands and exit.
-  verified: false
+  verified: true
 examples:
 - title:
     tr: Argümanlı programı aç
@@ -83,6 +83,7 @@ examples:
     tr: gdb içinde `run` yazınca program bu argümanlarla başlar.
     en: Typing `run` inside gdb starts the program with these arguments.
   risk: safe
+  difficulty: intermediate
 - title:
     tr: Çökme yerini göster
     en: Show where it crashed
@@ -91,6 +92,7 @@ examples:
     tr: Programı çalıştırır, çökerse çağrı yığınını (bt) yazar ve çıkar.
     en: Runs the program and prints the call stack (bt) if it crashes, then exits.
   risk: safe
+  difficulty: advanced
 - title:
     tr: Çalışan sürece bağlan
     en: Attach to a running process
@@ -99,6 +101,7 @@ examples:
     tr: PID 1234'ü durdurup incelemeye alır; çıkınca `detach` ile bırak.
     en: Pauses PID 1234 for inspection; release it with `detach` before quitting.
   risk: caution
+  difficulty: advanced
 related:
 - strace
 - gcc
@@ -113,11 +116,13 @@ intent:
   - why did my program crash
   - get a backtrace
 verification:
-  status: draft
+  status: reviewed
   sources:
   - man 1 gdb
   - https://sourceware.org/gdb/current/onlinedocs/gdb/
-  notes: Agent-authored draft from man pages / --help; not human-verified.
+  notes: Flags checked in gdb --help (gdb 15); -batch and --batch are the same. Arch/Fedora package names not machine-checked.
+  last_reviewed: '2026-12-05'
+  reviewer: nova-commands-thread-j0ug9c
 nova:
   concepts:
   - debugging
