@@ -49,6 +49,18 @@ examples:
   shell: cmd
   platforms:
   - windows
+- title:
+    tr: Dinleyen portlar (Linux/macOS)
+    en: Listening ports (Linux/macOS)
+  command: netstat -an | grep LISTEN
+  output: |2-
+    tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN
+    tcp        0      0 127.0.0.1:5432          0.0.0.0:*               LISTEN
+    tcp6       0      0 :::80                   :::*                    LISTEN
+  explanation:
+    tr: Hangi portların bağlantı beklediğini listeler. Linux'ta yerine ss önerilir.
+    en: Lists ports waiting for connections. On Linux, ss is the modern choice.
+  risk: safe
 related:
 - get-nettcpconnection
 - netsh

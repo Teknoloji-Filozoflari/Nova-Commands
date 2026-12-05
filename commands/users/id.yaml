@@ -51,6 +51,16 @@ examples:
     tr: UID/GID ve gruplar.
     en: UID/GID and groups.
   risk: safe
+- title:
+    tr: Başka bir kullanıcı
+    en: Another user
+  command: id www-data
+  output: |2-
+    uid=33(www-data) gid=33(www-data) groups=33(www-data)
+  explanation:
+    tr: Başka bir kullanıcının kimliğini ve gruplarını gösterir.
+    en: Shows another user's ids and groups.
+  risk: safe
 related:
 - whoami
 - groups

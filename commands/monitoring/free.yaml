@@ -58,6 +58,18 @@ examples:
     tr: RAM/swap özeti.
     en: RAM/swap summary.
   risk: safe
+- title:
+    tr: Megabayt olarak, her 2 saniyede
+    en: In megabytes, every 2 seconds
+  command: free -m -s 2
+  output: |2-
+                   total        used        free      shared  buff/cache   available
+    Mem:           15681        4203        8496         312        3291       11478
+    Swap:           4095           0        4095
+  explanation:
+    tr: Belleği MiB cinsinden yazar ve Ctrl+C'ye kadar 2 saniyede bir yeniler.
+    en: Prints memory in MiB and refreshes every 2 seconds until Ctrl+C.
+  risk: safe
 related:
 - top
 - vmstat

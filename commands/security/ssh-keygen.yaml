@@ -68,10 +68,26 @@ examples:
     tr: ed25519 anahtar
     en: ed25519 key
   command: ssh-keygen -t ed25519 -C "me@example"
+  output: |2-
+    Generating public/private ed25519 key pair.
+    Enter file in which to save the key (/home/ayse/.ssh/id_ed25519):
+    Enter passphrase (empty for no passphrase):
+    Your identification has been saved in /home/ayse/.ssh/id_ed25519
+    Your public key has been saved in /home/ayse/.ssh/id_ed25519.pub
   explanation:
     tr: Modern varsayılan önerilen tür.
     en: Modern recommended key type.
   risk: caution
+- title:
+    tr: Anahtarın parmak izi
+    en: Show a key's fingerprint
+  command: ssh-keygen -lf ~/.ssh/id_ed25519.pub
+  output: |2-
+    256 SHA256:Xq3v7c0Jm1Kp9H8uL2nYw5bE4sR6tA0dF1gZ3hC8iKo me@example (ED25519)
+  explanation:
+    tr: Sunucuya eklenen anahtarı tanımak için parmak izini gösterir.
+    en: Shows the fingerprint so you can recognise the key on a server.
+  risk: safe
 related:
 - ssh
 intent:

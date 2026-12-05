@@ -76,6 +76,18 @@ examples:
     tr: Virgülle ayrılmış ilk alanı alır.
     en: Takes the first comma-separated field.
   risk: safe
+- title:
+    tr: Karakter aralığı al
+    en: Take a character range
+  command: cut -c 1-10 app.log
+  output: |2-
+    2026-12-05
+    2026-12-05
+    2026-12-05
+  explanation:
+    tr: Her satırın ilk 10 karakterini (burada tarih) alır.
+    en: Keeps the first 10 characters of each line (the date here).
+  risk: safe
 related:
 - awk
 - sort

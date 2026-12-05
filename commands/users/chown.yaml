@@ -60,6 +60,17 @@ examples:
     en: Gives the tree to user.
   risk: dangerous
   requires_elevated: true
+- title:
+    tr: Tek dosyanın sahibini değiştir
+    en: Change one file's owner
+  command: sudo chown ayse notes.txt
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. ls -l ile yeni sahibi görebilirsin.'
+    en: 'No output: it stays silent on success. Check the new owner with ls -l.'
+  explanation:
+    tr: Yalnızca bu dosyanın sahibini değiştirir; -R olmadan alt klasörlere inmez.
+    en: Changes only this file's owner; without -R it does not recurse.
+  risk: caution
 related:
 - chmod
 - chgrp

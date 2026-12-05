@@ -87,6 +87,23 @@ examples:
     tr: İki seviye ağaç.
     en: Two-level tree.
   risk: safe
+- title:
+    tr: Gizli dosyalarla birlikte
+    en: Including hidden files
+  command: tree -a -L 1
+  output: |2-
+    .
+    ├── .git
+    ├── .gitignore
+    ├── README.md
+    ├── notes
+    └── src
+
+    3 directories, 2 files
+  explanation:
+    tr: Nokta ile başlayan gizli dosyaları da gösterir, yalnız ilk seviye.
+    en: Also shows dotfiles, first level only.
+  risk: safe
 related:
 - ls
 - find

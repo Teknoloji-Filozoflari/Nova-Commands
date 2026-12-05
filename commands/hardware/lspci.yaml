@@ -60,9 +60,25 @@ examples:
     tr: PCI listesi
     en: PCI list
   command: lspci -nn
+  output: |2-
+    00:00.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Phoenix Root Complex [1022:14e8]
+    04:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Phoenix1 [1002:15bf]
+    02:00.0 Network controller [0280]: MEDIATEK Corp. MT7922 802.11ax [14c3:0616]
   explanation:
     tr: Aygıt + ID.
     en: Devices + IDs.
+  risk: safe
+- title:
+    tr: Hangi sürücü kullanılıyor
+    en: Which driver is in use
+  command: lspci -k | grep -A 2 -i vga
+  output: |2-
+    04:00.0 VGA compatible controller: Advanced Micro Devices, Inc. [AMD/ATI] Phoenix1
+    	Subsystem: Lenovo Device 3881
+    	Kernel driver in use: amdgpu
+  explanation:
+    tr: Ekran kartını ve kullandığı çekirdek sürücüsünü gösterir.
+    en: Shows the graphics card and the kernel driver it uses.
   risk: safe
 related:
 - lsusb

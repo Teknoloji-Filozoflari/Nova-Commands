@@ -77,6 +77,16 @@ examples:
     tr: Satır sayısını basar.
     en: Prints line count.
   risk: safe
+- title:
+    tr: Kelime say
+    en: Count words
+  command: wc -w essay.txt
+  output: |2-
+    1532 essay.txt
+  explanation:
+    tr: Dosyadaki kelime sayısını verir.
+    en: Gives the number of words in the file.
+  risk: safe
 related:
 - cat
 - sort

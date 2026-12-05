@@ -78,6 +78,20 @@ examples:
     tr: Downloads boyutunu özetler.
     en: Summarizes Downloads size.
   risk: safe
+- title:
+    tr: En büyük klasörleri bul
+    en: Find the largest folders
+  command: du -h -d 1 ~ | sort -h | tail -n 5
+  output: |2-
+    1.1G	/home/ayse/.cache
+    2.0G	/home/ayse/Videos
+    3.4G	/home/ayse/Downloads
+    5.8G	/home/ayse/projeler
+    14G	/home/ayse
+  explanation:
+    tr: Ev klasöründeki alt klasörleri boyuta göre sıralar, en büyük 5'i gösterir.
+    en: Sorts the folders in your home by size and shows the 5 largest.
+  risk: safe
 related:
 - df
 intent:

@@ -52,9 +52,24 @@ examples:
     tr: Son mesajlar
     en: Recent messages
   command: dmesg -T | tail -n 30
+  output: |2-
+    [Fri Dec  5 13:40:12 2026] usb 1-2: new full-speed USB device number 7 using xhci_hcd
+    [Fri Dec  5 13:40:12 2026] usb-storage 1-2:1.0: USB Mass Storage device detected
+    [Fri Dec  5 13:40:13 2026] sd 2:0:0:0: [sdb] 60088320 512-byte logical blocks: (30.8 GB/28.7 GiB)
   explanation:
     tr: Son çekirdek mesajları.
     en: Recent kernel messages.
+  risk: safe
+- title:
+    tr: Yalnızca hataları göster
+    en: Show only errors
+  command: sudo dmesg --level=err,warn
+  output: |2-
+    [    2.114503] ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.GPP4], AE_NOT_FOUND
+    [  812.338201] usb 1-2: device descriptor read/64, error -71
+  explanation:
+    tr: Çekirdek mesajlarından yalnız hata ve uyarıları süzer.
+    en: Filters kernel messages down to errors and warnings.
   risk: safe
 related:
 - journalctl

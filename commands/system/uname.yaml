@@ -61,6 +61,16 @@ examples:
     tr: Özet sistem kimliği.
     en: Summary system identity.
   risk: safe
+- title:
+    tr: Yalnızca çekirdek sürümü
+    en: Just the kernel version
+  command: uname -r
+  output: |2-
+    6.12.4-arch1-1
+  explanation:
+    tr: Çalışan çekirdeğin sürümünü yazar.
+    en: Prints the version of the running kernel.
+  risk: safe
 related:
 - hostnamectl
 - hostname

@@ -57,9 +57,28 @@ examples:
     tr: İndir
     en: Download
   command: wget https://example.com/file.tar.gz
+  output: |2-
+    --2026-12-05 13:41:55--  https://example.com/file.tar.gz
+    HTTP request sent, awaiting response... 200 OK
+    Length: 52428800 (50M) [application/gzip]
+    Saving to: 'file.tar.gz'
+
+    file.tar.gz         100%[===================>]  50.00M  41.3MB/s    in 1.2s
   explanation:
     tr: Dosyayı çalışma dizinine indirir.
     en: Downloads into the working directory.
+  risk: caution
+- title:
+    tr: Yarım kalan indirmeye devam et
+    en: Resume an interrupted download
+  command: wget -c https://example.com/big.iso
+  output: |2-
+    HTTP request sent, awaiting response... 206 Partial Content
+    Length: 4294967296 (4.0G), 2147483648 (2.0G) remaining [application/octet-stream]
+    big.iso             100%[++++++++++==========>]   4.00G  38.2MB/s    in 54s
+  explanation:
+    tr: Dosya kısmen indiyse kaldığı yerden sürdürür.
+    en: Continues from where a partial download stopped.
   risk: caution
 related:
 - curl

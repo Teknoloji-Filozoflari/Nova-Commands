@@ -53,9 +53,28 @@ examples:
     tr: Anahtarlar
     en: List keys
   command: gpg --list-keys
+  output: |2-
+    /home/ayse/.gnupg/pubring.kbx
+    ------------------------------
+    pub   ed25519 2025-03-14 [SC]
+          3AA5C34371567BD2A1F0E8C99B6D4E2F11A0C7B3
+    uid           [ultimate] Ayşe Yılmaz <ayse@example.org>
+    sub   cv25519 2025-03-14 [E]
   explanation:
     tr: Genel anahtarları listeler.
     en: Lists public keys.
+  risk: safe
+- title:
+    tr: Dosyanın imzasını doğrula
+    en: Verify a file's signature
+  command: gpg --verify app.tar.gz.sig app.tar.gz
+  output: |2-
+    gpg: Signature made Thu 04 Dec 2026 18:22:10 +03
+    gpg:                using EDDSA key 3AA5C34371567BD2
+    gpg: Good signature from "Nova Release <release@example.org>" [full]
+  explanation:
+    tr: İndirdiğin dosyanın yayıncının anahtarıyla imzalandığını kontrol eder.
+    en: Checks that a download was signed with the publisher's key.
   risk: safe
 related:
 - ssh-keygen

@@ -53,6 +53,17 @@ examples:
   platforms:
   - bsd
   - openbsd
+- title:
+    tr: Komutu root olarak çalıştır
+    en: Run a command as root
+  command: doas pkg_add htop
+  output_note:
+    tr: Önce parolanı sorar, sonra komutun kendi çıktısı görünür.
+    en: Asks for your password, then shows the command's own output.
+  explanation:
+    tr: sudo'nun yerine OpenBSD'de (ve bazı Linux'larda) yönetici yetkisiyle çalıştırır.
+    en: Runs with admin rights; the OpenBSD (and some Linux) alternative to sudo.
+  risk: caution
 related:
 - sudo
 - rcctl

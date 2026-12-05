@@ -46,10 +46,24 @@ examples:
     tr: Tümünü senkronla
     en: Sync all
   command: sync
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Bellekteki bekleyen yazmalar diske itilir.'
+    en: 'No output: it stays silent on success. Pending writes in memory are flushed to disk.'
   explanation:
     tr: Kirli sayfaları diske yazar.
     en: Writes dirty pages to disk.
   risk: safe
+- title:
+    tr: USB'yi çıkarmadan önce
+    en: Before unplugging a USB drive
+  command: sync && sudo umount /mnt/usb
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Komut dönünce sürücüyü çıkarabilirsin.'
+    en: 'No output: it stays silent on success. Once it returns you can unplug the drive.'
+  explanation:
+    tr: Bekleyen yazmaları diske iter, sonra sürücüyü güvenle ayırır.
+    en: Flushes pending writes, then safely unmounts the drive.
+  risk: caution
 related:
 - dd
 - umount

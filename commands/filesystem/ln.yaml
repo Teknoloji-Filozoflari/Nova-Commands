@@ -71,10 +71,23 @@ examples:
     tr: Sembolik bağ
     en: Symbolic link
   command: ln -s /usr/bin/python3 ~/bin/python
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. ~/bin/python bağlantısı oluşur; ls -l ile görebilirsin.'
+    en: 'No output: it stays silent on success. The ~/bin/python link is created; check with ls -l.'
   explanation:
     tr: python adında bir symlink oluşturur.
     en: Creates a symlink named python.
   risk: caution
+- title:
+    tr: Bağlantının nereye gittiğine bak
+    en: See where a link points
+  command: ls -l ~/bin/python
+  output: |2-
+    lrwxrwxrwx 1 ayse ayse 16 Dec  5 10:20 /home/ayse/bin/python -> /usr/bin/python3
+  explanation:
+    tr: Sembolik bağlantının hedefini ok ile gösterir.
+    en: Shows the target of a symbolic link after an arrow.
+  risk: safe
 related:
 - cp
 intent:

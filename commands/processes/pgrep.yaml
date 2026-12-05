@@ -59,6 +59,16 @@ examples:
     tr: nginx süreçlerini listeler.
     en: Lists nginx processes.
   risk: safe
+- title:
+    tr: Bir kullanıcının süreç sayısı
+    en: Count a user's processes
+  command: pgrep -c -u ayse
+  output: |2-
+    87
+  explanation:
+    tr: Eşleşen süreçlerin yalnız sayısını yazar.
+    en: Prints only how many processes match.
+  risk: safe
 related:
 - pkill
 - ps

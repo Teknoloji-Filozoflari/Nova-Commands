@@ -64,6 +64,17 @@ examples:
     en: Disk usage summary.
   risk: safe
   difficulty: beginner
+- title:
+    tr: Tek bir klasörün diskine bak
+    en: Check the disk of one folder
+  command: df -h ~
+  output: |2-
+    Filesystem      Size  Used Avail Use% Mounted on
+    /dev/nvme0n1p2  468G  121G  324G  28% /
+  explanation:
+    tr: Yalnızca ev klasörünün bulunduğu bölümü gösterir.
+    en: Shows only the filesystem that holds your home folder.
+  risk: safe
 related:
 - du
 - lsblk

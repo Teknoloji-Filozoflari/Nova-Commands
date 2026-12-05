@@ -49,9 +49,25 @@ examples:
     tr: USB listesi
     en: USB list
   command: lsusb
+  output: |2-
+    Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+    Bus 001 Device 003: ID 046d:c52b Logitech, Inc. Unifying Receiver
+    Bus 001 Device 005: ID 8087:0032 Intel Corp. AX210 Bluetooth
   explanation:
     tr: Bağlı USB aygıtlar.
     en: Connected USB devices.
+  risk: safe
+- title:
+    tr: Ağaç olarak göster
+    en: Show as a tree
+  command: lsusb -t
+  output: |2-
+    /:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/4p, 480M
+        |__ Port 002: Dev 003, If 0, Class=Human Interface Device, Driver=usbhid, 12M
+        |__ Port 004: Dev 005, If 0, Class=Wireless, Driver=btusb, 12M
+  explanation:
+    tr: USB aygıtlarını hangi porta bağlı olduklarıyla birlikte ağaç olarak gösterir.
+    en: Shows USB devices as a tree of the ports they hang off.
   risk: safe
 related:
 - lspci

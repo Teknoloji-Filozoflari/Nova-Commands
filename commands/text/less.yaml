@@ -56,9 +56,23 @@ examples:
     tr: Log oku
     en: Read a log
   command: less /var/log/syslog
+  output_note:
+    tr: Tam ekran görüntüleyici açılır; boşluk sonraki sayfa, q çıkış.
+    en: Opens a full-screen viewer; space for next page, q to quit.
   explanation:
     tr: syslog dosyasını sayfalar.
     en: Pages through syslog.
+  risk: safe
+- title:
+    tr: Satır numaralarıyla oku
+    en: Read with line numbers
+  command: less -N config.toml
+  output_note:
+    tr: Tam ekran görüntüleyici açılır; q ile çıkılır.
+    en: Opens a full-screen viewer; press q to quit.
+  explanation:
+    tr: Dosyayı sayfa sayfa açar ve satır numaralarını gösterir; / ile ara, q ile çık.
+    en: Opens the file page by page with line numbers; / searches, q quits.
   risk: safe
 related:
 - cat

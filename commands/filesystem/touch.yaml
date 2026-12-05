@@ -75,6 +75,17 @@ examples:
     tr: Yoksa boş README.md oluşturur.
     en: Creates empty README.md if missing.
   risk: safe
+- title:
+    tr: Dosyanın tarihini güncelle
+    en: Update a file's timestamp
+  command: touch -m build.log
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. ls -l ile yeni saati görebilirsin.'
+    en: 'No output: it stays silent on success. Check the new time with ls -l.'
+  explanation:
+    tr: Dosyanın içeriğine dokunmadan değiştirilme zamanını şimdiye çeker.
+    en: Sets the modification time to now without changing the content.
+  risk: safe
 related:
 - mkdir
 - stat

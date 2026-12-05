@@ -63,6 +63,16 @@ examples:
     tr: ISO-8601 saniyeli çıktı (GNU).
     en: ISO-8601 output with seconds (GNU).
   risk: safe
+- title:
+    tr: Dosya adı için tarih
+    en: A date for a file name
+  command: date +%Y-%m-%d
+  output: |2-
+    2026-12-05
+  explanation:
+    tr: Yedek dosyalarına ad vermek için kısa, sıralanabilir tarih üretir.
+    en: Produces a short, sortable date for naming backups.
+  risk: safe
 related:
 - timedatectl
 intent:

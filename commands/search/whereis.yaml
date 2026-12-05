@@ -48,6 +48,16 @@ examples:
     tr: ls için bilinen yolları listeler.
     en: Lists known paths for ls.
   risk: safe
+- title:
+    tr: Yalnızca kılavuz sayfası
+    en: Only the manual page
+  command: whereis -m tar
+  output: |2-
+    tar: /usr/share/man/man1/tar.1.gz
+  explanation:
+    tr: Komutun man sayfasının nerede olduğunu gösterir.
+    en: Shows where the command's man page lives.
+  risk: safe
 related:
 - which
 intent:

@@ -80,6 +80,18 @@ examples:
     tr: Sayı değerine göre sıralar.
     en: Sorts by numeric value.
   risk: safe
+- title:
+    tr: En büyük dosyalar önce
+    en: Largest files first
+  command: du -h * | sort -rh | head -n 3
+  output: |2-
+    3.4G	Downloads
+    1.2G	Videos
+    240M	Documents
+  explanation:
+    tr: Okunur boyutları (-h) büyükten küçüğe (-r) sıralar.
+    en: Sorts human-readable sizes (-h) from largest to smallest (-r).
+  risk: safe
 related:
 - uniq
 - wc

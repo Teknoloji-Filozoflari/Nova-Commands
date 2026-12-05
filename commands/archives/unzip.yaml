@@ -60,6 +60,23 @@ examples:
     tr: Arşivi çalışma dizinine çıkarır.
     en: Extracts into the working directory.
   risk: caution
+- title:
+    tr: Açmadan içine bak
+    en: List without extracting
+  command: unzip -l project.zip
+  output: |2-
+    Archive:  project.zip
+      Length      Date    Time    Name
+    ---------  ---------- -----   ----
+            0  2026-12-05 10:12   project/
+          812  2026-12-05 09:58   project/README.md
+         2304  2026-12-05 09:41   project/main.py
+    ---------                     -------
+         3116                     3 files
+  explanation:
+    tr: Arşivdeki dosyaları ve boyutlarını listeler, hiçbir şey yazmaz.
+    en: Lists the files and sizes in the archive without writing anything.
+  risk: safe
 related:
 - zip
 - tar

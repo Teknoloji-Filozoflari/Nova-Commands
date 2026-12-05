@@ -74,9 +74,26 @@ examples:
     tr: Dinleyen TCP
     en: Listening TCP
   command: ss -tulpn
+  output: |2-
+    Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:Port Process
+    udp   UNCONN 0      0            0.0.0.0:68         0.0.0.0:*
+    tcp   LISTEN 0      128          0.0.0.0:22         0.0.0.0:*     users:(("sshd",pid=612,fd=3))
+    tcp   LISTEN 0      511        127.0.0.1:5432       0.0.0.0:*     users:(("postgres",pid=733,fd=6))
   explanation:
     tr: Dinleyen TCP/UDP portlar ve süreçler.
     en: Listening TCP/UDP ports and processes.
+  risk: safe
+- title:
+    tr: Kurulu TCP bağlantıları
+    en: Established TCP connections
+  command: ss -tn state established
+  output: |2-
+    Recv-Q Send-Q   Local Address:Port     Peer Address:Port
+    0      0        192.168.1.24:51834     140.82.121.4:443
+    0      0        192.168.1.24:22        192.168.1.10:60412
+  explanation:
+    tr: Şu an açık olan TCP bağlantılarını sayısal adreslerle listeler.
+    en: Lists TCP connections that are open right now, with numeric addresses.
   risk: safe
 related:
 - ip

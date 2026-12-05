@@ -76,6 +76,16 @@ examples:
     tr: passwd dosyasının meta verisini gösterir.
     en: Shows metadata for /etc/passwd.
   risk: safe
+- title:
+    tr: Yalnızca boyut ve tarih
+    en: Only size and date
+  command: stat -c '%s %y %n' notes.txt
+  output: |2-
+    1834 2026-12-05 09:58:12.000000000 +0300 notes.txt
+  explanation:
+    tr: Biçim dizgisiyle yalnız istenen alanları yazar (GNU).
+    en: Prints only the fields you ask for with a format string (GNU).
+  risk: safe
 related:
 - ls
 intent:

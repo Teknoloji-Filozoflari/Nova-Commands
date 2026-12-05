@@ -29,9 +29,24 @@ examples:
     tr: Geçmiş
     en: History
   command: history | tail -n 20
+  output: |2-
+      598  git status
+      599  cargo test
+      600  history | tail -n 20
   explanation:
     tr: Son 20 komut.
     en: Last 20 commands.
+  risk: safe
+- title:
+    tr: Geçmişte ara
+    en: Search your history
+  command: history | grep ssh
+  output: |2-
+      412  ssh ayse@sunucu.example
+      508  ssh -L 5432:localhost:5432 db.example
+  explanation:
+    tr: Daha önce yazdığın ssh komutlarını numaralarıyla bulur; !numara ile tekrar çalıştırırsın.
+    en: Finds ssh commands you typed before; rerun one with !number.
   risk: safe
 intent:
   tr:

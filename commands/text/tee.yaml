@@ -59,6 +59,17 @@ examples:
     tr: Çıktıyı dosyaya yazıp ekranda da gösterir.
     en: Saves output while still displaying it.
   risk: caution
+- title:
+    tr: Hem ekrana hem dosyaya, sona ekle
+    en: Screen and file, appending
+  command: make 2>&1 | tee -a build.log
+  output_note:
+    tr: Komutun çıktısı ekranda aynen görünür, aynısı dosyaya eklenir.
+    en: You see the command's output as usual; the same text is appended to the file.
+  explanation:
+    tr: Derleme çıktısını görürken build.log dosyasının sonuna da ekler.
+    en: Shows the build output and appends it to build.log too.
+  risk: caution
 related:
 - cat
 intent:

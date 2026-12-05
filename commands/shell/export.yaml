@@ -38,6 +38,18 @@ examples:
     tr: Kullanıcı bin yolunu PATH başına ekler.
     en: Prepends user bin to PATH.
   risk: caution
+- title:
+    tr: Dışa aktarılanları listele
+    en: List exported variables
+  command: export -p | head -n 3
+  output: |2-
+    declare -x EDITOR="nvim"
+    declare -x HOME="/home/ayse"
+    declare -x LANG="tr_TR.UTF-8"
+  explanation:
+    tr: Alt süreçlere geçen değişkenleri bash biçiminde gösterir.
+    en: Shows the variables passed to child processes, in bash syntax.
+  risk: safe
 related:
 - env
 intent:
