@@ -68,6 +68,9 @@ examples:
     tr: İsme göre ara
     en: Search by name
   command: find ~ -name "*.pdf"
+  output: |2-
+    /home/ayse/Documents/fatura-kasim.pdf
+    /home/ayse/Downloads/rust-book.pdf
   explanation:
     tr: Ev dizininde PDF arar.
     en: Finds PDFs under home.
@@ -77,10 +80,48 @@ examples:
     tr: Boş dizinler
     en: Empty dirs
   command: find . -type d -empty
+  output: |2-
+    ./build/tmp
+    ./notes/arsiv
   explanation:
     tr: Boş dizinleri listeler.
     en: Lists empty directories.
   risk: safe
+- title:
+    tr: Bulduğuna komut uygula
+    en: Run a command on each match
+  command: find . -name '*.sh' -exec chmod +x {} +
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Betikler çalıştırılabilir olur; ls -l ile x iznini görürsün.'
+    en: 'No output: it stays silent on success. The scripts become executable; ls -l shows the x bit.'
+  explanation:
+    tr: Bulunan tüm .sh dosyalarını tek seferde chmod'a verir ({} + toplu çalıştırır).
+    en: Hands every .sh file to chmod in one go ({} + batches them).
+  risk: caution
+  difficulty: advanced
+- title:
+    tr: Büyük ve eski dosyalar
+    en: Large, old files
+  command: find ~ -type f -size +500M -mtime +90 -exec ls -lh {} \;
+  output: |2-
+    -rw-r--r-- 1 ayse ayse 4.0G Aug 12 21:40 /home/ayse/Downloads/ubuntu-24.04.iso
+    -rw-r--r-- 1 ayse ayse 1.3G Jul 30 18:02 /home/ayse/Videos/tatil.mp4
+  explanation:
+    tr: 500 MB'tan büyük ve 90 günden eski dosyaları boyutlarıyla listeler.
+    en: Lists files over 500 MB that are older than 90 days, with sizes.
+  risk: safe
+  difficulty: advanced
+- title:
+    tr: Silmeden önce say
+    en: Count before deleting
+  command: find /tmp -user $USER -name '*.tmp' -mtime +7 | wc -l
+  output: |2-
+    23
+  explanation:
+    tr: Silmeden önce kaç dosyanın etkileneceğini görürsün; sonra -delete ekleyebilirsin.
+    en: See how many files would be affected before you add -delete.
+  risk: safe
+  difficulty: intermediate
 related:
 - grep
 - locate

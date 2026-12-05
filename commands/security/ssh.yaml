@@ -83,6 +83,10 @@ examples:
     tr: Bağlan
     en: Connect
   command: ssh user@host.example
+  output: |2-
+    Welcome to Ubuntu 24.04.1 LTS (GNU/Linux 6.8.0-49-generic x86_64)
+    Last login: Thu Dec  4 18:20:11 2026 from 192.168.1.24
+    user@host:~$
   explanation:
     tr: Uzak oturum açar.
     en: Opens a remote session.
@@ -106,6 +110,42 @@ examples:
     en: Non-interactive connectivity probe (fails without key).
   risk: caution
   privilege: user
+- title:
+    tr: Yerel port yönlendirme (tünel)
+    en: Local port forward (tunnel)
+  command: ssh -N -L 5432:localhost:5432 ayse@db.example
+  output_note:
+    tr: Çıktı yok; tünel açık kaldıkça terminal bekler. Ctrl+C ile kapanır.
+    en: No output; the terminal waits while the tunnel is open. Ctrl+C closes it.
+  explanation:
+    tr: Sunucudaki PostgreSQL'e kendi bilgisayarındaki 5432 portundan erişirsin. -N komut çalıştırmaz, yalnız tünel açar.
+    en: Reach the server's PostgreSQL on your own port 5432. -N runs no command, it only holds the tunnel.
+  risk: caution
+  difficulty: advanced
+- title:
+    tr: Atlama sunucusu üzerinden bağlan
+    en: Connect through a jump host
+  command: ssh -J ayse@bastion.example ayse@10.0.0.12
+  output: |2-
+    Last login: Fri Dec  5 09:12:44 2026 from 10.0.0.2
+    ayse@app-01:~$
+  explanation:
+    tr: Önce bastion sunucusuna, oradan iç ağdaki makineye tek komutla bağlanır.
+    en: Hops through the bastion to the internal machine in one command.
+  risk: caution
+  difficulty: advanced
+- title:
+    tr: Uzakta tek komut çalıştır
+    en: Run one remote command
+  command: ssh ayse@sunucu.example 'df -h /'
+  output: |2-
+    Filesystem      Size  Used Avail Use% Mounted on
+    /dev/sda1        78G   31G   44G  42% /
+  explanation:
+    tr: Oturum açmadan komutu sunucuda çalıştırır ve çıktısını buraya getirir.
+    en: Runs the command on the server without a session and brings back its output.
+  risk: caution
+  difficulty: intermediate
 related:
 - ssh-keygen
 - scp

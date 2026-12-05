@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "kind": "nova-commands-manifest",
-  "generated_at": "2026-12-05T11:20:27Z",
-  "content_sha256": "cb78ed282823a64714eca6cb17a03da9014e9ebd1b853dea5d4d131aa06473f1",
+  "generated_at": "2026-12-05T11:29:03Z",
+  "content_sha256": "0611b69edcab8732c6465d1eca56f275face81bc0c5be75813d6e26ebe6f681c",
   "command_count": 333,
   "concept_count": 31,
   "task_count": 36,
