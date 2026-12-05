@@ -75,6 +75,7 @@ examples:
     tr: İlk foo→bar; dosyayı yazmaz.
     en: First foo→bar; stdout only.
   risk: safe
+  difficulty: beginner
 - title:
     tr: Yerinde
     en: In place
@@ -86,6 +87,7 @@ examples:
     tr: Dosyayı değiştirir — yedek alın.
     en: Modifies file — keep a backup.
   risk: caution
+  difficulty: intermediate
 - title:
     tr: Önce yedek al, sonra değiştir
     en: Back up, then edit in place

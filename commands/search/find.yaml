@@ -87,6 +87,7 @@ examples:
     tr: Boş dizinleri listeler.
     en: Lists empty directories.
   risk: safe
+  difficulty: beginner
 - title:
     tr: Bulduğuna komut uygula
     en: Run a command on each match

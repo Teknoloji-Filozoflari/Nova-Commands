@@ -72,6 +72,7 @@ examples:
     tr: NUL güvenli silme; önce -print ile deneyin.
     en: NUL-safe delete; dry-run with -print first.
   risk: dangerous
+  difficulty: intermediate
 - title:
     tr: Satır satır echo
     en: Echo lines
@@ -83,6 +84,7 @@ examples:
     tr: Her satırı ayrı argüman.
     en: One arg per invocation.
   risk: safe
+  difficulty: beginner
 - title:
     tr: Paralel çalıştır
     en: Run in parallel

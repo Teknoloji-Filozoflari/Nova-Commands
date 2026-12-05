@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "kind": "nova-commands-bank",
-  "generated_at": "2026-12-05T11:29:03Z",
-  "content_sha256": "0611b69edcab8732c6465d1eca56f275face81bc0c5be75813d6e26ebe6f681c",
+  "generated_at": "2026-12-05T11:35:19Z",
+  "content_sha256": "a5b12986cc92bb75bad4c0d13fcffe78834300df9a82f61e359f88ac19dd2956",
   "command_count": 333,
   "concept_count": 31,
   "task_count": 36,
@@ -595,7 +595,8 @@
             "tr": "Boşlukla ayrılmış ilk alan.",
             "en": "First whitespace field."
           },
-          "risk": "safe"
+          "risk": "safe",
+          "difficulty": "beginner"
         },
         {
           "title": {
@@ -608,7 +609,8 @@
             "tr": "Virgülle ayrılmış 2. alan.",
             "en": "Comma-separated 2nd field."
           },
-          "risk": "safe"
+          "risk": "safe",
+          "difficulty": "beginner"
         },
         {
           "title": {
@@ -9549,7 +9551,8 @@
             "tr": "Boş dizinleri listeler.",
             "en": "Lists empty directories."
           },
-          "risk": "safe"
+          "risk": "safe",
+          "difficulty": "beginner"
         },
         {
           "title": {
@@ -17919,6 +17922,7 @@
             "en": "Errors+ for current boot."
           },
           "risk": "safe",
+          "difficulty": "beginner",
           "privilege": "none"
         },
         {
@@ -17936,6 +17940,7 @@
             "en": "Follows new records."
           },
           "risk": "safe",
+          "difficulty": "beginner",
           "privilege": "none"
         },
         {
@@ -35151,7 +35156,8 @@
             "tr": "İlk foo→bar; dosyayı yazmaz.",
             "en": "First foo→bar; stdout only."
           },
-          "risk": "safe"
+          "risk": "safe",
+          "difficulty": "beginner"
         },
         {
           "title": {
@@ -35167,7 +35173,8 @@
             "tr": "Dosyayı değiştirir — yedek alın.",
             "en": "Modifies file — keep a backup."
           },
-          "risk": "caution"
+          "risk": "caution",
+          "difficulty": "intermediate"
         },
         {
           "title": {
@@ -36939,6 +36946,7 @@
             "en": "Opens a remote session."
           },
           "risk": "caution",
+          "difficulty": "beginner",
           "privilege": "user"
         },
         {
@@ -36952,6 +36960,7 @@
             "en": "Connects on port 2222."
           },
           "risk": "caution",
+          "difficulty": "beginner",
           "privilege": "user"
         },
         {
@@ -36965,6 +36974,7 @@
             "en": "Non-interactive connectivity probe (fails without key)."
           },
           "risk": "caution",
+          "difficulty": "intermediate",
           "privilege": "user"
         },
         {
@@ -46270,7 +46280,8 @@
             "tr": "NUL güvenli silme; önce -print ile deneyin.",
             "en": "NUL-safe delete; dry-run with -print first."
           },
-          "risk": "dangerous"
+          "risk": "dangerous",
+          "difficulty": "intermediate"
         },
         {
           "title": {
@@ -46283,7 +46294,8 @@
             "tr": "Her satırı ayrı argüman.",
             "en": "One arg per invocation."
           },
-          "risk": "safe"
+          "risk": "safe",
+          "difficulty": "beginner"
         },
         {
           "title": {
