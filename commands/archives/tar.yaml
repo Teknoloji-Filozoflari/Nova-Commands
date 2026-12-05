@@ -42,6 +42,10 @@ package_refs:
   package: tar
   distributions:
   - fedora
+- manager: nix
+  package: gnutar
+  distributions:
+  - nixos
 flags:
 - flag: -x
   long: --extract
@@ -86,6 +90,9 @@ examples:
     tr: Çıkar gzip
     en: Extract gzip
   command: tar -xzf project.tar.gz
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. project/ klasörü oluşur.'
+    en: 'No output: it stays silent on success. A project/ folder appears.'
   explanation:
     tr: tar.gz arşivini çıkarır.
     en: Extracts a tar.gz archive.
@@ -94,6 +101,9 @@ examples:
     tr: Oluştur
     en: Create
   command: tar -czf backup.tar.gz notes/
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. backup.tar.gz oluşur. Dosya adlarını görmek için -v ekle.'
+    en: 'No output: it stays silent on success. backup.tar.gz is created. Add -v to list the files.'
   explanation:
     tr: notes/ dizininden sıkıştırılmış arşiv.
     en: Creates compressed archive from notes/.

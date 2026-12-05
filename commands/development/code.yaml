@@ -76,6 +76,10 @@ examples:
     tr: Sürüm
     en: Version
   command: code --version
+  output: |2-
+    1.96.0
+    138f619c86f1199955d53b4166bef66ef252935c
+    x64
   explanation:
     tr: VS Code sürüm bilgisini yazar.
     en: Prints VS Code version info.

@@ -70,6 +70,12 @@ examples:
     tr: Sayısal sırala
     en: Numeric sort
   command: sort -n numbers.txt
+  output: |2-
+    2
+    9
+    10
+    42
+    100
   explanation:
     tr: Sayı değerine göre sıralar.
     en: Sorts by numeric value.

@@ -137,6 +137,13 @@ def check_i18n_command(errors: list[str], rel: Path, raw: dict) -> None:
         check_localized(
             errors, rel, f"examples[{i}].explanation", ex.get("explanation")
         )
+        if ex.get("output_note") is not None:
+            check_localized(
+                errors, rel, f"examples[{i}].output_note", ex.get("output_note")
+            )
+        out = ex.get("output")
+        if out is not None and (not isinstance(out, str) or not out.strip()):
+            errors.append(f"{rel}: examples[{i}].output must be non-empty text")
 
     for optional in ("when_to_use", "expected_effect", "purpose"):
         if optional in raw and raw[optional] is not None:

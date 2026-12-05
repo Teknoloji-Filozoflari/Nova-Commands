@@ -46,7 +46,7 @@ dürüstlüğü digest’i güncelleyebilir.
 | `schema_version` | **2** |
 | `verification` (komut) | verified **26** / reviewed **105** / draft **202** |
 | `verification` (konsept) | reviewed **1** / draft **30** (sahte `verified` yok) |
-| `content_sha256` | `cb89c3fcbe24b5c837206be6fd2f0a272f0745dcf210fee2f7da78db701109f1` |
+| `content_sha256` | `c85d15d71748d9c7adb893a42bdbc97bda986b0fb5f6d5554aa689941219fdea` |
 
 ```mermaid
 pie title Komut verification.status (333)

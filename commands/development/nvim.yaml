@@ -51,6 +51,10 @@ package_refs:
   package: neovim
 - manager: winget
   package: Neovim.Neovim
+- manager: nix
+  package: neovim
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S neovim

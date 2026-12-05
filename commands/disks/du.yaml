@@ -72,6 +72,8 @@ examples:
     tr: Dizin toplamı
     en: Dir total
   command: du -sh ~/Downloads
+  output: |2-
+    3.4G	/home/ayse/Downloads
   explanation:
     tr: Downloads boyutunu özetler.
     en: Summarizes Downloads size.

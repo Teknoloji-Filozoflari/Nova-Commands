@@ -54,6 +54,10 @@ examples:
     tr: Benzersiz satırlar
     en: Unique lines
   command: sort names.txt | uniq
+  output: |2-
+    Ayşe
+    Mehmet
+    Zeynep
   explanation:
     tr: Sıralayıp yinelenenleri atar.
     en: Sorts then drops adjacent duplicates.

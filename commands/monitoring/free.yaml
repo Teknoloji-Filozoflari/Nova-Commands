@@ -50,6 +50,10 @@ examples:
     tr: Bellek
     en: Memory
   command: free -h
+  output: |2-
+                   total        used        free      shared  buff/cache   available
+    Mem:            15Gi       4.1Gi       8.3Gi       312Mi       3.2Gi        11Gi
+    Swap:          4.0Gi          0B       4.0Gi
   explanation:
     tr: RAM/swap özeti.
     en: RAM/swap summary.

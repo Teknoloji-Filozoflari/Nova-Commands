@@ -48,6 +48,8 @@ examples:
     tr: Sürüm
     en: Version
   command: prettier -v
+  output: |2-
+    3.4.2
   explanation:
     tr: Prettier sürümü.
     en: Prettier version.

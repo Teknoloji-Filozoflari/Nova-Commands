@@ -31,6 +31,9 @@ examples:
     tr: Eve dön
     en: Go home
   command: cd
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Ev klasörüne geçer; pwd ile kontrol et.'
+    en: 'No output: it stays silent on success. Moves to your home folder; check with pwd.'
   explanation:
     tr: Ev dizinine gider.
     en: Changes to home.
@@ -40,6 +43,9 @@ examples:
     tr: Üst dizin
     en: Parent
   command: cd ..
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Bir üst klasöre geçer.'
+    en: 'No output: it stays silent on success. Moves up one folder.'
   explanation:
     tr: Bir üst dizine çıkar.
     en: Goes up one level.

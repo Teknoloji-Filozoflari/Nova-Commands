@@ -28,7 +28,7 @@ registry id is still **not** proof of local install or full coverage. See
 | Architectures | 8 | |
 | Commands / concepts / tasks / profiles | 333 / 31 / 36 / 14 | tasks+profiles all `draft`; concepts mostly `draft` |
 | Search entries | 414 | `entry_count` in `metadata/search-index.json` (= commands+concepts+tasks+profiles) |
-| `content_sha256` | `cb89c3fc…` | full digest in `metadata/manifest.json` |
+| `content_sha256` | `c85d15d7…` | full digest in `metadata/manifest.json` |
 
 ## Dual concept (unchanged)
 

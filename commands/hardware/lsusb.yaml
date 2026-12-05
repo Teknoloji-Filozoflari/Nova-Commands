@@ -37,6 +37,10 @@ package_refs:
   package: usbutils
   distributions:
   - fedora
+- manager: nix
+  package: usbutils
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S usbutils'
   en: 'Arch: pacman -S usbutils'

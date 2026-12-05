@@ -44,6 +44,10 @@ package_refs:
   package: openssl
   distributions:
   - fedora
+- manager: nix
+  package: openssl
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S openssl

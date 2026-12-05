@@ -41,6 +41,10 @@ package_refs:
   package: make
   distributions:
   - fedora
+- manager: nix
+  package: gnumake
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S make'
   en: 'Arch: pacman -S make'

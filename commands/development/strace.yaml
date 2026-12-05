@@ -40,6 +40,10 @@ package_refs:
   package: strace
   distributions:
   - fedora
+- manager: nix
+  package: strace
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S strace

@@ -67,6 +67,8 @@ examples:
     tr: Sürüm
     en: Version
   command: pip --version
+  output: |2-
+    pip 24.3.1 from /usr/lib/python3.12/site-packages/pip (python 3.12)
   explanation:
     tr: pip sürümü.
     en: pip version.

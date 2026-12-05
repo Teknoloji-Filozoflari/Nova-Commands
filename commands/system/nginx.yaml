@@ -95,6 +95,10 @@ package_refs:
   package: nginx
   distributions:
   - fedora
+- manager: nix
+  package: nginx
+  distributions:
+  - nixos
 packages:
   arch: nginx
   debian: nginx

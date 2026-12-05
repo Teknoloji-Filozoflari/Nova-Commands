@@ -43,6 +43,10 @@ package_refs:
   notes:
     tr: Paket adı opentofu olabilir.
     en: Package name may be opentofu.
+- manager: nix
+  package: opentofu
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     https://opentofu.org/docs/intro/install/

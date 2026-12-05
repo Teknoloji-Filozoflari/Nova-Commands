@@ -51,6 +51,10 @@ package_refs:
   package: podman
   distributions:
   - alpine
+- manager: nix
+  package: podman
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S podman

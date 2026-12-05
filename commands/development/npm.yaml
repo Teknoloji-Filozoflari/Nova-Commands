@@ -79,6 +79,8 @@ examples:
     tr: Sürüm
     en: Version
   command: npm -v
+  output: |2-
+    10.9.0
   explanation:
     tr: npm CLI sürümünü yazar.
     en: Prints the npm CLI version.

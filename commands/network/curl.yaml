@@ -41,6 +41,10 @@ package_refs:
   package: curl
   distributions:
   - fedora
+- manager: nix
+  package: curl
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S curl
 
@@ -90,6 +94,11 @@ examples:
     tr: Başlıklar
     en: Headers
   command: curl -I https://example.com/
+  output: |2-
+    HTTP/2 200
+    content-type: text/html
+    content-length: 1256
+    date: Sat, 05 Dec 2026 10:41:55 GMT
   explanation:
     tr: Yanıt başlıklarını basar.
     en: Prints response headers.

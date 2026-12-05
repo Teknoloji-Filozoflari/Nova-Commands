@@ -777,6 +777,16 @@
             "type": "string",
             "pattern": "^[a-z0-9][a-z0-9-]*$"
           }
+        },
+        "output": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1200,
+          "description": "Optional illustrative sample output (typical, not captured live). Shown under the example to teach what the command prints."
+        },
+        "output_note": {
+          "$ref": "#/$defs/localizedShort",
+          "description": "Optional bilingual note about output, e.g. that the command prints nothing on success."
         }
       }
     }

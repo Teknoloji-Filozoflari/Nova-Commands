@@ -110,6 +110,10 @@ package_refs:
   package: kubernetes-client
   distributions:
   - fedora
+- manager: nix
+  package: kubectl
+  distributions:
+  - nixos
 packages:
   arch: kubectl
   debian: kubernetes-client

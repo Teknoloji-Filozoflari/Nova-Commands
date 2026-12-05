@@ -45,6 +45,8 @@ examples:
     tr: Uptime
     en: Uptime
   command: uptime
+  output: |2-
+     13:41:55 up  3:22,  1 user,  load average: 0.42, 0.37, 0.31
   explanation:
     tr: Sistem ne zamandır açık.
     en: How long the system has been up.

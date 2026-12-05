@@ -54,6 +54,11 @@ examples:
     tr: Özet
     en: Summary
   command: df -h
+  output: |2-
+    Filesystem      Size  Used Avail Use% Mounted on
+    /dev/nvme0n1p2  468G  121G  324G  28% /
+    tmpfs           7.8G  1.2M  7.8G   1% /tmp
+    /dev/nvme0n1p1  511M   92M  420M  18% /boot
   explanation:
     tr: Disk doluluğu.
     en: Disk usage summary.

@@ -65,6 +65,10 @@ package_refs:
   package: ethtool
   distributions:
   - fedora
+- manager: nix
+  package: ethtool
+  distributions:
+  - nixos
 packages:
   arch: ethtool
   debian: ethtool

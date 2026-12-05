@@ -47,6 +47,8 @@ examples:
     tr: Neredeyim?
     en: Where am I?
   command: pwd
+  output: |2-
+    /home/ayse/projeler
   explanation:
     tr: Bulunduğunuz dizini yazdırır.
     en: Prints your current directory.

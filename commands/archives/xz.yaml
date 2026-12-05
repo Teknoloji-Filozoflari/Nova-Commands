@@ -41,6 +41,10 @@ package_refs:
   package: xz
   distributions:
   - fedora
+- manager: nix
+  package: xz
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S xz

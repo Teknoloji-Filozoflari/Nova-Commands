@@ -46,6 +46,10 @@ package_refs:
   - fedora
 - manager: homebrew
   package: zsh
+- manager: nix
+  package: zsh
+  distributions:
+  - nixos
 packages:
   arch: zsh
   debian: zsh
@@ -77,6 +81,8 @@ examples:
     tr: Sürüm
     en: Version
   command: zsh --version
+  output: |2-
+    zsh 5.9 (x86_64-pc-linux-gnu)
   explanation:
     tr: Kurulu zsh sürümü.
     en: Installed zsh version.

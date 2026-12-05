@@ -37,6 +37,10 @@ package_refs:
   package: parallel
   distributions:
   - fedora
+- manager: nix
+  package: parallel
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S parallel
 

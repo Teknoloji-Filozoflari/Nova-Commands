@@ -33,6 +33,10 @@ package_refs:
   package: acl
   distributions:
   - fedora
+- manager: nix
+  package: acl
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S acl
 

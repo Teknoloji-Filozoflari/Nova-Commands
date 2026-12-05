@@ -40,6 +40,10 @@ package_refs:
   package: gawk
   distributions:
   - fedora
+- manager: nix
+  package: gawk
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S gawk (awk → gawk)

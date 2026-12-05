@@ -41,6 +41,10 @@ package_refs:
   package: gzip
   distributions:
   - fedora
+- manager: nix
+  package: gzip
+  distributions:
+  - nixos
 flags:
 - flag: -d
   long: --decompress
@@ -61,6 +65,9 @@ examples:
     tr: Sıkıştır
     en: Compress
   command: gzip -k big.log
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. big.log.gz oluşur, -k sayesinde big.log da kalır.'
+    en: 'No output: it stays silent on success. big.log.gz is created; -k keeps big.log too.'
   explanation:
     tr: big.log.gz üretir, kaynağı tutar.
     en: Makes big.log.gz and keeps source.

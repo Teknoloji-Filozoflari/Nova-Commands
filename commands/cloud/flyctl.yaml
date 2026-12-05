@@ -42,6 +42,10 @@ package_refs:
   notes:
     tr: AUR olabilir.
     en: May be AUR.
+- manager: nix
+  package: flyctl
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Resmi: https://fly.io/docs/hands-on/install-flyctl/

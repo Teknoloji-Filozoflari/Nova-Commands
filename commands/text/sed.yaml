@@ -43,6 +43,10 @@ package_refs:
   package: sed
   distributions:
   - fedora
+- manager: nix
+  package: gnused
+  distributions:
+  - nixos
 flags:
 - flag: -n
   meaning:

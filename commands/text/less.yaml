@@ -41,6 +41,10 @@ package_refs:
   package: less
   distributions:
   - fedora
+- manager: nix
+  package: less
+  distributions:
+  - nixos
 flags:
 - flag: -N
   meaning:

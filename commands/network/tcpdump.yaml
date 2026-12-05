@@ -97,6 +97,10 @@ package_refs:
   package: tcpdump
   distributions:
   - fedora
+- manager: nix
+  package: tcpdump
+  distributions:
+  - nixos
 packages:
   arch: tcpdump
   debian: tcpdump

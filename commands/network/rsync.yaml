@@ -43,6 +43,10 @@ package_refs:
   package: rsync
   distributions:
   - fedora
+- manager: nix
+  package: rsync
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S rsync

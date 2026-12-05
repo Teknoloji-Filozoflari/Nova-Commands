@@ -42,6 +42,8 @@ examples:
     tr: ls konumları
     en: ls locations
   command: whereis ls
+  output: |2-
+    ls: /usr/bin/ls /usr/share/man/man1/ls.1.gz
   explanation:
     tr: ls için bilinen yolları listeler.
     en: Lists known paths for ls.

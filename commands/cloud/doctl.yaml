@@ -43,6 +43,10 @@ package_refs:
   package: doctl
 - manager: winget
   package: DigitalOcean.Doctl
+- manager: nix
+  package: doctl
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S doctl

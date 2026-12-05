@@ -46,6 +46,10 @@ CI must pass: validate → build → pytest → committed `content_sha256` match
    Live wipe examples (`dd of=/dev/…`, live `mkfs` / `wipefs -a`) need
    bilingual `warnings` under the example ([docs/safety.md](docs/safety.md)).
    `related` must reference existing command ids only.
+   Examples may carry an optional `output` (typical sample output, plain
+   text, not captured live) or a bilingual `output_note` (e.g. "prints
+   nothing on success"). Keep outputs short and realistic; never paste real
+   usernames, hosts or secrets.
 7. Run locally in a **venv** (do not install into system Python):
 
    ```bash

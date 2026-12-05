@@ -95,6 +95,10 @@ package_refs:
   package: nmap
   distributions:
   - fedora
+- manager: nix
+  package: nmap
+  distributions:
+  - nixos
 packages:
   arch: nmap
   debian: nmap

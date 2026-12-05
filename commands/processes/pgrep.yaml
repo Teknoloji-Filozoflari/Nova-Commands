@@ -52,6 +52,9 @@ examples:
     tr: nginx PID
     en: nginx PIDs
   command: pgrep -a nginx
+  output: |2-
+    811 nginx: master process /usr/bin/nginx
+    812 nginx: worker process
   explanation:
     tr: nginx süreçlerini listeler.
     en: Lists nginx processes.

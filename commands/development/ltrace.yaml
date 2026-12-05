@@ -36,6 +36,10 @@ package_refs:
   package: ltrace
   distributions:
   - fedora
+- manager: nix
+  package: ltrace
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S ltrace
 

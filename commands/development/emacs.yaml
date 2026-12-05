@@ -49,6 +49,10 @@ package_refs:
   - ubuntu
 - manager: homebrew
   package: emacs
+- manager: nix
+  package: emacs
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S emacs

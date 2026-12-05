@@ -45,6 +45,8 @@ examples:
     tr: Kimliklerim
     en: My ids
   command: id
+  output: |2-
+    uid=1000(ayse) gid=1000(ayse) groups=1000(ayse),998(wheel)
   explanation:
     tr: UID/GID ve gruplar.
     en: UID/GID and groups.

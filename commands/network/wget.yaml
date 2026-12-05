@@ -38,6 +38,10 @@ package_refs:
   package: wget
   distributions:
   - fedora
+- manager: nix
+  package: wget
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S wget'
   en: 'Arch: pacman -S wget'

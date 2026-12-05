@@ -43,6 +43,10 @@ package_refs:
   package: deno
 - manager: winget
   package: DenoLand.Deno
+- manager: nix
+  package: deno
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S deno

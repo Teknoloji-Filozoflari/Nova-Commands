@@ -41,6 +41,10 @@ package_refs:
   package: gnupg2
   distributions:
   - fedora
+- manager: nix
+  package: gnupg
+  distributions:
+  - nixos
 install_notes:
   tr: 'Arch: pacman -S gnupg'
   en: 'Arch: pacman -S gnupg'

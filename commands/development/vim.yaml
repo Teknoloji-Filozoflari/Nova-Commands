@@ -49,6 +49,10 @@ package_refs:
   - ubuntu
 - manager: homebrew
   package: vim
+- manager: nix
+  package: vim
+  distributions:
+  - nixos
 install_notes:
   tr: |-
     Arch: pacman -S vim

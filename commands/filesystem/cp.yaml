@@ -82,6 +82,9 @@ examples:
     tr: Dosya kopyala
     en: Copy a file
   command: cp notes.txt notes.bak
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. notes.bak oluşur.'
+    en: 'No output: it stays silent on success. notes.bak is created.'
   explanation:
     tr: notes.txt dosyasını notes.bak olarak kopyalar.
     en: Copies notes.txt to notes.bak.
@@ -90,6 +93,9 @@ examples:
     tr: Dizin kopyala
     en: Copy directory
   command: cp -a project project-backup
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. project-backup/ klasörü oluşur.'
+    en: 'No output: it stays silent on success. A project-backup/ folder is created.'
   explanation:
     tr: Özellikleri koruyarak dizini kopyalar.
     en: Copies a directory preserving attributes.
