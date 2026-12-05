@@ -1,0 +1,93 @@
+schema_version: 2
+id: getfacl
+name: getfacl
+kind: executable
+category: users
+summary:
+  tr: Dosyanın ACL izinlerini gösterir.
+  en: Shows a file's ACL permissions.
+description:
+  tr: ls -l'de + işareti görünen dosyaların ek izinlerini okunur biçimde listeler. Çıktısı setfacl ile geri yüklenebilir.
+  en: Lists the extra permissions of files that show + in ls -l. Its output can be restored with setfacl.
+tags:
+- acl
+- permissions
+risk: safe
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: acl
+  distributions:
+  - arch
+- manager: apt
+  package: acl
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: acl
+  distributions:
+  - fedora
+install_notes:
+  tr: 'Arch: pacman -S acl
+
+    Debian/Ubuntu: apt install acl
+
+    Fedora: dnf install acl'
+  en: 'Arch: pacman -S acl
+
+    Debian/Ubuntu: apt install acl
+
+    Fedora: dnf install acl'
+flags:
+- flag: -R
+  meaning:
+    tr: Alt dizinleri de listele.
+    en: List recursively.
+  verified: false
+- flag: -p
+  meaning:
+    tr: Baştaki / işaretini silme.
+    en: Don't strip the leading /.
+  verified: false
+examples:
+- title:
+    tr: İzinleri gör
+    en: Show permissions
+  command: getfacl rapor.txt
+  explanation:
+    tr: Sahip, grup ve ek kullanıcı/grup izinlerini listeler.
+    en: Lists owner, group and extra user/group permissions.
+  risk: safe
+- title:
+    tr: Yedekle ve geri yükle
+    en: Back up and restore
+  command: getfacl -R proje > izinler.acl && setfacl --restore=izinler.acl
+  explanation:
+    tr: İzinleri dosyaya yazar; sonra aynı izinleri geri uygular.
+    en: Saves permissions to a file, then applies them back.
+  risk: caution
+related:
+- setfacl
+- ls
+- stat
+intent:
+  tr:
+  - acl göster
+  - getfacl
+  en:
+  - show acl
+  - getfacl
+verification:
+  status: draft
+  sources:
+  - man 1 getfacl
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - permissions

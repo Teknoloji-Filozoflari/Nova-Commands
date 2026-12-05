@@ -1,0 +1,124 @@
+schema_version: 2
+id: crontab
+name: crontab
+kind: executable
+category: system
+summary:
+  tr: Zamanlanmış görevleri yönetir.
+  en: Manages scheduled jobs.
+description:
+  tr: Komutları belirli zamanlarda (her gün 03:00, her 5 dakikada bir…) otomatik çalıştırmak için kullanıcının cron
+    tablosunu düzenler.
+  en: Edits your cron table to run commands automatically at set times (every day at 03:00, every 5 minutes…).
+tags:
+- cron
+- schedule
+- automation
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+- macos
+operating_systems:
+- linux
+- macos
+package_refs:
+- manager: pacman
+  package: cronie
+  distributions:
+  - arch
+- manager: apt
+  package: cron
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: cronie
+  distributions:
+  - fedora
+install_notes:
+  tr: 'Arch: pacman -S cronie
+
+    Debian/Ubuntu: apt install cron
+
+    Fedora: dnf install cronie
+
+    Arch ve Fedora''da servisi aç: systemctl enable --now cronie'
+  en: 'Arch: pacman -S cronie
+
+    Debian/Ubuntu: apt install cron
+
+    Fedora: dnf install cronie
+
+    On Arch and Fedora enable the service: systemctl enable --now cronie'
+flags:
+- flag: -l
+  meaning:
+    tr: Mevcut tabloyu listele.
+    en: List the current table.
+  verified: false
+- flag: -e
+  meaning:
+    tr: Tabloyu editörde düzenle.
+    en: Edit the table in your editor.
+  verified: false
+- flag: -r
+  meaning:
+    tr: Tüm tabloyu sil.
+    en: Remove the whole table.
+  verified: false
+- flag: -u
+  takes_value: true
+  value_name: USER
+  meaning:
+    tr: Başka kullanıcının tablosu (root gerekir).
+    en: Another user's table (needs root).
+  verified: false
+examples:
+- title:
+    tr: Görevleri listele
+    en: List jobs
+  command: crontab -l
+  explanation:
+    tr: Zamanlanmış görevlerini gösterir.
+    en: Shows your scheduled jobs.
+  risk: safe
+- title:
+    tr: Görev ekle
+    en: Add a job
+  command: crontab -e
+  explanation:
+    tr: Editör açılır; ör. `0 3 * * * ~/yedek.sh` satırı her gece 03:00'te çalışır.
+    en: Opens an editor; e.g. the line `0 3 * * * ~/yedek.sh` runs every night at 03:00.
+  risk: caution
+- title:
+    tr: Tabloyu yedekle
+    en: Back up the table
+  command: crontab -l > cron-yedek.txt
+  explanation:
+    tr: -r ile silmeden önce yedek almak iyi bir alışkanlıktır.
+    en: A good habit before ever using -r.
+  risk: safe
+related:
+- systemctl
+- systemd-run
+- journalctl
+intent:
+  tr:
+  - zamanlanmış görev
+  - cron
+  - her gün çalıştır
+  en:
+  - scheduled job
+  - cron
+  - run every day
+verification:
+  status: draft
+  sources:
+  - man 1 crontab
+  - man 5 crontab
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - systemd

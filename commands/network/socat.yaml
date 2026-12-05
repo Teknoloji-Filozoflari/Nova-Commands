@@ -1,0 +1,114 @@
+schema_version: 2
+id: socat
+name: socat
+kind: executable
+category: network
+summary:
+  tr: İki veri akışını birbirine bağlar.
+  en: Relays data between two streams.
+description:
+  tr: 'nc''nin gelişmiş hâli: TCP, UDP, Unix soket, dosya veya terminal gibi iki uç arasında veri aktarır. Port
+    yönlendirme ve soket testi için.'
+  en: 'An advanced nc: relays data between two endpoints such as TCP, UDP, Unix sockets, files or terminals. Useful
+    for port forwarding and socket testing.'
+tags:
+- network
+- socket
+- forward
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+- macos
+operating_systems:
+- linux
+- macos
+package_refs:
+- manager: pacman
+  package: socat
+  distributions:
+  - arch
+- manager: apt
+  package: socat
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: socat
+  distributions:
+  - fedora
+install_notes:
+  tr: 'Arch: pacman -S socat
+
+    Debian/Ubuntu: apt install socat
+
+    Fedora: dnf install socat'
+  en: 'Arch: pacman -S socat
+
+    Debian/Ubuntu: apt install socat
+
+    Fedora: dnf install socat'
+flags:
+- flag: -v
+  meaning:
+    tr: Ayrıntılı çıktı.
+    en: Verbose output.
+  verified: false
+- flag: -d
+  meaning:
+    tr: Hata ayıklama mesajları (tekrarla artar).
+    en: Debug messages (repeat for more).
+  verified: false
+- flag: -u
+  meaning:
+    tr: 'Tek yönlü: yalnızca soldan sağa aktar.'
+    en: 'Unidirectional: only left to right.'
+  verified: false
+examples:
+- title:
+    tr: Port yönlendir
+    en: Forward a port
+  command: socat TCP-LISTEN:8080,fork,reuseaddr TCP:localhost:80
+  explanation:
+    tr: 8080'e gelen her bağlantıyı yerel 80 portuna aktarır.
+    en: Forwards every connection on 8080 to local port 80.
+  risk: caution
+- title:
+    tr: Unix sokete bağlan
+    en: Talk to a Unix socket
+  command: socat - UNIX-CONNECT:/run/app.sock
+  explanation:
+    tr: Terminalden yazdıklarını sokete gönderir, cevabı gösterir.
+    en: Sends what you type to the socket and shows the reply.
+  risk: safe
+- title:
+    tr: Sunucuya bağlan
+    en: Connect to a server
+  command: socat - TCP:example.com:80
+  explanation:
+    tr: Ham TCP bağlantısı açar; HTTP isteğini elle yazabilirsin.
+    en: Opens a raw TCP connection; you can type an HTTP request by hand.
+  risk: safe
+related:
+- nc
+- ss
+- ssh
+intent:
+  tr:
+  - port yönlendir
+  - soket test
+  - socat
+  en:
+  - forward a port
+  - test a socket
+  - socat
+verification:
+  status: draft
+  sources:
+  - man 1 socat
+  - http://www.dest-unreach.org/socat/doc/socat.html
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - networking

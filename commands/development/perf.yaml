@@ -1,0 +1,125 @@
+schema_version: 2
+id: perf
+name: perf
+kind: executable
+category: development
+summary:
+  tr: Linux performans profilleyicisi.
+  en: Linux performance profiler.
+description:
+  tr: 'CPU''nun zamanını nerede harcadığını ölçer: sayaçları (stat) okur, örnek toplar (record) ve en sıcak fonksiyonları
+    canlı (top) gösterir.'
+  en: 'Measures where CPU time goes: reads counters (stat), samples (record) and shows the hottest functions live
+    (top).'
+tags:
+- performance
+- profiling
+- cpu
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: perf
+  distributions:
+  - arch
+- manager: apt
+  package: linux-perf
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: perf
+  distributions:
+  - fedora
+install_notes:
+  tr: 'Arch: pacman -S perf
+
+    Debian/Ubuntu: apt install linux-perf
+
+    Fedora: dnf install perf
+
+    Ubuntu: çekirdeğe uygun linux-tools paketi gerekir.
+
+    Bazı olaylar için kernel.perf_event_paranoid ayarı veya sudo gerekir.'
+  en: 'Arch: pacman -S perf
+
+    Debian/Ubuntu: apt install linux-perf
+
+    Fedora: dnf install perf
+
+    Ubuntu: needs the linux-tools package matching your kernel.
+
+    Some events need kernel.perf_event_paranoid or sudo.'
+flags:
+- flag: -g
+  meaning:
+    tr: record ile çağrı grafiği (call graph) topla.
+    en: With record, collect call graphs.
+  verified: false
+- flag: -p
+  takes_value: true
+  value_name: PID
+  meaning:
+    tr: Çalışan PID'yi profille.
+    en: Profile a running PID.
+  verified: false
+- flag: -o
+  takes_value: true
+  value_name: FILE
+  meaning:
+    tr: record çıktı dosyası (varsayılan perf.data).
+    en: record output file (default perf.data).
+  verified: false
+examples:
+- title:
+    tr: Sayaçları ölç
+    en: Count events
+  command: perf stat ls -R /usr > /dev/null
+  explanation:
+    tr: Komut bitince döngü, talimat, önbellek kaçırma gibi sayaçları özetler.
+    en: When the command ends, summarizes cycles, instructions, cache misses and more.
+  risk: safe
+- title:
+    tr: Profil kaydet ve oku
+    en: Record and read a profile
+  command: perf record -g ./app && perf report
+  explanation:
+    tr: Örnekleri perf.data'ya yazar, report en çok zaman harcayan fonksiyonları listeler.
+    en: Writes samples to perf.data; report lists the functions that took the most time.
+  risk: safe
+- title:
+    tr: Canlı sıcak noktalar
+    en: Live hot spots
+  command: sudo perf top
+  explanation:
+    tr: Tüm sistemde o an en çok CPU yiyen fonksiyonları canlı gösterir.
+    en: Shows the functions using the most CPU system-wide, live.
+  risk: caution
+related:
+- top
+- htop
+- strace
+intent:
+  tr:
+  - performans ölç
+  - cpu profil
+  - perf
+  en:
+  - measure performance
+  - cpu profiling
+  - perf
+verification:
+  status: draft
+  sources:
+  - man 1 perf
+  - https://perf.wiki.kernel.org/
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - debugging
+  - processes

@@ -1,0 +1,92 @@
+schema_version: 2
+id: taskset
+name: taskset
+kind: executable
+category: processes
+summary:
+  tr: Süreci belirli CPU çekirdeklerine bağlar.
+  en: Pins a process to specific CPU cores.
+description:
+  tr: Bir komutun ya da çalışan sürecin hangi çekirdeklerde çalışabileceğini (CPU affinity) gösterir veya ayarlar.
+  en: Shows or sets which cores a command or running process may run on (CPU affinity).
+tags:
+- cpu
+- affinity
+- performance
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: util-linux
+  distributions:
+  - arch
+- manager: apt
+  package: util-linux
+  distributions:
+  - debian
+  - ubuntu
+install_notes:
+  tr: 'Arch: pacman -S util-linux
+
+    Debian/Ubuntu: apt install util-linux
+
+    Çoğu dağıtımda util-linux ile hazır gelir.'
+  en: 'Arch: pacman -S util-linux
+
+    Debian/Ubuntu: apt install util-linux
+
+    Ships with util-linux on most distributions.'
+flags:
+- flag: -c
+  meaning:
+    tr: Çekirdekleri liste olarak ver (ör. 0,2-3).
+    en: Give cores as a list (e.g. 0,2-3).
+  verified: false
+- flag: -p
+  meaning:
+    tr: Çalışan PID üzerinde işlem yap.
+    en: Operate on a running PID.
+  verified: false
+examples:
+- title:
+    tr: İki çekirdekte çalıştır
+    en: Run on two cores
+  command: taskset -c 0,1 ./app
+  explanation:
+    tr: app yalnızca 0 ve 1 numaralı çekirdekleri kullanır.
+    en: app only uses cores 0 and 1.
+  risk: safe
+- title:
+    tr: Mevcut ayarı gör
+    en: Show current affinity
+  command: taskset -cp 1234
+  explanation:
+    tr: PID 1234'ün izinli çekirdeklerini gösterir.
+    en: Shows the allowed cores of PID 1234.
+  risk: safe
+related:
+- nice
+- renice
+- lscpu
+intent:
+  tr:
+  - çekirdeğe bağla
+  - cpu affinity
+  - taskset
+  en:
+  - pin to core
+  - cpu affinity
+  - taskset
+verification:
+  status: draft
+  sources:
+  - man 1 taskset
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - processes

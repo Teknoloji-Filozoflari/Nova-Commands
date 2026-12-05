@@ -1,0 +1,107 @@
+schema_version: 2
+id: nsenter
+name: nsenter
+kind: executable
+category: containers
+summary:
+  tr: Bir sürecin namespace'ine girer.
+  en: Enters another process's namespaces.
+description:
+  tr: Çalışan bir konteynerin ya da sürecin ağ, mount veya PID ortamına girip komut çalıştırır. Konteyner içinde
+    araç yokken hata ayıklamak için.
+  en: Runs a command inside the network, mount or PID view of a running container or process. Handy for debugging
+    when the container has no tools.
+tags:
+- namespace
+- container
+- debug
+risk: caution
+learning_level: advanced
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: util-linux
+  distributions:
+  - arch
+- manager: apt
+  package: util-linux
+  distributions:
+  - debian
+  - ubuntu
+install_notes:
+  tr: 'Arch: pacman -S util-linux
+
+    Debian/Ubuntu: apt install util-linux
+
+    Çoğu dağıtımda util-linux ile hazır gelir.'
+  en: 'Arch: pacman -S util-linux
+
+    Debian/Ubuntu: apt install util-linux
+
+    Ships with util-linux on most distributions.'
+flags:
+- flag: -t
+  takes_value: true
+  value_name: PID
+  meaning:
+    tr: Namespace'leri alınacak süreç.
+    en: Process to take namespaces from.
+  verified: false
+- flag: -n
+  meaning:
+    tr: Ağ namespace'ine gir.
+    en: Enter the network namespace.
+  verified: false
+- flag: -m
+  meaning:
+    tr: Mount namespace'ine gir.
+    en: Enter the mount namespace.
+  verified: false
+- flag: -a
+  meaning:
+    tr: Tüm namespace'lere gir.
+    en: Enter all namespaces.
+  verified: false
+examples:
+- title:
+    tr: Konteynerin ağına bak
+    en: Inspect a container's network
+  command: sudo nsenter -t 1234 -n ip addr
+  explanation:
+    tr: PID 1234'ün gördüğü ağ arayüzlerini, hostun araçlarıyla gösterir.
+    en: Shows the interfaces PID 1234 sees, using the host's tools.
+  risk: safe
+- title:
+    tr: Tamamen içeri gir
+    en: Enter fully
+  command: sudo nsenter -t 1234 -a bash
+  explanation:
+    tr: Sürecin tüm namespace'lerinde kabuk açar.
+    en: Opens a shell in all of the process's namespaces.
+  risk: caution
+related:
+- unshare
+- docker
+- ip
+intent:
+  tr:
+  - konteynere gir
+  - nsenter
+  - konteyner ağı
+  en:
+  - enter a container
+  - nsenter
+  - container network
+verification:
+  status: draft
+  sources:
+  - man 1 nsenter
+  notes: Agent-authored draft from man pages / --help; not human-verified.
+nova:
+  concepts:
+  - containers
+  - debugging
