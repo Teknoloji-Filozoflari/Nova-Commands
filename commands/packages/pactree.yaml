@@ -1,0 +1,97 @@
+schema_version: 2
+id: pactree
+name: pactree
+kind: administrative_tool
+category: packages
+summary:
+  tr: Paket bağımlılık ağacını çizer.
+  en: Draws a package dependency tree.
+description:
+  tr: Bir paketin neye bağlı olduğunu veya -r ile ona nelerin bağlı olduğunu ağaç olarak gösterir.
+  en: Shows what a package depends on, or with -r what depends on it, as a tree.
+tags:
+- packages
+- arch
+- dependencies
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: pacman-contrib
+  distributions:
+  - arch
+install_notes:
+  tr: pacman-contrib paketinde.
+  en: In the pacman-contrib package.
+flags:
+- flag: -r
+  meaning:
+    tr: 'Ters: bu pakete kim bağlı.'
+    en: 'Reverse: who depends on it.'
+  verified: false
+- flag: -d N
+  meaning:
+    tr: Derinlik sınırı.
+    en: Depth limit.
+  verified: false
+- flag: -u
+  meaning:
+    tr: Tekrarsız düz liste.
+    en: Unique flat list.
+  verified: false
+examples:
+- title:
+    tr: Bağımlılıklar
+    en: Dependencies
+  command: pactree -d 1 git
+  explanation:
+    tr: git’in doğrudan bağımlılıkları.
+    en: git’s direct dependencies.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Kim kullanıyor?
+    en: Who uses it?
+  command: pactree -r openssl
+  explanation:
+    tr: Silmeden önce openssl’e bağlı paketleri görün.
+    en: See packages needing openssl before removing it.
+  risk: safe
+  difficulty: intermediate
+related:
+- pacman
+- apt-cache
+intent:
+  tr:
+  - bağımlılık ağacı
+  - bu paketi kim kullanıyor
+  - paket silinir mi
+  en:
+  - dependency tree
+  - reverse dependencies arch
+verification:
+  status: draft
+  sources:
+  - man 8 pactree
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Paket ilişkilerini anlamak.
+  en: Understand package relationships.
+when_to_use:
+  tr: Bir paketi kaldırmadan önce etkisini görmek için.
+  en: To see the impact before removing a package.
+syntax: pactree [options] PACKAGE
+common_mistakes:
+- tr: -r olmadan ters bağımlılık beklemek.
+  en: Expecting reverse deps without -r.
+related_topics:
+- package-managers

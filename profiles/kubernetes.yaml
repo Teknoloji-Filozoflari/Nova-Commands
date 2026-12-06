@@ -24,6 +24,17 @@ related_commands:
 - crictl
 - nerdctl
 - ssh
+- kind
+- minikube
+- docker
+- podman
+- journalctl
+- systemctl
+- ss
+- ip
+- curl
+- dig
+- openssl
 related_tasks:
 - inspect-container
 - check-container-logs

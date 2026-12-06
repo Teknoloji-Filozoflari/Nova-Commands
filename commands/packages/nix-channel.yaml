@@ -1,0 +1,106 @@
+schema_version: 2
+id: nix-channel
+name: nix-channel
+kind: package_manager
+category: packages
+summary:
+  tr: Nix kanallarını (paket kaynakları) yönetir.
+  en: Manages Nix channels (package sources).
+description:
+  tr: Kanal, nixpkgs’in bir sürümünü gösteren adrestir. Flakes kullanmıyorsanız güncellemeler kanallar
+    üzerinden gelir.
+  en: A channel points to a nixpkgs release. Without flakes, updates come through channels.
+tags:
+- packages
+- nix
+- nixos
+risk: caution
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+operating_systems:
+- linux
+- macos
+package_refs:
+- manager: nix
+  package: nix
+  distributions:
+  - nixos
+install_notes:
+  tr: Nix ile gelir (NixOS’ta hazır; diğer Linux/macOS’ta resmî kurulum betiği).
+  en: Ships with Nix (built into NixOS; elsewhere via the official installer).
+flags:
+- flag: --list
+  meaning:
+    tr: Kanalları listele.
+    en: List channels.
+  verified: false
+- flag: --add URL NAME
+  meaning:
+    tr: Kanal ekle.
+    en: Add a channel.
+  verified: false
+- flag: --update
+  meaning:
+    tr: Kanalları indir/güncelle.
+    en: Download/update channels.
+  verified: false
+- flag: --rollback
+  meaning:
+    tr: Önceki kanal sürümüne dön.
+    en: Roll back to the previous channel generation.
+  verified: false
+examples:
+- title:
+    tr: Kanallar
+    en: Channels
+  command: nix-channel --list
+  explanation:
+    tr: Tanımlı kanallar ve adresleri.
+    en: Defined channels and URLs.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Güncelle
+    en: Update
+  command: nix-channel --update
+  explanation:
+    tr: nixpkgs’in en son sürümünü indirir; paketleri yükseltmek ayrı adımdır.
+    en: Fetches the latest nixpkgs; upgrading packages is a separate step.
+  risk: caution
+  difficulty: intermediate
+related:
+- nix
+- nix-env
+- nixos-rebuild
+intent:
+  tr:
+  - nix kanal ekle
+  - nixpkgs güncelle
+  - nix channel
+  en:
+  - add nix channel
+  - update nixpkgs channel
+verification:
+  status: draft
+  sources:
+  - https://nix.dev/manual/nix/stable/command-ref/nix-channel
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Nix paket kaynağını seçmek ve güncellemek.
+  en: Choose and update the Nix package source.
+when_to_use:
+  tr: Flakes olmadan Nix/NixOS kullanırken.
+  en: When using Nix/NixOS without flakes.
+syntax: nix-channel [--add URL [NAME] | --remove NAME | --list | --update [NAMES...] | --rollback]
+common_mistakes:
+- tr: NixOS’ta kullanıcı yerine root kanalını güncellemeyi unutmak.
+  en: On NixOS, forgetting the system channel belongs to root.
+related_topics:
+- package-managers

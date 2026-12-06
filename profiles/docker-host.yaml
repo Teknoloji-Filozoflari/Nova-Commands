@@ -24,6 +24,21 @@ related_commands:
 - systemctl
 - df
 - ss
+- journalctl
+- du
+- ip
+- iptables
+- nft
+- ps
+- top
+- lsof
+- nsenter
+- unshare
+- crictl
+- kind
+- ufw
+- curl
+- tar
 related_tasks:
 - inspect-container
 - check-container-logs

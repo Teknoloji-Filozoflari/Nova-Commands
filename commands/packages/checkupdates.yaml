@@ -1,0 +1,80 @@
+schema_version: 2
+id: checkupdates
+name: checkupdates
+kind: administrative_tool
+category: packages
+summary:
+  tr: Arch’ta bekleyen güncellemeleri güvenle listeler.
+  en: Safely lists pending Arch updates.
+description:
+  tr: Geçici veritabanı kopyasıyla çalışır; sistemi yarım güncelleme (pacman -Sy) riskine sokmadan hangi
+    paketlerin yükseleceğini gösterir.
+  en: Uses a temporary database copy, so it lists upgradable packages without the partial-upgrade risk
+    of pacman -Sy.
+tags:
+- packages
+- arch
+- updates
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: pacman-contrib
+  distributions:
+  - arch
+install_notes:
+  tr: pacman-contrib paketinde.
+  en: In the pacman-contrib package.
+flags:
+- flag: -d
+  meaning:
+    tr: Paketleri de indir (kurmadan).
+    en: Also download packages (no install).
+  verified: false
+examples:
+- title:
+    tr: Bekleyenler
+    en: Pending
+  command: checkupdates
+  explanation:
+    tr: 'Her satır: paket eski → yeni sürüm. Çıktı yoksa sistem güncel.'
+    en: 'Each line: package old → new. No output means up to date.'
+  risk: safe
+  difficulty: beginner
+related:
+- pacman
+- yay
+intent:
+  tr:
+  - güncelleme var mı arch
+  - bekleyen güncellemeler
+  - yükseltilecek paketler
+  en:
+  - pending updates arch
+  - list upgradable packages
+verification:
+  status: draft
+  sources:
+  - man 8 checkupdates
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Güncellemeden önce neyin değişeceğini görmek.
+  en: See what will change before upgrading.
+when_to_use:
+  tr: Durum çubuğu betiklerinde veya yükseltmeden önce.
+  en: In status bar scripts or before upgrading.
+syntax: checkupdates [options]
+common_mistakes:
+- tr: Bunun yerine pacman -Sy kullanmak (yarım güncelleme riski).
+  en: Using pacman -Sy instead (partial upgrade risk).
+related_topics:
+- package-managers

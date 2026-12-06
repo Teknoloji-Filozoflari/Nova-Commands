@@ -26,6 +26,15 @@ related_commands:
 - ip
 - ss
 - df
+- lscpu
+- free
+- lsblk
+- journalctl
+- nmcli
+- du
+- top
+- htop
+- dmesg
 related_tasks:
 - list-running-services
 - check-disk-space

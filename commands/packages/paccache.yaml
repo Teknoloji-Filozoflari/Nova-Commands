@@ -1,0 +1,107 @@
+schema_version: 2
+id: paccache
+name: paccache
+kind: administrative_tool
+category: packages
+summary:
+  tr: pacman paket önbelleğini temizler.
+  en: Cleans the pacman package cache.
+description:
+  tr: /var/cache/pacman/pkg altındaki eski paket sürümlerini siler; varsayılan olarak her paketin son
+    3 sürümünü bırakır.
+  en: Removes old package versions from /var/cache/pacman/pkg; keeps the last 3 versions of each by default.
+tags:
+- packages
+- arch
+- disk
+- cleanup
+risk: caution
+learning_level: beginner
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: pacman-contrib
+  distributions:
+  - arch
+install_notes:
+  tr: pacman-contrib paketinde.
+  en: In the pacman-contrib package.
+flags:
+- flag: -d
+  meaning:
+    tr: 'Kuru çalıştırma: silinecekleri göster.'
+    en: 'Dry run: show what would be removed.'
+  verified: false
+- flag: -r
+  meaning:
+    tr: Sil.
+    en: Remove.
+  verified: false
+- flag: -k N
+  meaning:
+    tr: Her paketten N sürüm bırak.
+    en: Keep N versions of each package.
+  verified: false
+- flag: -u
+  meaning:
+    tr: Yalnız kaldırılmış paketlerin önbelleği.
+    en: Only packages no longer installed.
+  verified: false
+examples:
+- title:
+    tr: Önce bak
+    en: Dry run
+  command: paccache -d
+  explanation:
+    tr: Ne kadar yer açılacağını ve silinecek dosyaları gösterir.
+    en: Shows files that would go and space freed.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Temizle
+    en: Clean
+  command: sudo paccache -rk1
+  explanation:
+    tr: Her paketin yalnız son sürümünü bırakır.
+    en: Keeps only the latest version of each package.
+  risk: caution
+  requires_elevated: true
+  difficulty: beginner
+related:
+- pacman
+- du
+- df
+intent:
+  tr:
+  - pacman önbellek temizle
+  - disk yer aç arch
+  - eski paketleri sil
+  en:
+  - clean pacman cache
+  - free disk arch
+  - remove old packages
+verification:
+  status: draft
+  sources:
+  - man 8 paccache
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Disk dolduğunda pacman önbelleğini küçültmek.
+  en: Shrink the pacman cache when disk is full.
+when_to_use:
+  tr: /var/cache/pacman/pkg büyüdüğünde.
+  en: When /var/cache/pacman/pkg grows large.
+syntax: paccache [options]
+common_mistakes:
+- tr: -k0 ile tüm önbelleği silip sürüm geri alma şansını kaybetmek.
+  en: Using -k0 and losing the chance to downgrade.
+related_topics:
+- package-managers

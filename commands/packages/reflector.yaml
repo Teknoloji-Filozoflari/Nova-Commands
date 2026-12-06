@@ -1,0 +1,112 @@
+schema_version: 2
+id: reflector
+name: reflector
+kind: administrative_tool
+category: packages
+summary:
+  tr: Arch ayna listesini hıza göre seçer.
+  en: Picks fast Arch mirrors.
+description:
+  tr: Arch ayna durumunu indirip ülke, protokol ve hıza göre süzer; sonucu mirrorlist dosyasına yazabilir.
+  en: Fetches Arch mirror status, filters by country, protocol and speed, and can write the result to
+    the mirrorlist.
+tags:
+- packages
+- arch
+- mirrors
+- network
+risk: caution
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: reflector
+  distributions:
+  - arch
+install_notes:
+  tr: Arch’ta reflector paketi.
+  en: The reflector package on Arch.
+flags:
+- flag: --country
+  meaning:
+    tr: Ülke(ler) ile süz.
+    en: Filter by country.
+  verified: false
+- flag: --latest N
+  meaning:
+    tr: En son eşitlenen N ayna.
+    en: N most recently synced mirrors.
+  verified: false
+- flag: --protocol https
+  meaning:
+    tr: Yalnız HTTPS.
+    en: HTTPS only.
+  verified: false
+- flag: --sort rate
+  meaning:
+    tr: İndirme hızına göre sırala.
+    en: Sort by download rate.
+  verified: false
+- flag: --save FILE
+  meaning:
+    tr: Sonucu dosyaya yaz.
+    en: Write result to a file.
+  verified: false
+examples:
+- title:
+    tr: Önce ekrana
+    en: Preview
+  command: reflector --country Turkey,Germany --latest 10 --protocol https --sort rate
+  explanation:
+    tr: Seçilen aynaları ekrana yazar; dosyayı değiştirmez.
+    en: Prints the chosen mirrors; changes no file.
+  risk: safe
+  difficulty: intermediate
+- title:
+    tr: Kaydet
+    en: Save
+  command: sudo reflector --latest 10 --protocol https --sort rate --save /etc/pacman.d/mirrorlist
+  explanation:
+    tr: Ayna listesini değiştirir; önce yedek alın.
+    en: Overwrites the mirrorlist; back it up first.
+  risk: caution
+  requires_elevated: true
+  difficulty: intermediate
+related:
+- pacman
+- curl
+intent:
+  tr:
+  - arch ayna hızlandır
+  - mirrorlist güncelle
+  - pacman yavaş
+  en:
+  - update mirrorlist
+  - fastest arch mirrors
+  - pacman slow
+verification:
+  status: draft
+  sources:
+  - man 1 reflector
+  - https://wiki.archlinux.org/title/Reflector
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: pacman indirmelerini hızlandırmak.
+  en: Speed up pacman downloads.
+when_to_use:
+  tr: İndirmeler yavaş veya ayna hata verdiğinde.
+  en: When downloads are slow or a mirror fails.
+syntax: reflector [options]
+common_mistakes:
+- tr: --save ile yedeksiz üzerine yazmak.
+  en: Overwriting with --save without a backup.
+related_topics:
+- package-managers

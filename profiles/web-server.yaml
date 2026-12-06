@@ -21,6 +21,18 @@ related_commands:
 - systemctl
 - ss
 - ufw
+- journalctl
+- curl
+- openssl
+- dig
+- tail
+- less
+- grep
+- firewall-cmd
+- rsync
+- ssh
+- tar
+- df
 related_tasks:
 - list-running-services
 - check-open-ports

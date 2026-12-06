@@ -34,6 +34,14 @@ related_commands:
 - gzip
 - unzip
 - find
+- zpool
+- findmnt
+- umount
+- blkid
+- fsck
+- iostat
+- ssh
+- systemctl
 related_tasks:
 - check-disk-space
 - inspect-disk-usage

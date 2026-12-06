@@ -47,6 +47,18 @@ related_commands:
 - lscpu
 - lspci
 - lsusb
+- zfs
+- zpool
+- lsblk
+- tmux
+- htop
+- journalctl
+- rclone
+- borg
+- podman
+- df
+- du
+- free
 related_tasks:
 - inspect-container
 - check-container-logs

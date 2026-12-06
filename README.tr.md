@@ -36,23 +36,23 @@ dürüstlüğü digest’i güncelleyebilir.
 
 | Metrik | Değer |
 |--------|------:|
-| Komut | **333** |
+| Komut | **348** |
 | Konsept makalesi | **31** |
 | Görev (`tasks/`) | **36** (hepsi `draft`) |
 | Profil (`profiles/`) | **14** (hepsi `draft`) |
-| Arama girdisi | **414** |
+| Arama girdisi | **429** |
 | OS kaydı | **11** |
 | Paket yöneticisi kaydı | **60** |
 | `schema_version` | **2** |
-| `verification` (komut) | verified **26** / reviewed **119** / draft **188** |
+| `verification` (komut) | verified **26** / reviewed **119** / draft **203** |
 | `verification` (konsept) | reviewed **1** / draft **30** (sahte `verified` yok) |
-| `content_sha256` | `404288bd50b27a8e5fffd6758165948cdfa46ac9cd21a26fb8c18388a7c42a87` |
+| `content_sha256` | `891d971e18ea638fe58fd008b89342205a2db52f8e8fc544f77a48b4549d8411` |
 
 ```mermaid
-pie title Komut verification.status (333)
+pie title Komut verification.status (348)
   "verified" : 26
   "reviewed" : 119
-  "draft" : 188
+  "draft" : 203
 ```
 
 Kayıt defterinde bir OS/PM id’si olması, o platformda her komutun doğrulandığı

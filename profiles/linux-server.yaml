@@ -57,6 +57,18 @@ related_commands:
 - lscpu
 - lspci
 - lsusb
+- du
+- lsblk
+- free
+- htop
+- top
+- ps
+- uptime
+- crontab
+- useradd
+- sudo
+- tar
+- tmux
 related_tasks:
 - show-local-ip
 - check-disk-space

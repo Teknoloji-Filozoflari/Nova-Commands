@@ -40,6 +40,19 @@ related_commands:
 - networksetup
 - ipconfig
 - nmcli
+- rpm
+- rpm-ostree
+- flatpak
+- df
+- du
+- lsblk
+- free
+- htop
+- ps
+- rsync
+- timedatectl
+- hostnamectl
+- sudo
 related_tasks:
 - update-system
 - install-package

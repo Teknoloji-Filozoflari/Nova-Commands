@@ -1,0 +1,108 @@
+schema_version: 2
+id: makepkg
+name: makepkg
+kind: administrative_tool
+category: packages
+summary:
+  tr: PKGBUILD’den Arch paketi derler.
+  en: Builds an Arch package from a PKGBUILD.
+description:
+  tr: AUR’dan indirilen veya yazdığınız PKGBUILD’i okuyup .pkg.tar.zst paketi üretir; -si ile bağımlılıkları
+    kurup paketi yükler.
+  en: Reads a PKGBUILD (from the AUR or your own) and builds a .pkg.tar.zst; -si installs dependencies
+    and the package.
+tags:
+- packages
+- arch
+- aur
+- build
+risk: caution
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: pacman
+  package: pacman
+  distributions:
+  - arch
+install_notes:
+  tr: pacman paketiyle gelir; derleme için base-devel grubu gerekir.
+  en: Ships with pacman; needs the base-devel group to build.
+flags:
+- flag: -s
+  meaning:
+    tr: Eksik bağımlılıkları pacman ile kur.
+    en: Install missing dependencies with pacman.
+  verified: false
+- flag: -i
+  meaning:
+    tr: Derledikten sonra kur.
+    en: Install after building.
+  verified: false
+- flag: -c
+  meaning:
+    tr: Derleme artıklarını temizle.
+    en: Clean build leftovers.
+  verified: false
+- flag: --nobuild
+  meaning:
+    tr: Yalnız kaynakları indir/çıkar.
+    en: Only download/extract sources.
+  verified: false
+examples:
+- title:
+    tr: AUR paketini derle ve kur
+    en: Build and install an AUR package
+  command: makepkg -si
+  explanation:
+    tr: Klasördeki PKGBUILD’i derler, bağımlılıkları ve paketi kurar (root olmadan çalıştırın).
+    en: Builds the PKGBUILD in this folder, installs deps and the package (run as a normal user).
+  risk: caution
+  difficulty: intermediate
+- title:
+    tr: Önce oku
+    en: Read first
+  command: less PKGBUILD
+  explanation:
+    tr: Derlemeden önce ne indirildiğini ve çalıştırıldığını okuyun.
+    en: Read what gets downloaded and run before building.
+  risk: safe
+  difficulty: beginner
+related:
+- pacman
+- yay
+- paru
+intent:
+  tr:
+  - pkgbuild derle
+  - aur elle kur
+  - makepkg
+  en:
+  - build pkgbuild
+  - install aur manually
+  - makepkg
+verification:
+  status: draft
+  sources:
+  - man 8 makepkg
+  - https://wiki.archlinux.org/title/Makepkg
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: AUR paketini yardımcı olmadan kurmak.
+  en: Install an AUR package without a helper.
+when_to_use:
+  tr: AUR yardımcısı kurmadan önce veya kendi paketinizi yaparken.
+  en: Before you have an AUR helper or when packaging your own tool.
+syntax: makepkg [options]
+common_mistakes:
+- tr: makepkg’ı root olarak çalıştırmak (reddeder).
+  en: Running makepkg as root (it refuses).
+related_topics:
+- package-managers
