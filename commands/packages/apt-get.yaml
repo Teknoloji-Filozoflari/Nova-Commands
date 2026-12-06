@@ -1,0 +1,141 @@
+schema_version: 2
+id: apt-get
+name: apt-get
+kind: package_manager
+category: packages
+summary:
+  tr: Debian/Ubuntu betik dostu paket aracı.
+  en: Script-friendly Debian/Ubuntu package tool.
+description:
+  tr: apt-get, apt ile aynı işleri yapar ama çıktısı sabittir; betiklerde ve Dockerfile içinde apt yerine
+    bu kullanılır.
+  en: apt-get does the same jobs as apt with a stable output format; use it instead of apt in scripts
+    and Dockerfiles.
+tags:
+- packages
+- debian
+- ubuntu
+risk: dangerous
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: apt
+  package: apt
+  distributions:
+  - debian
+  - ubuntu
+install_notes:
+  tr: Debian/Ubuntu tabanında apt paketiyle gelir. Arch’ta pacman kullanın.
+  en: Ships with the apt package on Debian/Ubuntu. On Arch use pacman.
+flags:
+- flag: update
+  meaning:
+    tr: Paket listelerini yenile.
+    en: Refresh package lists.
+  verified: false
+- flag: install
+  meaning:
+    tr: Paket kur.
+    en: Install packages.
+  verified: false
+- flag: -y
+  meaning:
+    tr: Soruları evet say (betikler).
+    en: Assume yes (scripts).
+  verified: false
+- flag: --no-install-recommends
+  meaning:
+    tr: Önerilen paketleri kurma (küçük imaj).
+    en: Skip recommended packages (smaller image).
+  verified: false
+- flag: remove
+  meaning:
+    tr: Paketi kaldır, ayarları bırak.
+    en: Remove package, keep config.
+  verified: false
+- flag: purge
+  meaning:
+    tr: Paketi ayarlarıyla birlikte kaldır.
+    en: Remove package and its config.
+  verified: false
+- flag: autoremove
+  meaning:
+    tr: Artık gerekmeyen bağımlılıkları kaldır.
+    en: Remove no-longer-needed dependencies.
+  verified: false
+- flag: dist-upgrade
+  meaning:
+    tr: Bağımlılık değişikliğiyle tam yükseltme.
+    en: Full upgrade allowing dependency changes.
+  verified: false
+examples:
+- title:
+    tr: Listeyi yenile
+    en: Refresh lists
+  command: sudo apt-get update
+  explanation:
+    tr: Depo indekslerini indirir; paket değiştirmez.
+    en: Downloads repository indexes; changes no packages.
+  risk: caution
+  requires_elevated: true
+  difficulty: beginner
+- title:
+    tr: Betikte kur
+    en: Install in a script
+  command: sudo apt-get install -y --no-install-recommends curl
+  explanation:
+    tr: Soru sormadan, önerilen ek paketler olmadan curl kurar.
+    en: Installs curl without prompts or recommended extras.
+  risk: caution
+  requires_elevated: true
+  difficulty: intermediate
+- title:
+    tr: Artıkları temizle
+    en: Clean leftovers
+  command: sudo apt-get autoremove --purge
+  explanation:
+    tr: Artık gerekmeyen bağımlılıkları ayarlarıyla siler; listeyi okuyup onaylayın.
+    en: Removes unneeded dependencies with their config; read the list before confirming.
+  risk: dangerous
+  requires_elevated: true
+  difficulty: intermediate
+related:
+- apt
+- apt-cache
+- apt-mark
+- dpkg
+intent:
+  tr:
+  - betikte paket kur
+  - dockerfile apt
+  - apt-get install
+  - gereksiz paketleri sil
+  en:
+  - apt-get install in script
+  - dockerfile apt
+  - autoremove packages
+verification:
+  status: draft
+  sources:
+  - man 8 apt-get
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Betik ve Dockerfile içinde Debian/Ubuntu paket işlemleri.
+  en: Debian/Ubuntu package operations in scripts and Dockerfiles.
+when_to_use:
+  tr: Çıktısı değişmeyen, otomasyona uygun apt komutu gerektiğinde.
+  en: When you need a stable, automation-safe apt command.
+syntax: apt-get [options] command [package...]
+common_mistakes:
+- tr: Dockerfile’da update ile install’ı ayrı RUN satırlarına koymak (eski önbellek).
+  en: Splitting update and install into separate Dockerfile RUN lines (stale cache).
+related_topics:
+- package-managers

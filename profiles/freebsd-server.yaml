@@ -39,6 +39,15 @@ related_commands:
 - netstat-bsd
 - netsh
 - wget
+- zfs
+- zpool
+- jls
+- jexec
+- top
+- ps
+- df
+- du
+- newsyslog
 related_tasks:
 - update-system
 - list-running-services

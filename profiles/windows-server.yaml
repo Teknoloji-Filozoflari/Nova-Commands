@@ -41,6 +41,19 @@ related_commands:
 - netstat-bsd
 - curl
 - wget
+- get-computerinfo
+- restart-service
+- start-service
+- stop-service
+- set-service
+- get-help
+- get-command
+- robocopy
+- schtasks
+- get-scheduledtask
+- sfc
+- dism
+- icacls
 related_tasks:
 - show-local-ip
 - check-open-ports

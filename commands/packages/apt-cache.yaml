@@ -1,0 +1,121 @@
+schema_version: 2
+id: apt-cache
+name: apt-cache
+kind: package_manager
+category: packages
+summary:
+  tr: Debian/Ubuntu paket bilgisini sorgular.
+  en: Queries Debian/Ubuntu package metadata.
+description:
+  tr: Yerel apt önbelleğinden paket arar, sürümleri ve bağımlılıkları gösterir. Sistemi değiştirmez.
+  en: Searches the local apt cache and shows versions and dependencies. Changes nothing.
+tags:
+- packages
+- debian
+- ubuntu
+- search
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: apt
+  package: apt
+  distributions:
+  - debian
+  - ubuntu
+install_notes:
+  tr: apt paketiyle gelir. Önce `apt update` ile liste güncel olmalı.
+  en: Ships with apt. Run `apt update` first so the cache is current.
+flags:
+- flag: search
+  meaning:
+    tr: Ad ve açıklamada ara.
+    en: Search names and descriptions.
+  verified: false
+- flag: show
+  meaning:
+    tr: Paket ayrıntıları.
+    en: Package details.
+  verified: false
+- flag: policy
+  meaning:
+    tr: Kurulu ve aday sürüm, hangi depodan.
+    en: Installed vs candidate version and source repo.
+  verified: false
+- flag: depends
+  meaning:
+    tr: Bağımlılıklar.
+    en: Dependencies.
+  verified: false
+- flag: rdepends
+  meaning:
+    tr: Bu pakete bağımlı olanlar.
+    en: Reverse dependencies.
+  verified: false
+examples:
+- title:
+    tr: Paket ara
+    en: Search
+  command: apt-cache search json
+  explanation:
+    tr: Adında veya açıklamasında json geçen paketler.
+    en: Packages with json in name or description.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Hangi sürüm gelir?
+    en: Which version?
+  command: apt-cache policy nginx
+  explanation:
+    tr: Kurulu sürüm, kurulacak aday sürüm ve depo önceliği.
+    en: Installed version, candidate version and repo priority.
+  risk: safe
+  difficulty: intermediate
+- title:
+    tr: Bağımlılıklar
+    en: Dependencies
+  command: apt-cache depends curl
+  explanation:
+    tr: curl’ün ihtiyaç duyduğu paketler.
+    en: Packages curl needs.
+  risk: safe
+  difficulty: intermediate
+related:
+- apt
+- apt-get
+- dpkg
+intent:
+  tr:
+  - debian paket ara
+  - paket sürümünü öğren
+  - hangi depo
+  - bağımlılıkları göster
+  en:
+  - search debian package
+  - package version policy
+  - show dependencies
+verification:
+  status: draft
+  sources:
+  - man 8 apt-cache
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Kurmadan önce paketi bulmak ve sürümünü görmek.
+  en: Find a package and its version before installing.
+when_to_use:
+  tr: Paket adı, sürüm veya bağımlılık sorusu olduğunda.
+  en: When you have a package name, version or dependency question.
+syntax: apt-cache [options] command
+common_mistakes:
+- tr: apt update yapmadan eski sürümü görmek.
+  en: Seeing stale versions without running apt update.
+related_topics:
+- package-managers

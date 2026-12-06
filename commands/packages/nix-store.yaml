@@ -1,0 +1,112 @@
+schema_version: 2
+id: nix-store
+name: nix-store
+kind: package_manager
+category: packages
+summary:
+  tr: Nix deposunu (/nix/store) sorgular ve temizler.
+  en: Queries and cleans the Nix store (/nix/store).
+description:
+  tr: 'Klasik Nix aracı: depo yollarının bağımlılıklarını, ağaçlarını ve çöp toplamayı yönetir. Modern
+    CLI’da `nix store` alt komutlarıyla da yapılır.'
+  en: Classic Nix tool for store path dependencies, trees and garbage collection. The modern CLI offers
+    `nix store` subcommands too.
+tags:
+- packages
+- nix
+- nixos
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+- macos
+operating_systems:
+- linux
+- macos
+package_refs:
+- manager: nix
+  package: nix
+  distributions:
+  - nixos
+install_notes:
+  tr: Nix ile gelir (NixOS’ta hazır; diğer Linux/macOS’ta resmî kurulum betiği).
+  en: Ships with Nix (built into NixOS; elsewhere via the official installer).
+flags:
+- flag: --gc
+  meaning:
+    tr: Kullanılmayan yolları sil.
+    en: Delete unused paths.
+  verified: false
+- flag: -q --tree
+  meaning:
+    tr: Bağımlılık ağacı.
+    en: Dependency tree.
+  verified: false
+- flag: -q --references
+  meaning:
+    tr: Doğrudan bağımlılıklar.
+    en: Direct references.
+  verified: false
+- flag: --optimise
+  meaning:
+    tr: Aynı dosyaları sabit bağla birleştir.
+    en: Hard-link identical files.
+  verified: false
+- flag: --verify --check-contents
+  meaning:
+    tr: Depo bütünlüğünü denetle.
+    en: Verify store integrity.
+  verified: false
+examples:
+- title:
+    tr: Ağaç
+    en: Tree
+  command: nix-store -q --tree $(which git)
+  explanation:
+    tr: git’in depodaki bağımlılık ağacı.
+    en: git’s dependency tree in the store.
+  risk: safe
+  difficulty: advanced
+- title:
+    tr: Yer aç
+    en: Free space
+  command: nix-store --gc
+  explanation:
+    tr: Hiçbir köke bağlı olmayan yolları siler.
+    en: Deletes paths not reachable from any root.
+  risk: caution
+  difficulty: intermediate
+related:
+- nix
+- nix-collect-garbage
+- nix-env
+intent:
+  tr:
+  - nix depo temizle
+  - nix bağımlılık ağacı
+  - nix store
+  en:
+  - nix store gc
+  - nix dependency tree
+verification:
+  status: draft
+  sources:
+  - https://nix.dev/manual/nix/stable/command-ref/nix-store
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Nix deposunu incelemek ve küçültmek.
+  en: Inspect and shrink the Nix store.
+when_to_use:
+  tr: /nix/store büyüdüğünde veya bir yolun neden tutulduğunu merak ettiğinizde.
+  en: When /nix/store grows or you wonder why a path is kept.
+syntax: nix-store OPERATION [options] [paths...]
+common_mistakes:
+- tr: /nix/store içinden elle dosya silmek.
+  en: Deleting files inside /nix/store by hand.
+related_topics:
+- package-managers

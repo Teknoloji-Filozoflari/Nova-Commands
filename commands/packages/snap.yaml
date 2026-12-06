@@ -1,0 +1,131 @@
+schema_version: 2
+id: snap
+name: snap
+kind: package_manager
+category: packages
+summary:
+  tr: Snap paketlerini kurar ve yönetir (Canonical).
+  en: Installs and manages Snap packages (Canonical).
+description:
+  tr: Bağımlılıklarıyla paketlenmiş, otomatik güncellenen uygulamalar. Ubuntu’da hazır gelir; diğer dağıtımlarda
+    snapd kurulmalıdır.
+  en: Self-contained, auto-updating app packages. Preinstalled on Ubuntu; other distros need snapd.
+tags:
+- packages
+- ubuntu
+- snap
+- sandbox
+risk: caution
+learning_level: beginner
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: apt
+  package: snapd
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: snapd
+  distributions:
+  - fedora
+install_notes:
+  tr: Ubuntu’da hazır. Debian/Fedora’da snapd paketini kurun; Arch’ta AUR (snapd).
+  en: Preinstalled on Ubuntu. Install snapd on Debian/Fedora; AUR (snapd) on Arch.
+flags:
+- flag: find
+  meaning:
+    tr: Mağazada ara.
+    en: Search the store.
+  verified: false
+- flag: install
+  meaning:
+    tr: Kur.
+    en: Install.
+  verified: false
+- flag: list
+  meaning:
+    tr: Kurulu snap’ler.
+    en: Installed snaps.
+  verified: false
+- flag: refresh
+  meaning:
+    tr: Güncelle.
+    en: Update.
+  verified: false
+- flag: remove
+  meaning:
+    tr: Kaldır.
+    en: Remove.
+  verified: false
+- flag: --classic
+  meaning:
+    tr: Sandbox dışı (klasik) kurulum.
+    en: Classic (unconfined) install.
+  verified: false
+examples:
+- title:
+    tr: Ara
+    en: Search
+  command: snap find spotify
+  explanation:
+    tr: Snap mağazasında arar.
+    en: Searches the Snap store.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Kurulu olanlar
+    en: Installed
+  command: snap list
+  explanation:
+    tr: Kurulu snap’leri sürüm ve kanalıyla listeler.
+    en: Lists installed snaps with version and channel.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Klasik kur
+    en: Classic install
+  command: sudo snap install code --classic
+  explanation:
+    tr: VS Code’u sandbox dışı kurar (editörler dosyalara erişsin diye).
+    en: Installs VS Code unconfined (editors need file access).
+  risk: caution
+  requires_elevated: true
+  difficulty: intermediate
+related:
+- apt
+- flatpak
+intent:
+  tr:
+  - snap kur
+  - snap ara
+  - snap güncelle
+  - ubuntu uygulama kur
+  en:
+  - snap install
+  - search snap
+  - update snaps
+verification:
+  status: draft
+  sources:
+  - https://snapcraft.io/docs
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Dağıtımdan bağımsız uygulama kurmak.
+  en: Install distro-independent apps.
+when_to_use:
+  tr: Depoda olmayan veya daha yeni masaüstü uygulaması gerektiğinde.
+  en: When an app is missing from the repos or you need a newer one.
+syntax: snap <command> [options] [snap...]
+common_mistakes:
+- tr: --classic’in sandbox’ı kapattığını bilmemek.
+  en: Not knowing --classic turns off the sandbox.
+related_topics:
+- package-managers

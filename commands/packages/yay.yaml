@@ -1,0 +1,101 @@
+schema_version: 2
+id: yay
+name: yay
+kind: package_manager
+category: packages
+summary:
+  tr: AUR yardımcısı; pacman sözdizimini kullanır.
+  en: AUR helper using pacman syntax.
+description:
+  tr: pacman’ın yaptığına ek olarak AUR paketlerini derleyip kurar. Üçüncü parti araçtır; AUR paketleri
+    incelenmeden kurulmamalıdır.
+  en: Does what pacman does and also builds AUR packages. Third-party tool; do not install AUR packages
+    without reviewing them.
+tags:
+- packages
+- arch
+- aur
+risk: dangerous
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+install_notes:
+  tr: Resmî depoda yok; AUR’dan kurulur. PKGBUILD’i okuyun.
+  en: Not in official repos; installed from the AUR. Read PKGBUILDs.
+flags:
+- flag: -S
+  meaning:
+    tr: Depo veya AUR’dan kur.
+    en: Install from repos or AUR.
+  verified: false
+- flag: -Syu
+  meaning:
+    tr: Sistemi ve AUR paketlerini yükselt.
+    en: Upgrade system and AUR packages.
+  verified: false
+- flag: -Ss
+  meaning:
+    tr: Depo + AUR’da ara.
+    en: Search repos + AUR.
+  verified: false
+- flag: -Yc
+  meaning:
+    tr: Gereksiz bağımlılıkları temizle.
+    en: Clean unneeded dependencies.
+  verified: false
+examples:
+- title:
+    tr: Ara
+    en: Search
+  command: yay -Ss visual-studio-code
+  explanation:
+    tr: Resmî depo ve AUR’da arar.
+    en: Searches official repos and the AUR.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Tam yükseltme
+    en: Full upgrade
+  command: yay -Syu
+  explanation:
+    tr: pacman yükseltmesi + AUR paketleri; sudo’yu kendisi ister.
+    en: pacman upgrade plus AUR packages; asks for sudo itself.
+  risk: dangerous
+  difficulty: intermediate
+related:
+- pacman
+- paru
+- makepkg
+intent:
+  tr:
+  - aur paket kur
+  - yay ile kur
+  - aur ara
+  en:
+  - install aur package
+  - yay install
+  - search aur
+verification:
+  status: draft
+  sources:
+  - https://github.com/Jguer/yay
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: AUR paketlerini pacman tarzı yönetmek.
+  en: Manage AUR packages pacman-style.
+when_to_use:
+  tr: Arch’ta resmî depoda olmayan bir paket gerektiğinde.
+  en: When an Arch package is only in the AUR.
+syntax: yay [options] [package...]
+common_mistakes:
+- tr: yay’i sudo ile çalıştırmak (derleme root olarak yapılmamalı).
+  en: Running yay with sudo (builds must not run as root).
+related_topics:
+- package-managers

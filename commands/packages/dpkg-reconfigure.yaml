@@ -1,0 +1,100 @@
+schema_version: 2
+id: dpkg-reconfigure
+name: dpkg-reconfigure
+kind: administrative_tool
+category: packages
+summary:
+  tr: Kurulu paketin ayar sorularını yeniden sorar.
+  en: Re-asks a package’s configuration questions.
+description:
+  tr: 'Kurulumda sorulan debconf sorularını tekrar açar: saat dilimi, yerel ayar, klavye gibi sistem ayarları
+    için kullanılır.'
+  en: 'Reopens the debconf questions asked at install time: used for timezone, locale, keyboard and similar
+    settings.'
+tags:
+- packages
+- debian
+- ubuntu
+- config
+risk: caution
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: apt
+  package: debconf
+  distributions:
+  - debian
+  - ubuntu
+install_notes:
+  tr: debconf paketiyle gelir (Debian/Ubuntu’da hazır).
+  en: From the debconf package (preinstalled on Debian/Ubuntu).
+flags:
+- flag: -plow
+  meaning:
+    tr: Tüm soruları göster (düşük öncelik).
+    en: Show all questions (low priority).
+  verified: false
+- flag: -f noninteractive
+  meaning:
+    tr: Soru sormadan varsayılanlarla.
+    en: Use defaults without asking.
+  verified: false
+examples:
+- title:
+    tr: Saat dilimi
+    en: Timezone
+  command: sudo dpkg-reconfigure tzdata
+  explanation:
+    tr: Bölge ve şehir seçtirir, saat dilimini ayarlar.
+    en: Asks region and city, sets the timezone.
+  risk: caution
+  requires_elevated: true
+  difficulty: beginner
+- title:
+    tr: Yerel ayar
+    en: Locales
+  command: sudo dpkg-reconfigure locales
+  explanation:
+    tr: Dil/yerel ayarları üretir ve varsayılanı seçtirir.
+    en: Generates locales and asks for the default.
+  risk: caution
+  requires_elevated: true
+  difficulty: intermediate
+related:
+- dpkg
+- apt
+- timedatectl
+intent:
+  tr:
+  - saat dilimi ayarla debian
+  - locale ayarla
+  - paketi yeniden yapılandır
+  en:
+  - reconfigure package
+  - set timezone debian
+  - configure locales
+verification:
+  status: draft
+  sources:
+  - man 8 dpkg-reconfigure
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Kurulumdan sonra paket ayarını değiştirmek.
+  en: Change a package’s setup after install.
+when_to_use:
+  tr: Saat dilimi, locale veya bir servisin ilk kurulum sorularını yeniden yanıtlamak için.
+  en: To re-answer timezone, locale or a service’s first-run questions.
+syntax: dpkg-reconfigure [options] PACKAGE
+common_mistakes:
+- tr: Ayar dosyasını elle düzenleyip sonra reconfigure ile ezmek.
+  en: Hand-editing a config file and then overwriting it with reconfigure.
+related_topics:
+- package-managers

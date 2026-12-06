@@ -1,0 +1,121 @@
+schema_version: 2
+id: apt-mark
+name: apt-mark
+kind: package_manager
+category: packages
+summary:
+  tr: Paketleri sabitler veya elle kurulu işaretler.
+  en: Holds packages or marks them manual/auto.
+description:
+  tr: apt-mark hold bir paketin yükseltilmesini durdurur; manual/auto işaretleri autoremove’un neyi sileceğini
+    belirler.
+  en: apt-mark hold stops a package from upgrading; manual/auto marks decide what autoremove may delete.
+tags:
+- packages
+- debian
+- ubuntu
+risk: caution
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: apt
+  package: apt
+  distributions:
+  - debian
+  - ubuntu
+install_notes:
+  tr: apt paketiyle gelir.
+  en: Ships with apt.
+flags:
+- flag: hold
+  meaning:
+    tr: Yükseltmeyi durdur.
+    en: Prevent upgrades.
+  verified: false
+- flag: unhold
+  meaning:
+    tr: Sabitlemeyi kaldır.
+    en: Remove the hold.
+  verified: false
+- flag: showhold
+  meaning:
+    tr: Sabitlenenleri listele.
+    en: List held packages.
+  verified: false
+- flag: manual
+  meaning:
+    tr: Elle kurulu işaretle (autoremove silmez).
+    en: Mark manual (autoremove keeps it).
+  verified: false
+- flag: showmanual
+  meaning:
+    tr: Elle kurulanları listele.
+    en: List manually installed packages.
+  verified: false
+examples:
+- title:
+    tr: Sabitle
+    en: Hold
+  command: sudo apt-mark hold docker-ce
+  explanation:
+    tr: docker-ce bir sonraki yükseltmede yerinde kalır.
+    en: docker-ce stays at its version on the next upgrade.
+  risk: caution
+  requires_elevated: true
+  difficulty: intermediate
+- title:
+    tr: Sabitlenenler
+    en: Held packages
+  command: apt-mark showhold
+  explanation:
+    tr: Yükseltilmeyen paketlerin listesi.
+    en: List of packages kept back.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Elle kurulanlar
+    en: Manual installs
+  command: apt-mark showmanual
+  explanation:
+    tr: Sizin (veya kurulumun) açıkça kurduğu paketler.
+    en: Packages explicitly installed by you or the installer.
+  risk: safe
+  difficulty: intermediate
+related:
+- apt
+- apt-get
+- dpkg
+intent:
+  tr:
+  - paketi sabitle
+  - güncellemeyi engelle
+  - apt hold
+  en:
+  - hold package
+  - prevent package upgrade
+  - apt hold
+verification:
+  status: draft
+  sources:
+  - man 8 apt-mark
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Belirli paket sürümünü korumak.
+  en: Keep a specific package version.
+when_to_use:
+  tr: Bir yükseltme bir şeyi bozduğunda geçici olarak durdurmak için.
+  en: To pause an upgrade that breaks something.
+syntax: apt-mark [options] {hold|unhold|manual|auto|showhold|showmanual} [package...]
+common_mistakes:
+- tr: Sabitlemeyi unutup güvenlik güncellemelerini kaçırmak.
+  en: Forgetting a hold and missing security updates.
+related_topics:
+- package-managers

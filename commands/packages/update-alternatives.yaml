@@ -1,0 +1,103 @@
+schema_version: 2
+id: update-alternatives
+name: update-alternatives
+kind: administrative_tool
+category: packages
+summary:
+  tr: Aynı işi yapan programlar arasında varsayılanı seçer.
+  en: Chooses the default among programs that do the same job.
+description:
+  tr: 'Debian alternatifler sistemi: editor, java, python gibi birden fazla sürüm kurulu olduğunda hangi
+    yolun kullanılacağını sembolik bağlarla yönetir.'
+  en: 'Debian alternatives system: manages which program a generic name like editor or java points to
+    when several are installed.'
+tags:
+- packages
+- debian
+- ubuntu
+risk: caution
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+package_refs:
+- manager: apt
+  package: dpkg
+  distributions:
+  - debian
+  - ubuntu
+install_notes:
+  tr: dpkg ile gelir. Fedora’da benzeri `alternatives` komutudur.
+  en: Ships with dpkg. Fedora’s equivalent is `alternatives`.
+flags:
+- flag: --config
+  meaning:
+    tr: Seçenekleri listele ve seçtir.
+    en: List choices and pick one.
+  verified: false
+- flag: --display
+  meaning:
+    tr: Mevcut seçimi göster.
+    en: Show the current choice.
+  verified: false
+- flag: --list
+  meaning:
+    tr: Seçenek yollarını listele.
+    en: List alternative paths.
+  verified: false
+examples:
+- title:
+    tr: Varsayılan editör
+    en: Default editor
+  command: sudo update-alternatives --config editor
+  explanation:
+    tr: Kurulu editörleri numarayla listeler, seçtiğiniz varsayılan olur.
+    en: Lists installed editors by number; your pick becomes the default.
+  risk: caution
+  requires_elevated: true
+  difficulty: beginner
+- title:
+    tr: Java sürümü
+    en: Java version
+  command: update-alternatives --display java
+  explanation:
+    tr: java adının hangi JDK’ya bağlı olduğunu gösterir.
+    en: Shows which JDK the java name points to.
+  risk: safe
+  difficulty: intermediate
+related:
+- dpkg
+- apt
+- which
+intent:
+  tr:
+  - varsayılan editör değiştir
+  - java sürümü seç
+  - alternatif seç
+  en:
+  - change default editor
+  - switch java version
+  - select alternative
+verification:
+  status: draft
+  sources:
+  - man 1 update-alternatives
+  notes: Agent-authored draft (2026-12-06); flags from man pages, not run-tested.
+nova:
+  concepts:
+  - packages
+  - package-managers
+purpose:
+  tr: Birden fazla sürüm kuruluyken varsayılanı seçmek.
+  en: Pick the default when several versions are installed.
+when_to_use:
+  tr: java, python, editor gibi adlar yanlış programı açtığında.
+  en: When names like java, python or editor open the wrong program.
+syntax: update-alternatives [options] --config NAME
+common_mistakes:
+- tr: /usr/bin içindeki bağı elle değiştirmek; sonraki paket güncellemesi geri alır.
+  en: Changing the /usr/bin link by hand; the next package update reverts it.
+related_topics:
+- package-managers

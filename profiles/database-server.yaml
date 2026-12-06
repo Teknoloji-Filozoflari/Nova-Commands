@@ -21,6 +21,18 @@ related_commands:
 - sqlite3
 - systemctl
 - ss
+- mongosh
+- journalctl
+- df
+- du
+- iostat
+- free
+- top
+- rsync
+- restic
+- crontab
+- ufw
+- ssh
 related_tasks:
 - list-running-services
 - check-open-ports
