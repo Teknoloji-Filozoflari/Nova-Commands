@@ -1,0 +1,115 @@
+schema_version: 2
+id: iconv
+name: iconv
+kind: executable
+category: text
+summary:
+  tr: Metnin karakter kodlamasını dönüştürür.
+  en: Convert text between character encodings.
+description:
+  tr: Eski Windows-1254 veya ISO-8859-9 dosyalarındaki Türkçe karakterleri UTF-8'e çevirmek için kullanılır.
+  en: Used to convert old Windows-1254 or ISO-8859-9 files (e.g. Turkish text) to UTF-8.
+tags:
+- text
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: glibc
+  debian: libc-bin
+  ubuntu: libc-bin
+  fedora: glibc-common
+package_refs:
+- manager: pacman
+  package: glibc
+  distributions:
+  - arch
+- manager: apt
+  package: libc-bin
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: glibc-common
+  distributions:
+  - fedora
+flags:
+- flag: -f
+  long: --from-code
+  takes_value: true
+  value_name: ENC
+  meaning:
+    tr: Kaynak kodlama.
+    en: Source encoding.
+  verified: false
+- flag: -t
+  long: --to-code
+  takes_value: true
+  value_name: ENC
+  meaning:
+    tr: Hedef kodlama.
+    en: Target encoding.
+  verified: false
+- flag: -l
+  long: --list
+  meaning:
+    tr: Desteklenen kodlamaları listele.
+    en: List supported encodings.
+  verified: false
+examples:
+- title:
+    tr: UTF-8'e çevir
+    en: Convert to UTF-8
+  command: iconv -f WINDOWS-1254 -t UTF-8 eski.txt > yeni.txt
+  explanation:
+    tr: Bozuk görünen Türkçe karakterleri düzeltir.
+    en: Fixes garbled Turkish characters.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Kodlamaları listele
+    en: List encodings
+  command: iconv -l | grep -i 8859
+  explanation:
+    tr: ISO-8859 ailesini listeler.
+    en: Lists the ISO-8859 family.
+  risk: safe
+- title:
+    tr: Çevrilemeyenleri yaklaştır
+    en: Transliterate
+  command: echo 'Çağrı' | iconv -f UTF-8 -t ASCII//TRANSLIT
+  output: Cagri
+  explanation:
+    tr: Türkçe harfleri ASCII karşılığına yaklaştırır.
+    en: Approximates non-ASCII letters in ASCII.
+  risk: safe
+related:
+- file
+- dos2unix
+intent:
+  tr:
+  - türkçe karakter bozuk
+  - kodlamayı utf-8 yap
+  - karakter kodlaması dönüştür
+  - encoding değiştir
+  en:
+  - convert encoding
+  - convert to utf-8
+  - fix garbled characters
+  - change file encoding
+verification:
+  status: draft
+  sources:
+  - man 1 iconv
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/iconv.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: iconv -f FROM -t TO [FILE]...
+related_topics:
+- text-processing

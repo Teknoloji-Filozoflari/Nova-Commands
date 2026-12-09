@@ -1,0 +1,93 @@
+schema_version: 2
+id: nohup
+name: nohup
+kind: executable
+category: processes
+summary:
+  tr: Komutu oturum kapansa da çalışmaya devam ettirir.
+  en: Run a command immune to hangups.
+description:
+  tr: SSH bağlantısı kopsa veya terminal kapansa bile komutun sürmesini sağlar. Çıktı varsayılan olarak
+    nohup.out dosyasına yazılır.
+  en: Keeps a command running even if the SSH connection drops or the terminal closes. Output goes to
+    nohup.out by default.
+tags:
+- processes
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Arka planda sürdür
+    en: Keep running in background
+  command: nohup ./uzun_is.sh &
+  output: 'nohup: ignoring input and appending output to ''nohup.out'''
+  explanation:
+    tr: Komut arka planda çalışır, çıkış yapınca durmaz.
+    en: The command runs in the background and survives logout.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Çıktıyı dosyaya yönlendir
+    en: Redirect output
+  command: nohup python3 sunucu.py > sunucu.log 2>&1 &
+  explanation:
+    tr: Tüm çıktıyı sunucu.log'a yazar.
+    en: Writes all output to sunucu.log.
+  risk: caution
+related:
+- tmux
+- screen
+- jobs
+- systemd-run
+intent:
+  tr:
+  - terminal kapanınca komut durmasın
+  - ssh kopunca çalışmaya devam etsin
+  - arka planda çalıştır
+  en:
+  - keep running after logout
+  - survive ssh disconnect
+  - run in background after closing terminal
+verification:
+  status: draft
+  sources:
+  - man 1 nohup
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/nohup.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: nohup COMMAND [ARG]...
+common_mistakes:
+- tr: Sonuna & koymayıp terminali kilitlemek.
+  en: Forgetting the trailing & and blocking the terminal.
+related_topics:
+- processes

@@ -1,0 +1,118 @@
+schema_version: 2
+id: shutdown
+name: shutdown
+kind: executable
+category: system
+summary:
+  tr: Sistemi kapatır veya yeniden başlatır.
+  en: Power off or reboot the system.
+description:
+  tr: Bilgisayarı hemen ya da zamanlanmış olarak kapatır; oturum açmış kullanıcılara uyarı gönderir. Zamanlanmış
+    kapatma -c ile iptal edilir.
+  en: Shuts the machine down now or on a schedule and warns logged-in users. Cancel a scheduled shutdown
+    with -c.
+tags:
+- system
+risk: dangerous
+learning_level: beginner
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: systemd
+  debian: systemd-sysv
+  ubuntu: systemd-sysv
+  fedora: systemd
+package_refs:
+- manager: pacman
+  package: systemd
+  distributions:
+  - arch
+- manager: apt
+  package: systemd-sysv
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: systemd
+  distributions:
+  - fedora
+flags:
+- flag: -h
+  meaning:
+    tr: Kapat.
+    en: Power off.
+  verified: false
+- flag: -r
+  meaning:
+    tr: Yeniden başlat.
+    en: Reboot.
+  verified: false
+- flag: -c
+  meaning:
+    tr: Zamanlanmış kapatmayı iptal et.
+    en: Cancel a scheduled shutdown.
+  verified: false
+examples:
+- title:
+    tr: Hemen kapat
+    en: Power off now
+  command: sudo shutdown -h now
+  explanation:
+    tr: Sistemi hemen kapatır.
+    en: Powers off immediately.
+  risk: dangerous
+  difficulty: beginner
+- title:
+    tr: 10 dakika sonra yeniden başlat
+    en: Reboot in 10 minutes
+  command: sudo shutdown -r +10 'Güncelleme için yeniden başlıyor'
+  explanation:
+    tr: Kullanıcılara mesaj göndererek 10 dakika sonra yeniden başlatır.
+    en: Reboots in 10 minutes and warns users.
+  risk: dangerous
+- title:
+    tr: İptal et
+    en: Cancel
+  command: sudo shutdown -c
+  explanation:
+    tr: Zamanlanmış kapatmayı iptal eder.
+    en: Cancels the scheduled shutdown.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Stop-Computer
+  explanation:
+    tr: Windows'u kapatır.
+    en: Shuts down Windows.
+  risk: dangerous
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- reboot
+- systemctl
+intent:
+  tr:
+  - bilgisayarı kapat
+  - sistemi kapat
+  - zamanlanmış kapatma
+  - kapatmayı iptal et
+  en:
+  - shut down computer
+  - power off
+  - schedule shutdown
+  - cancel shutdown
+verification:
+  status: draft
+  sources:
+  - man 1 shutdown
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/shutdown.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: shutdown [OPTIONS] [TIME] [MESSAGE]
+related_topics:
+- systemd

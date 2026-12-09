@@ -1,0 +1,104 @@
+schema_version: 2
+id: chattr
+name: chattr
+kind: executable
+category: filesystem
+summary:
+  tr: Dosya sistemi özniteliklerini değiştirir.
+  en: Change file attributes on Linux file systems.
+description:
+  tr: ext4 gibi dosya sistemlerinde özel bayraklar koyar. +i (değiştirilemez) koyulan dosyayı root bile
+    silemez, önce -i gerekir.
+  en: Sets special flags on file systems like ext4. A file with +i (immutable) cannot be deleted even
+    by root until -i is set.
+tags:
+- filesystem
+risk: dangerous
+learning_level: advanced
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: e2fsprogs
+  debian: e2fsprogs
+  ubuntu: e2fsprogs
+  fedora: e2fsprogs
+package_refs:
+- manager: pacman
+  package: e2fsprogs
+  distributions:
+  - arch
+- manager: apt
+  package: e2fsprogs
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: e2fsprogs
+  distributions:
+  - fedora
+- manager: nix
+  package: e2fsprogs
+  distributions:
+  - nixos
+flags:
+- flag: -R
+  meaning:
+    tr: Dizinlerde özyinelemeli uygula.
+    en: Apply recursively to directories.
+  verified: false
+examples:
+- title:
+    tr: Değiştirilemez yap
+    en: Make immutable
+  command: sudo chattr +i /etc/resolv.conf
+  explanation:
+    tr: Dosya silinemez ve değiştirilemez olur.
+    en: The file can no longer be changed or deleted.
+  risk: dangerous
+  difficulty: intermediate
+- title:
+    tr: Kilidi kaldır
+    en: Remove the lock
+  command: sudo chattr -i /etc/resolv.conf
+  explanation:
+    tr: Değiştirilemez bayrağını kaldırır.
+    en: Clears the immutable flag.
+  risk: caution
+- title:
+    tr: Sadece eklenebilir
+    en: Append only
+  command: sudo chattr +a kayit.log
+  explanation:
+    tr: Dosyaya yalnız ekleme yapılabilir.
+    en: The file can only be appended to.
+  risk: dangerous
+related:
+- lsattr
+- chmod
+- chown
+intent:
+  tr:
+  - dosyayı silinemez yap
+  - değiştirilemez dosya
+  - operation not permitted root bile
+  - immutable bayrağı
+  en:
+  - make file immutable
+  - prevent file deletion
+  - chattr +i
+  - append only file
+verification:
+  status: draft
+  sources:
+  - man 1 chattr
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/chattr.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: chattr [-RV] [+-=][aAcCdDeFijmPsStTux] FILE...
+common_mistakes:
+- tr: +i koyup sonra dosyanın neden silinmediğini aramak.
+  en: Setting +i and later wondering why the file cannot be deleted.
+related_topics:
+- permissions

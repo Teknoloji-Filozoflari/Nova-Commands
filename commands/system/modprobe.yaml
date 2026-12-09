@@ -1,0 +1,104 @@
+schema_version: 2
+id: modprobe
+name: modprobe
+kind: executable
+category: system
+summary:
+  tr: Çekirdek modüllerini yükler veya kaldırır.
+  en: Add or remove kernel modules.
+description:
+  tr: Sürücü gibi çekirdek modüllerini bağımlılıklarıyla birlikte yükler; -r ile kaldırır.
+  en: Loads kernel modules such as drivers along with their dependencies; -r removes them.
+tags:
+- system
+risk: caution
+learning_level: advanced
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: kmod
+  debian: kmod
+  ubuntu: kmod
+  fedora: kmod
+package_refs:
+- manager: pacman
+  package: kmod
+  distributions:
+  - arch
+- manager: apt
+  package: kmod
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: kmod
+  distributions:
+  - fedora
+- manager: nix
+  package: kmod
+  distributions:
+  - nixos
+flags:
+- flag: -r
+  long: --remove
+  meaning:
+    tr: Modülü kaldır.
+    en: Remove the module.
+  verified: false
+- flag: -n
+  long: --dry-run
+  meaning:
+    tr: Yapmadan göster.
+    en: Show without doing it.
+  verified: false
+examples:
+- title:
+    tr: Modül yükle
+    en: Load a module
+  command: sudo modprobe loop
+  explanation:
+    tr: loop modülünü yükler.
+    en: Loads the loop module.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Modül kaldır
+    en: Remove a module
+  command: sudo modprobe -r pcspkr
+  explanation:
+    tr: Bilgisayar hoparlörü modülünü kaldırır.
+    en: Removes the PC speaker module.
+  risk: caution
+- title:
+    tr: Denemeden göster
+    en: Dry run
+  command: modprobe -n -v nvme
+  explanation:
+    tr: Yüklemeden neler yapılacağını gösterir.
+    en: Shows what would be loaded without loading it.
+  risk: safe
+related:
+- lsmod
+- dmesg
+- lspci
+intent:
+  tr:
+  - sürücü yükle
+  - çekirdek modülü yükle
+  - modül kaldır
+  en:
+  - load driver
+  - load kernel module
+  - remove kernel module
+verification:
+  status: draft
+  sources:
+  - man 1 modprobe
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/modprobe.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: modprobe [OPTIONS] MODULE [PARAMS]
+related_topics:
+- hardware-inspection

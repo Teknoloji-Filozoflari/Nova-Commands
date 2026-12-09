@@ -1,0 +1,125 @@
+schema_version: 2
+id: fd
+name: fd
+kind: executable
+category: search
+summary:
+  tr: Hızlı ve basit find alternatifi.
+  en: Fast, user-friendly alternative to find.
+description:
+  tr: Adıyla dosya arar; .gitignore'a uyar ve gizli dosyaları varsayılan olarak atlar. Debian ve Ubuntu'da
+    komutun adı fdfind'dir.
+  en: Finds files by name; respects .gitignore and skips hidden files by default. On Debian and Ubuntu
+    the command is called fdfind.
+tags:
+- search
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: fd
+  debian: fd-find
+  ubuntu: fd-find
+  fedora: fd-find
+package_refs:
+- manager: pacman
+  package: fd
+  distributions:
+  - arch
+- manager: apt
+  package: fd-find
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: fd-find
+  distributions:
+  - fedora
+- manager: nix
+  package: fd
+  distributions:
+  - nixos
+flags:
+- flag: -e
+  long: --extension
+  takes_value: true
+  value_name: EXT
+  meaning:
+    tr: Uzantıya göre süz.
+    en: Filter by extension.
+  verified: false
+- flag: -H
+  long: --hidden
+  meaning:
+    tr: Gizli dosyaları da ara.
+    en: Include hidden files.
+  verified: false
+- flag: -t
+  long: --type
+  takes_value: true
+  value_name: TYPE
+  meaning:
+    tr: 'Türe göre süz (f: dosya, d: dizin).'
+    en: 'Filter by type (f: file, d: directory).'
+  verified: false
+examples:
+- title:
+    tr: Ada göre ara
+    en: Search by name
+  command: fd rapor
+  explanation:
+    tr: Adında 'rapor' geçen dosyaları bulur.
+    en: Finds files whose name contains 'rapor'.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Uzantıya göre
+    en: By extension
+  command: fd -e pdf . ~/Belgeler
+  explanation:
+    tr: Belgeler altındaki tüm PDF'leri listeler.
+    en: Lists every PDF under Belgeler.
+  risk: safe
+- title:
+    tr: Debian/Ubuntu'da
+    en: On Debian/Ubuntu
+  command: fdfind -t d node_modules
+  explanation:
+    tr: Aynı aracın Debian'daki adıyla dizin arar.
+    en: Searches for directories with the tool's Debian name.
+  risk: safe
+related:
+- find
+- fzf
+- rg
+- locate
+intent:
+  tr:
+  - dosya bul
+  - hızlı dosya arama
+  - uzantıya göre dosya bul
+  - find alternatifi
+  en:
+  - find files fast
+  - search file by name
+  - find by extension
+  - find alternative
+verification:
+  status: draft
+  sources:
+  - man 1 fd
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/fd.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: fd [OPTIONS] [PATTERN] [PATH]
+common_mistakes:
+- tr: 'Ubuntu''da ''fd: command not found'' görüp paketin kurulmadığını sanmak (komut fdfind).'
+  en: 'Seeing ''fd: command not found'' on Ubuntu and thinking it is not installed (the command is fdfind).'
+related_topics:
+- finding-files

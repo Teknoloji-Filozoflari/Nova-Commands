@@ -1,0 +1,110 @@
+schema_version: 2
+id: lshw
+name: lshw
+kind: executable
+category: hardware
+summary:
+  tr: Ayrıntılı donanım listesi çıkarır.
+  en: List detailed hardware configuration.
+description:
+  tr: Tüm donanımı (işlemci, bellek, disk, ağ, ekran kartı) ayrıntılı listeler; tam bilgi için sudo ile
+    çalıştır.
+  en: Lists all hardware (CPU, memory, disks, network, graphics) in detail; run with sudo for complete
+    info.
+tags:
+- hardware
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: lshw
+  debian: lshw
+  ubuntu: lshw
+  fedora: lshw
+package_refs:
+- manager: pacman
+  package: lshw
+  distributions:
+  - arch
+- manager: apt
+  package: lshw
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: lshw
+  distributions:
+  - fedora
+- manager: nix
+  package: lshw
+  distributions:
+  - nixos
+flags:
+- flag: -short
+  meaning:
+    tr: Kısa tablo.
+    en: Short table.
+  verified: false
+- flag: -C
+  long: -class
+  takes_value: true
+  value_name: CLASS
+  meaning:
+    tr: Yalnız bu sınıf (network, disk, display…).
+    en: Only this class (network, disk, display…).
+  verified: false
+examples:
+- title:
+    tr: Kısa özet
+    en: Short summary
+  command: sudo lshw -short
+  explanation:
+    tr: Donanımı tek satırlık tabloyla listeler.
+    en: Lists hardware as a one-line-per-item table.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Ağ kartları
+    en: Network cards
+  command: sudo lshw -C network
+  explanation:
+    tr: Ağ kartlarını ve sürücülerini gösterir.
+    en: Shows network cards and their drivers.
+  risk: safe
+- title:
+    tr: HTML rapor
+    en: HTML report
+  command: sudo lshw -html > donanim.html
+  explanation:
+    tr: Paylaşılabilir HTML rapor oluşturur.
+    en: Creates a shareable HTML report.
+  risk: caution
+related:
+- lspci
+- lsusb
+- dmidecode
+- lscpu
+intent:
+  tr:
+  - donanım listesi
+  - hangi ekran kartı var
+  - ağ kartı sürücüsü
+  - bilgisayar özellikleri
+  en:
+  - hardware list
+  - which graphics card
+  - network card driver
+  - computer specs
+verification:
+  status: draft
+  sources:
+  - man 1 lshw
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/lshw.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: lshw [OPTIONS]
+related_topics:
+- hardware-inspection

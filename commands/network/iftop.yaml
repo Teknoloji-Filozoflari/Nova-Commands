@@ -1,0 +1,106 @@
+schema_version: 2
+id: iftop
+name: iftop
+kind: executable
+category: network
+summary:
+  tr: Ağ trafiğini bağlantı bazında canlı gösterir.
+  en: Live bandwidth usage per connection.
+description:
+  tr: Bir arayüzdeki bağlantıları ve her birinin kullandığı bant genişliğini canlı gösterir. Çıkmak için
+    q.
+  en: Shows live connections on an interface and the bandwidth each uses. Press q to quit.
+tags:
+- network
+risk: safe
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: iftop
+  debian: iftop
+  ubuntu: iftop
+  fedora: iftop
+package_refs:
+- manager: pacman
+  package: iftop
+  distributions:
+  - arch
+- manager: apt
+  package: iftop
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: iftop
+  distributions:
+  - fedora
+- manager: nix
+  package: iftop
+  distributions:
+  - nixos
+flags:
+- flag: -i
+  takes_value: true
+  value_name: IFACE
+  meaning:
+    tr: İzlenecek arayüz.
+    en: Interface to watch.
+  verified: false
+- flag: -n
+  meaning:
+    tr: Ad çözümleme yapma.
+    en: Do not resolve names.
+  verified: false
+- flag: -P
+  meaning:
+    tr: Port numaralarını göster.
+    en: Show ports.
+  verified: false
+examples:
+- title:
+    tr: Trafiği izle
+    en: Watch traffic
+  command: sudo iftop
+  explanation:
+    tr: Varsayılan arayüzdeki bağlantıları gösterir.
+    en: Shows connections on the default interface.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Arayüz seç
+    en: Pick an interface
+  command: sudo iftop -i eth0 -nP
+  explanation:
+    tr: eth0'daki trafiği IP ve portlarla gösterir.
+    en: Shows eth0 traffic with IPs and ports.
+  risk: safe
+related:
+- nethogs
+- ss
+- tcpdump
+intent:
+  tr:
+  - ağ trafiğini izle
+  - bant genişliği kim kullanıyor
+  - canlı ağ kullanımı
+  en:
+  - monitor network traffic
+  - bandwidth per connection
+  - live network usage
+verification:
+  status: draft
+  sources:
+  - man 1 iftop
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/iftop.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: iftop [OPTIONS]
+related_topics:
+- networking-basics
+- monitoring-and-logs

@@ -1,0 +1,93 @@
+schema_version: 2
+id: w
+name: w
+kind: executable
+category: users
+summary:
+  tr: Kimin oturum açtığını ve ne yaptığını gösterir.
+  en: Show who is logged in and what they do.
+description:
+  tr: Sistem çalışma süresi ve yükünün yanında oturum açmış kullanıcıları ve çalıştırdıkları komutu listeler.
+  en: Lists logged-in users and their current command, along with uptime and load.
+tags:
+- users
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: procps-ng
+  debian: procps
+  ubuntu: procps
+  fedora: procps-ng
+package_refs:
+- manager: pacman
+  package: procps-ng
+  distributions:
+  - arch
+- manager: apt
+  package: procps
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: procps-ng
+  distributions:
+  - fedora
+- manager: nix
+  package: procps
+  distributions:
+  - nixos
+flags:
+- flag: -h
+  long: --no-header
+  meaning:
+    tr: Başlığı gösterme.
+    en: Hide the header.
+  verified: false
+examples:
+- title:
+    tr: Oturumları göster
+    en: Show sessions
+  command: w
+  explanation:
+    tr: Kullanıcıları, giriş saatlerini ve komutlarını gösterir.
+    en: Shows users, login times and commands.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Tek kullanıcı
+    en: One user
+  command: w ayse
+  explanation:
+    tr: Yalnız ayse'nin oturumlarını gösterir.
+    en: Shows only ayse's sessions.
+  risk: safe
+related:
+- who
+- last
+- uptime
+intent:
+  tr:
+  - sunucuda kim var
+  - oturum açmış kullanıcılar
+  - kim ne yapıyor
+  en:
+  - who is logged in
+  - logged in users
+  - what are users doing
+verification:
+  status: draft
+  sources:
+  - man 1 w
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/w.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: w [OPTIONS] [USER]
+related_topics:
+- server-security-checklist

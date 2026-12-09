@@ -1,0 +1,65 @@
+schema_version: 2
+id: fg
+name: fg
+kind: shell_builtin
+category: processes
+summary:
+  tr: Arka plandaki işi öne getirir.
+  en: Bring a job to the foreground.
+description:
+  tr: Ctrl+Z ile durdurulan veya & ile başlatılan işi yeniden terminalin önüne alır.
+  en: Brings a job paused with Ctrl+Z or started with & back to the front of the terminal.
+tags:
+- processes
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+shells:
+- bash
+- zsh
+examples:
+- title:
+    tr: Son işi öne al
+    en: Resume last job
+  command: fg
+  explanation:
+    tr: En son durdurulan işi devam ettirir.
+    en: Resumes the most recently stopped job.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Belirli iş
+    en: Specific job
+  command: fg %2
+  explanation:
+    tr: jobs listesindeki 2 numaralı işi öne alır.
+    en: Brings job 2 from the jobs list to the front.
+  risk: safe
+related:
+- bg
+- jobs
+intent:
+  tr:
+  - durdurduğum programa dön
+  - ctrl+z ile duran işi aç
+  - arka plandaki işi öne al
+  en:
+  - resume stopped program
+  - return after ctrl+z
+  - bring job to foreground
+verification:
+  status: draft
+  sources:
+  - 'bash: help fg'
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/fg.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: fg [%JOB]
+related_topics:
+- processes

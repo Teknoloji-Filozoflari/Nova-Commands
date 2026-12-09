@@ -1,0 +1,83 @@
+schema_version: 2
+id: lsmod
+name: lsmod
+kind: executable
+category: system
+summary:
+  tr: Yüklü çekirdek modüllerini listeler.
+  en: List loaded kernel modules.
+description:
+  tr: '/proc/modules içeriğini okunur biçimde gösterir: modül adı, boyutu ve onu kullanan modüller.'
+  en: 'Shows /proc/modules in readable form: module name, size and the modules using it.'
+tags:
+- system
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: kmod
+  debian: kmod
+  ubuntu: kmod
+  fedora: kmod
+package_refs:
+- manager: pacman
+  package: kmod
+  distributions:
+  - arch
+- manager: apt
+  package: kmod
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: kmod
+  distributions:
+  - fedora
+- manager: nix
+  package: kmod
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Modülleri listele
+    en: List modules
+  command: lsmod
+  explanation:
+    tr: Yüklü tüm modülleri gösterir.
+    en: Shows every loaded module.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Sürücü yüklü mü
+    en: Is a driver loaded
+  command: lsmod | grep -i nvidia
+  explanation:
+    tr: NVIDIA modüllerinin yüklü olup olmadığını gösterir.
+    en: Shows whether NVIDIA modules are loaded.
+  risk: safe
+related:
+- modprobe
+- lspci
+- dmesg
+intent:
+  tr:
+  - yüklü sürücüler
+  - modül yüklü mü
+  - nvidia sürücüsü yüklü mü
+  en:
+  - loaded drivers
+  - is module loaded
+  - list kernel modules
+verification:
+  status: draft
+  sources:
+  - man 1 lsmod
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/lsmod.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: lsmod
+related_topics:
+- hardware-inspection

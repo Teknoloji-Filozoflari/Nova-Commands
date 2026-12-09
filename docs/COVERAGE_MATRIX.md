@@ -41,12 +41,12 @@ PowerShell cmdlets are not Linux aliases.
 
 | Kind | Count | Notes |
 |------|------:|-------|
-| Commands | **348** | +broad Software CLIs (+40: languages, PMs, cloud/IaC, editors, Flutter/Godot, …) |
+| Commands | **422** | +74 everyday Linux CLIs from the tldr-pages gap list (text, files, processes, disks, network, hardware) |
 | Tasks | **36** | includes sequential `security-check-*` stages |
 | Profiles | **14** | includes `server-security-checklist` |
 | Concepts | **31** | `software` topic guide expanded (16 domain subtopics) |
-| Search entries | **429** | `metadata/search-index.json` `entry_count` |
-| `content_sha256` | `891d971e18ea638fe58fd008b89342205a2db52f8e8fc544f77a48b4549d8411` | must match catalog/manifest/search-index |
+| Search entries | **503** | `metadata/search-index.json` `entry_count` |
+| `content_sha256` | `92f5356ee8b6844b489f27268de35a4d69e38318384cce613bbfa5ae0aa0f0da` | must match catalog/manifest/search-index |
 
 ### Historical (NV-103 teachable bank, before that merge)
 

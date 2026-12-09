@@ -1,0 +1,106 @@
+schema_version: 2
+id: at
+name: at
+kind: executable
+category: system
+summary:
+  tr: Komutu ileri bir zamanda bir kez çalıştırır.
+  en: Run a command once at a later time.
+description:
+  tr: Cron tekrar eden işler içindir; at ise bir işi belirli bir saatte bir kez çalıştırır. atd servisinin
+    çalışıyor olması gerekir.
+  en: Cron is for repeating jobs; at runs a job once at a given time. The atd service must be running.
+tags:
+- system
+risk: caution
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: at
+  debian: at
+  ubuntu: at
+  fedora: at
+package_refs:
+- manager: pacman
+  package: at
+  distributions:
+  - arch
+- manager: apt
+  package: at
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: at
+  distributions:
+  - fedora
+- manager: nix
+  package: at
+  distributions:
+  - nixos
+flags:
+- flag: -l
+  meaning:
+    tr: Bekleyen işleri listele (atq).
+    en: List pending jobs (atq).
+  verified: false
+- flag: -d
+  takes_value: true
+  value_name: JOB
+  meaning:
+    tr: İşi sil (atrm).
+    en: Delete a job (atrm).
+  verified: false
+examples:
+- title:
+    tr: Belirli saatte çalıştır
+    en: Run at a time
+  command: echo './yedekle.sh' | at 23:00
+  explanation:
+    tr: Betiği bu gece 23:00'te bir kez çalıştırır.
+    en: Runs the script once tonight at 23:00.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Bir saat sonra
+    en: In one hour
+  command: echo 'notify-send Mola' | at now + 1 hour
+  explanation:
+    tr: Bir saat sonra bildirim gösterir.
+    en: Shows a notification in one hour.
+  risk: caution
+- title:
+    tr: Bekleyen işler
+    en: Pending jobs
+  command: atq
+  explanation:
+    tr: Sıradaki işleri listeler.
+    en: Lists queued jobs.
+  risk: safe
+related:
+- crontab
+- systemd-run
+- sleep
+intent:
+  tr:
+  - komutu sonra çalıştır
+  - belirli saatte bir kez çalıştır
+  - zamanlanmış tek seferlik iş
+  en:
+  - run command later
+  - run once at time
+  - schedule one-time job
+verification:
+  status: draft
+  sources:
+  - man 1 at
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/at.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: at [OPTIONS] TIME

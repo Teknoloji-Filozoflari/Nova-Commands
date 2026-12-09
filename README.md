@@ -37,21 +37,21 @@ targets. Trust-audit follow-up may bump the digest when warnings/status honesty 
 
 | Metric | Value |
 |--------|------:|
-| Commands | **348** |
+| Commands | **422** |
 | Concepts | **31** |
 | Tasks / profiles | **36** / **14** (all `draft`) |
-| Search entries | **429** |
+| Search entries | **503** |
 | OS / package-manager registry rows | **11** / **60** |
 | `schema_version` | **2** |
-| verification (commands) | verified **26** / reviewed **119** / draft **203** |
+| verification (commands) | verified **26** / reviewed **119** / draft **277** |
 | verification (concepts) | reviewed **1** / draft **30** (no fake `verified`) |
-| `content_sha256` | `891d971e18ea638fe58fd008b89342205a2db52f8e8fc544f77a48b4549d8411` |
+| `content_sha256` | `92f5356ee8b6844b489f27268de35a4d69e38318384cce613bbfa5ae0aa0f0da` |
 
 ```mermaid
-pie title Command verification.status (348)
+pie title Command verification.status (422)
   "verified" : 26
   "reviewed" : 119
-  "draft" : 203
+  "draft" : 277
 ```
 
 Registry presence ≠ every command verified on that OS. Roadmap:
@@ -329,3 +329,11 @@ flowchart TB
 ## License
 
 MIT — [LICENSE](LICENSE)
+
+### Credits
+
+Examples in the commands whose `verification.sources` link to
+[tldr-pages](https://github.com/tldr-pages/tldr) are adapted from tldr-pages,
+© the tldr-pages team and contributors, licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They were reworded,
+translated to Turkish and extended; each such command links its source page.

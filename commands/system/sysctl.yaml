@@ -1,0 +1,116 @@
+schema_version: 2
+id: sysctl
+name: sysctl
+kind: executable
+category: system
+summary:
+  tr: Çekirdek parametrelerini okur ve değiştirir.
+  en: Read and change kernel parameters.
+description:
+  tr: Çalışan çekirdeğin ayarlarını (/proc/sys) gösterir ve değiştirir. -w ile yapılan değişiklik yeniden
+    başlatınca kaybolur; kalıcı için /etc/sysctl.d/ kullanılır.
+  en: Shows and changes running kernel settings (/proc/sys). Changes made with -w are lost on reboot;
+    use /etc/sysctl.d/ to persist them.
+tags:
+- system
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: procps-ng
+  debian: procps
+  ubuntu: procps
+  fedora: procps-ng
+package_refs:
+- manager: pacman
+  package: procps-ng
+  distributions:
+  - arch
+- manager: apt
+  package: procps
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: procps-ng
+  distributions:
+  - fedora
+- manager: nix
+  package: procps
+  distributions:
+  - nixos
+flags:
+- flag: -a
+  long: --all
+  meaning:
+    tr: Tüm değerleri göster.
+    en: Show all values.
+  verified: false
+- flag: -w
+  long: --write
+  meaning:
+    tr: Değer yaz.
+    en: Write a value.
+  verified: false
+- flag: -p
+  long: --load
+  takes_value: true
+  value_name: FILE
+  meaning:
+    tr: Dosyadan ayarları yükle.
+    en: Load settings from a file.
+  verified: false
+examples:
+- title:
+    tr: Değeri oku
+    en: Read a value
+  command: sysctl vm.swappiness
+  output: vm.swappiness = 60
+  explanation:
+    tr: Takas eğilimini gösterir.
+    en: Shows the swappiness value.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Değeri değiştir
+    en: Change a value
+  command: sudo sysctl -w net.ipv4.ip_forward=1
+  explanation:
+    tr: IP yönlendirmeyi açar (yeniden başlatınca sıfırlanır).
+    en: Enables IP forwarding (reset on reboot).
+  risk: caution
+- title:
+    tr: Kalıcı ayarları yükle
+    en: Load persistent settings
+  command: sudo sysctl --system
+  explanation:
+    tr: /etc/sysctl.d altındaki tüm dosyaları uygular.
+    en: Applies every file under /etc/sysctl.d.
+  risk: caution
+related:
+- modprobe
+- uname
+intent:
+  tr:
+  - çekirdek ayarı değiştir
+  - ip forwarding aç
+  - swappiness ayarla
+  - kernel parametresi
+  en:
+  - change kernel parameter
+  - enable ip forwarding
+  - set swappiness
+  - sysctl setting
+verification:
+  status: draft
+  sources:
+  - man 1 sysctl
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/sysctl.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: sysctl [OPTIONS] [VARIABLE[=VALUE]]...
+related_topics:
+- server-security-checklist

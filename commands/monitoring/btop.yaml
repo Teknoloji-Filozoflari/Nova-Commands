@@ -1,0 +1,90 @@
+schema_version: 2
+id: btop
+name: btop
+kind: executable
+category: monitoring
+summary:
+  tr: Renkli, grafikli sistem izleyici.
+  en: Graphical terminal resource monitor.
+description:
+  tr: İşlemci, bellek, disk, ağ ve süreçleri grafiklerle tek ekranda gösterir; htop'un daha görsel alternatifi.
+    Fareyle de kullanılır.
+  en: Shows CPU, memory, disks, network and processes with graphs on one screen; a more visual alternative
+    to htop. Works with the mouse.
+tags:
+- monitoring
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: btop
+  debian: btop
+  ubuntu: btop
+  fedora: btop
+package_refs:
+- manager: pacman
+  package: btop
+  distributions:
+  - arch
+- manager: apt
+  package: btop
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: btop
+  distributions:
+  - fedora
+- manager: nix
+  package: btop
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Başlat
+    en: Start
+  command: btop
+  explanation:
+    tr: Sistem izleyiciyi açar; çıkmak için q.
+    en: Opens the monitor; press q to quit.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Düşük renk
+    en: Low color
+  command: btop --low-color
+  explanation:
+    tr: Az renk destekleyen terminaller için.
+    en: For terminals with limited colors.
+  risk: safe
+related:
+- htop
+- top
+- free
+- iotop
+intent:
+  tr:
+  - sistem kaynaklarını izle
+  - görsel görev yöneticisi
+  - işlemci ve bellek grafiği
+  en:
+  - system monitor
+  - graphical task manager
+  - cpu memory graph
+verification:
+  status: draft
+  sources:
+  - man 1 btop
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/btop.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: btop [OPTIONS]
+related_topics:
+- monitoring-and-logs
+- processes

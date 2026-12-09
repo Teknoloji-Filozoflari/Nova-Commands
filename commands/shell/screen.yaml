@@ -1,0 +1,113 @@
+schema_version: 2
+id: screen
+name: screen
+kind: executable
+category: shell
+summary:
+  tr: Ayrılabilir terminal oturumları açar.
+  en: Detachable terminal sessions.
+description:
+  tr: SSH bağlantısı kopsa bile içinde çalışan programlar sürer; sonra yeniden bağlanırsın. Daha yeni
+    alternatifi tmux'tur.
+  en: Programs inside keep running even if SSH drops, and you reattach later. tmux is the newer alternative.
+tags:
+- shell
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: screen
+  debian: screen
+  ubuntu: screen
+  fedora: screen
+package_refs:
+- manager: pacman
+  package: screen
+  distributions:
+  - arch
+- manager: apt
+  package: screen
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: screen
+  distributions:
+  - fedora
+- manager: nix
+  package: screen
+  distributions:
+  - nixos
+flags:
+- flag: -S
+  takes_value: true
+  value_name: NAME
+  meaning:
+    tr: Oturuma ad ver.
+    en: Name the session.
+  verified: false
+- flag: -r
+  meaning:
+    tr: Oturuma yeniden bağlan.
+    en: Reattach to a session.
+  verified: false
+- flag: -ls
+  meaning:
+    tr: Oturumları listele.
+    en: List sessions.
+  verified: false
+examples:
+- title:
+    tr: Adlı oturum aç
+    en: Start a named session
+  command: screen -S yedek
+  explanation:
+    tr: yedek adlı oturum başlatır. Ayrılmak için Ctrl+A, sonra D.
+    en: Starts a session named yedek. Detach with Ctrl+A then D.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Oturumları listele
+    en: List sessions
+  command: screen -ls
+  explanation:
+    tr: Açık oturumları gösterir.
+    en: Shows open sessions.
+  risk: safe
+- title:
+    tr: Yeniden bağlan
+    en: Reattach
+  command: screen -r yedek
+  explanation:
+    tr: yedek oturumuna geri döner.
+    en: Returns to the yedek session.
+  risk: safe
+related:
+- tmux
+- nohup
+- ssh
+intent:
+  tr:
+  - ssh kopsa da devam etsin
+  - terminal oturumunu ayır
+  - oturuma geri bağlan
+  en:
+  - keep session after ssh disconnect
+  - detach terminal session
+  - reattach session
+verification:
+  status: draft
+  sources:
+  - man 1 screen
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/screen.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: screen [OPTIONS] [COMMAND]
+related_topics:
+- terminal-basics

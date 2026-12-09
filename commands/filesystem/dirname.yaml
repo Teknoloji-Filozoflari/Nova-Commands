@@ -1,0 +1,101 @@
+schema_version: 2
+id: dirname
+name: dirname
+kind: executable
+category: filesystem
+summary:
+  tr: Yolun klasör kısmını verir.
+  en: Strip the last component from a path.
+description:
+  tr: Bir yoldan son parçayı atar ve içinde bulunduğu klasörü yazar. Betiğin kendi klasörünü bulmak için
+    sık kullanılır.
+  en: Removes the last component of a path and prints its directory. Often used to find a script's own
+    folder.
+tags:
+- filesystem
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Klasörü al
+    en: Get the directory
+  command: dirname /etc/ssh/sshd_config
+  output: /etc/ssh
+  explanation:
+    tr: Dosyanın bulunduğu klasörü yazar.
+    en: Prints the folder that holds the file.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Betiğin klasörü
+    en: Script's own folder
+  command: cd "$(dirname "$0")"
+  explanation:
+    tr: Betik hangi klasörden çağrılırsa çağrılsın kendi klasörüne geçer.
+    en: Moves into the script's own folder wherever it was called from.
+  risk: safe
+  difficulty: intermediate
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Split-Path C:\Windows\notepad.exe -Parent
+  explanation:
+    tr: Yolun klasör kısmını verir.
+    en: Gives the folder part of the path.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- basename
+- realpath
+intent:
+  tr:
+  - yolun klasör kısmı
+  - dosyanın bulunduğu dizin
+  - betiğin klasörü
+  en:
+  - directory of path
+  - parent folder of file
+  - script directory
+verification:
+  status: draft
+  sources:
+  - man 1 dirname
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/dirname.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: dirname NAME...
+related_topics:
+- path

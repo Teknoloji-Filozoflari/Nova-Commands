@@ -1,0 +1,104 @@
+schema_version: 2
+id: xdg-open
+name: xdg-open
+kind: executable
+category: shell
+summary:
+  tr: Dosya veya bağlantıyı varsayılan uygulamayla açar.
+  en: Open a file or URL in the default app.
+description:
+  tr: 'Masaüstünde çift tıklamanın terminaldeki karşılığıdır: PDF''i belge görüntüleyicide, bağlantıyı
+    tarayıcıda açar.'
+  en: 'The terminal version of double-clicking: opens a PDF in the document viewer, a link in the browser.'
+tags:
+- shell
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: xdg-utils
+  debian: xdg-utils
+  ubuntu: xdg-utils
+  fedora: xdg-utils
+package_refs:
+- manager: pacman
+  package: xdg-utils
+  distributions:
+  - arch
+- manager: apt
+  package: xdg-utils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: xdg-utils
+  distributions:
+  - fedora
+- manager: nix
+  package: xdg-utils
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Dosyayı aç
+    en: Open a file
+  command: xdg-open rapor.pdf
+  explanation:
+    tr: PDF'i varsayılan görüntüleyicide açar.
+    en: Opens the PDF in the default viewer.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Klasörü aç
+    en: Open a folder
+  command: xdg-open .
+  explanation:
+    tr: Bulunduğun klasörü dosya yöneticisinde açar.
+    en: Opens the current folder in the file manager.
+  risk: safe
+- title:
+    tr: Bağlantıyı aç
+    en: Open a link
+  command: xdg-open https://github.com
+  explanation:
+    tr: Bağlantıyı varsayılan tarayıcıda açar.
+    en: Opens the link in the default browser.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Invoke-Item rapor.pdf
+  explanation:
+    tr: Dosyayı varsayılan uygulamayla açar (start de çalışır).
+    en: Opens the file with its default app (start works too).
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- file
+intent:
+  tr:
+  - dosyayı varsayılan uygulamayla aç
+  - klasörü dosya yöneticisinde aç
+  - terminalden pdf aç
+  - tarayıcıda aç
+  en:
+  - open file with default app
+  - open folder in file manager
+  - open pdf from terminal
+  - open url in browser
+verification:
+  status: draft
+  sources:
+  - man 1 xdg-open
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/xdg-open.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: xdg-open FILE|URL
+related_topics:
+- terminal-basics

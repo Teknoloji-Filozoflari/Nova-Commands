@@ -1,0 +1,91 @@
+schema_version: 2
+id: pidof
+name: pidof
+kind: executable
+category: processes
+summary:
+  tr: Çalışan programın süreç numarasını (PID) bulur.
+  en: Find the PID of a running program.
+description:
+  tr: Program adını tam eşleşmeyle arar ve PID'lerini yazar. Kısmi ad araması için pgrep daha esnektir.
+  en: Looks up a program by its exact name and prints its PIDs. pgrep is more flexible for partial names.
+tags:
+- processes
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: procps-ng
+  fedora: procps-ng
+package_refs:
+- manager: pacman
+  package: procps-ng
+  distributions:
+  - arch
+- manager: dnf
+  package: procps-ng
+  distributions:
+  - fedora
+flags:
+- flag: -s
+  meaning:
+    tr: Yalnız bir PID yaz.
+    en: Print a single PID only.
+  verified: false
+examples:
+- title:
+    tr: PID bul
+    en: Find PID
+  command: pidof nginx
+  output: 1243 1242 1241
+  explanation:
+    tr: nginx süreçlerinin PID'lerini yazar.
+    en: Prints the PIDs of nginx processes.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Tek PID
+    en: Single PID
+  command: pidof -s firefox
+  explanation:
+    tr: Yalnız bir PID döndürür.
+    en: Returns only one PID.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: (Get-Process notepad).Id
+  explanation:
+    tr: Sürecin PID'ini verir.
+    en: Gives the process ID.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- pgrep
+- ps
+- kill
+intent:
+  tr:
+  - programın pid'i
+  - süreç numarası bul
+  - çalışıyor mu
+  en:
+  - pid of program
+  - find process id
+  - is program running
+verification:
+  status: draft
+  sources:
+  - man 1 pidof
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/pidof.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: pidof [OPTION]... PROGRAM...
+related_topics:
+- processes

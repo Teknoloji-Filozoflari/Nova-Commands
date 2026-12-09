@@ -1,0 +1,87 @@
+schema_version: 2
+id: type
+name: type
+kind: shell_builtin
+category: shell
+summary:
+  tr: Bir adın komut, alias veya yerleşik olduğunu gösterir.
+  en: Show how a name would be run.
+description:
+  tr: Bir adın alias mı, kabuk yerleşiği mi, fonksiyon mu yoksa dosya mı olduğunu söyler. which'ten farkı
+    alias ve yerleşikleri de bilmesidir.
+  en: Tells whether a name is an alias, builtin, function or file. Unlike which it also knows aliases
+    and builtins.
+tags:
+- shell
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+shells:
+- bash
+- zsh
+flags:
+- flag: -a
+  meaning:
+    tr: Tüm eşleşmeleri göster.
+    en: Show every match.
+  verified: false
+examples:
+- title:
+    tr: Ne olduğunu öğren
+    en: Find out what it is
+  command: type ll
+  output: ll is aliased to `ls -lah'
+  explanation:
+    tr: ll'nin alias olduğunu ve neye karşılık geldiğini yazar.
+    en: Shows that ll is an alias and what it maps to.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Tüm konumlar
+    en: Every location
+  command: type -a python3
+  explanation:
+    tr: PATH'teki tüm python3 kopyalarını gösterir.
+    en: Shows every python3 on the PATH.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Get-Command ls
+  explanation:
+    tr: PowerShell'de adın neye karşılık geldiğini gösterir.
+    en: Shows what a name maps to in PowerShell.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- which
+- alias
+- whereis
+intent:
+  tr:
+  - komut alias mı
+  - komut nereden geliyor
+  - yerleşik komut mu
+  en:
+  - is it an alias
+  - where does command come from
+  - is it builtin
+verification:
+  status: draft
+  sources:
+  - 'bash: help type'
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/type.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: type [-afptP] NAME...
+related_topics:
+- path

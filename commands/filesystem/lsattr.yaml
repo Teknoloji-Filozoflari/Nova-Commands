@@ -1,0 +1,96 @@
+schema_version: 2
+id: lsattr
+name: lsattr
+kind: executable
+category: filesystem
+summary:
+  tr: Dosya sistemi özniteliklerini listeler.
+  en: List file attributes on Linux file systems.
+description:
+  tr: chattr ile konan bayrakları (i, a, e…) gösterir. root'un bile silemediği dosyanın nedenini bulmak
+    için kullanılır.
+  en: Shows flags set with chattr (i, a, e…). Used to find why even root cannot delete a file.
+tags:
+- filesystem
+risk: safe
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: e2fsprogs
+  debian: e2fsprogs
+  ubuntu: e2fsprogs
+  fedora: e2fsprogs
+package_refs:
+- manager: pacman
+  package: e2fsprogs
+  distributions:
+  - arch
+- manager: apt
+  package: e2fsprogs
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: e2fsprogs
+  distributions:
+  - fedora
+- manager: nix
+  package: e2fsprogs
+  distributions:
+  - nixos
+flags:
+- flag: -d
+  meaning:
+    tr: Dizinin içeriğini değil kendisini göster.
+    en: Show the directory itself, not its content.
+  verified: false
+- flag: -a
+  meaning:
+    tr: Gizli dosyaları da göster.
+    en: Include hidden files.
+  verified: false
+examples:
+- title:
+    tr: Öznitelikleri göster
+    en: Show attributes
+  command: lsattr /etc/resolv.conf
+  output: '----i---------e------- /etc/resolv.conf'
+  explanation:
+    tr: Dosyanın bayraklarını yazar.
+    en: Prints the file's flags.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Klasördeki dosyalar
+    en: Files in a folder
+  command: lsattr -a ~/projeler
+  explanation:
+    tr: Gizli dosyalar dahil öznitelikleri listeler.
+    en: Lists attributes including hidden files.
+  risk: safe
+related:
+- chattr
+- ls
+- stat
+intent:
+  tr:
+  - dosya öznitelikleri
+  - dosya neden silinmiyor
+  - immutable mi
+  en:
+  - file attributes
+  - why cannot delete file
+  - is file immutable
+verification:
+  status: draft
+  sources:
+  - man 1 lsattr
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/lsattr.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: lsattr [-RVadlpv] [FILE]...
+related_topics:
+- permissions

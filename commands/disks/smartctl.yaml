@@ -1,0 +1,121 @@
+schema_version: 2
+id: smartctl
+name: smartctl
+kind: executable
+category: disks
+summary:
+  tr: Disk sağlığını (S.M.A.R.T.) kontrol eder.
+  en: Check disk health with S.M.A.R.T.
+description:
+  tr: Diskin kendi sağlık kayıtlarını okur; yeniden atanmış sektörler veya hatalar diskin bozulmaya başladığını
+    gösterebilir.
+  en: Reads the disk's own health records; reallocated sectors or errors can show a disk is starting to
+    fail.
+tags:
+- disks
+risk: safe
+learning_level: advanced
+requires_elevated: true
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: smartmontools
+  debian: smartmontools
+  ubuntu: smartmontools
+  fedora: smartmontools
+package_refs:
+- manager: pacman
+  package: smartmontools
+  distributions:
+  - arch
+- manager: apt
+  package: smartmontools
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: smartmontools
+  distributions:
+  - fedora
+- manager: nix
+  package: smartmontools
+  distributions:
+  - nixos
+flags:
+- flag: -H
+  long: --health
+  meaning:
+    tr: Genel sağlık sonucu.
+    en: Overall health result.
+  verified: false
+- flag: -a
+  long: --all
+  meaning:
+    tr: Tüm bilgiler.
+    en: All information.
+  verified: false
+- flag: -t
+  long: --test
+  takes_value: true
+  value_name: TEST
+  meaning:
+    tr: Test başlat (short/long).
+    en: Start a test (short/long).
+  verified: false
+examples:
+- title:
+    tr: Sağlık durumu
+    en: Health status
+  command: sudo smartctl -H /dev/sda
+  output: 'SMART overall-health self-assessment test result: PASSED'
+  explanation:
+    tr: Diskin genel sağlık sonucunu yazar.
+    en: Prints the disk's overall health result.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Tüm bilgiler
+    en: All details
+  command: sudo smartctl -a /dev/nvme0
+  explanation:
+    tr: Model, sıcaklık, hata sayıları ve yaşam süresini gösterir.
+    en: Shows model, temperature, error counts and wear.
+  risk: safe
+- title:
+    tr: Kısa test
+    en: Short test
+  command: sudo smartctl -t short /dev/sda
+  explanation:
+    tr: Arka planda birkaç dakikalık test başlatır.
+    en: Starts a few-minute test in the background.
+  risk: caution
+related:
+- lsblk
+- fsck
+- blkid
+intent:
+  tr:
+  - disk sağlığı
+  - disk bozuluyor mu
+  - ssd ömrü
+  - smart testi
+  en:
+  - disk health
+  - is disk failing
+  - ssd wear
+  - smart test
+verification:
+  status: draft
+  sources:
+  - man 1 smartctl
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/smartctl.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: smartctl [OPTIONS] DEVICE
+related_topics:
+- storage
+- hardware-inspection

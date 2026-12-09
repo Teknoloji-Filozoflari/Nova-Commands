@@ -1,0 +1,105 @@
+schema_version: 2
+id: pstree
+name: pstree
+kind: executable
+category: processes
+summary:
+  tr: Süreçleri ağaç biçiminde gösterir.
+  en: Show running processes as a tree.
+description:
+  tr: Hangi sürecin hangisini başlattığını ağaç olarak gösterir; servislerin alt süreçlerini anlamak için
+    kullanışlıdır.
+  en: Shows which process started which as a tree; handy for understanding a service's child processes.
+tags:
+- processes
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: psmisc
+  debian: psmisc
+  ubuntu: psmisc
+  fedora: psmisc
+package_refs:
+- manager: pacman
+  package: psmisc
+  distributions:
+  - arch
+- manager: apt
+  package: psmisc
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: psmisc
+  distributions:
+  - fedora
+- manager: nix
+  package: psmisc
+  distributions:
+  - nixos
+flags:
+- flag: -p
+  long: --show-pids
+  meaning:
+    tr: PID'leri göster.
+    en: Show PIDs.
+  verified: false
+- flag: -u
+  long: --uid-changes
+  meaning:
+    tr: Kullanıcı değişimlerini göster.
+    en: Show user changes.
+  verified: false
+examples:
+- title:
+    tr: Tüm ağaç
+    en: Whole tree
+  command: pstree
+  explanation:
+    tr: Sistemdeki tüm süreç ağacını çizer.
+    en: Draws the whole process tree.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: PID'lerle
+    en: With PIDs
+  command: pstree -p $(pidof -s sshd)
+  explanation:
+    tr: sshd ve alt süreçlerini PID'leriyle gösterir.
+    en: Shows sshd and its children with PIDs.
+  risk: safe
+- title:
+    tr: Kullanıcının süreçleri
+    en: A user's processes
+  command: pstree $USER
+  explanation:
+    tr: Yalnız senin süreçlerini gösterir.
+    en: Shows only your processes.
+  risk: safe
+related:
+- ps
+- htop
+- pidof
+intent:
+  tr:
+  - süreç ağacı
+  - hangi süreç hangisini başlattı
+  - alt süreçleri göster
+  en:
+  - process tree
+  - parent child processes
+  - show child processes
+verification:
+  status: draft
+  sources:
+  - man 1 pstree
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/pstree.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: pstree [OPTIONS] [PID|USER]
+related_topics:
+- processes

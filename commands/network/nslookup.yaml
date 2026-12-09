@@ -1,0 +1,106 @@
+schema_version: 2
+id: nslookup
+name: nslookup
+kind: executable
+category: network
+summary:
+  tr: DNS kayıtlarını sorgular.
+  en: Query DNS records.
+description:
+  tr: Bir alan adının IP adresini veya bir IP'nin adını bulur. Windows'ta da vardır; ayrıntılı sorgular
+    için dig daha uygundur.
+  en: Finds a domain's IP address or an IP's name. Also exists on Windows; dig is better for detailed
+    queries.
+tags:
+- network
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: bind
+  debian: dnsutils
+  ubuntu: dnsutils
+  fedora: bind-utils
+package_refs:
+- manager: pacman
+  package: bind
+  distributions:
+  - arch
+- manager: apt
+  package: dnsutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: bind-utils
+  distributions:
+  - fedora
+examples:
+- title:
+    tr: IP adresini bul
+    en: Find the IP
+  command: nslookup example.com
+  explanation:
+    tr: Alan adının IP adreslerini yazar.
+    en: Prints the domain's IP addresses.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Başka sunucuya sor
+    en: Ask another server
+  command: nslookup example.com 1.1.1.1
+  explanation:
+    tr: Sorguyu 1.1.1.1 DNS sunucusuna gönderir.
+    en: Sends the query to the 1.1.1.1 DNS server.
+  risk: safe
+- title:
+    tr: MX kaydı
+    en: MX record
+  command: nslookup -type=MX example.com
+  explanation:
+    tr: E-posta sunucularını gösterir.
+    en: Shows the mail servers.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Resolve-DnsName example.com
+  explanation:
+    tr: PowerShell'de DNS sorgular (nslookup da vardır).
+    en: Queries DNS in PowerShell (nslookup exists too).
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- dig
+- host
+- resolvectl
+intent:
+  tr:
+  - alan adının ip'si
+  - dns sorgula
+  - site hangi ip'de
+  - mx kaydı
+  en:
+  - ip of domain
+  - dns lookup
+  - resolve hostname
+  - mx record
+verification:
+  status: draft
+  sources:
+  - man 1 nslookup
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/nslookup.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: nslookup [-type=TYPE] NAME [SERVER]
+related_topics:
+- networking-basics

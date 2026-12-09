@@ -1,0 +1,112 @@
+schema_version: 2
+id: column
+name: column
+kind: executable
+category: text
+summary:
+  tr: Girdiyi hizalı sütunlar halinde biçimlendirir.
+  en: Format input into aligned columns.
+description:
+  tr: Boşluk ya da verilen ayırıcıyla bölünmüş metni tablo gibi hizalar. CSV veya /etc/passwd gibi dosyaları
+    okunur yapar.
+  en: Aligns text split by spaces or a given separator into a table. Makes CSV files or /etc/passwd readable.
+tags:
+- text
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: util-linux
+  debian: bsdextrautils
+  ubuntu: bsdextrautils
+  fedora: util-linux
+package_refs:
+- manager: pacman
+  package: util-linux
+  distributions:
+  - arch
+- manager: apt
+  package: bsdextrautils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: util-linux
+  distributions:
+  - fedora
+- manager: nix
+  package: util-linux
+  distributions:
+  - nixos
+flags:
+- flag: -t
+  long: --table
+  meaning:
+    tr: Tablo olarak hizala.
+    en: Align as a table.
+  verified: false
+- flag: -s
+  long: --separator
+  takes_value: true
+  value_name: SEP
+  meaning:
+    tr: Girdi ayırıcısı.
+    en: Input separator.
+  verified: false
+examples:
+- title:
+    tr: Tablo yap
+    en: Make a table
+  command: mount | column -t
+  explanation:
+    tr: Çıktıyı hizalı sütunlara böler.
+    en: Splits output into aligned columns.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: CSV'yi oku
+    en: Read a CSV
+  command: column -s, -t < veriler.csv
+  explanation:
+    tr: Virgülle ayrılmış dosyayı tablo gibi gösterir.
+    en: Shows a comma-separated file as a table.
+  risk: safe
+- title:
+    tr: passwd dosyasını hizala
+    en: Align passwd
+  command: 'column -s: -t /etc/passwd'
+  explanation:
+    tr: İki nokta ile ayrılmış alanları hizalar.
+    en: Aligns colon-separated fields.
+  risk: safe
+related:
+- cut
+- awk
+- paste
+intent:
+  tr:
+  - tablo olarak göster
+  - sütunları hizala
+  - csv dosyasını okunur yap
+  - çıktıyı düzgün göster
+  en:
+  - show as table
+  - align columns
+  - pretty print csv
+  - format output in columns
+verification:
+  status: draft
+  sources:
+  - man 1 column
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/column.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: column [OPTION]... [FILE]...
+related_topics:
+- text-processing

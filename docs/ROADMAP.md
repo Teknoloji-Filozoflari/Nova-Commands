@@ -24,16 +24,16 @@ Do not treat registry rows or `draft` YAML as “full platform support.”
 
 | Metric | Value |
 |--------|------:|
-| Commands | 348 |
+| Commands | 422 |
 | Concepts | 31 (reviewed **1** / draft **30**) |
 | Tasks | 36 (`draft`) |
 | Profiles | 14 (`draft`) |
-| Search entries | 429 |
+| Search entries | 503 |
 | OS registry | 11 |
 | Package managers | 60 |
 | Catalog `schema_version` | 2 |
-| commands verified / reviewed / draft | 26 / 119 / 203 |
-| `content_sha256` | `891d971e18ea638fe58fd008b89342205a2db52f8e8fc544f77a48b4549d8411` |
+| commands verified / reviewed / draft | 26 / 119 / 277 |
+| `content_sha256` | `92f5356ee8b6844b489f27268de35a4d69e38318384cce613bbfa5ae0aa0f0da` |
 
 ## Done (honest)
 

@@ -1,0 +1,88 @@
+schema_version: 2
+id: alias
+name: alias
+kind: shell_builtin
+category: shell
+summary:
+  tr: Komutlara kısa ad tanımlar.
+  en: Define short names for commands.
+description:
+  tr: Uzun komutlara kısayol tanımlar. Kalıcı olması için tanımı ~/.bashrc veya ~/.zshrc dosyasına ekle.
+  en: Defines shortcuts for long commands. Add the definition to ~/.bashrc or ~/.zshrc to keep it.
+tags:
+- shell
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+shells:
+- bash
+- zsh
+examples:
+- title:
+    tr: Kısayol tanımla
+    en: Define a shortcut
+  command: alias ll='ls -lah'
+  explanation:
+    tr: ll yazınca ls -lah çalışır.
+    en: Typing ll runs ls -lah.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Tanımları listele
+    en: List aliases
+  command: alias
+  explanation:
+    tr: Tüm tanımlı kısayolları gösterir.
+    en: Shows every defined alias.
+  risk: safe
+- title:
+    tr: Kalıcı yap
+    en: Make it permanent
+  command: echo "alias gs='git status'" >> ~/.bashrc
+  explanation:
+    tr: Kısayolu sonraki oturumlar için kaydeder.
+    en: Saves the alias for later sessions.
+  risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Set-Alias np notepad
+  explanation:
+    tr: PowerShell'de kısa ad tanımlar.
+    en: Defines a short name in PowerShell.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- type
+- source
+- bash
+- zsh
+intent:
+  tr:
+  - komuta kısayol ver
+  - kısa komut tanımla
+  - alias oluştur
+  - kalıcı alias
+  en:
+  - create command shortcut
+  - define alias
+  - permanent alias
+verification:
+  status: draft
+  sources:
+  - 'bash: help alias'
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/alias.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: alias [NAME[=VALUE]]...
+related_topics:
+- terminal-basics

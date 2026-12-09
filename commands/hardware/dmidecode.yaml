@@ -1,0 +1,123 @@
+schema_version: 2
+id: dmidecode
+name: dmidecode
+kind: executable
+category: hardware
+summary:
+  tr: BIOS'tan donanım bilgisi okur.
+  en: Read hardware info from the BIOS (DMI).
+description:
+  tr: Anakart modeli, BIOS sürümü, seri numarası ve takılı RAM modülleri gibi bilgileri BIOS tablolarından
+    okur.
+  en: Reads motherboard model, BIOS version, serial number and installed RAM modules from the BIOS tables.
+tags:
+- hardware
+risk: safe
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: dmidecode
+  debian: dmidecode
+  ubuntu: dmidecode
+  fedora: dmidecode
+package_refs:
+- manager: pacman
+  package: dmidecode
+  distributions:
+  - arch
+- manager: apt
+  package: dmidecode
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: dmidecode
+  distributions:
+  - fedora
+- manager: nix
+  package: dmidecode
+  distributions:
+  - nixos
+flags:
+- flag: -t
+  long: --type
+  takes_value: true
+  value_name: TYPE
+  meaning:
+    tr: Yalnız bu türü göster (memory, bios, system…).
+    en: Show only this type (memory, bios, system…).
+  verified: false
+- flag: -s
+  long: --string
+  takes_value: true
+  value_name: KEYWORD
+  meaning:
+    tr: Tek bir değeri yaz.
+    en: Print a single value.
+  verified: false
+examples:
+- title:
+    tr: RAM modülleri
+    en: RAM modules
+  command: sudo dmidecode -t memory
+  explanation:
+    tr: Takılı bellek modüllerini, boyut ve hızlarıyla listeler.
+    en: Lists installed memory modules with size and speed.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: BIOS sürümü
+    en: BIOS version
+  command: sudo dmidecode -s bios-version
+  explanation:
+    tr: BIOS sürümünü yazar.
+    en: Prints the BIOS version.
+  risk: safe
+- title:
+    tr: Model
+    en: Model
+  command: sudo dmidecode -s system-product-name
+  explanation:
+    tr: Bilgisayarın modelini yazar.
+    en: Prints the computer model.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Get-CimInstance Win32_BIOS
+  explanation:
+    tr: Windows'ta BIOS bilgisini gösterir.
+    en: Shows BIOS info on Windows.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- lshw
+- lscpu
+- lspci
+intent:
+  tr:
+  - kaç ram takılı
+  - bios sürümü
+  - anakart modeli
+  - seri numarası
+  en:
+  - installed ram modules
+  - bios version
+  - motherboard model
+  - serial number
+verification:
+  status: draft
+  sources:
+  - man 1 dmidecode
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/dmidecode.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: dmidecode [OPTIONS]
+related_topics:
+- hardware-inspection

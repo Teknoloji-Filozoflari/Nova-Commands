@@ -1,0 +1,112 @@
+schema_version: 2
+id: shellcheck
+name: shellcheck
+kind: executable
+category: development
+summary:
+  tr: Kabuk betiklerindeki hataları bulur.
+  en: Find bugs in shell scripts.
+description:
+  tr: bash/sh betiklerini çalıştırmadan inceler; tırnaksız değişken, yanlış koşul gibi yaygın hataları
+    açıklamasıyla gösterir.
+  en: Analyzes bash/sh scripts without running them and explains common mistakes like unquoted variables
+    or wrong conditions.
+tags:
+- development
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: shellcheck
+  debian: shellcheck
+  ubuntu: shellcheck
+  fedora: ShellCheck
+package_refs:
+- manager: pacman
+  package: shellcheck
+  distributions:
+  - arch
+- manager: apt
+  package: shellcheck
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: ShellCheck
+  distributions:
+  - fedora
+- manager: nix
+  package: shellcheck
+  distributions:
+  - nixos
+flags:
+- flag: -s
+  long: --shell
+  takes_value: true
+  value_name: SHELL
+  meaning:
+    tr: Kabuk türü (sh, bash, dash, ksh).
+    en: Shell dialect (sh, bash, dash, ksh).
+  verified: false
+- flag: -e
+  long: --exclude
+  takes_value: true
+  value_name: CODE
+  meaning:
+    tr: Bu uyarı kodlarını atla.
+    en: Skip these warning codes.
+  verified: false
+examples:
+- title:
+    tr: Betiği denetle
+    en: Check a script
+  command: shellcheck yedekle.sh
+  explanation:
+    tr: Sorunları satır numarası ve SC kodlarıyla listeler.
+    en: Lists problems with line numbers and SC codes.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: sh olarak denetle
+    en: Check as sh
+  command: shellcheck -s sh kur.sh
+  explanation:
+    tr: POSIX sh uyumluluğunu denetler.
+    en: Checks POSIX sh compatibility.
+  risk: safe
+- title:
+    tr: Tüm betikler
+    en: All scripts
+  command: shellcheck scripts/*.sh
+  explanation:
+    tr: Klasördeki tüm betikleri denetler.
+    en: Checks every script in the folder.
+  risk: safe
+related:
+- bash
+- zsh
+intent:
+  tr:
+  - betikte hata bul
+  - bash betiğini denetle
+  - shell script lint
+  en:
+  - lint shell script
+  - check bash script
+  - find bugs in script
+verification:
+  status: draft
+  sources:
+  - man 1 shellcheck
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/shellcheck.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: shellcheck [OPTIONS] FILE...
+related_topics:
+- debugging

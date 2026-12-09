@@ -1,0 +1,105 @@
+schema_version: 2
+id: nano
+name: nano
+kind: executable
+category: development
+summary:
+  tr: Basit terminal metin düzenleyicisi.
+  en: Simple terminal text editor.
+description:
+  tr: Yeni başlayanlar için en kolay terminal düzenleyicisi; kısayollar altta yazar. Ctrl+O kaydeder,
+    Ctrl+X çıkar.
+  en: The easiest terminal editor for beginners; shortcuts are listed at the bottom. Ctrl+O saves, Ctrl+X
+    exits.
+tags:
+- development
+risk: caution
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: nano
+  debian: nano
+  ubuntu: nano
+  fedora: nano
+package_refs:
+- manager: pacman
+  package: nano
+  distributions:
+  - arch
+- manager: apt
+  package: nano
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: nano
+  distributions:
+  - fedora
+- manager: nix
+  package: nano
+  distributions:
+  - nixos
+flags:
+- flag: -l
+  long: --linenumbers
+  meaning:
+    tr: Satır numaralarını göster.
+    en: Show line numbers.
+  verified: false
+examples:
+- title:
+    tr: Dosya aç
+    en: Open a file
+  command: nano notlar.txt
+  explanation:
+    tr: Dosyayı düzenlemek için açar; yoksa oluşturur.
+    en: Opens the file for editing; creates it if missing.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Sistem dosyası
+    en: System file
+  command: sudo nano /etc/hosts
+  explanation:
+    tr: Yönetici izniyle sistem dosyasını düzenler.
+    en: Edits a system file with admin rights.
+  risk: dangerous
+- title:
+    tr: Satıra git
+    en: Go to a line
+  command: nano +25 betik.sh
+  explanation:
+    tr: Dosyayı 25. satırda açar.
+    en: Opens the file at line 25.
+  risk: caution
+related:
+- vim
+- nvim
+- helix
+intent:
+  tr:
+  - dosya düzenle
+  - kolay metin editörü
+  - terminalde dosya düzenle
+  - nano nasıl kaydedilir
+  en:
+  - edit file
+  - easy text editor
+  - edit file in terminal
+  - how to save in nano
+verification:
+  status: draft
+  sources:
+  - man 1 nano
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/nano.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: nano [OPTIONS] [FILE]
+related_topics:
+- terminal-basics

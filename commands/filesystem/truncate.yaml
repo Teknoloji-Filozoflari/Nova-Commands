@@ -1,0 +1,99 @@
+schema_version: 2
+id: truncate
+name: truncate
+kind: executable
+category: filesystem
+summary:
+  tr: Dosyayı belirli bir boyuta kısaltır veya büyütür.
+  en: Shrink or extend a file to a size.
+description:
+  tr: Dosyanın boyutunu doğrudan ayarlar. -s 0 içeriği tamamen siler ama dosyayı silmez; büyük log dosyalarını
+    boşaltmak için kullanılır.
+  en: Sets a file's size directly. -s 0 empties the content but keeps the file; used to empty large log
+    files.
+tags:
+- filesystem
+risk: dangerous
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -s
+  long: --size
+  takes_value: true
+  value_name: SIZE
+  meaning:
+    tr: Yeni boyut (0, 10M, +1G…).
+    en: New size (0, 10M, +1G…).
+  verified: false
+examples:
+- title:
+    tr: Log dosyasını boşalt
+    en: Empty a log file
+  command: truncate -s 0 uygulama.log
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. İçerik geri gelmez.'
+    en: 'No output: it stays silent on success. The content cannot be recovered.'
+  explanation:
+    tr: İçeriği siler, dosya ve izinleri kalır.
+    en: Deletes the content; the file and its permissions stay.
+  risk: dangerous
+  difficulty: beginner
+- title:
+    tr: Boş dosya oluştur
+    en: Create a sized file
+  command: truncate -s 1G disk.img
+  explanation:
+    tr: 1 GB'lık seyrek (yer kaplamayan) dosya oluşturur.
+    en: Creates a 1 GB sparse file that takes no real space yet.
+  risk: caution
+related:
+- dd
+- rm
+- du
+intent:
+  tr:
+  - log dosyasını boşalt
+  - dosyanın içini temizle
+  - dosya boyutunu ayarla
+  - boş disk imajı oluştur
+  en:
+  - empty a log file
+  - clear file content
+  - set file size
+  - create sparse file
+verification:
+  status: draft
+  sources:
+  - man 1 truncate
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/truncate.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: truncate -s SIZE FILE...
+related_topics:
+- storage
