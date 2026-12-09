@@ -1,0 +1,93 @@
+schema_version: 2
+id: iw
+name: iw
+kind: executable
+category: network
+summary:
+  tr: Kablosuz ağ aygıtlarını yönetir.
+  en: Show and manage wireless devices.
+description:
+  tr: Wi-Fi kartlarının bağlantı durumunu, sinyal gücünü ve çevredeki ağları gösterir. Tarama için root
+    gerekir; günlük bağlantı için nmcli daha kolaydır.
+  en: Shows Wi-Fi card link status, signal strength and nearby networks. Scanning needs root; nmcli is
+    easier for everyday connecting.
+tags:
+- network
+risk: safe
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: iw
+  debian: iw
+  ubuntu: iw
+  fedora: iw
+package_refs:
+- manager: pacman
+  package: iw
+  distributions:
+  - arch
+- manager: apt
+  package: iw
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: iw
+  distributions:
+  - fedora
+- manager: nix
+  package: iw
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Kablosuz aygıtlar
+    en: Wireless devices
+  command: iw dev
+  explanation:
+    tr: Wi-Fi arayüzlerini listeler.
+    en: Lists Wi-Fi interfaces.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Bağlantı durumu
+    en: Link status
+  command: iw dev wlan0 link
+  explanation:
+    tr: Bağlı ağı, sinyal gücünü ve hızı gösterir.
+    en: Shows the connected network, signal and bitrate.
+  risk: safe
+- title:
+    tr: Ağları tara
+    en: Scan networks
+  command: sudo iw dev wlan0 scan | grep SSID
+  explanation:
+    tr: Çevredeki ağların adlarını listeler.
+    en: Lists the names of nearby networks.
+  risk: safe
+related:
+- nmcli
+- ip
+- ethtool
+intent:
+  tr:
+  - wifi sinyal gücü
+  - kablosuz ağları tara
+  - wifi kartı bilgisi
+  en:
+  - wifi signal strength
+  - scan wireless networks
+  - wifi interface info
+verification:
+  status: draft
+  sources:
+  - man 1 iw
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/iw.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: iw [OPTIONS] COMMAND
+related_topics:
+- networking-basics

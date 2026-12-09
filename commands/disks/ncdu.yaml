@@ -1,0 +1,109 @@
+schema_version: 2
+id: ncdu
+name: ncdu
+kind: executable
+category: disks
+summary:
+  tr: Disk kullanımını etkileşimli gösterir.
+  en: Interactive disk usage analyzer.
+description:
+  tr: Klasörleri boyuta göre sıralar, oklarla gezinirsin ve d ile silebilirsin. Diski neyin doldurduğunu
+    bulmanın en hızlı yolu.
+  en: Sorts folders by size; browse with arrow keys and delete with d. The quickest way to find what fills
+    the disk.
+tags:
+- disks
+risk: caution
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: ncdu
+  debian: ncdu
+  ubuntu: ncdu
+  fedora: ncdu
+package_refs:
+- manager: pacman
+  package: ncdu
+  distributions:
+  - arch
+- manager: apt
+  package: ncdu
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: ncdu
+  distributions:
+  - fedora
+- manager: nix
+  package: ncdu
+  distributions:
+  - nixos
+flags:
+- flag: -x
+  meaning:
+    tr: Diğer dosya sistemlerine geçme.
+    en: Stay on one file system.
+  verified: false
+- flag: -r
+  meaning:
+    tr: Salt okunur (silmeyi kapatır).
+    en: Read-only (disables delete).
+  verified: false
+examples:
+- title:
+    tr: Ev klasörünü tara
+    en: Scan home
+  command: ncdu ~
+  explanation:
+    tr: Ev klasöründe neyin yer kapladığını gösterir.
+    en: Shows what takes space in your home folder.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Tüm sistemi tara
+    en: Scan the system
+  command: sudo ncdu -x /
+  explanation:
+    tr: Kök dosya sistemini diğer bağlamalara geçmeden tarar.
+    en: Scans the root file system without crossing mounts.
+  risk: safe
+- title:
+    tr: Salt okunur
+    en: Read-only
+  command: ncdu -r /var/log
+  explanation:
+    tr: Silme tuşu kapalı tarar.
+    en: Scans with deletion disabled.
+  risk: safe
+related:
+- du
+- df
+- find
+intent:
+  tr:
+  - disk neden dolu
+  - en büyük klasörler
+  - yer kaplayan dosyalar
+  - disk kullanımı
+  en:
+  - why is disk full
+  - largest folders
+  - what uses disk space
+  - disk usage analyzer
+verification:
+  status: draft
+  sources:
+  - man 1 ncdu
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/ncdu.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: ncdu [OPTIONS] [DIR]
+related_topics:
+- storage

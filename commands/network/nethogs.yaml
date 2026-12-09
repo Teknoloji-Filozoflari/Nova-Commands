@@ -1,0 +1,85 @@
+schema_version: 2
+id: nethogs
+name: nethogs
+kind: executable
+category: network
+summary:
+  tr: Ağ kullanımını program bazında gösterir.
+  en: Bandwidth usage per process.
+description:
+  tr: Hangi programın ne kadar indirip yüklediğini canlı gösterir; interneti yavaşlatan programı bulmak
+    için kullanılır.
+  en: Shows live how much each program downloads and uploads; used to find what is slowing the internet.
+tags:
+- network
+risk: safe
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: nethogs
+  debian: nethogs
+  ubuntu: nethogs
+  fedora: nethogs
+package_refs:
+- manager: pacman
+  package: nethogs
+  distributions:
+  - arch
+- manager: apt
+  package: nethogs
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: nethogs
+  distributions:
+  - fedora
+- manager: nix
+  package: nethogs
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Programları izle
+    en: Watch programs
+  command: sudo nethogs
+  explanation:
+    tr: Programları ağ kullanımına göre sıralar.
+    en: Sorts programs by network use.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Arayüz seç
+    en: Pick an interface
+  command: sudo nethogs wlan0
+  explanation:
+    tr: Yalnız Wi-Fi trafiğini gösterir.
+    en: Shows Wi-Fi traffic only.
+  risk: safe
+related:
+- iftop
+- ss
+- htop
+intent:
+  tr:
+  - interneti hangi program kullanıyor
+  - program bazında ağ kullanımı
+  - indirme yapan program
+  en:
+  - which program uses internet
+  - bandwidth per process
+  - what is using network
+verification:
+  status: draft
+  sources:
+  - man 1 nethogs
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/nethogs.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: nethogs [OPTIONS] [DEVICE]...
+related_topics:
+- networking-basics
+- monitoring-and-logs

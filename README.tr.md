@@ -36,23 +36,23 @@ dürüstlüğü digest’i güncelleyebilir.
 
 | Metrik | Değer |
 |--------|------:|
-| Komut | **348** |
+| Komut | **422** |
 | Konsept makalesi | **31** |
 | Görev (`tasks/`) | **36** (hepsi `draft`) |
 | Profil (`profiles/`) | **14** (hepsi `draft`) |
-| Arama girdisi | **429** |
+| Arama girdisi | **503** |
 | OS kaydı | **11** |
 | Paket yöneticisi kaydı | **60** |
 | `schema_version` | **2** |
-| `verification` (komut) | verified **26** / reviewed **119** / draft **203** |
+| `verification` (komut) | verified **26** / reviewed **119** / draft **277** |
 | `verification` (konsept) | reviewed **1** / draft **30** (sahte `verified` yok) |
-| `content_sha256` | `891d971e18ea638fe58fd008b89342205a2db52f8e8fc544f77a48b4549d8411` |
+| `content_sha256` | `92f5356ee8b6844b489f27268de35a4d69e38318384cce613bbfa5ae0aa0f0da` |
 
 ```mermaid
-pie title Komut verification.status (348)
+pie title Komut verification.status (422)
   "verified" : 26
   "reviewed" : 119
-  "draft" : 203
+  "draft" : 277
 ```
 
 Kayıt defterinde bir OS/PM id’si olması, o platformda her komutun doğrulandığı
@@ -329,3 +329,11 @@ flowchart TB
 ## Lisans
 
 MIT — [LICENSE](LICENSE)
+
+### Teşekkür ve kaynaklar
+
+`verification.sources` alanında [tldr-pages](https://github.com/tldr-pages/tldr)
+bağlantısı olan komutlardaki örnekler tldr-pages'ten uyarlanmıştır
+(© tldr-pages ekibi ve katkıcıları,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Örnekler yeniden
+yazıldı, Türkçeye çevrildi ve genişletildi; her komut kaynak sayfasına bağlantı verir.

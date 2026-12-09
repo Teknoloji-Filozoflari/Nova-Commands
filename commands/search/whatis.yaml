@@ -1,0 +1,87 @@
+schema_version: 2
+id: whatis
+name: whatis
+kind: executable
+category: search
+summary:
+  tr: Bir komutun tek satırlık açıklamasını gösterir.
+  en: Show the one-line description of a command.
+description:
+  tr: Kılavuz sayfasının özet satırını yazar; bir komutun ne işe yaradığını hızlıca öğrenmek için kullanılır.
+  en: Prints the summary line of a manual page; a quick way to learn what a command does.
+tags:
+- search
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: man-db
+  debian: man-db
+  ubuntu: man-db
+  fedora: man-db
+package_refs:
+- manager: pacman
+  package: man-db
+  distributions:
+  - arch
+- manager: apt
+  package: man-db
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: man-db
+  distributions:
+  - fedora
+- manager: nix
+  package: man-db
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Ne işe yarar
+    en: What does it do
+  command: whatis tar
+  output: tar (1)              - an archiving utility
+  explanation:
+    tr: tar'ın kısa açıklamasını yazar.
+    en: Prints tar's short description.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Birkaç komut
+    en: Several commands
+  command: whatis ls cp mv
+  explanation:
+    tr: Her biri için bir satır yazar.
+    en: Prints one line for each.
+  risk: safe
+related:
+- man
+- apropos
+- which
+intent:
+  tr:
+  - bu komut ne işe yarar
+  - komut açıklaması
+  - kısa açıklama
+  en:
+  - what does command do
+  - command description
+  - short description
+verification:
+  status: draft
+  sources:
+  - man 1 whatis
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/whatis.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: whatis NAME...
+related_topics:
+- terminal-basics

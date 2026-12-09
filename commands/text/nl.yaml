@@ -1,0 +1,112 @@
+schema_version: 2
+id: nl
+name: nl
+kind: executable
+category: text
+summary:
+  tr: Satırları numaralandırarak yazar.
+  en: Number lines of files.
+description:
+  tr: Dosyayı satır numaralarıyla yazar. Varsayılan olarak boş satırları numaralamaz; -ba ile tüm satırlar
+    numaralanır.
+  en: Prints a file with line numbers. By default blank lines are not numbered; -ba numbers every line.
+tags:
+- text
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -b
+  long: --body-numbering
+  takes_value: true
+  value_name: STYLE
+  meaning:
+    tr: 'Hangi satırların numaralanacağı (a: hepsi, t: boş olmayanlar).'
+    en: 'Which lines to number (a: all, t: non-empty).'
+  verified: false
+- flag: -w
+  long: --number-width
+  takes_value: true
+  value_name: N
+  meaning:
+    tr: Numara sütununun genişliği.
+    en: Width of the number column.
+  verified: false
+examples:
+- title:
+    tr: Satırları numarala
+    en: Number lines
+  command: nl notlar.txt
+  explanation:
+    tr: Boş olmayan satırları numaralar.
+    en: Numbers non-empty lines.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Boşlar dahil numarala
+    en: Number blank lines too
+  command: nl -ba notlar.txt
+  explanation:
+    tr: Boş satırlar dahil her satıra numara verir.
+    en: Numbers every line, blanks included.
+  risk: safe
+- title:
+    tr: Komut çıktısını numarala
+    en: Number command output
+  command: ls | nl
+  explanation:
+    tr: Listeye sıra numarası ekler.
+    en: Adds sequence numbers to a listing.
+  risk: safe
+related:
+- cat
+- wc
+- less
+intent:
+  tr:
+  - satır numarası ekle
+  - satırları numarala
+  - dosyayı numaralı göster
+  en:
+  - add line numbers
+  - number lines
+  - show file with line numbers
+verification:
+  status: draft
+  sources:
+  - man 1 nl
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/nl.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: nl [OPTION]... [FILE]...
+related_topics:
+- text-processing

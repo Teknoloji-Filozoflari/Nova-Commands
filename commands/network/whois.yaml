@@ -1,0 +1,97 @@
+schema_version: 2
+id: whois
+name: whois
+kind: executable
+category: network
+summary:
+  tr: Alan adı ve IP kayıt bilgilerini gösterir.
+  en: Look up domain and IP registration info.
+description:
+  tr: Bir alan adının kayıt şirketini, bitiş tarihini ve ad sunucularını ya da bir IP bloğunun sahibini
+    gösterir.
+  en: Shows a domain's registrar, expiry date and name servers, or who owns an IP block.
+tags:
+- network
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: whois
+  debian: whois
+  ubuntu: whois
+  fedora: whois
+package_refs:
+- manager: pacman
+  package: whois
+  distributions:
+  - arch
+- manager: apt
+  package: whois
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: whois
+  distributions:
+  - fedora
+- manager: nix
+  package: whois
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Alan adı bilgisi
+    en: Domain info
+  command: whois example.com
+  explanation:
+    tr: Kayıt bilgilerini yazar.
+    en: Prints registration info.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Bitiş tarihi
+    en: Expiry date
+  command: whois example.com | grep -i expir
+  explanation:
+    tr: Alan adının ne zaman sona ereceğini gösterir.
+    en: Shows when the domain expires.
+  risk: safe
+- title:
+    tr: IP sahibi
+    en: IP owner
+  command: whois 8.8.8.8
+  explanation:
+    tr: IP bloğunun hangi kuruma ait olduğunu gösterir.
+    en: Shows which organization owns the IP block.
+  risk: safe
+related:
+- dig
+- nslookup
+- host
+intent:
+  tr:
+  - alan adı kimin
+  - domain bitiş tarihi
+  - ip kimin
+  - domain sorgula
+  en:
+  - domain owner
+  - domain expiry date
+  - who owns ip
+  - whois lookup
+verification:
+  status: draft
+  sources:
+  - man 1 whois
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/whois.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: whois [OPTIONS] OBJECT
+related_topics:
+- networking-basics

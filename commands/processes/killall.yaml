@@ -1,0 +1,129 @@
+schema_version: 2
+id: killall
+name: killall
+kind: executable
+category: processes
+summary:
+  tr: Süreçleri adlarıyla sonlandırır.
+  en: Kill processes by name.
+description:
+  tr: Verilen adla çalışan tüm süreçlere sinyal gönderir. PID bulmaya gerek kalmaz ama aynı adlı her şeyi
+    etkiler.
+  en: Sends a signal to every process with the given name. No PID lookup needed, but it hits everything
+    with that name.
+tags:
+- processes
+risk: caution
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: psmisc
+  debian: psmisc
+  ubuntu: psmisc
+  fedora: psmisc
+package_refs:
+- manager: pacman
+  package: psmisc
+  distributions:
+  - arch
+- manager: apt
+  package: psmisc
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: psmisc
+  distributions:
+  - fedora
+- manager: nix
+  package: psmisc
+  distributions:
+  - nixos
+flags:
+- flag: -i
+  long: --interactive
+  meaning:
+    tr: Her süreç için onay iste.
+    en: Ask before each process.
+  verified: false
+- flag: -s
+  long: --signal
+  takes_value: true
+  value_name: SIGNAL
+  meaning:
+    tr: Gönderilecek sinyal.
+    en: Signal to send.
+  verified: false
+- flag: -u
+  long: --user
+  takes_value: true
+  value_name: USER
+  meaning:
+    tr: Yalnız bu kullanıcının süreçleri.
+    en: Only this user's processes.
+  verified: false
+examples:
+- title:
+    tr: Adla kapat
+    en: Close by name
+  command: killall firefox
+  explanation:
+    tr: Tüm firefox süreçlerine kapanma sinyali gönderir.
+    en: Sends a terminate signal to every firefox process.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Sorarak kapat
+    en: Ask first
+  command: killall -i python3
+  explanation:
+    tr: Her python3 süreci için onay ister.
+    en: Asks before each python3 process.
+  risk: caution
+- title:
+    tr: Zorla kapat
+    en: Force kill
+  command: killall -9 donan_uygulama
+  explanation:
+    tr: Yanıt vermeyen süreci zorla öldürür; kaydedilmemiş veri kaybolur.
+    en: Force-kills an unresponsive process; unsaved data is lost.
+  risk: dangerous
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Stop-Process -Name notepad
+  explanation:
+    tr: Adıyla süreçleri kapatır.
+    en: Stops processes by name.
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- kill
+- pkill
+- pidof
+- ps
+intent:
+  tr:
+  - programı adıyla kapat
+  - donan uygulamayı öldür
+  - tüm süreçleri kapat
+  en:
+  - kill by name
+  - kill frozen app
+  - close all instances
+verification:
+  status: draft
+  sources:
+  - man 1 killall
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/killall.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: killall [OPTION]... NAME...
+related_topics:
+- processes

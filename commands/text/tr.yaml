@@ -1,0 +1,134 @@
+schema_version: 2
+id: tr
+name: tr
+kind: executable
+category: text
+summary:
+  tr: Karakterleri çevirir veya siler.
+  en: Translate or delete characters.
+description:
+  tr: Standart girdiden okur; karakter kümelerini birbirine çevirir, siler veya tekrarları sıkıştırır.
+    Dosya adı almaz, girdiyi boru ya da < ile verirsin.
+  en: 'Reads standard input; maps one character set to another, deletes characters or squeezes repeats.
+    Takes no file name: feed it with a pipe or <.'
+tags:
+- text
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -d
+  long: --delete
+  meaning:
+    tr: SET1 karakterlerini sil.
+    en: Delete characters in SET1.
+  verified: false
+- flag: -s
+  long: --squeeze-repeats
+  meaning:
+    tr: Tekrarlanan karakteri teke indir.
+    en: Squeeze repeated characters into one.
+  verified: false
+- flag: -c
+  long: --complement
+  meaning:
+    tr: SET1'in tümleyenini kullan.
+    en: Use the complement of SET1.
+  verified: false
+examples:
+- title:
+    tr: Büyük harfe çevir
+    en: To uppercase
+  command: echo 'merhaba' | tr 'a-z' 'A-Z'
+  output: MERHABA
+  explanation:
+    tr: Küçük harfleri büyük harfe çevirir.
+    en: Turns lowercase letters into uppercase.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Karakter sil
+    en: Delete characters
+  command: tr -d '\r' < windows.txt > unix.txt
+  explanation:
+    tr: Windows satır sonlarındaki \r karakterlerini siler.
+    en: Removes the \r characters of Windows line endings.
+  risk: safe
+- title:
+    tr: Boşlukları sıkıştır
+    en: Squeeze spaces
+  command: echo 'a    b' | tr -s ' '
+  output: a b
+  explanation:
+    tr: Art arda gelen boşlukları teke indirir.
+    en: Squeezes runs of spaces into one.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: '''merhaba''.ToUpper()'
+  explanation:
+    tr: PowerShell'de metin yöntemleriyle aynı iş yapılır.
+    en: PowerShell does the same with string methods.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- sed
+- cut
+- awk
+intent:
+  tr:
+  - harfleri büyük yap
+  - karakter değiştir
+  - karakter sil
+  - boşlukları sıkıştır
+  - küçük harfe çevir
+  en:
+  - uppercase text
+  - replace characters
+  - delete characters
+  - squeeze spaces
+  - lowercase text
+verification:
+  status: draft
+  sources:
+  - man 1 tr
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/tr.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: tr [OPTION]... SET1 [SET2]
+related_topics:
+- text-processing
+- shell-pipes-redirection

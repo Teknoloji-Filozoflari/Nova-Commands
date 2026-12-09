@@ -1,0 +1,118 @@
+schema_version: 2
+id: sha256sum
+name: sha256sum
+kind: executable
+category: text
+summary:
+  tr: SHA-256 özetini hesaplar veya doğrular.
+  en: Compute or check SHA-256 checksums.
+description:
+  tr: İndirdiğin dosyanın bozulmadığını veya değiştirilmediğini, yayıncının verdiği özetle karşılaştırarak
+    doğrulamanı sağlar.
+  en: Lets you confirm a downloaded file is intact and unchanged by comparing it to the publisher's checksum.
+tags:
+- text
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -c
+  long: --check
+  meaning:
+    tr: Dosyadaki özetleri doğrula.
+    en: Check sums listed in a file.
+  verified: false
+examples:
+- title:
+    tr: Özet hesapla
+    en: Compute checksum
+  command: sha256sum ubuntu.iso
+  output_note:
+    tr: 64 karakterlik onaltılık özet ve dosya adı yazar. Yayıncının verdiği özetle aynı olmalı.
+    en: Prints a 64-character hex digest and the file name. It must match the publisher's checksum.
+  explanation:
+    tr: Dosyanın SHA-256 özetini yazar.
+    en: Prints the file's SHA-256 checksum.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Listeyi doğrula
+    en: Check a list
+  command: sha256sum -c SHA256SUMS
+  explanation:
+    tr: Listedeki her dosya için OK veya FAILED yazar.
+    en: Prints OK or FAILED for each file in the list.
+  risk: safe
+- title:
+    tr: Özet listesi oluştur
+    en: Create a list
+  command: sha256sum *.tar.gz > SHA256SUMS
+  explanation:
+    tr: Birden çok dosyanın özetini kaydeder.
+    en: Saves checksums of several files.
+  risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Get-FileHash ubuntu.iso -Algorithm SHA256
+  explanation:
+    tr: Windows'ta dosya özetini hesaplar.
+    en: Computes a file hash on Windows.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- md5sum
+- gpg
+- openssl
+intent:
+  tr:
+  - dosya özetini kontrol et
+  - sha256 hesapla
+  - indirilen dosyayı doğrula
+  - checksum kontrolü
+  - iso doğrula
+  en:
+  - verify checksum
+  - sha256 of file
+  - verify download
+  - check file integrity
+  - verify iso
+verification:
+  status: draft
+  sources:
+  - man 1 sha256sum
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/sha256sum.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: sha256sum [OPTION]... [FILE]...
+related_topics:
+- server-security-checklist

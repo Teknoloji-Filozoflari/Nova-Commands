@@ -1,0 +1,96 @@
+schema_version: 2
+id: sleep
+name: sleep
+kind: executable
+category: shell
+summary:
+  tr: Belirtilen süre kadar bekler.
+  en: Pause for a given time.
+description:
+  tr: Betiklerde işlemler arasında bekleme ekler. Saniye varsayılandır; m, h, d ekleri kullanılabilir.
+  en: Adds a pause between steps in scripts. Seconds by default; m, h and d suffixes work.
+tags:
+- shell
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: 5 saniye bekle
+    en: Wait 5 seconds
+  command: sleep 5
+  explanation:
+    tr: 5 saniye bekler.
+    en: Waits 5 seconds.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Bekleyip çalıştır
+    en: Wait then run
+  command: sleep 10m && notify-send 'Çay hazır'
+  explanation:
+    tr: 10 dakika sonra bildirim gösterir.
+    en: Shows a notification after 10 minutes.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Start-Sleep -Seconds 5
+  explanation:
+    tr: 5 saniye bekler.
+    en: Waits 5 seconds.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- at
+- watch
+- timeout
+intent:
+  tr:
+  - bekle
+  - betikte bekleme ekle
+  - birkaç saniye dur
+  en:
+  - wait seconds
+  - pause script
+  - delay command
+verification:
+  status: draft
+  sources:
+  - man 1 sleep
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/sleep.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: sleep NUMBER[SUFFIX]...

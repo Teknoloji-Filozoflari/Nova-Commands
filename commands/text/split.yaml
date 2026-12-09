@@ -1,0 +1,125 @@
+schema_version: 2
+id: split
+name: split
+kind: executable
+category: text
+summary:
+  tr: Dosyayı parçalara böler.
+  en: Split a file into pieces.
+description:
+  tr: Büyük bir dosyayı satır sayısına veya boyuta göre xaa, xab… adlı parçalara ayırır. Parçalar cat
+    ile yeniden birleşir.
+  en: Splits a large file by line count or size into pieces named xaa, xab… Join them back with cat.
+tags:
+- text
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -l
+  long: --lines
+  takes_value: true
+  value_name: N
+  meaning:
+    tr: Her parçadaki satır sayısı.
+    en: Lines per piece.
+  verified: false
+- flag: -b
+  long: --bytes
+  takes_value: true
+  value_name: SIZE
+  meaning:
+    tr: Her parçanın boyutu (ör. 100M).
+    en: Size of each piece (e.g. 100M).
+  verified: false
+- flag: -n
+  long: --number
+  takes_value: true
+  value_name: N
+  meaning:
+    tr: Dosyayı N eşit parçaya böl.
+    en: Split into N equal pieces.
+  verified: false
+examples:
+- title:
+    tr: Satıra göre böl
+    en: Split by lines
+  command: split -l 1000 kayit.log parca_
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır. Parçaları ls ile gör.'
+    en: 'No output: it stays silent on success. List the pieces with ls.'
+  explanation:
+    tr: Her biri 1000 satırlık parca_aa, parca_ab… dosyaları oluşturur.
+    en: Creates parca_aa, parca_ab… with 1000 lines each.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Boyuta göre böl
+    en: Split by size
+  command: split -b 100M yedek.tar yedek.tar.part_
+  explanation:
+    tr: 100 MB'lık parçalar oluşturur.
+    en: Creates 100 MB pieces.
+  risk: caution
+- title:
+    tr: Parçaları birleştir
+    en: Join pieces
+  command: cat yedek.tar.part_* > yedek.tar
+  explanation:
+    tr: Parçaları sırayla tek dosyada birleştirir.
+    en: Joins the pieces back in order.
+  risk: caution
+related:
+- cat
+- tar
+- wc
+intent:
+  tr:
+  - dosyayı parçalara böl
+  - büyük dosyayı böl
+  - log dosyasını böl
+  - parçaları birleştir
+  en:
+  - split a file
+  - split large file
+  - split file by size
+  - split file by lines
+verification:
+  status: draft
+  sources:
+  - man 1 split
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/split.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: split [OPTION]... [FILE [PREFIX]]
+related_topics:
+- text-processing

@@ -1,0 +1,97 @@
+schema_version: 2
+id: clear
+name: clear
+kind: executable
+category: shell
+summary:
+  tr: Terminal ekranını temizler.
+  en: Clear the terminal screen.
+description:
+  tr: Ekrandaki yazıları temizler. Kısayolu Ctrl+L'dir.
+  en: Clears the text on screen. The shortcut is Ctrl+L.
+tags:
+- shell
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: ncurses
+  debian: ncurses-bin
+  ubuntu: ncurses-bin
+  fedora: ncurses
+package_refs:
+- manager: pacman
+  package: ncurses
+  distributions:
+  - arch
+- manager: apt
+  package: ncurses-bin
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: ncurses
+  distributions:
+  - fedora
+- manager: nix
+  package: ncurses
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Ekranı temizle
+    en: Clear the screen
+  command: clear
+  explanation:
+    tr: Terminali temizler.
+    en: Clears the terminal.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Geçmişi silmeden
+    en: Keep scrollback
+  command: clear -x
+  explanation:
+    tr: Kaydırma geçmişini korur.
+    en: Keeps the scrollback.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Clear-Host
+  explanation:
+    tr: PowerShell ekranını temizler (cls de çalışır).
+    en: Clears the PowerShell screen (cls works too).
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- history
+- tmux
+intent:
+  tr:
+  - ekranı temizle
+  - terminali temizle
+  - cls
+  en:
+  - clear screen
+  - clear terminal
+  - cls
+verification:
+  status: draft
+  sources:
+  - man 1 clear
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/clear.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: clear
+related_topics:
+- terminal-basics

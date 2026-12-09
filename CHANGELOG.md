@@ -6,6 +6,21 @@ Dates are UTC merge days when known. Digests are `metadata/manifest.json`
 
 ## Unreleased
 
+- 74 everyday Linux commands that were missing from the bank, picked from the
+  tldr-pages gap list: text (tr, paste, comm, nl, column, split, tac, base64,
+  sha256sum, md5sum, iconv, strings, dos2unix), files (rmdir, realpath,
+  basename, dirname, readlink, mktemp, truncate, shred, chattr, lsattr), search
+  and help (fzf, fd, man, apropos, whatis), processes (nohup, pidof, killall,
+  pstree, fuser, jobs, fg, bg), system (shutdown, reboot, sysctl, modprobe,
+  lsmod, localectl, locale, at), shell (alias, source, type, clear, seq, sleep,
+  bc, xdg-open, screen), users (groupadd, w), archives (bzip2, zstd), network
+  (nslookup, whois, iw, iftop, nethogs), monitoring/hardware (btop, sensors,
+  dmidecode, lshw), disks (ncdu, mkswap, swapon, losetup, smartctl, resize2fs)
+  and development (nano, shellcheck). Each has TR/EN text, `learning_level`,
+  intent phrases, package refs and a PowerShell equivalent where one exists.
+  Status `draft`; examples adapted from tldr-pages (CC BY 4.0, credited in
+  README). Digest `92f5356ee8b6844b489f27268de35a4d69e38318384cce613bbfa5ae0aa0f0da`.
+
 - Review the 14 advanced commands (gdb, perf, ltrace, socat, parallel, chroot,
   unshare, nsenter, setfacl, getfacl, crontab, taskset, ionice, systemd-run):
   flags and examples run on Ubuntu 24.04, status `draft` → `reviewed`; Ubuntu

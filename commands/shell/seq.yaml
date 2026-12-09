@@ -1,0 +1,121 @@
+schema_version: 2
+id: seq
+name: seq
+kind: executable
+category: shell
+summary:
+  tr: Sayı dizisi üretir.
+  en: Print a sequence of numbers.
+description:
+  tr: Başlangıçtan bitişe kadar sayıları yazar; döngülerde ve dosya adı üretmede kullanılır.
+  en: Prints numbers from start to end; used in loops and for generating file names.
+tags:
+- shell
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -w
+  long: --equal-width
+  meaning:
+    tr: Başına sıfır koyarak eşit genişlik.
+    en: Pad with zeros to equal width.
+  verified: false
+- flag: -s
+  long: --separator
+  takes_value: true
+  value_name: STR
+  meaning:
+    tr: Ayırıcı.
+    en: Separator.
+  verified: false
+examples:
+- title:
+    tr: 1'den 5'e
+    en: 1 to 5
+  command: seq 5
+  explanation:
+    tr: 1'den 5'e kadar sayıları alt alta yazar.
+    en: Prints 1 to 5, one per line.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Adımlı
+    en: With a step
+  command: seq 0 10 100
+  explanation:
+    tr: 0'dan 100'e onar onar sayar.
+    en: Counts from 0 to 100 in steps of 10.
+  risk: safe
+- title:
+    tr: Sıfır dolgulu
+    en: Zero padded
+  command: for i in $(seq -w 1 10); do touch dosya_$i.txt; done
+  explanation:
+    tr: dosya_01.txt … dosya_10.txt oluşturur.
+    en: Creates dosya_01.txt … dosya_10.txt.
+  risk: caution
+  difficulty: intermediate
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: 1..5
+  explanation:
+    tr: PowerShell'de sayı aralığı üretir.
+    en: Produces a number range in PowerShell.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- xargs
+- bash
+intent:
+  tr:
+  - sayı dizisi oluştur
+  - 1'den 10'a say
+  - döngü için sayılar
+  en:
+  - number sequence
+  - count from 1 to 10
+  - numbers for loop
+verification:
+  status: draft
+  sources:
+  - man 1 seq
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/seq.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: seq [FIRST [INCREMENT]] LAST
+related_topics:
+- shell-pipes-redirection

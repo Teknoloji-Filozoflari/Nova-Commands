@@ -1,0 +1,124 @@
+schema_version: 2
+id: man
+name: man
+kind: executable
+category: shell
+summary:
+  tr: Komutların kılavuz sayfalarını gösterir.
+  en: Show the manual page of a command.
+description:
+  tr: Bir komutun resmi belgesini açar. İçinde / ile arar, n ile sonraki eşleşmeye gider, q ile çıkarsın.
+  en: Opens a command's official documentation. Search inside with /, jump to the next match with n, quit
+    with q.
+tags:
+- shell
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: man-db
+  debian: man-db
+  ubuntu: man-db
+  fedora: man-db
+package_refs:
+- manager: pacman
+  package: man-db
+  distributions:
+  - arch
+- manager: apt
+  package: man-db
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: man-db
+  distributions:
+  - fedora
+- manager: nix
+  package: man-db
+  distributions:
+  - nixos
+flags:
+- flag: -k
+  takes_value: true
+  value_name: WORD
+  meaning:
+    tr: Açıklamalarda ara (apropos ile aynı).
+    en: Search descriptions (same as apropos).
+  verified: false
+- flag: -f
+  takes_value: true
+  value_name: PAGE
+  meaning:
+    tr: Kısa açıklamayı yaz (whatis ile aynı).
+    en: Print the short description (same as whatis).
+  verified: false
+examples:
+- title:
+    tr: Kılavuzu aç
+    en: Open the manual
+  command: man ls
+  explanation:
+    tr: ls komutunun kılavuzunu açar.
+    en: Opens the manual for ls.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Bölüm seç
+    en: Choose a section
+  command: man 5 passwd
+  explanation:
+    tr: Komutu değil, /etc/passwd dosya biçimini anlatan sayfayı açar.
+    en: Opens the page about the /etc/passwd file format, not the command.
+  risk: safe
+- title:
+    tr: Konuya göre ara
+    en: Search by topic
+  command: man -k compress
+  explanation:
+    tr: Açıklamasında kelime geçen sayfaları listeler.
+    en: Lists pages whose description contains the word.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Get-Help Get-ChildItem -Online
+  explanation:
+    tr: PowerShell komutlarının yardımını açar.
+    en: Opens help for PowerShell commands.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- apropos
+- whatis
+- less
+intent:
+  tr:
+  - komutun kılavuzu
+  - komut nasıl kullanılır
+  - yardım sayfası
+  - man sayfası aç
+  en:
+  - manual page
+  - how to use command
+  - command help
+  - open man page
+verification:
+  status: draft
+  sources:
+  - man 1 man
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/man.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: man [SECTION] PAGE
+related_topics:
+- terminal-basics

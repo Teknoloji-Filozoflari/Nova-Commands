@@ -1,0 +1,91 @@
+schema_version: 2
+id: reboot
+name: reboot
+kind: executable
+category: system
+summary:
+  tr: Sistemi yeniden başlatır.
+  en: Reboot the system.
+description:
+  tr: Bilgisayarı hemen yeniden başlatır. Uzak sunucuda kullanmadan önce açık işleri ve SSH erişimini
+    düşün.
+  en: Restarts the machine right away. On a remote server, think about running jobs and SSH access first.
+tags:
+- system
+risk: dangerous
+learning_level: beginner
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: systemd
+  debian: systemd-sysv
+  ubuntu: systemd-sysv
+  fedora: systemd
+package_refs:
+- manager: pacman
+  package: systemd
+  distributions:
+  - arch
+- manager: apt
+  package: systemd-sysv
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: systemd
+  distributions:
+  - fedora
+examples:
+- title:
+    tr: Yeniden başlat
+    en: Reboot
+  command: sudo reboot
+  explanation:
+    tr: Sistemi hemen yeniden başlatır.
+    en: Reboots immediately.
+  risk: dangerous
+  difficulty: beginner
+- title:
+    tr: systemd ile
+    en: With systemd
+  command: sudo systemctl reboot
+  explanation:
+    tr: Aynı işi systemctl üzerinden yapar.
+    en: Does the same through systemctl.
+  risk: dangerous
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Restart-Computer
+  explanation:
+    tr: Windows'u yeniden başlatır.
+    en: Restarts Windows.
+  risk: dangerous
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- shutdown
+- systemctl
+intent:
+  tr:
+  - bilgisayarı yeniden başlat
+  - sunucuyu reboot et
+  - restart at
+  en:
+  - restart computer
+  - reboot server
+  - restart system
+verification:
+  status: draft
+  sources:
+  - man 1 reboot
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/reboot.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: reboot [OPTIONS]
+related_topics:
+- systemd

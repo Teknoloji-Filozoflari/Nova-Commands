@@ -1,0 +1,108 @@
+schema_version: 2
+id: rmdir
+name: rmdir
+kind: executable
+category: filesystem
+summary:
+  tr: Boş dizinleri siler.
+  en: Remove empty directories.
+description:
+  tr: Yalnız boş dizinleri siler; içi doluysa hata verir. Bu yüzden rm -r'den daha güvenlidir.
+  en: Removes only empty directories and fails if one has content, which makes it safer than rm -r.
+tags:
+- filesystem
+risk: caution
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -p
+  long: --parents
+  meaning:
+    tr: Boşalan üst dizinleri de sil.
+    en: Also remove parent directories that become empty.
+  verified: false
+examples:
+- title:
+    tr: Boş dizini sil
+    en: Remove an empty directory
+  command: rmdir eski_klasor
+  output_note:
+    tr: 'Çıktı yok: başarılıysa sessiz kalır.'
+    en: 'No output: it stays silent on success.'
+  explanation:
+    tr: Dizin boşsa siler, değilse 'Directory not empty' der.
+    en: Removes the directory if empty, otherwise says 'Directory not empty'.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: İç içe boş dizinler
+    en: Nested empty directories
+  command: rmdir -p a/b/c
+  explanation:
+    tr: c, b ve a boşaldıkça hepsini siler.
+    en: Removes c, b and a as each becomes empty.
+  risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Remove-Item eski_klasor
+  explanation:
+    tr: Boş klasörü siler; doluysa onay ister.
+    en: Removes an empty folder; asks first if it has content.
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- mkdir
+- rm
+- ls
+intent:
+  tr:
+  - boş klasör sil
+  - boş dizini kaldır
+  - klasörü güvenle sil
+  en:
+  - remove empty directory
+  - delete empty folder
+  - rmdir
+verification:
+  status: draft
+  sources:
+  - man 1 rmdir
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/rmdir.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: rmdir [OPTION]... DIRECTORY...
+related_topics:
+- linux-directory-structure

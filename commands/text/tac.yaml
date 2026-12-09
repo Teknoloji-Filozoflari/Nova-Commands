@@ -1,0 +1,96 @@
+schema_version: 2
+id: tac
+name: tac
+kind: executable
+category: text
+summary:
+  tr: Dosyayı sondan başa doğru yazar.
+  en: Print a file in reverse line order.
+description:
+  tr: 'cat''in tersi: son satırdan başlayarak yazar. Log dosyalarında en yeni kayıtları üstte görmek için
+    kullanışlıdır.'
+  en: 'The reverse of cat: prints starting from the last line. Handy for seeing newest log entries first.'
+tags:
+- text
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Ters sırada yaz
+    en: Print reversed
+  command: tac kayit.log
+  explanation:
+    tr: Son satır ilk sırada görünür.
+    en: The last line comes first.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Çıktıyı ters çevir
+    en: Reverse output
+  command: history | tac | head
+  explanation:
+    tr: En son komutları en üstte gösterir.
+    en: Shows the most recent commands on top.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: $l = Get-Content kayit.log; [array]::Reverse($l); $l
+  explanation:
+    tr: Satırları diziye alıp ters çevirir.
+    en: Reads lines into an array and reverses it.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- cat
+- tail
+- sort
+intent:
+  tr:
+  - dosyayı ters yazdır
+  - satırları ters çevir
+  - sondan başa göster
+  en:
+  - reverse lines
+  - print file backwards
+  - reverse file order
+verification:
+  status: draft
+  sources:
+  - man 1 tac
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/tac.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: tac [OPTION]... [FILE]...
+related_topics:
+- text-processing

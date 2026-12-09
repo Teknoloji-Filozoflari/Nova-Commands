@@ -1,0 +1,127 @@
+schema_version: 2
+id: comm
+name: comm
+kind: executable
+category: text
+summary:
+  tr: İki sıralı dosyanın ortak ve farklı satırlarını gösterir.
+  en: Compare two sorted files line by line.
+description:
+  tr: 'Üç sütun yazar: yalnız birinci dosyada, yalnız ikinci dosyada ve ikisinde de olan satırlar. Girdiler
+    önce sort ile sıralanmalıdır.'
+  en: 'Prints three columns: lines only in file 1, only in file 2, and in both. Inputs must be sorted
+    first.'
+tags:
+- text
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: '-1'
+  meaning:
+    tr: Yalnız birinci dosyadaki satırları gizle.
+    en: Hide lines only in file 1.
+  verified: false
+- flag: '-2'
+  meaning:
+    tr: Yalnız ikinci dosyadaki satırları gizle.
+    en: Hide lines only in file 2.
+  verified: false
+- flag: '-3'
+  meaning:
+    tr: Ortak satırları gizle.
+    en: Hide lines common to both.
+  verified: false
+examples:
+- title:
+    tr: Ortak satırlar
+    en: Common lines
+  command: comm -12 a.txt b.txt
+  explanation:
+    tr: Yalnız iki dosyada da geçen satırları yazar.
+    en: Prints only lines present in both files.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Sadece ilk dosyada olanlar
+    en: Only in the first file
+  command: comm -23 a.txt b.txt
+  explanation:
+    tr: a.txt'de olup b.txt'de olmayan satırlar.
+    en: Lines in a.txt that are missing from b.txt.
+  risk: safe
+- title:
+    tr: Sıralayarak karşılaştır
+    en: Compare while sorting
+  command: comm -12 <(sort a.txt) <(sort b.txt)
+  explanation:
+    tr: Sıralanmamış dosyaları anında sıralayıp karşılaştırır (bash/zsh).
+    en: Sorts unsorted files on the fly, then compares (bash/zsh).
+  risk: safe
+  difficulty: advanced
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Compare-Object (Get-Content a.txt) (Get-Content b.txt) -IncludeEqual
+  explanation:
+    tr: İki listenin farkını ve ortak satırlarını gösterir.
+    en: Shows differences and common lines of two lists.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- diff
+- sort
+- uniq
+intent:
+  tr:
+  - iki dosyada ortak satırlar
+  - iki listeyi karşılaştır
+  - bir listede olup diğerinde olmayan
+  - dosya farkı satır satır
+  en:
+  - common lines in two files
+  - compare two lists
+  - lines only in one file
+  - set difference of files
+verification:
+  status: draft
+  sources:
+  - man 1 comm
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/comm.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: comm [OPTION]... FILE1 FILE2
+related_topics:
+- text-processing

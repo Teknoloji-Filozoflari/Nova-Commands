@@ -1,0 +1,105 @@
+schema_version: 2
+id: strings
+name: strings
+kind: executable
+category: text
+summary:
+  tr: İkili dosyalardaki okunabilir metinleri bulur.
+  en: Print printable strings in binary files.
+description:
+  tr: Program, kütüphane veya bilinmeyen dosyaların içindeki okunur metin parçalarını çıkarır; sürüm bilgisi
+    veya mesaj aramak için kullanılır.
+  en: Extracts readable text from programs, libraries or unknown files; used to look for version info
+    or messages.
+tags:
+- text
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: binutils
+  debian: binutils
+  ubuntu: binutils
+  fedora: binutils
+package_refs:
+- manager: pacman
+  package: binutils
+  distributions:
+  - arch
+- manager: apt
+  package: binutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: binutils
+  distributions:
+  - fedora
+- manager: nix
+  package: binutils
+  distributions:
+  - nixos
+flags:
+- flag: -n
+  long: --bytes
+  takes_value: true
+  value_name: N
+  meaning:
+    tr: En kısa metin uzunluğu (varsayılan 4).
+    en: Minimum string length (default 4).
+  verified: false
+examples:
+- title:
+    tr: Metinleri yaz
+    en: Print strings
+  command: strings /usr/bin/ls | head
+  explanation:
+    tr: İkili dosyadaki okunur metinlerin başını gösterir.
+    en: Shows the first readable strings in a binary.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Sürüm ara
+    en: Look for a version
+  command: strings program | grep -i version
+  explanation:
+    tr: İçinde sürüm geçen metinleri bulur.
+    en: Finds strings mentioning a version.
+  risk: safe
+- title:
+    tr: Uzun metinler
+    en: Longer strings
+  command: strings -n 10 dosya.bin
+  explanation:
+    tr: 10 karakterden kısa parçaları atlar.
+    en: Skips pieces shorter than 10 characters.
+  risk: safe
+related:
+- file
+- grep
+- ltrace
+intent:
+  tr:
+  - ikili dosyada metin ara
+  - programın içindeki yazılar
+  - binary içinden string çıkar
+  en:
+  - find text in binary
+  - extract strings from binary
+  - readable text in file
+verification:
+  status: draft
+  sources:
+  - man 1 strings
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/strings.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: strings [OPTION]... FILE...
+related_topics:
+- debugging

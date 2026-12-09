@@ -1,0 +1,126 @@
+schema_version: 2
+id: base64
+name: base64
+kind: executable
+category: text
+summary:
+  tr: Veriyi Base64 ile kodlar veya çözer.
+  en: Encode or decode data as Base64.
+description:
+  tr: 'İkili veriyi metin olarak taşımak için Base64 kodlar; -d ile çözer. Şifreleme değildir: herkes
+    çözebilir.'
+  en: 'Encodes binary data as Base64 text so it can travel as text; -d decodes. It is not encryption:
+    anyone can decode it.'
+tags:
+- text
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -d
+  long: --decode
+  meaning:
+    tr: Çöz.
+    en: Decode.
+  verified: false
+- flag: -w
+  long: --wrap
+  takes_value: true
+  value_name: N
+  meaning:
+    tr: 'Satırı N karakterde kır (0: kırma).'
+    en: 'Wrap lines at N characters (0: no wrap).'
+  verified: false
+examples:
+- title:
+    tr: Metni kodla
+    en: Encode text
+  command: echo -n 'merhaba' | base64
+  output: bWVyaGFiYQ==
+  explanation:
+    tr: Metni Base64'e çevirir.
+    en: Converts text to Base64.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Çöz
+    en: Decode
+  command: echo 'bWVyaGFiYQ==' | base64 -d
+  output: merhaba
+  explanation:
+    tr: Base64 metni geri çözer.
+    en: Decodes Base64 back.
+  risk: safe
+- title:
+    tr: Dosyayı tek satırda kodla
+    en: Encode a file on one line
+  command: base64 -w 0 resim.png > resim.b64
+  explanation:
+    tr: Dosyayı satır kırmadan kodlar.
+    en: Encodes a file without line wraps.
+  risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: '[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes(''merhaba''))'
+  explanation:
+    tr: .NET yöntemleriyle Base64 kodlar.
+    en: Encodes Base64 with .NET methods.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- openssl
+- sha256sum
+intent:
+  tr:
+  - base64 kodla
+  - base64 çöz
+  - base64 decode
+  - metni kodla
+  en:
+  - base64 encode
+  - base64 decode
+  - encode text
+  - decode base64 string
+verification:
+  status: draft
+  sources:
+  - man 1 base64
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/base64.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: base64 [OPTION]... [FILE]
+related_topics:
+- text-processing

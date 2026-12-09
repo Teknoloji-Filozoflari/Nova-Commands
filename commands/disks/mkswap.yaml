@@ -1,0 +1,88 @@
+schema_version: 2
+id: mkswap
+name: mkswap
+kind: executable
+category: disks
+summary:
+  tr: Takas (swap) alanı hazırlar.
+  en: Set up a swap area.
+description:
+  tr: Bir dosyayı veya bölümü takas alanı olarak biçimlendirir. Bölüm üzerinde kullanmak oradaki veriyi
+    siler; çoğu zaman swap dosyası yeterlidir.
+  en: Formats a file or partition as swap. Using it on a partition erases its data; a swap file is usually
+    enough.
+tags:
+- disks
+risk: dangerous
+learning_level: advanced
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: util-linux
+  debian: util-linux
+  ubuntu: util-linux
+  fedora: util-linux
+package_refs:
+- manager: pacman
+  package: util-linux
+  distributions:
+  - arch
+- manager: apt
+  package: util-linux
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: util-linux
+  distributions:
+  - fedora
+- manager: nix
+  package: util-linux
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Swap dosyası oluştur
+    en: Create a swap file
+  command: sudo fallocate -l 2G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile
+  explanation:
+    tr: 2 GB'lık swap dosyası hazırlar.
+    en: Prepares a 2 GB swap file.
+  risk: dangerous
+  difficulty: intermediate
+- title:
+    tr: Etkinleştir
+    en: Enable it
+  command: sudo swapon /swapfile
+  explanation:
+    tr: Hazırlanan swap dosyasını kullanıma alır.
+    en: Starts using the prepared swap file.
+  risk: caution
+related:
+- swapon
+- free
+- fdisk
+intent:
+  tr:
+  - swap dosyası oluştur
+  - takas alanı ekle
+  - bellek yetmiyor swap
+  en:
+  - create swap file
+  - add swap space
+  - make swap
+verification:
+  status: draft
+  sources:
+  - man 1 mkswap
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/mkswap.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: mkswap [OPTIONS] DEVICE|FILE
+common_mistakes:
+- tr: Btrfs'te swap dosyasını özel ayar yapmadan oluşturmak.
+  en: Creating a swap file on Btrfs without the special setup.
+related_topics:
+- storage

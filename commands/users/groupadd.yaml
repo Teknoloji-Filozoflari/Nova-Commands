@@ -1,0 +1,119 @@
+schema_version: 2
+id: groupadd
+name: groupadd
+kind: executable
+category: users
+summary:
+  tr: Yeni kullanıcı grubu oluşturur.
+  en: Create a new group.
+description:
+  tr: Sisteme yeni grup ekler. Kullanıcıyı gruba eklemek için usermod -aG kullanılır.
+  en: Adds a new group to the system. Use usermod -aG to put a user in it.
+tags:
+- users
+risk: caution
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: shadow
+  debian: passwd
+  ubuntu: passwd
+  fedora: shadow-utils
+package_refs:
+- manager: pacman
+  package: shadow
+  distributions:
+  - arch
+- manager: apt
+  package: passwd
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: shadow-utils
+  distributions:
+  - fedora
+- manager: nix
+  package: shadow
+  distributions:
+  - nixos
+flags:
+- flag: -g
+  long: --gid
+  takes_value: true
+  value_name: GID
+  meaning:
+    tr: Grup numarasını belirle.
+    en: Set the group ID.
+  verified: false
+- flag: -r
+  long: --system
+  meaning:
+    tr: Sistem grubu oluştur.
+    en: Create a system group.
+  verified: false
+examples:
+- title:
+    tr: Grup oluştur
+    en: Create a group
+  command: sudo groupadd gelistiriciler
+  explanation:
+    tr: gelistiriciler grubunu oluşturur.
+    en: Creates the gelistiriciler group.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Kullanıcıyı ekle
+    en: Add a user
+  command: sudo usermod -aG gelistiriciler ayse
+  explanation:
+    tr: ayse'yi gruba ekler (yeniden oturum açınca geçerli).
+    en: Adds ayse to the group (active after next login).
+  risk: caution
+- title:
+    tr: Sistem grubu
+    en: System group
+  command: sudo groupadd -r uygulama
+  explanation:
+    tr: Servisler için sistem grubu oluşturur.
+    en: Creates a system group for services.
+  risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: New-LocalGroup -Name Gelistiriciler
+  explanation:
+    tr: Windows'ta yerel grup oluşturur (yönetici gerekir).
+    en: Creates a local group on Windows (needs admin).
+  risk: caution
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- usermod
+- useradd
+- groups
+- chgrp
+intent:
+  tr:
+  - grup oluştur
+  - yeni kullanıcı grubu
+  - kullanıcıyı gruba ekle
+  en:
+  - create group
+  - add new group
+  - add user to group
+verification:
+  status: draft
+  sources:
+  - man 1 groupadd
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/groupadd.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: groupadd [OPTIONS] GROUP
+related_topics:
+- permissions

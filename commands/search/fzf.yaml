@@ -1,0 +1,115 @@
+schema_version: 2
+id: fzf
+name: fzf
+kind: executable
+category: search
+summary:
+  tr: Etkileşimli bulanık arama aracı.
+  en: Interactive fuzzy finder.
+description:
+  tr: Standart girdiden gelen listeyi yazdıkça süzer, seçtiğin satırı yazar. Dosya, geçmiş veya süreç
+    seçmek için diğer komutlarla birleştirilir.
+  en: Filters any list from standard input as you type and prints the chosen line. Combined with other
+    commands to pick files, history or processes.
+tags:
+- search
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: fzf
+  debian: fzf
+  ubuntu: fzf
+  fedora: fzf
+package_refs:
+- manager: pacman
+  package: fzf
+  distributions:
+  - arch
+- manager: apt
+  package: fzf
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: fzf
+  distributions:
+  - fedora
+- manager: nix
+  package: fzf
+  distributions:
+  - nixos
+flags:
+- flag: -m
+  long: --multi
+  meaning:
+    tr: Tab ile birden çok seçime izin ver.
+    en: Allow multiple selections with Tab.
+  verified: false
+- flag: -q
+  long: --query
+  takes_value: true
+  value_name: STR
+  meaning:
+    tr: Başlangıç araması.
+    en: Start with a query.
+  verified: false
+examples:
+- title:
+    tr: Dosya seç
+    en: Pick a file
+  command: fzf
+  explanation:
+    tr: Bulunduğun klasördeki dosyaları aranabilir liste olarak açar.
+    en: Opens the files under the current folder as a searchable list.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Seçileni editörde aç
+    en: Open the pick in an editor
+  command: nano "$(fzf)"
+  explanation:
+    tr: Seçtiğin dosyayı nano ile açar.
+    en: Opens the chosen file in nano.
+  risk: safe
+- title:
+    tr: Önizlemeli seçim
+    en: Pick with preview
+  command: fzf --preview 'head -40 {}'
+  explanation:
+    tr: Seçili dosyanın başını yan panelde gösterir.
+    en: Shows the start of the selected file in a side pane.
+  risk: safe
+  difficulty: intermediate
+related:
+- fd
+- find
+- grep
+- history
+intent:
+  tr:
+  - dosyayı hızlı bul
+  - bulanık arama
+  - listeden seç
+  - komut geçmişinde ara
+  en:
+  - fuzzy find files
+  - interactive search
+  - pick from list
+  - search command history
+verification:
+  status: draft
+  sources:
+  - man 1 fzf
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/fzf.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: fzf [OPTIONS]
+related_topics:
+- finding-files

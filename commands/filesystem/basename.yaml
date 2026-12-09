@@ -1,0 +1,125 @@
+schema_version: 2
+id: basename
+name: basename
+kind: executable
+category: filesystem
+summary:
+  tr: Yolun son parçasını (dosya adını) verir.
+  en: Strip directory (and suffix) from a path.
+description:
+  tr: Bir yoldan klasör kısmını atar ve yalnız dosya adını bırakır; istersen uzantıyı da siler. Betiklerde
+    çok kullanılır.
+  en: Drops the directory part of a path and keeps the file name, optionally removing a suffix. Common
+    in scripts.
+tags:
+- filesystem
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -s
+  long: --suffix
+  takes_value: true
+  value_name: SUFFIX
+  meaning:
+    tr: Sondaki uzantıyı sil.
+    en: Remove a trailing suffix.
+  verified: false
+- flag: -a
+  long: --multiple
+  meaning:
+    tr: Birden çok ad al.
+    en: Accept several names.
+  verified: false
+examples:
+- title:
+    tr: Dosya adını al
+    en: Get the file name
+  command: basename /var/log/syslog
+  output: syslog
+  explanation:
+    tr: Yolun son parçasını yazar.
+    en: Prints the last part of the path.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Uzantıyı at
+    en: Drop the extension
+  command: basename rapor.pdf .pdf
+  output: rapor
+  explanation:
+    tr: Uzantı olmadan adı verir.
+    en: Gives the name without the extension.
+  risk: safe
+- title:
+    tr: Betikte kullan
+    en: Use in a script
+  command: for f in *.jpg; do echo "$(basename "$f" .jpg)"; done
+  explanation:
+    tr: Her resim dosyasının uzantısız adını yazar.
+    en: Prints each image name without its extension.
+  risk: safe
+  difficulty: intermediate
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Split-Path C:\Windows\notepad.exe -Leaf
+  explanation:
+    tr: Yolun son parçasını verir.
+    en: Gives the last part of the path.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- dirname
+- realpath
+intent:
+  tr:
+  - yoldan dosya adını al
+  - uzantıyı sil
+  - dosya adı çıkar
+  en:
+  - get filename from path
+  - strip extension
+  - file name only
+verification:
+  status: draft
+  sources:
+  - man 1 basename
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/basename.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: basename NAME [SUFFIX]
+related_topics:
+- path

@@ -1,0 +1,113 @@
+schema_version: 2
+id: paste
+name: paste
+kind: executable
+category: text
+summary:
+  tr: Dosyaların satırlarını yan yana birleştirir.
+  en: Merge lines of files side by side.
+description:
+  tr: Her dosyanın aynı numaralı satırlarını sekme ile birleştirir; -s ile bir dosyanın tüm satırlarını
+    tek satıra toplar.
+  en: Joins matching lines of each file with a tab; with -s it joins all lines of one file into a single
+    line.
+tags:
+- text
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -d
+  long: --delimiters
+  takes_value: true
+  value_name: LIST
+  meaning:
+    tr: Sekme yerine verilen ayırıcıyı kullan.
+    en: Use the given delimiter instead of tab.
+  verified: false
+- flag: -s
+  long: --serial
+  meaning:
+    tr: Bir dosyanın satırlarını tek satırda birleştir.
+    en: Join one file's lines into a single line.
+  verified: false
+examples:
+- title:
+    tr: İki dosyayı yan yana
+    en: Two files side by side
+  command: paste isimler.txt puanlar.txt
+  explanation:
+    tr: Aynı sıradaki satırları sekmeyle birleştirir.
+    en: Joins matching lines with a tab.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Satırları virgülle birleştir
+    en: Join lines with commas
+  command: paste -sd, liste.txt
+  output: elma,armut,kiraz
+  explanation:
+    tr: Tüm satırları virgülle ayrılmış tek satıra çevirir.
+    en: Turns all lines into one comma-separated line.
+  risk: safe
+- title:
+    tr: CSV gibi birleştir
+    en: Join as CSV
+  command: paste -d, ad.txt soyad.txt
+  explanation:
+    tr: İki sütunu virgülle birleştirir.
+    en: Joins two columns with a comma.
+  risk: safe
+related:
+- cut
+- column
+intent:
+  tr:
+  - dosyaları yan yana birleştir
+  - satırları tek satırda birleştir
+  - sütunları birleştir
+  - satırları virgülle ayır
+  en:
+  - merge files side by side
+  - join lines into one
+  - combine columns
+  - join lines with comma
+verification:
+  status: draft
+  sources:
+  - man 1 paste
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/paste.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: paste [OPTION]... [FILE]...
+related_topics:
+- text-processing

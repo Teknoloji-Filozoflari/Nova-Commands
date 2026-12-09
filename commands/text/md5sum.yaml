@@ -1,0 +1,100 @@
+schema_version: 2
+id: md5sum
+name: md5sum
+kind: executable
+category: text
+summary:
+  tr: MD5 özetini hesaplar veya doğrular.
+  en: Compute or check MD5 checksums.
+description:
+  tr: 'Dosyanın MD5 özetini verir. Bozulma kontrolü için hâlâ kullanılır ama güvenlik için zayıftır: kasıtlı
+    değişikliğe karşı sha256sum tercih et.'
+  en: 'Prints a file''s MD5 checksum. Still used to catch corruption, but weak for security: prefer sha256sum
+    against tampering.'
+tags:
+- text
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -c
+  long: --check
+  meaning:
+    tr: Dosyadaki özetleri doğrula.
+    en: Check sums listed in a file.
+  verified: false
+examples:
+- title:
+    tr: Özet hesapla
+    en: Compute checksum
+  command: md5sum dosya.zip
+  explanation:
+    tr: Dosyanın MD5 özetini yazar.
+    en: Prints the file's MD5 checksum.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Listeyi doğrula
+    en: Check a list
+  command: md5sum -c MD5SUMS
+  explanation:
+    tr: Listedeki dosyaları doğrular.
+    en: Checks the files in the list.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Get-FileHash dosya.zip -Algorithm MD5
+  explanation:
+    tr: Windows'ta MD5 özetini hesaplar.
+    en: Computes an MD5 hash on Windows.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- sha256sum
+intent:
+  tr:
+  - md5 hesapla
+  - md5 kontrol et
+  - dosya bozuk mu
+  en:
+  - md5 checksum
+  - verify md5
+  - is file corrupted
+verification:
+  status: draft
+  sources:
+  - man 1 md5sum
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/md5sum.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: md5sum [OPTION]... [FILE]...

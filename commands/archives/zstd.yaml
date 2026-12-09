@@ -1,0 +1,114 @@
+schema_version: 2
+id: zstd
+name: zstd
+kind: executable
+category: archives
+summary:
+  tr: Hızlı Zstandard sıkıştırması.
+  en: Fast Zstandard compression.
+description:
+  tr: gzip'e yakın hızda daha iyi sıkıştırır; Arch paketleri ve birçok yedek aracı kullanır. Asıl dosyayı
+    varsayılan olarak korur.
+  en: Compresses better than gzip at similar speed; Arch packages and many backup tools use it. Keeps
+    the original by default.
+tags:
+- archives
+risk: caution
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: zstd
+  debian: zstd
+  ubuntu: zstd
+  fedora: zstd
+package_refs:
+- manager: pacman
+  package: zstd
+  distributions:
+  - arch
+- manager: apt
+  package: zstd
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: zstd
+  distributions:
+  - fedora
+- manager: nix
+  package: zstd
+  distributions:
+  - nixos
+flags:
+- flag: -d
+  long: --decompress
+  meaning:
+    tr: Aç.
+    en: Decompress.
+  verified: false
+- flag: -T0
+  meaning:
+    tr: Tüm işlemci çekirdeklerini kullan.
+    en: Use all CPU cores.
+  verified: false
+- flag: --rm
+  meaning:
+    tr: Sıkıştırdıktan sonra asıl dosyayı sil.
+    en: Delete the original after compressing.
+  verified: false
+examples:
+- title:
+    tr: Sıkıştır
+    en: Compress
+  command: zstd kayit.log
+  explanation:
+    tr: kayit.log.zst oluşturur.
+    en: Creates kayit.log.zst.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Aç
+    en: Decompress
+  command: zstd -d kayit.log.zst
+  explanation:
+    tr: .zst dosyasını açar.
+    en: Decompresses the .zst file.
+  risk: caution
+- title:
+    tr: Klasörü arşivle
+    en: Archive a folder
+  command: tar -I 'zstd -T0' -cf proje.tar.zst proje/
+  explanation:
+    tr: Tüm çekirdeklerle tar.zst arşivi oluşturur.
+    en: Creates a tar.zst archive using all cores.
+  risk: caution
+  difficulty: advanced
+related:
+- gzip
+- xz
+- tar
+intent:
+  tr:
+  - zst dosyası aç
+  - zstd ile sıkıştır
+  - hızlı sıkıştırma
+  en:
+  - extract zst
+  - compress with zstd
+  - fast compression
+verification:
+  status: draft
+  sources:
+  - man 1 zstd
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/zstd.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: zstd [OPTIONS] [FILE]...
+related_topics:
+- archives-compression

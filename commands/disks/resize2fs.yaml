@@ -1,0 +1,86 @@
+schema_version: 2
+id: resize2fs
+name: resize2fs
+kind: executable
+category: disks
+summary:
+  tr: ext2/3/4 dosya sistemini büyütür veya küçültür.
+  en: Resize an ext2/3/4 file system.
+description:
+  tr: Bölüm veya LVM birimi büyütüldükten sonra dosya sistemini yeni boyuta yayar. Küçültmeden önce bağlantıyı
+    kesmek ve yedek almak gerekir.
+  en: Grows the file system to fill a partition or LVM volume after it was enlarged. Shrinking needs an
+    unmounted file system and a backup.
+tags:
+- disks
+risk: dangerous
+learning_level: advanced
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: e2fsprogs
+  debian: e2fsprogs
+  ubuntu: e2fsprogs
+  fedora: e2fsprogs
+package_refs:
+- manager: pacman
+  package: e2fsprogs
+  distributions:
+  - arch
+- manager: apt
+  package: e2fsprogs
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: e2fsprogs
+  distributions:
+  - fedora
+- manager: nix
+  package: e2fsprogs
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Tüm alana yay
+    en: Grow to fill
+  command: sudo resize2fs /dev/sdb1
+  explanation:
+    tr: Dosya sistemini bölümün tamamına büyütür (bağlıyken de olur).
+    en: Grows the file system to the whole partition (works while mounted).
+  risk: dangerous
+  difficulty: intermediate
+- title:
+    tr: Önce kontrol
+    en: Check first
+  command: sudo e2fsck -f /dev/sdb1
+  explanation:
+    tr: Küçültmeden önce dosya sistemini denetler (bağlı olmamalı).
+    en: Checks the file system before shrinking (must be unmounted).
+  risk: caution
+related:
+- fsck
+- parted
+- lsblk
+- df
+intent:
+  tr:
+  - disk büyüttüm alan görünmüyor
+  - dosya sistemini genişlet
+  - ext4 boyutlandır
+  en:
+  - grow file system
+  - resize ext4
+  - extend partition file system
+verification:
+  status: draft
+  sources:
+  - man 1 resize2fs
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/resize2fs.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: resize2fs [OPTIONS] DEVICE [SIZE]
+related_topics:
+- storage

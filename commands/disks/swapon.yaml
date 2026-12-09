@@ -1,0 +1,106 @@
+schema_version: 2
+id: swapon
+name: swapon
+kind: executable
+category: disks
+summary:
+  tr: Takas alanlarını etkinleştirir veya listeler.
+  en: Enable or show swap areas.
+description:
+  tr: Swap dosyası veya bölümünü kullanıma alır; --show ile etkin takas alanlarını listeler. Kapatmak
+    için swapoff kullanılır.
+  en: Activates a swap file or partition; --show lists active swap. Use swapoff to turn it off.
+tags:
+- disks
+risk: caution
+learning_level: intermediate
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: util-linux
+  debian: mount
+  ubuntu: mount
+  fedora: util-linux
+package_refs:
+- manager: pacman
+  package: util-linux
+  distributions:
+  - arch
+- manager: apt
+  package: mount
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: util-linux
+  distributions:
+  - fedora
+- manager: nix
+  package: util-linux
+  distributions:
+  - nixos
+flags:
+- flag: --show
+  meaning:
+    tr: Etkin takas alanlarını göster.
+    en: Show active swap areas.
+  verified: false
+- flag: -a
+  long: --all
+  meaning:
+    tr: /etc/fstab'daki tüm takasları aç.
+    en: Enable all swap in /etc/fstab.
+  verified: false
+examples:
+- title:
+    tr: Takası göster
+    en: Show swap
+  command: swapon --show
+  explanation:
+    tr: Etkin takas alanlarını ve kullanımını listeler.
+    en: Lists active swap and its usage.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Takası aç
+    en: Enable swap
+  command: sudo swapon /swapfile
+  explanation:
+    tr: Swap dosyasını etkinleştirir.
+    en: Enables the swap file.
+  risk: caution
+- title:
+    tr: Takası kapat
+    en: Disable swap
+  command: sudo swapoff /swapfile
+  explanation:
+    tr: Swap dosyasını devreden çıkarır.
+    en: Turns the swap file off.
+  risk: caution
+related:
+- mkswap
+- free
+- mount
+intent:
+  tr:
+  - swap açık mı
+  - takas alanını göster
+  - swap etkinleştir
+  - swap kapat
+  en:
+  - is swap enabled
+  - show swap
+  - enable swap
+  - disable swap
+verification:
+  status: draft
+  sources:
+  - man 1 swapon
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/swapon.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: swapon [OPTIONS] [DEVICE]
+related_topics:
+- storage

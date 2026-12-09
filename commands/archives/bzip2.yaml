@@ -1,0 +1,116 @@
+schema_version: 2
+id: bzip2
+name: bzip2
+kind: executable
+category: archives
+summary:
+  tr: Dosyaları bzip2 ile sıkıştırır veya açar.
+  en: Compress or decompress files with bzip2.
+description:
+  tr: gzip'ten daha iyi sıkıştırır ama daha yavaştır. Varsayılan olarak asıl dosyayı .bz2 ile değiştirir;
+    -k ile asıl dosya kalır.
+  en: Compresses better than gzip but slower. By default it replaces the original with a .bz2 file; -k
+    keeps the original.
+tags:
+- archives
+risk: caution
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: bzip2
+  debian: bzip2
+  ubuntu: bzip2
+  fedora: bzip2
+package_refs:
+- manager: pacman
+  package: bzip2
+  distributions:
+  - arch
+- manager: apt
+  package: bzip2
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: bzip2
+  distributions:
+  - fedora
+- manager: nix
+  package: bzip2
+  distributions:
+  - nixos
+flags:
+- flag: -d
+  long: --decompress
+  meaning:
+    tr: Aç.
+    en: Decompress.
+  verified: false
+- flag: -k
+  long: --keep
+  meaning:
+    tr: Asıl dosyayı silme.
+    en: Keep the original file.
+  verified: false
+- flag: '-9'
+  long: --best
+  meaning:
+    tr: En yüksek sıkıştırma.
+    en: Best compression.
+  verified: false
+examples:
+- title:
+    tr: Sıkıştır
+    en: Compress
+  command: bzip2 -k veriler.csv
+  explanation:
+    tr: veriler.csv.bz2 oluşturur, asıl dosya kalır.
+    en: Creates veriler.csv.bz2 and keeps the original.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Aç
+    en: Decompress
+  command: bunzip2 veriler.csv.bz2
+  explanation:
+    tr: .bz2 dosyasını açar.
+    en: Decompresses the .bz2 file.
+  risk: caution
+- title:
+    tr: tar ile
+    en: With tar
+  command: tar -xjf arsiv.tar.bz2
+  explanation:
+    tr: tar.bz2 arşivini çıkarır.
+    en: Extracts a tar.bz2 archive.
+  risk: caution
+related:
+- gzip
+- xz
+- zstd
+- tar
+intent:
+  tr:
+  - bz2 aç
+  - bzip2 ile sıkıştır
+  - tar.bz2 aç
+  en:
+  - extract bz2
+  - compress with bzip2
+  - open tar.bz2
+verification:
+  status: draft
+  sources:
+  - man 1 bzip2
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/bzip2.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: bzip2 [OPTIONS] [FILE]...
+related_topics:
+- archives-compression

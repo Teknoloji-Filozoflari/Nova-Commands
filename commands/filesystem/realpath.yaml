@@ -1,0 +1,128 @@
+schema_version: 2
+id: realpath
+name: realpath
+kind: executable
+category: filesystem
+summary:
+  tr: Dosyanın tam (mutlak) yolunu yazar.
+  en: Print the resolved absolute path.
+description:
+  tr: Göreli yolu, sembolik bağları ve .. parçalarını çözerek gerçek tam yolu verir. Betiklerde dosyanın
+    nerede olduğunu bulmak için kullanılır.
+  en: Resolves relative paths, symlinks and .. parts to the real absolute path. Used in scripts to find
+    where a file lives.
+tags:
+- filesystem
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -s
+  long: --no-symlinks
+  meaning:
+    tr: Sembolik bağları çözme.
+    en: Do not resolve symlinks.
+  verified: false
+- flag: -m
+  long: --canonicalize-missing
+  meaning:
+    tr: Var olmayan yollara izin ver.
+    en: Allow paths that do not exist.
+  verified: false
+examples:
+- title:
+    tr: Tam yolu göster
+    en: Show the full path
+  command: realpath notlar.txt
+  output: /home/kullanici/notlar.txt
+  explanation:
+    tr: Dosyanın mutlak yolunu yazar.
+    en: Prints the file's absolute path.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Bağın hedefi
+    en: Target of a link
+  command: realpath /usr/bin/python3
+  output: /usr/bin/python3.12
+  explanation:
+    tr: Sembolik bağın işaret ettiği gerçek dosyayı verir.
+    en: Gives the real file a symlink points to.
+  risk: safe
+- title:
+    tr: Göreli yol
+    en: Relative path
+  command: realpath --relative-to=/etc /etc/ssh/sshd_config
+  output: ssh/sshd_config
+  explanation:
+    tr: Bir dizine göre göreli yolu yazar.
+    en: Prints the path relative to a directory.
+  risk: safe
+  difficulty: intermediate
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Resolve-Path .\notlar.txt
+  explanation:
+    tr: Göreli yolu tam yola çevirir.
+    en: Turns a relative path into a full path.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- readlink
+- pwd
+- basename
+- dirname
+intent:
+  tr:
+  - dosyanın tam yolu
+  - mutlak yol bul
+  - göreli yolu tam yola çevir
+  - sembolik bağ nereye gidiyor
+  en:
+  - full path of file
+  - absolute path
+  - resolve relative path
+  - where does symlink point
+verification:
+  status: draft
+  sources:
+  - man 1 realpath
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/realpath.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: realpath [OPTION]... FILE...
+related_topics:
+- path

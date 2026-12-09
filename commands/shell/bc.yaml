@@ -1,0 +1,101 @@
+schema_version: 2
+id: bc
+name: bc
+kind: executable
+category: shell
+summary:
+  tr: Komut satırı hesap makinesi.
+  en: Command-line calculator.
+description:
+  tr: Kesirli sayılarla hesap yapar; kabuğun $(( )) aritmetiği yalnız tam sayı bildiği için betiklerde
+    kullanılır.
+  en: Does decimal math; used in scripts because shell $(( )) arithmetic only knows integers.
+tags:
+- shell
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: bc
+  debian: bc
+  ubuntu: bc
+  fedora: bc
+package_refs:
+- manager: pacman
+  package: bc
+  distributions:
+  - arch
+- manager: apt
+  package: bc
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: bc
+  distributions:
+  - fedora
+- manager: nix
+  package: bc
+  distributions:
+  - nixos
+flags:
+- flag: -l
+  long: --mathlib
+  meaning:
+    tr: Matematik kütüphanesi ve ondalık hassasiyet.
+    en: Math library and decimal precision.
+  verified: false
+examples:
+- title:
+    tr: Hesapla
+    en: Calculate
+  command: echo '3.5 * 4' | bc
+  output: '14.0'
+  explanation:
+    tr: Ondalıklı çarpma yapar.
+    en: Multiplies decimals.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Bölme
+    en: Division
+  command: echo 'scale=2; 10/3' | bc
+  output: '3.33'
+  explanation:
+    tr: İki basamak hassasiyetle böler.
+    en: Divides with two decimal places.
+  risk: safe
+- title:
+    tr: Etkileşimli
+    en: Interactive
+  command: bc -l
+  explanation:
+    tr: Hesap makinesini açar; çıkmak için quit yaz.
+    en: Opens the calculator; type quit to exit.
+  risk: safe
+related:
+- awk
+- seq
+intent:
+  tr:
+  - hesap makinesi
+  - terminalde hesap yap
+  - ondalıklı bölme
+  en:
+  - calculator
+  - calculate in terminal
+  - decimal division
+verification:
+  status: draft
+  sources:
+  - man 1 bc
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/bc.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: bc [OPTIONS] [FILE]...

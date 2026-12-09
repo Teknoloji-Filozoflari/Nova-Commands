@@ -1,0 +1,114 @@
+schema_version: 2
+id: losetup
+name: losetup
+kind: executable
+category: disks
+summary:
+  tr: Dosyaları döngü (loop) aygıtı olarak bağlar.
+  en: Set up loop devices for image files.
+description:
+  tr: Bir disk imajını /dev/loopN gibi gerçek bir diskmiş gibi gösterir; böylece imajın bölümlerini bağlayabilirsin.
+  en: Presents a disk image as a block device like /dev/loopN, so you can mount the partitions inside
+    it.
+tags:
+- disks
+risk: caution
+learning_level: advanced
+requires_elevated: true
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: util-linux
+  debian: mount
+  ubuntu: mount
+  fedora: util-linux
+package_refs:
+- manager: pacman
+  package: util-linux
+  distributions:
+  - arch
+- manager: apt
+  package: mount
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: util-linux
+  distributions:
+  - fedora
+- manager: nix
+  package: util-linux
+  distributions:
+  - nixos
+flags:
+- flag: -f
+  long: --find
+  meaning:
+    tr: Boş loop aygıtı bul.
+    en: Find a free loop device.
+  verified: false
+- flag: -P
+  long: --partscan
+  meaning:
+    tr: Bölümleri tara.
+    en: Scan partitions.
+  verified: false
+- flag: -d
+  long: --detach
+  takes_value: true
+  value_name: LOOPDEV
+  meaning:
+    tr: Aygıtı ayır.
+    en: Detach the device.
+  verified: false
+examples:
+- title:
+    tr: Loop aygıtlarını listele
+    en: List loop devices
+  command: losetup -l
+  explanation:
+    tr: Bağlı imajları gösterir.
+    en: Shows attached images.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: İmajı bağla
+    en: Attach an image
+  command: sudo losetup -fP --show disk.img
+  output: /dev/loop0
+  explanation:
+    tr: İmajı boş bir loop aygıtına bağlar ve bölümleri tarar.
+    en: Attaches the image to a free loop device and scans partitions.
+  risk: caution
+- title:
+    tr: Ayır
+    en: Detach
+  command: sudo losetup -d /dev/loop0
+  explanation:
+    tr: Loop aygıtını serbest bırakır.
+    en: Frees the loop device.
+  risk: caution
+related:
+- mount
+- lsblk
+- qemu-img
+intent:
+  tr:
+  - disk imajını bağla
+  - img dosyasını aç
+  - loop aygıtı
+  en:
+  - mount disk image
+  - open img file
+  - loop device
+verification:
+  status: draft
+  sources:
+  - man 1 losetup
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/losetup.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: losetup [OPTIONS] [LOOPDEV] [FILE]
+related_topics:
+- storage

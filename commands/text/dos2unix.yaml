@@ -1,0 +1,108 @@
+schema_version: 2
+id: dos2unix
+name: dos2unix
+kind: executable
+category: text
+summary:
+  tr: Windows satır sonlarını Unix biçimine çevirir.
+  en: Convert Windows line endings to Unix.
+description:
+  tr: 'CRLF satır sonlarını LF yapar; Windows''ta yazılmış betiklerin Linux''ta ''\r: komut bulunamadı''
+    hatasını giderir. Dosyayı yerinde değiştirir.'
+  en: 'Turns CRLF line endings into LF; fixes the ''\r: command not found'' error of scripts written on
+    Windows. Edits the file in place.'
+tags:
+- text
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: dos2unix
+  debian: dos2unix
+  ubuntu: dos2unix
+  fedora: dos2unix
+package_refs:
+- manager: pacman
+  package: dos2unix
+  distributions:
+  - arch
+- manager: apt
+  package: dos2unix
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: dos2unix
+  distributions:
+  - fedora
+- manager: nix
+  package: dos2unix
+  distributions:
+  - nixos
+flags:
+- flag: -n
+  long: --newfile
+  takes_value: true
+  value_name: IN OUT
+  meaning:
+    tr: Sonucu yeni dosyaya yaz.
+    en: Write the result to a new file.
+  verified: false
+examples:
+- title:
+    tr: Yerinde çevir
+    en: Convert in place
+  command: dos2unix betik.sh
+  output: 'dos2unix: converting file betik.sh to Unix format...'
+  explanation:
+    tr: Dosyadaki CRLF satır sonlarını LF yapar.
+    en: Changes CRLF endings to LF in the file.
+  risk: caution
+  difficulty: beginner
+- title:
+    tr: Yeni dosyaya yaz
+    en: Write a new file
+  command: dos2unix -n windows.txt unix.txt
+  explanation:
+    tr: Asıl dosyaya dokunmadan çevirir.
+    en: Converts without touching the original.
+  risk: caution
+- title:
+    tr: Ters yön
+    en: Other direction
+  command: unix2dos notlar.txt
+  explanation:
+    tr: LF satır sonlarını Windows biçimine çevirir.
+    en: Converts LF endings to Windows format.
+  risk: caution
+related:
+- tr
+- file
+- sed
+intent:
+  tr:
+  - windows satır sonlarını düzelt
+  - crlf lf çevir
+  - \r komut bulunamadı hatası
+  - betik windows'ta yazıldı
+  en:
+  - convert crlf to lf
+  - fix windows line endings
+  - bad interpreter \r
+  - dos to unix
+verification:
+  status: draft
+  sources:
+  - man 1 dos2unix
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/dos2unix.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: dos2unix [OPTION]... [FILE]...
+related_topics:
+- text-processing

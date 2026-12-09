@@ -1,0 +1,115 @@
+schema_version: 2
+id: shred
+name: shred
+kind: executable
+category: filesystem
+summary:
+  tr: Dosyanın içeriğini üzerine yazarak geri getirilemez yapar.
+  en: Overwrite a file to make recovery hard.
+description:
+  tr: Dosyanın içeriğini rastgele veriyle defalarca yazar. SSD'lerde ve günlüklü dosya sistemlerinde (ext4,
+    btrfs) tam güvence vermez.
+  en: Overwrites a file's content with random data several times. Gives no full guarantee on SSDs or journaling
+    file systems (ext4, btrfs).
+tags:
+- filesystem
+risk: destructive
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: coreutils
+  debian: coreutils
+  ubuntu: coreutils
+  fedora: coreutils
+package_refs:
+- manager: pacman
+  package: coreutils
+  distributions:
+  - arch
+- manager: apt
+  package: coreutils
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: coreutils
+  distributions:
+  - fedora
+- manager: nix
+  package: coreutils
+  distributions:
+  - nixos
+flags:
+- flag: -u
+  long: --remove
+  meaning:
+    tr: Yazdıktan sonra dosyayı sil.
+    en: Delete the file after overwriting.
+  verified: false
+- flag: -n
+  long: --iterations
+  takes_value: true
+  value_name: N
+  meaning:
+    tr: Kaç kez yazılacağı.
+    en: Number of overwrite passes.
+  verified: false
+- flag: -z
+  long: --zero
+  meaning:
+    tr: Son geçişte sıfırla yaz.
+    en: Add a final pass of zeros.
+  verified: false
+examples:
+- title:
+    tr: Dosyayı yok et
+    en: Destroy a file
+  command: shred -u gizli.txt
+  explanation:
+    tr: İçeriği üzerine yazar, sonra dosyayı siler.
+    en: Overwrites the content, then deletes the file.
+  risk: destructive
+  difficulty: intermediate
+  warnings:
+  - tr: 'Geri alınamaz: dosya içeriği kalıcı olarak yok olur. Doğru dosyayı seçtiğinden emin ol.'
+    en: 'Cannot be undone: the file content is gone for good. Make sure you picked the right file.'
+- title:
+    tr: Daha çok geçiş
+    en: More passes
+  command: shred -n 5 -z -u eski_anahtar.pem
+  explanation:
+    tr: Beş kez rastgele, sonra sıfırla yazar ve siler.
+    en: Writes random data five times, then zeros, and deletes.
+  risk: destructive
+  warnings:
+  - tr: 'Geri alınamaz: dosya içeriği kalıcı olarak yok olur. Doğru dosyayı seçtiğinden emin ol.'
+    en: 'Cannot be undone: the file content is gone for good. Make sure you picked the right file.'
+related:
+- rm
+- wipefs
+- dd
+intent:
+  tr:
+  - dosyayı geri getirilemez sil
+  - güvenli silme
+  - dosyayı kalıcı yok et
+  en:
+  - securely delete file
+  - shred file
+  - permanently erase file
+verification:
+  status: draft
+  sources:
+  - man 1 shred
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/shred.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: shred [OPTION]... FILE...
+common_mistakes:
+- tr: SSD'de shred'in her kopyayı sildiğini sanmak.
+  en: Assuming shred erases every copy on an SSD.
+related_topics:
+- storage

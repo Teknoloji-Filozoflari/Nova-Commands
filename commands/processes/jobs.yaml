@@ -1,0 +1,76 @@
+schema_version: 2
+id: jobs
+name: jobs
+kind: shell_builtin
+category: processes
+summary:
+  tr: Kabuktaki arka plan işlerini listeler.
+  en: List the shell's background jobs.
+description:
+  tr: Bu terminalde & ile başlattığın veya Ctrl+Z ile durdurduğun işleri numaralarıyla gösterir. Numaralar
+    fg ve bg ile kullanılır.
+  en: Shows jobs you started with & or paused with Ctrl+Z in this terminal, with numbers to use in fg
+    and bg.
+tags:
+- processes
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+shells:
+- bash
+- zsh
+flags:
+- flag: -l
+  meaning:
+    tr: PID'leri de göster.
+    en: Also show PIDs.
+  verified: false
+examples:
+- title:
+    tr: İşleri listele
+    en: List jobs
+  command: jobs
+  output: '[1]+  Stopped                 vim notlar.txt'
+  explanation:
+    tr: Arka plandaki ve durdurulmuş işleri gösterir.
+    en: Shows background and stopped jobs.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: PID'lerle
+    en: With PIDs
+  command: jobs -l
+  explanation:
+    tr: İşleri PID'leriyle listeler.
+    en: Lists jobs with their PIDs.
+  risk: safe
+related:
+- fg
+- bg
+- kill
+- nohup
+intent:
+  tr:
+  - arka plandaki işler
+  - durdurduğum işler
+  - ctrl+z sonrası
+  en:
+  - list background jobs
+  - stopped jobs
+  - after ctrl+z
+verification:
+  status: draft
+  sources:
+  - 'bash: help jobs'
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/jobs.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: jobs [-lnprs]
+related_topics:
+- processes

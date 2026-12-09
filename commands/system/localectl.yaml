@@ -1,0 +1,101 @@
+schema_version: 2
+id: localectl
+name: localectl
+kind: executable
+category: system
+summary:
+  tr: Sistem dili ve klavye düzenini ayarlar.
+  en: Control system locale and keyboard layout.
+description:
+  tr: systemd sistemlerinde sistem dilini, konsol ve X11 klavye düzenini gösterir ve değiştirir.
+  en: On systemd systems shows and changes the system language and the console and X11 keyboard layout.
+tags:
+- system
+risk: caution
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: systemd
+  debian: systemd
+  ubuntu: systemd
+  fedora: systemd
+package_refs:
+- manager: pacman
+  package: systemd
+  distributions:
+  - arch
+- manager: apt
+  package: systemd
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: systemd
+  distributions:
+  - fedora
+examples:
+- title:
+    tr: Durumu göster
+    en: Show status
+  command: localectl
+  explanation:
+    tr: Geçerli dil ve klavye ayarlarını yazar.
+    en: Prints the current language and keyboard settings.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Dili ayarla
+    en: Set the language
+  command: sudo localectl set-locale LANG=tr_TR.UTF-8
+  explanation:
+    tr: Sistem dilini Türkçe yapar.
+    en: Sets the system language to Turkish.
+  risk: caution
+- title:
+    tr: Türkçe Q klavye
+    en: Turkish Q keyboard
+  command: sudo localectl set-keymap trq
+  explanation:
+    tr: Konsol klavyesini Türkçe Q yapar.
+    en: Sets the console keyboard to Turkish Q.
+  risk: caution
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: Get-WinSystemLocale
+  explanation:
+    tr: Windows sistem dilini gösterir.
+    en: Shows the Windows system locale.
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- locale
+- timedatectl
+- hostnamectl
+intent:
+  tr:
+  - sistem dilini değiştir
+  - klavye düzeni türkçe
+  - türkçe q klavye
+  - dil ayarı
+  en:
+  - change system language
+  - set keyboard layout
+  - set locale
+  - keyboard layout console
+verification:
+  status: draft
+  sources:
+  - man 1 localectl
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/localectl.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: localectl [OPTIONS] COMMAND
+related_topics:
+- systemd

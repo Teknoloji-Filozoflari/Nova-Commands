@@ -1,0 +1,92 @@
+schema_version: 2
+id: source
+name: source
+kind: shell_builtin
+category: shell
+summary:
+  tr: Bir dosyadaki komutları geçerli kabukta çalıştırır.
+  en: Run a file's commands in the current shell.
+description:
+  tr: Dosyayı yeni kabuk açmadan çalıştırır, böylece içindeki değişkenler ve alias'lar bu terminalde kalır.
+    POSIX karşılığı nokta (.) komutudur.
+  en: Runs a file without starting a new shell, so its variables and aliases stay in this terminal. The
+    POSIX form is the dot (.) command.
+tags:
+- shell
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+shells:
+- bash
+- zsh
+examples:
+- title:
+    tr: .bashrc'yi yeniden yükle
+    en: Reload .bashrc
+  command: source ~/.bashrc
+  explanation:
+    tr: Ayar değişikliklerini terminali kapatmadan uygular.
+    en: Applies config changes without reopening the terminal.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Sanal ortamı aç
+    en: Activate a virtualenv
+  command: source .venv/bin/activate
+  explanation:
+    tr: Python sanal ortamını etkinleştirir.
+    en: Activates a Python virtual environment.
+  risk: safe
+- title:
+    tr: POSIX biçimi
+    en: POSIX form
+  command: . ./ortam.sh
+  explanation:
+    tr: sh uyumlu kabuklarda aynı işi yapar.
+    en: Does the same in sh-compatible shells.
+  risk: safe
+- title:
+    tr: Windows'ta (PowerShell)
+    en: On Windows (PowerShell)
+  command: . .\profil.ps1
+  explanation:
+    tr: PowerShell'de betiği geçerli oturumda çalıştırır (dot-sourcing).
+    en: Runs a script in the current PowerShell session (dot-sourcing).
+  risk: safe
+  difficulty: beginner
+  shell: powershell
+  platforms:
+  - windows
+related:
+- bash
+- export
+- alias
+- env
+intent:
+  tr:
+  - bashrc yeniden yükle
+  - ayarları uygula
+  - sanal ortamı etkinleştir
+  - değişkenleri yükle
+  en:
+  - reload bashrc
+  - apply shell config
+  - activate virtualenv
+  - load env file
+verification:
+  status: draft
+  sources:
+  - 'bash: help source'
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/source.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: source FILE [ARGS]
+related_topics:
+- terminal-basics
+- path

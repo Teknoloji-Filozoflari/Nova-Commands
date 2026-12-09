@@ -1,0 +1,66 @@
+schema_version: 2
+id: bg
+name: bg
+kind: shell_builtin
+category: processes
+summary:
+  tr: Durdurulmuş işi arka planda sürdürür.
+  en: Resume a stopped job in the background.
+description:
+  tr: Ctrl+Z ile durdurduğun işi arka planda çalıştırmaya devam eder; terminal başka işler için boşalır.
+  en: Continues a job you paused with Ctrl+Z in the background, freeing the terminal for other work.
+tags:
+- processes
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+shells:
+- bash
+- zsh
+examples:
+- title:
+    tr: Arka planda sürdür
+    en: Continue in background
+  command: bg
+  explanation:
+    tr: Son durdurulan işi arka planda çalıştırır.
+    en: Runs the most recently stopped job in the background.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Belirli iş
+    en: Specific job
+  command: bg %1
+  explanation:
+    tr: 1 numaralı işi arka planda sürdürür.
+    en: Continues job 1 in the background.
+  risk: safe
+related:
+- fg
+- jobs
+- nohup
+intent:
+  tr:
+  - işi arka plana at
+  - ctrl+z sonrası arka planda devam
+  - terminali boşalt
+  en:
+  - send job to background
+  - continue in background
+  - free the terminal
+verification:
+  status: draft
+  sources:
+  - 'bash: help bg'
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/bg.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: bg [%JOB]
+related_topics:
+- processes

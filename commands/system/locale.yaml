@@ -1,0 +1,87 @@
+schema_version: 2
+id: locale
+name: locale
+kind: executable
+category: system
+summary:
+  tr: Dil ve bölge ayarlarını gösterir.
+  en: Show language and region settings.
+description:
+  tr: LANG ve LC_* değişkenlerinin geçerli değerlerini ve sistemde kurulu yerel ayarları listeler.
+  en: Lists the current values of LANG and LC_* variables and the locales installed on the system.
+tags:
+- system
+risk: safe
+learning_level: intermediate
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: glibc
+  debian: libc-bin
+  ubuntu: libc-bin
+  fedora: glibc-common
+package_refs:
+- manager: pacman
+  package: glibc
+  distributions:
+  - arch
+- manager: apt
+  package: libc-bin
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: glibc-common
+  distributions:
+  - fedora
+flags:
+- flag: -a
+  long: --all-locales
+  meaning:
+    tr: Kurulu tüm yerel ayarları listele.
+    en: List all installed locales.
+  verified: false
+examples:
+- title:
+    tr: Geçerli ayarlar
+    en: Current settings
+  command: locale
+  explanation:
+    tr: LANG ve LC_* değerlerini yazar.
+    en: Prints LANG and LC_* values.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Kurulu diller
+    en: Installed locales
+  command: locale -a | grep -i tr
+  output: tr_TR.utf8
+  explanation:
+    tr: Türkçe yerel ayar kurulu mu gösterir.
+    en: Shows whether a Turkish locale is installed.
+  risk: safe
+related:
+- localectl
+- env
+intent:
+  tr:
+  - dil ayarlarını gör
+  - türkçe locale kurulu mu
+  - lang değeri
+  en:
+  - show locale
+  - installed locales
+  - lang setting
+verification:
+  status: draft
+  sources:
+  - man 1 locale
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/locale.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: locale [OPTION]

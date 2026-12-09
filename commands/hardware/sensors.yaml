@@ -1,0 +1,95 @@
+schema_version: 2
+id: sensors
+name: sensors
+kind: executable
+category: hardware
+summary:
+  tr: İşlemci ve donanım sıcaklıklarını gösterir.
+  en: Show hardware temperatures and fan speeds.
+description:
+  tr: İşlemci, ekran kartı ve diskteki sıcaklık, fan ve voltaj sensörlerini okur. İlk kullanımda sudo
+    sensors-detect gerekebilir.
+  en: Reads temperature, fan and voltage sensors on CPU, GPU and disks. You may need sudo sensors-detect
+    the first time.
+tags:
+- hardware
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: lm_sensors
+  debian: lm-sensors
+  ubuntu: lm-sensors
+  fedora: lm_sensors
+package_refs:
+- manager: pacman
+  package: lm_sensors
+  distributions:
+  - arch
+- manager: apt
+  package: lm-sensors
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: lm_sensors
+  distributions:
+  - fedora
+- manager: nix
+  package: lm_sensors
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Sıcaklıkları göster
+    en: Show temperatures
+  command: sensors
+  explanation:
+    tr: Tüm sensör değerlerini yazar.
+    en: Prints every sensor reading.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Canlı izle
+    en: Watch live
+  command: watch -n 2 sensors
+  explanation:
+    tr: İki saniyede bir yeniler.
+    en: Refreshes every two seconds.
+  risk: safe
+- title:
+    tr: Sensörleri algıla
+    en: Detect sensors
+  command: sudo sensors-detect
+  explanation:
+    tr: Kartları tarar ve modül önerir; soruları varsayılanla geçebilirsin.
+    en: Scans chips and suggests modules; the default answers are fine.
+  risk: caution
+related:
+- lscpu
+- watch
+- btop
+intent:
+  tr:
+  - işlemci sıcaklığı
+  - cpu ısınıyor mu
+  - fan hızı
+  - sıcaklık ölç
+  en:
+  - cpu temperature
+  - is cpu overheating
+  - fan speed
+  - hardware temperature
+verification:
+  status: draft
+  sources:
+  - man 1 sensors
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/sensors.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: sensors [OPTIONS] [CHIP]...
+related_topics:
+- hardware-inspection

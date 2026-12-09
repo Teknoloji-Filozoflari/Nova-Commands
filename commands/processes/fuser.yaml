@@ -1,0 +1,115 @@
+schema_version: 2
+id: fuser
+name: fuser
+kind: executable
+category: processes
+summary:
+  tr: Bir dosyayı veya portu kullanan süreçleri bulur.
+  en: Identify processes using files or sockets.
+description:
+  tr: '''Device is busy'' veya ''Address already in use'' hatalarında hangi sürecin dosyayı, bağlama noktasını
+    ya da portu tuttuğunu gösterir.'
+  en: Shows which process holds a file, mount point or port when you hit 'device is busy' or 'address
+    already in use'.
+tags:
+- processes
+risk: caution
+learning_level: advanced
+requires_elevated: false
+platforms:
+- linux
+operating_systems:
+- linux
+packages:
+  arch: psmisc
+  debian: psmisc
+  ubuntu: psmisc
+  fedora: psmisc
+package_refs:
+- manager: pacman
+  package: psmisc
+  distributions:
+  - arch
+- manager: apt
+  package: psmisc
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: psmisc
+  distributions:
+  - fedora
+- manager: nix
+  package: psmisc
+  distributions:
+  - nixos
+flags:
+- flag: -v
+  long: --verbose
+  meaning:
+    tr: Ayrıntılı tablo.
+    en: Verbose table.
+  verified: false
+- flag: -m
+  long: --mount
+  meaning:
+    tr: Bağlama noktasındaki tüm dosyalar.
+    en: All files on the mount.
+  verified: false
+- flag: -k
+  long: --kill
+  meaning:
+    tr: Bulunan süreçleri öldür.
+    en: Kill the processes found.
+  verified: false
+examples:
+- title:
+    tr: Portu kim kullanıyor
+    en: Who uses a port
+  command: fuser -v 8080/tcp
+  explanation:
+    tr: 8080 numaralı TCP portunu tutan süreci gösterir.
+    en: Shows the process holding TCP port 8080.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Disk neden meşgul
+    en: Why the disk is busy
+  command: sudo fuser -vm /mnt/usb
+  explanation:
+    tr: Bağlama noktasını kullanan süreçleri listeler.
+    en: Lists processes using the mount point.
+  risk: safe
+- title:
+    tr: Portu boşalt
+    en: Free the port
+  command: fuser -k 8080/tcp
+  explanation:
+    tr: Portu tutan süreci öldürür.
+    en: Kills the process holding the port.
+  risk: dangerous
+related:
+- lsof
+- ss
+- umount
+- kill
+intent:
+  tr:
+  - port kullanımda hatası
+  - address already in use
+  - device is busy
+  - dosyayı hangi süreç kullanıyor
+  en:
+  - who is using port
+  - address already in use
+  - device is busy umount
+  - which process uses file
+verification:
+  status: draft
+  sources:
+  - man 1 fuser
+  - https://github.com/tldr-pages/tldr/blob/main/pages/linux/fuser.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: fuser [OPTIONS] NAME...
+related_topics:
+- processes

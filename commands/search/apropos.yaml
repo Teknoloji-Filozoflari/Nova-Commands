@@ -1,0 +1,87 @@
+schema_version: 2
+id: apropos
+name: apropos
+kind: executable
+category: search
+summary:
+  tr: Kılavuz sayfalarında anahtar kelimeyle arar.
+  en: Search manual page names and descriptions.
+description:
+  tr: Adını bilmediğin bir komutu, ne yaptığını anlatan bir kelimeyle bulmanı sağlar. Sonuç çıkmazsa sudo
+    mandb ile dizini yenile.
+  en: Lets you find a command you do not know the name of by a word describing it. If nothing shows up,
+    rebuild the index with sudo mandb.
+tags:
+- search
+risk: safe
+learning_level: beginner
+requires_elevated: false
+platforms:
+- linux
+- macos
+- bsd
+operating_systems:
+- linux
+- macos
+packages:
+  arch: man-db
+  debian: man-db
+  ubuntu: man-db
+  fedora: man-db
+package_refs:
+- manager: pacman
+  package: man-db
+  distributions:
+  - arch
+- manager: apt
+  package: man-db
+  distributions:
+  - debian
+  - ubuntu
+- manager: dnf
+  package: man-db
+  distributions:
+  - fedora
+- manager: nix
+  package: man-db
+  distributions:
+  - nixos
+examples:
+- title:
+    tr: Kelimeyle bul
+    en: Find by word
+  command: apropos partition
+  explanation:
+    tr: Açıklamasında 'partition' geçen komutları listeler.
+    en: Lists commands whose description mentions 'partition'.
+  risk: safe
+  difficulty: beginner
+- title:
+    tr: Tam kelime
+    en: Exact word
+  command: apropos -e copy
+  explanation:
+    tr: Yalnız tam 'copy' kelimesini eşler.
+    en: Matches the exact word 'copy' only.
+  risk: safe
+related:
+- man
+- whatis
+intent:
+  tr:
+  - adını bilmediğim komutu bul
+  - hangi komut işe yarar
+  - kılavuzlarda ara
+  en:
+  - find command by description
+  - which command does
+  - search man pages
+verification:
+  status: draft
+  sources:
+  - man 1 apropos
+  - https://github.com/tldr-pages/tldr/blob/main/pages/common/apropos.md (CC BY 4.0)
+  notes: Examples adapted from tldr-pages (CC BY 4.0, see README credits); AI draft, needs human review.
+syntax: apropos KEYWORD...
+related_topics:
+- terminal-basics
