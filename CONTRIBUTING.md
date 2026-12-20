@@ -71,6 +71,9 @@ CI must pass: validate → build → pytest → committed `content_sha256` match
    profile counts, and `content_sha256`). Keep historical “was N”
    wording clearly historical — never as the live figure.
    `tests/test_doc_snapshot_counts.py` fails when these drift.
+   Also run `python scripts/review_board.py` so
+   [docs/REVIEW_BOARD.md](docs/REVIEW_BOARD.md) matches the bank
+   (`tests/test_review_board.py` fails when it is stale).
 10. Open a pull request.
 
 ## Add a concept / topic guide
@@ -186,6 +189,12 @@ Example `risk` must be ≥ command-level `risk` when the example is riskier
 
 Optional `examples[].difficulty` (`beginner` \| `intermediate` \| `advanced`)
 when examples span easy→advanced. Do not invent difficulty from example risk.
+
+## Review a draft
+
+Most entries are agent-written drafts. The [review board](docs/REVIEW_BOARD.md)
+shows the draft share and the review queue; [docs/REVIEWING.md](docs/REVIEWING.md)
+is the checklist, and `scripts/mark_reviewed.py` records a human review.
 
 ## Verification policy
 
