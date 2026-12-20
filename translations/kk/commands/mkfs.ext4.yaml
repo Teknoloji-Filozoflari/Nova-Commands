@@ -1,0 +1,15 @@
+# kk translation of commands/mkfs.ext4 (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: mkfs.ext4
+status: machine
+strings:
+  summary:
+    src: 3760938d01c2
+    text: ext4 файлдық жүйесін құру (деструктивті).
+  description:
+    src: dcbc9a30e04b
+    text: '`mke2fs` / `mkfs.ext4` (e2fsprogs) блоктық құрылғыда ext4 құрады және бар қолтаңбалар/деректерді
+      жояды. Қате `/dev/...` қайтарылмас жоғалтуды білдіреді. Белгі (label) үшін `-L` қолданыңыз. Жазба
+      қаралған, расталмаған; мысалдар толтырғыштар мен ескертулерге бағытталған.'

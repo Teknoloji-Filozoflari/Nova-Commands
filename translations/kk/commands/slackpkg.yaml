@@ -1,0 +1,14 @@
+# kk translation of commands/slackpkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: slackpkg
+status: machine
+strings:
+  summary:
+    src: c8ce2c427e0d
+    text: Slackware-дің ресми пакет құралы.
+  description:
+    src: 6c0d000d5d94
+    text: slackpkg — ресми Slackware репозиторийлерінен алу/орнату/жаңартуға арналған жоғары деңгейлі
+      құрал. Ол төмен деңгейлі installpkg/removepkg/upgradepkg құралдарымен бірге жұмыс істейді.

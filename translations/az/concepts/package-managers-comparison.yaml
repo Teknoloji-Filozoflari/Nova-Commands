@@ -1,0 +1,16 @@
+# az translation of concepts/package-managers-comparison (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: package-managers-comparison
+status: machine
+strings:
+  title:
+    src: b2568e6968bc
+    text: Paket menecerlərinin müqayisə cədvəlləri
+  summary:
+    src: 15327bcaa08a
+    text: Linux + Win/macOS + BSD paket menecerləri yan-yana (əsasən qaralama).
+  intro:
+    src: e6d534877d40
+    text: Paket menecerlərinin yan-yana müqayisəsi; ailələri qarışdırmayın.

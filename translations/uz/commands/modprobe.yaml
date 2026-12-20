@@ -1,0 +1,13 @@
+# uz translation of commands/modprobe (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: modprobe
+status: machine
+strings:
+  summary:
+    src: d17ab812d67f
+    text: Yadro modullarini qoʻshadi yoki olib tashlaydi.
+  description:
+    src: 3f641acac24f
+    text: Drayverlar kabi yadro modullarini bogʻliqliklari bilan birga yuklaydi; -r ularni olib tashlaydi.

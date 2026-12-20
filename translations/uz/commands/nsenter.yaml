@@ -1,0 +1,14 @@
+# uz translation of commands/nsenter (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: nsenter
+status: machine
+strings:
+  summary:
+    src: a3f42f293ad1
+    text: Boshqa jarayonning nomlar fazolariga (namespaces) kiradi.
+  description:
+    src: adc430e8fc66
+    text: Ishlayotgan konteyner yoki jarayonning tarmoq, mount yoki PID koʻrinishi ichida buyruq bajaradi.
+      Konteynerda vositalar boʻlmaganda nosozliklarni tuzatish uchun qulay.

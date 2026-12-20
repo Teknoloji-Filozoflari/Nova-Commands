@@ -1,0 +1,14 @@
+# kk translation of commands/log (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: log
+status: machine
+strings:
+  summary:
+    src: 8d73bfb3cedc
+    text: macOS біріңғай журналдау (unified logging) CLI-і.
+  description:
+    src: 4d69ca00d7e5
+    text: log құралы біріңғай журналдау ағынын көрсетеді/жинайды. Бұл journalctl бүркеншік аты емес. log
+      show ауыр болуы мүмкін; predicate сүзгілерін қолданыңыз.

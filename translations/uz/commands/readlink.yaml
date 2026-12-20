@@ -1,0 +1,14 @@
+# uz translation of commands/readlink (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: readlink
+status: machine
+strings:
+  summary:
+    src: f7490b435fcd
+    text: Simvolik havola qayerga ishora qilishini chiqarish.
+  description:
+    src: df254f5e4e78
+    text: Simvolik havolada saqlangan manzilni koʻrsatadi; -f zanjirdagi barcha havolalarni kuzatib, toʻliq
+      yoʻlni beradi.

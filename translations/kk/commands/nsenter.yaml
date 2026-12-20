@@ -1,0 +1,14 @@
+# kk translation of commands/nsenter (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: nsenter
+status: machine
+strings:
+  summary:
+    src: a3f42f293ad1
+    text: Басқа процестің аттар кеңістігіне (namespace) кіреді.
+  description:
+    src: adc430e8fc66
+    text: Команданы іске қосылған контейнердің немесе процестің желі, mount немесе PID көрінісінде орындайды.
+      Контейнерде құралдар болмағанда жөндеу үшін ыңғайлы.

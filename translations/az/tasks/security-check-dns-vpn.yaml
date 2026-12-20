@@ -1,0 +1,34 @@
+# az translation of tasks/security-check-dns-vpn (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: security-check-dns-vpn
+status: machine
+strings:
+  name:
+    src: 2463aa42b858
+    text: 8) DNS və VPN səthi
+  summary:
+    src: a4985491e841
+    text: Resolver / DNS sağlamlığı; alətlər yoxdursa VPN-i na qeyd edin (WireGuard hələ boşluqdur).
+  description:
+    src: a5faf9bdc01d
+    text: 'Niyə: Zəhərlənmiş/yanlış DNS marşrutlaşdırmanı pozur; VPN nasazlığı idarəetmə girişini kəsə
+      bilər.
+
+
+      Yoxlama siyahısı vəziyyətləri (Nova lokal): unchecked / ok / review / na.
+
+      Nümunələr yalnız sənədləşmə üçündür — heç vaxt avtomatik işə salınmır.
+
+
+      Platforma dürüstlüyü: Linux resolvectl;/etc/resolv.conf; macOS scutil --dns; Windows ipconfig /all;
+
+      BSD /etc/resolv.conf + dig. VPN (wg/wg-quick) bankda boşluq olaraq qalır — varsa yalnız oxumaya
+      üstünlük verin.
+
+
+      İstəyə bağlı düzəliş: resolv/NetworkManager ehtiyat nüsxəsini çıxarmadan DNS-i daimi dəyişməyin.
+      VPN
+
+      kill-switch-lərini kor-koranə aktivləşdirməyin — idarəetmə yolunu test edin.'

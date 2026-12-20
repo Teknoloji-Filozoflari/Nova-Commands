@@ -1,0 +1,13 @@
+# uz translation of commands/chgrp (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: chgrp
+status: machine
+strings:
+  summary:
+    src: ec86383dfe93
+    text: Fayllarning guruh egaligini oʻzgartiradi.
+  description:
+    src: 7d90cff499c7
+    text: Fayl/kataloglarning guruh maydonini oʻrnatadi. Muqobili — chown :group.

@@ -1,0 +1,14 @@
+# uz translation of commands/cmake (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: cmake
+status: machine
+strings:
+  summary:
+    src: c6c24055053c
+    text: Kross-platformali yigʻish konfiguratori.
+  description:
+    src: 9849b4bc5e18
+    text: Manba daraxtidan platformaga xos yigʻish fayllarini (Ninja/Make) yaratadi. Konfiguratsiya va
+      yigʻish alohida bosqichlar.

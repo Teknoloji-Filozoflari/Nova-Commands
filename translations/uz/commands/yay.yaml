@@ -1,0 +1,14 @@
+# uz translation of commands/yay (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: yay
+status: machine
+strings:
+  summary:
+    src: 92b4a6ed10e7
+    text: pacman sintaksisidan foydalanuvchi AUR yordamchisi.
+  description:
+    src: d41c7a913a28
+    text: pacman bajaradigan ishlarni qiladi, shuningdek AUR paketlarini ham yigʻadi. Uchinchi tomon vositasi;
+      AUR paketlarini koʻrib chiqmasdan oʻrnatmang.

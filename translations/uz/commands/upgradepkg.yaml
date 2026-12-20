@@ -1,0 +1,14 @@
+# uz translation of commands/upgradepkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: upgradepkg
+status: machine
+strings:
+  summary:
+    src: 2e20bb1eeaff
+    text: Slackware quyi darajali paket yangilash.
+  description:
+    src: d044b6e6ed7f
+    text: upgradepkg oʻrnatilgan paketni mahalliy paket faylidan yangilaydi/almashtiradi. Rasmiy repo
+      ish jarayonlari uchun slackpkg afzal.

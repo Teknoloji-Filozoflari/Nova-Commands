@@ -1,0 +1,14 @@
+# uz translation of commands/unzip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: unzip
+status: machine
+strings:
+  summary:
+    src: 22dbd89f1bcd
+    text: ZIP arxivlarini ochish.
+  description:
+    src: f50a88935322
+    text: ZIP arxivlarini roʻyxatlaydi yoki ochadi; arxiv ish jarayonlarida koʻpincha zip bilan birga
+      ishlatiladi.

@@ -1,0 +1,14 @@
+# kk translation of commands/tmux (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: tmux
+status: machine
+strings:
+  summary:
+    src: a5b2c6e44934
+    text: Терминал мультиплексоры (сессиялар/терезелер/панельдер).
+  description:
+    src: 8a934f280f86
+    text: SSH үзілгенде де сақталатын тұрақты терминал сессиялары. Сервер жұмысында screen-нің кең таралған
+      баламасы.

@@ -1,0 +1,16 @@
+# uz translation of concepts/infrastructure-as-code (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: infrastructure-as-code
+status: machine
+strings:
+  title:
+    src: 6154a9a566da
+    text: Kod sifatida infratuzilma (IaC) va avtomatlashtirish
+  summary:
+    src: aa77488636fe
+    text: Terraform va Ansible; bulut CLI vositalari va maxfiy maʼlumotlar bilan ishlash qoidalari.
+  intro:
+    src: 511e5895c921
+    text: Terraform/Ansible uslubidagi IaC ga kirish; flaglar manbali qoralama boʻlib qoladi.

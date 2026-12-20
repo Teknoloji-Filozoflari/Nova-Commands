@@ -1,0 +1,14 @@
+# uz translation of commands/docker-compose (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: docker-compose
+status: machine
+strings:
+  summary:
+    src: 608efbb2c03f
+    text: Koʻp konteynerli Compose vositasi.
+  description:
+    src: ea4f9e377e4d
+    text: compose.yaml’dan xizmatlar stekini boshqaradi. Mustaqil binar fayl yoki `docker compose` plagini
+      boʻlishi mumkin — distributivga qarab farq qiladi.

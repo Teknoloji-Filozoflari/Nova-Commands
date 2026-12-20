@@ -1,0 +1,14 @@
+# az translation of commands/set-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: set-service
+status: machine
+strings:
+  summary:
+    src: 5468d37484cb
+    text: Windows xidmətinin xassələrini dəyişir.
+  description:
+    src: fa97f37ca338
+    text: Set-Service xidmətin vəziyyətini/xassələrini SCM vasitəsilə dəyişir. systemctl ləqəbi deyil.
+      Başlanğıc növünü və s. dəyişir; səhv konfiqurasiya qalıcı olur. UAC tələb olunur.

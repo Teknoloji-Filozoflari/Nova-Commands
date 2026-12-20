@@ -1,0 +1,13 @@
+# uz translation of commands/eslint (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: eslint
+status: machine
+strings:
+  summary:
+    src: 4e6549c12631
+    text: ESLint — JS/TS uchun linter vositasi.
+  description:
+    src: d5f012557b3a
+    text: Kod uslubi/xato qoidalarini tekshiradi. Loyihaga mahalliy oʻrnatish + npx eslint keng tarqalgan.

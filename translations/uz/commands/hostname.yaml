@@ -1,0 +1,13 @@
+# uz translation of commands/hostname (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: hostname
+status: machine
+strings:
+  summary:
+    src: e51b69eaf178
+    text: Tizimning host nomini koʻrsatadi yoki oʻrnatadi.
+  description:
+    src: 088f6a160ae8
+    text: Chop etish uchun argumentsiz ishga tushiring; oʻrnatish odatda root talab qiladi.

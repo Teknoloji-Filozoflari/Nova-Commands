@@ -1,0 +1,14 @@
+# kk translation of commands/godot (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: godot
+status: machine
+strings:
+  summary:
+    src: 15c1faca3a00
+    text: Godot Engine CLI құралы.
+  description:
+    src: b2c86000b05d
+    text: Ашық бастапқы кодты ойын қозғалтқышы. Headless экспорт/скрипт үшін CLI; редактор GUI бөлек.
+      Unity мұнда қамтылмаған — ресми Unity Editor CLI ортаға/лицензияға байланысты.

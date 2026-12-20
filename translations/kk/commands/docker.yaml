@@ -1,0 +1,14 @@
+# kk translation of commands/docker (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: docker
+status: machine
+strings:
+  summary:
+    src: 4cca02d166fb
+    text: Docker контейнер CLI.
+  description:
+    src: 7242957c6134
+    text: Docker Engine CLI. docker тобына мүшелік root-қа жақын құқық береді. Пакет атаулары дистрибутивке
+      қарай өзгереді; Arch-та pacman -S docker қолданыңыз.

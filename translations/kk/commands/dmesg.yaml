@@ -1,0 +1,13 @@
+# kk translation of commands/dmesg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: dmesg
+status: machine
+strings:
+  summary:
+    src: 78b70c2148d6
+    text: Ядроның сақиналық буферін шығару немесе басқару.
+  description:
+    src: 8d6a1092885b
+    text: Жүктелу/драйвер хабарламаларын көрсетеді; кейбір жүйелерде артықшылықтар қажет болуы мүмкін.

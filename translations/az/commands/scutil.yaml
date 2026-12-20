@@ -1,0 +1,14 @@
+# az translation of commands/scutil (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: scutil
+status: machine
+strings:
+  summary:
+    src: ce44cd0ee35e
+    text: Sistem konfiqurasiyası çərçivəsi aləti (DNS/proxy və s.).
+  description:
+    src: a6ac8bd38609
+    text: scutil dinamik anbarı və DNS konfiqurasiyasını yoxlayır. networksetup daha yüksək səviyyəli
+      şəbəkə xidməti CLI-dır — bir-birini tamamlayır, eyni deyil.

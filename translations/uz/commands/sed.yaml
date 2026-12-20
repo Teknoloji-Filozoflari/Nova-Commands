@@ -1,0 +1,15 @@
+# uz translation of commands/sed (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: sed
+status: machine
+strings:
+  summary:
+    src: c4821420e098
+    text: Oqim muharriri.
+  description:
+    src: 58cbe4b79d49
+    text: 'Matnni satrma-satr filtrlaydi/oʻzgartiradi; joyida (-i) tahrirlash ehtiyotkorlik talab qiladi.
+      macOS/BSD sed GNU sed dan farq qiladi (masalan, joyida tahrirlash: BSD `sed -i ''''` va GNU `sed
+      -i`). Platformaga xos parametrlarni alohida tekshiring.'

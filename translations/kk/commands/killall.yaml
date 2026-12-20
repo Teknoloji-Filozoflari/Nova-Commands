@@ -1,0 +1,14 @@
+# kk translation of commands/killall (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: killall
+status: machine
+strings:
+  summary:
+    src: 7b02c0276817
+    text: Процестерді атауы бойынша жою.
+  description:
+    src: 2923c6013e05
+    text: Берілген атаудағы барлық процестерге сигнал жібереді. PID іздеудің қажеті жоқ, бірақ сол атаудағының
+      бәріне әсер етеді.

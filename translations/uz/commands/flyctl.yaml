@@ -1,0 +1,14 @@
+# uz translation of commands/flyctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: flyctl
+status: machine
+strings:
+  summary:
+    src: 5dd0a5c8c370
+    text: Fly.io buyruq qatori vositasi (flyctl / fly).
+  description:
+    src: d9ab61724ade
+    text: Fly.io ilovalarini joylashtirish CLI’si. Binar fayl fly yoki flyctl boʻlishi mumkin. Sirlar
+      bilan misollar yoʻq.

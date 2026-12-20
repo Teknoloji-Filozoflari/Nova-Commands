@@ -1,0 +1,14 @@
+# uz translation of profiles/nas-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: profile
+id: nas-server
+status: machine
+strings:
+  name:
+    src: b69845010c7c
+    text: NAS / saqlash serveri
+  summary:
+    src: 9415c026bfea
+    text: Disk, umumiy papka va zaxiralashga yoʻnaltirilgan saqlash profili (ishlab chiqaruvchi CLI banki
+      emas).

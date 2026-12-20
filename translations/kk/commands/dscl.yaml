@@ -1,0 +1,14 @@
+# kk translation of commands/dscl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: dscl
+status: machine
+strings:
+  summary:
+    src: ecc3291eebd8
+    text: Directory Service командалық жолы (пайдаланушылар/түйіндер).
+  description:
+    src: e6ecb54b9066
+    text: dscl Open Directory / жергілікті каталог түйіндерін оқиды/жазады. Пайдаланушыларды жасау/жою
+      деструктивті болуы мүмкін. Linux getent/useradd моделі емес.

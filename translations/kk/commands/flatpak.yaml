@@ -1,0 +1,13 @@
+# kk translation of commands/flatpak (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: flatpak
+status: machine
+strings:
+  summary:
+    src: bd5f3b181eac
+    text: Flatpak қолданбаларын орналастыру CLI.
+  description:
+    src: 4af6990c56a3
+    text: Flathub сияқты қашықтағы көздерден оқшауланған (sandbox) жұмыс үстелі қолданбаларын орнатады/жаңартады.

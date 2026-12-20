@@ -1,0 +1,15 @@
+# uz translation of commands/ansible (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: ansible
+status: machine
+strings:
+  summary:
+    src: 66f8199423d7
+    text: Ansible avtomatlashtirish mexanizmi.
+  description:
+    src: 1b764e670587
+    text: SSH/WinRM orqali konfiguratsiyani avtomatlashtirish. Playbook’larni ishga tushirish masofaviy
+      tizimlarni oʻzgartiradi — misollar versiya/inventory’ga qaratilgan. `ansible-playbook` alohida binar
+      fayl boʻlishi mumkin.

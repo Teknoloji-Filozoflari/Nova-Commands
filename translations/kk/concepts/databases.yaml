@@ -1,0 +1,16 @@
+# kk translation of concepts/databases (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: databases
+status: machine
+strings:
+  title:
+    src: c627427a0f2c
+    text: Дерекқор клиенттерінің CLI құралдары
+  summary:
+    src: 92de331154f5
+    text: mysql, redis-cli, psql — сервер орнатуы емес, клиенттер; argv-де құпиясөз жоқ.
+  intro:
+    src: d529c81c8ccd
+    text: sqlite3/psql клиент негіздері; production схемасын өзгерту мұнда қамтылмайды.

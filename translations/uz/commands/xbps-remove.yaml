@@ -1,0 +1,14 @@
+# uz translation of commands/xbps-remove (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: xbps-remove
+status: machine
+strings:
+  summary:
+    src: 9c35427d7d2e
+    text: Void Linux XBPS oʻchirish vositasi.
+  description:
+    src: af7d6a3fd0c1
+    text: xbps-remove paketlarni va ixtiyoriy ravishda bogʻliqliklar/yetim paketlarni oʻchiradi. Destruktiv
+      boʻlishi mumkin; `-o` bilan yetim paketlarni tozalash ehtiyotkorlik talab qiladi.

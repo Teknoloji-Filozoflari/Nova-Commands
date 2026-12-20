@@ -1,0 +1,15 @@
+# kk translation of commands/get-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: get-service
+status: machine
+strings:
+  summary:
+    src: dd960f94a5a6
+    text: Windows қызметтерін тізімдейді немесе сұрайды.
+  description:
+    src: '195273675770'
+    text: Get-Service SCM арқылы Windows қызметтерінің күйін хабарлайды. systemctl бүркеншік аты емес.
+      Күйін өзгерту үшін Start/Stop/Restart/Set-Service қолданыңыз; жазу операцияларының көбі Administrator
+      (UAC) құқығын қажет етеді.

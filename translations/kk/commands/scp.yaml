@@ -1,0 +1,14 @@
+# kk translation of commands/scp (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: scp
+status: machine
+strings:
+  summary:
+    src: 92ebf97459bb
+    text: SSH арқылы қауіпсіз қашықтан файл көшіру.
+  description:
+    src: 223d9ac5f7bc
+    text: OpenSSH арқылы файлдарды көшіреді. Жаңа орталарда sftp/rsync таңдалуы мүмкін; scp әлі де кең
+      таралған.

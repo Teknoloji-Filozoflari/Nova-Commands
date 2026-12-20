@@ -1,0 +1,14 @@
+# kk translation of commands/perf (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: perf
+status: machine
+strings:
+  summary:
+    src: 949c98a555f3
+    text: Linux өнімділік профайлері.
+  description:
+    src: 28f8f8937f1b
+    text: 'CPU уақыты қайда жұмсалатынын өлшейді: есептегіштерді оқиды (stat), іріктеме алады (record)
+      және ең ыстық функцияларды нақты уақытта көрсетеді (top).'

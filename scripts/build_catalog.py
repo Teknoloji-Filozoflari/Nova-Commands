@@ -13,6 +13,14 @@ from typing import Any
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from bank_i18n import (  # noqa: E402
+    TRANSLATIONS_DIR,
+    apply_overlays,
+    coverage_markdown,
+    load_overlays,
+)
+
 ROOT = Path(__file__).resolve().parents[1]
 COMMANDS_DIR = ROOT / "commands"
 CONCEPTS_DIR = ROOT / "concepts"
@@ -22,6 +30,7 @@ META = ROOT / "metadata"
 OUT_CATALOG = META / "catalog.json"
 OUT_SEARCH = META / "search-index.json"
 OUT_MANIFEST = META / "manifest.json"
+OUT_I18N_COVERAGE = ROOT / "docs" / "I18N_COVERAGE.md"
 
 CATALOG_SCHEMA_VERSION = 2
 
@@ -247,12 +256,58 @@ def main() -> int:
     parser.add_argument("--concepts-dir", type=Path, default=CONCEPTS_DIR)
     parser.add_argument("--tasks-dir", type=Path, default=TASKS_DIR)
     parser.add_argument("--profiles-dir", type=Path, default=PROFILES_DIR)
+    parser.add_argument(
+        "--translations-dir",
+        type=Path,
+        default=TRANSLATIONS_DIR,
+        help="ru/az/uz/kk/tk overlay files merged into localized text",
+    )
+    parser.add_argument(
+        "--coverage-out",
+        type=Path,
+        default=OUT_I18N_COVERAGE,
+        help="translation coverage report (Markdown)",
+    )
+    parser.add_argument(
+        "--no-coverage", action="store_true", help="do not write the coverage report"
+    )
     args = parser.parse_args()
 
     commands = load_yaml_dir_commands(args.commands_dir)
     concepts = load_concepts(args.concepts_dir)
     tasks = load_tasks(args.tasks_dir)
     profiles = load_profiles(args.profiles_dir)
+    for kind, items in (
+        ("command", commands),
+        ("concept", concepts),
+        ("task", tasks),
+        ("profile", profiles),
+    ):
+        for item in items:
+            if "translations" in item:
+                raise SystemExit(
+                    f"{kind} {item.get('id')!r}: `translations` is build-only; "
+                    "put translated text under translations/<lang>/"
+                )
+
+    # Translation overlays (ru/az/uz/kk/tk) are merged before hashing so the
+    # digest covers exactly what Nova receives. Stale strings are skipped.
+    overlays, overlay_errors = load_overlays(args.translations_dir)
+    if overlay_errors:
+        raise SystemExit("translations/: " + "; ".join(overlay_errors))
+    entries_by_kind = {
+        "command": commands,
+        "concept": concepts,
+        "task": tasks,
+        "profile": profiles,
+    }
+    i18n_report = apply_overlays(entries_by_kind, overlays)
+    if i18n_report.stale:
+        print(
+            f"warning: {len(i18n_report.stale)} stale translation(s) skipped "
+            "(source text changed; re-run scripts/translate_bank.py todo)",
+            file=sys.stderr,
+        )
     digest = content_sha256(commands, concepts, tasks, profiles)
     # Keep prior generated_at when content digest is unchanged so rebuilds stay
     # byte-identical (tests/CI must not leave unexpected dirty diffs).
@@ -331,6 +386,14 @@ def main() -> int:
     )
     print(f"wrote {args.search_out}")
     print(f"wrote {args.manifest_out}")
+    if not args.no_coverage:
+        args.coverage_out.parent.mkdir(parents=True, exist_ok=True)
+        args.coverage_out.write_text(
+            coverage_markdown(entries_by_kind, i18n_report), encoding="utf-8"
+        )
+        print(
+            f"wrote {args.coverage_out} ({i18n_report.applied} translated strings)"
+        )
     return 0
 
 

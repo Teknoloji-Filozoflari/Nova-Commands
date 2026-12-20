@@ -1,0 +1,14 @@
+# uz translation of commands/nix-collect-garbage (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: nix-collect-garbage
+status: machine
+strings:
+  summary:
+    src: a88b41368216
+    text: Nix store axlatini yigʻish (garbage collection).
+  description:
+    src: c8441bd9aea0
+    text: nix-collect-garbage erishib boʻlmaydigan Nix store yoʻllarini oʻchiradi. `-d` eski avlodlarni
+      (generations) ham oʻchiradi; joy boʻshatadi, lekin buni ortga qaytarish qiyin.

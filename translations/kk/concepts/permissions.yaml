@@ -1,0 +1,17 @@
+# kk translation of concepts/permissions (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: permissions
+status: machine
+strings:
+  title:
+    src: 1ee2b7178176
+    text: Пайдаланушылар, топтар және рұқсаттар
+  summary:
+    src: 5842645a56cd
+    text: Сәйкестік, rwx/сегіздік логика, chmod/chown/chgrp/umask/visudo және қауіпсіз sudo.
+  intro:
+    src: 017648e83804
+    text: Linux — көппайдаланушылық жүйе. Әр файлдың иесі, тобы және үш класқа (u/g/o) арналған rwx биттері
+      бар; chmod/chown/umask осы модельді басқарады.

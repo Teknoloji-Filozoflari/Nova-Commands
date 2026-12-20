@@ -1,0 +1,32 @@
+# uz translation of tasks/security-check-os-accounts (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: task
+id: security-check-os-accounts
+status: machine
+strings:
+  name:
+    src: 537eda9d00e4
+    text: 1) OT va hisoblar yuzasi
+  summary:
+    src: 9ac6dc02fa3d
+    text: Distributiv/versiya, hostname va sessiyalar yuzasi — faqat oʻqish uchun identifikatsiya.
+  description:
+    src: 61b393fd9c0d
+    text: 'Nima uchun: OT/versiya haqidagi notoʻgʻri taxminlar keyingi tekshiruvlarni buzadi; kutilmagan
+      sessiyalar xavf signalidir.
+
+
+      Nazorat roʻyxati holatlari (Nova lokal): unchecked / ok / review / na.
+
+      Misollar faqat hujjat uchun — hech qachon avtomatik ishga tushirilmaydi.
+
+
+      Platforma haqida halollik: hostnamectl — systemd/Linux; sw_vers — macOS; Get-ComputerInfo — Windows;
+
+      BSD uname + sessiya vositalaridan foydalanadi. NixOS da hostnamectl systemd bilan birga keladi;
+      paket menejeri alohida.
+
+
+      Ixtiyoriy tuzatish: Faqat inventarizatsiya; bu yerda hisob qoʻshish/oʻchirish yoʻq. Hostname oʻzgarishlari
+      ikkinchi tasdiq + hujjat talab qiladi.'

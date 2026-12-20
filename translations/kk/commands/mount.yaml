@@ -1,0 +1,15 @@
+# kk translation of commands/mount (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: mount
+status: machine
+strings:
+  summary:
+    src: a97db5cf5e57
+    text: Файлдық жүйені тіркеу (mount).
+  description:
+    src: efe514a4510f
+    text: Құрылғыны немесе образды каталогтар ағашына қосады. Аргументсіз `mount` кестені оқиды (қауіпсіз).
+      Жазу үшін тіркеу және loop ISO тіркеулері сақтықты қажет етеді; қате құрылғы немесе опциялар жүйені
+      бұзуы мүмкін.

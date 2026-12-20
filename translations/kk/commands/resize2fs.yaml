@@ -1,0 +1,14 @@
+# kk translation of commands/resize2fs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: resize2fs
+status: machine
+strings:
+  summary:
+    src: 6652818d29c4
+    text: ext2/3/4 файлдық жүйесінің өлшемін өзгерту.
+  description:
+    src: 213683e78280
+    text: Бөлім немесе LVM томы үлкейтілгеннен кейін файлдық жүйені оны толтыратындай кеңейтеді. Кішірейту
+      үшін файлдық жүйе тіркеусіз (unmount) болуы және сақтық көшірме қажет.

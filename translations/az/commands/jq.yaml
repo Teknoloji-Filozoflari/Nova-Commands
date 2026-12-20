@@ -1,0 +1,14 @@
+# az translation of commands/jq (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: jq
+status: machine
+strings:
+  summary:
+    src: ce34df77d4fc
+    text: JSON filtri və çeviricisi.
+  description:
+    src: 6f9d8b1c8239
+    text: JSON-u filtrləyir, formatlayır və çevirir. Pipeline-larda strukturlaşdırılmış məlumat üçün əsas
+      alətdir.

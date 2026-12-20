@@ -1,0 +1,16 @@
+# az translation of commands/nix (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: nix
+status: machine
+strings:
+  summary:
+    src: 894db0a58e46
+    text: Nix paket meneceri (müasir CLI).
+  description:
+    src: 6a21065d6e6d
+    text: Nix NixOS-dan kənarda da — o cümlədən digər Linux distribusiyalarında və macOS-da — istifadə
+      oluna bilən deklarativ paket meneceridir. Müasir iş axınları `nix profile`, `nix develop`, `nix
+      run`, `nix build`, `nix flake` və `nix shell` ətrafında qurulur. Köhnə `nix-env` / klassik `nix-shell`-i
+      müasir CLI ilə qarışdırmayın.

@@ -1,0 +1,14 @@
+# uz translation of commands/ls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: ls
+status: machine
+strings:
+  summary:
+    src: 0df1fd14fdc6
+    text: Katalog tarkibini roʻyxatlaydi.
+  description:
+    src: a524a70ba4ac
+    text: Fayl va kataloglarni roʻyxatlaydi. GNU coreutils versiyasi uzun format, oʻqishga qulay oʻlchamlar
+      va rangni qoʻllab-quvvatlaydi.

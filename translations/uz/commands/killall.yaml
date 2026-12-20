@@ -1,0 +1,14 @@
+# uz translation of commands/killall (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: killall
+status: machine
+strings:
+  summary:
+    src: 7b02c0276817
+    text: Jarayonlarni nomi boʻyicha toʻxtatadi.
+  description:
+    src: 2923c6013e05
+    text: Berilgan nomdagi har bir jarayonga signal yuboradi. PID qidirish shart emas, lekin shu nomdagi
+      hammasiga taʼsir qiladi.

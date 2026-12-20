@@ -1,0 +1,15 @@
+# uz translation of commands/winget (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: winget
+status: machine
+strings:
+  summary:
+    src: 21dd2d2d1adb
+    text: Windows paket menejeri (WinGet) uchun CLI.
+  description:
+    src: b765e60e8fb2
+    text: winget — Microsoftning Windows uchun paket menejeri. Chocolatey/Scoop alohida yozuvlar (hali
+      bankda boʻlmasligi mumkin). Oʻrnatish/yangilashda huquqlarni oshirish koʻlamga (scope) bogʻliq.
+      Arch/pacman bilan aloqasi yoʻq.

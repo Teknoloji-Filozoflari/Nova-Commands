@@ -1,0 +1,14 @@
+# uz translation of commands/dpkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: dpkg
+status: machine
+strings:
+  summary:
+    src: 121881b52683
+    text: Debian paket menejerining quyi darajadagi vositasi.
+  description:
+    src: f491da3b6951
+    text: .deb paketlarni oʻrnatish/soʻrash uchun quyi darajadagi vosita. Kundalik foydalanish uchun apt’ni
+      afzal koʻring.

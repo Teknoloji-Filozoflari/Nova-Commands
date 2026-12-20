@@ -1,0 +1,14 @@
+# az translation of commands/nmcli (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: nmcli
+status: machine
+strings:
+  summary:
+    src: ab17d16f344c
+    text: NetworkManager əmr sətri klienti.
+  description:
+    src: fe003c067af3
+    text: Wi-Fi/Ethernet-i siyahılayır/qoşur və cihaz vəziyyətini idarə edir. Masaüstü/noutbuk Linux-da
+      geniş yayılmışdır.

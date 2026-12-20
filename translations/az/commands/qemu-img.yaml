@@ -1,0 +1,14 @@
+# az translation of commands/qemu-img (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: qemu-img
+status: machine
+strings:
+  summary:
+    src: 945b634802d6
+    text: QEMU disk obrazı aləti.
+  description:
+    src: 75f939e13817
+    text: qcow2/raw disk obrazlarını yaradır/çevirir/sorğulayır. Səhv convert məlumat itkisinə səbəb ola
+      bilər — nümunələr info üzərində cəmlənib.

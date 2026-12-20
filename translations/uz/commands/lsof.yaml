@@ -1,0 +1,14 @@
+# uz translation of commands/lsof (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: lsof
+status: machine
+strings:
+  summary:
+    src: 3775a45b644b
+    text: Ochiq fayllar va soketlarni roʻyxatlaydi.
+  description:
+    src: 4a2edf796a33
+    text: Qaysi jarayon fayl/portlarni band qilganini koʻrsatadi; band mount nuqtalari va port toʻqnashuvlarida
+      juda zarur.

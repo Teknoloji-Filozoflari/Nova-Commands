@@ -1,0 +1,13 @@
+# az translation of commands/dart (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: dart
+status: machine
+strings:
+  summary:
+    src: ab9345353047
+    text: Dart SDK CLI aləti.
+  description:
+    src: d2f261dbcb28
+    text: Dart dili alətləri (run, test, pub). Flutter SDK ilə də gəlir.

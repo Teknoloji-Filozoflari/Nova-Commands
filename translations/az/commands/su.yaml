@@ -1,0 +1,14 @@
+# az translation of commands/su (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: su
+status: machine
+strings:
+  summary:
+    src: 9b1e63f413ea
+    text: Başqa istifadəçi id-sinə keçir.
+  description:
+    src: 2724423f6747
+    text: Effektiv UID/GID-i dəyişir. Müasir sistemlərdə interaktiv root üçün sudo-ya üstünlük verin;
+      su - giriş mühiti qurur. Root shell-ləri səbəbsiz açmayın.

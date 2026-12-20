@@ -1,0 +1,14 @@
+# uz translation of commands/nslookup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: nslookup
+status: machine
+strings:
+  summary:
+    src: 44bce6c056ed
+    text: DNS yozuvlarini soʻraydi.
+  description:
+    src: 4ae76357fc3c
+    text: Domenning IP manzilini yoki IP ning nomini topadi. Windows da ham mavjud; batafsil soʻrovlar
+      uchun dig yaxshiroq.

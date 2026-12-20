@@ -1,0 +1,14 @@
+# az translation of commands/jobs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: jobs
+status: machine
+strings:
+  summary:
+    src: 50710db6789e
+    text: Shell-in arxa fon işlərini siyahılayır.
+  description:
+    src: 8da415da2f8b
+    text: Bu terminalda & ilə başlatdığınız və ya Ctrl+Z ilə dayandırdığınız işləri fg və bg-də istifadə
+      ediləcək nömrələrlə göstərir.

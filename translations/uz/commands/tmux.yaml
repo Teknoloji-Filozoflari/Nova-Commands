@@ -1,0 +1,14 @@
+# uz translation of commands/tmux (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: tmux
+status: machine
+strings:
+  summary:
+    src: a5b2c6e44934
+    text: Terminal multipleksori (seanslar/oynalar/panellar).
+  description:
+    src: 8a934f280f86
+    text: SSH uzilishidan keyin ham saqlanib qoladigan doimiy terminal seanslari. Server ishlarida screen
+      ning keng tarqalgan muqobili.

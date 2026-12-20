@@ -1,0 +1,17 @@
+# az translation of concepts/permissions (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: permissions
+status: machine
+strings:
+  title:
+    src: 1ee2b7178176
+    text: İstifadəçilər, qruplar və icazələr
+  summary:
+    src: 5842645a56cd
+    text: Kimlik, rwx/oktal məntiq, chmod/chown/chgrp/umask/visudo və təhlükəsiz sudo.
+  intro:
+    src: 017648e83804
+    text: Linux çoxistifadəçili sistemdir. Hər faylın sahibi, qrupu və üç sinif (u/g/o) üçün rwx bitləri
+      var; chmod/chown/umask bu modeli idarə edir.

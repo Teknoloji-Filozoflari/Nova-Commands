@@ -1,0 +1,16 @@
+# kk translation of concepts/backup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: backup
+status: machine
+strings:
+  title:
+    src: 0d95176f6551
+    text: Сақтық көшірме құралдары
+  summary:
+    src: 9f5b0ccbd1bd
+    text: restic, Borg және rclone — кіру деректері ережелері және тәуекел.
+  intro:
+    src: e16efabff6c6
+    text: 'Сақтық көшірме және мұрағаттар: rsync/tar-ға бағытталған; қалпына келтірмес бұрын тексеріңіз.'

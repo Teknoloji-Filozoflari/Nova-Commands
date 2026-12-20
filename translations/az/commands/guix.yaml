@@ -1,0 +1,15 @@
+# az translation of commands/guix (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: guix
+status: machine
+strings:
+  summary:
+    src: d15b92afa49a
+    text: GNU Guix paket və sistem meneceri.
+  description:
+    src: 90904b820faf
+    text: GNU Guix Nix-dən ilhamlanmış, lakin GNU ekosisteminə əsaslanan deklarativ paket meneceridir.
+      İstifadəçi profilləri (`guix package` / `guix install`), `guix shell`, `guix pull`, `guix time-machine`
+      və Guix System üçün `guix system` bir CLI-ı paylaşır.

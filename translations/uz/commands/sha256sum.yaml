@@ -1,0 +1,14 @@
+# uz translation of commands/sha256sum (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: sha256sum
+status: machine
+strings:
+  summary:
+    src: f0bfc0726865
+    text: SHA-256 nazorat yigʻindilarini hisoblash yoki tekshirish.
+  description:
+    src: f601c346f4f2
+    text: Yuklab olingan faylni nashriyotchining nazorat yigʻindisi bilan solishtirib, uning butun va
+      oʻzgarmaganini tasdiqlash imkonini beradi.

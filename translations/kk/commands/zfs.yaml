@@ -1,0 +1,14 @@
+# kk translation of commands/zfs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: zfs
+status: machine
+strings:
+  summary:
+    src: 467f89f28302
+    text: ZFS dataset / snapshot басқаруы (FreeBSD).
+  description:
+    src: 8373c0c4a64e
+    text: zfs dataset-терді, snapshot-тарды және қасиеттерді басқарады. zpool — пул деңгейі. list қауіпсіз;
+      destroy деструктивті — қамтылмаған. systemd немесе Linux LVM емес.

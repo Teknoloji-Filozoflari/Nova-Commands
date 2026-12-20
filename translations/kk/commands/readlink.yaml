@@ -1,0 +1,14 @@
+# kk translation of commands/readlink (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: readlink
+status: machine
+strings:
+  summary:
+    src: f7490b435fcd
+    text: Символдық сілтеменің қайда нұсқайтынын шығару.
+  description:
+    src: df254f5e4e78
+    text: Symlink ішінде сақталған мақсатты көрсетеді; -f тізбектегі әр сілтемені қуалап, толық жолды
+      береді.

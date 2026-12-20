@@ -1,0 +1,13 @@
+# kk translation of commands/ln (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: ln
+status: machine
+strings:
+  summary:
+    src: 40a41676edf6
+    text: Қатты немесе символдық сілтемелер жасау.
+  description:
+    src: 9301df7b002a
+    text: Әдепкі бойынша қатты сілтеме жасалады; символдық сілтеме үшін -s қолданыңыз.

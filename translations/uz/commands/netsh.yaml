@@ -1,0 +1,15 @@
+# uz translation of commands/netsh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: netsh
+status: machine
+strings:
+  summary:
+    src: 5645dfa309ca
+    text: Windows tarmoq stekini sozlash shelli.
+  description:
+    src: '948106245948'
+    text: netsh interfeys, firewall, WLAN va boshqa tarmoq kontekstlarini boshqaradi. Yozish buyruqlari
+      Administrator (UAC) huquqini talab qiladi. Faqat oʻqish misollari afzal; notoʻgʻri kontekst ulanishni
+      uzib qoʻyishi mumkin.

@@ -1,0 +1,14 @@
+# az translation of commands/icacls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: icacls
+status: machine
+strings:
+  summary:
+    src: 2c6f9855287d
+    text: NTFS ACL-lərini göstərir və redaktə edir.
+  description:
+    src: 1f0ceae3c6fa
+    text: icacls Windows NTFS icazələrini göstərir/dəyişir. Linux chmod/chown modeli deyil. Səhv /grant
+      və ya /reset sizin girişinizi bağlaya bilər; administrator hüquqları tələb oluna bilər.

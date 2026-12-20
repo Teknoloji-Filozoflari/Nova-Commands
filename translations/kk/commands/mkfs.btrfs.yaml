@@ -1,0 +1,15 @@
+# kk translation of commands/mkfs.btrfs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: mkfs.btrfs
+status: machine
+strings:
+  summary:
+    src: 796d885aae2e
+    text: Btrfs файлдық жүйесін құру (деструктивті).
+  description:
+    src: 62a47a9f6b2f
+    text: btrfs-progs `mkfs.btrfs` бір немесе бірнеше құрылғыда Btrfs құрады. Қайта жазу үшін `-f` қажет.
+      Көп дискілі RAID профильдерінде (`-d`/`-m`) қателесу оңай — қате құрылғылар тізімі деректерді жояды.
+      Қаралған, расталмаған.

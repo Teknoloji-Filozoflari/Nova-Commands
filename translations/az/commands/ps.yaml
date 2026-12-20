@@ -1,0 +1,13 @@
+# az translation of commands/ps (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: ps
+status: machine
+strings:
+  summary:
+    src: 444a6c27c27b
+    text: Proseslərin anlıq görüntüsünü göstərir.
+  description:
+    src: a7ce0fe8dd90
+    text: İşləyən prosesləri seçilmiş formatda siyahılayır.

@@ -1,0 +1,14 @@
+# az translation of commands/get-content (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: get-content
+status: machine
+strings:
+  summary:
+    src: 26ba705ed791
+    text: Fayl məzmununu oxuyur (PowerShell).
+  description:
+    src: 2e6c0cac6d22
+    text: Get-Content sətir yönümlü və ya xam məzmunu oxuyur (cat/type ləqəbləri). Linux cat və CMD type
+      ayrıca qeydlərdir. Böyük fayllar üçün -TotalCount / -Tail-ə üstünlük verin.

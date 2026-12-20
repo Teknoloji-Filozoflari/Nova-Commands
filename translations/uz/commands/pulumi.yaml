@@ -1,0 +1,14 @@
+# uz translation of commands/pulumi (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: pulumi
+status: machine
+strings:
+  summary:
+    src: 784a2ac1556e
+    text: Pulumi — dasturiy IaC CLI.
+  description:
+    src: e63b8cad9567
+    text: Bulut resurslarini kod sifatida boshqaradi. Stack up/destroy xavfli boʻlishi mumkin. Maxfiy
+      maʼlumotlar yoʻq.

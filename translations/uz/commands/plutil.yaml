@@ -1,0 +1,14 @@
+# uz translation of commands/plutil (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: plutil
+status: machine
+strings:
+  summary:
+    src: 9ef8fa4f1276
+    text: Property list (plist) fayllarini tekshiradi va oʻgiradi.
+  description:
+    src: 610b3670cc21
+    text: plutil plistlarni lint qiladi va xml1/binary1/json oʻrtasida oʻgiradi. Sozlamalarni yozish uchun
+      defaults ishlatiladi — ularni adashtirmang.

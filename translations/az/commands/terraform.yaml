@@ -1,0 +1,15 @@
+# az translation of commands/terraform (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: terraform
+status: machine
+strings:
+  summary:
+    src: a078d1e20a0b
+    text: HashiCorp Terraform (kod kimi infrastruktur, IaC).
+  description:
+    src: 532b0d91ce5e
+    text: İnfrastrukturu deklarativ kod kimi idarə edir. `apply`/`destroy` dağıdıcı ola bilər; OpenTofu
+      ayrı alətdir (hələ ayrıca qeydi yoxdur). Provayder kimlik məlumatı nümunələrində heç vaxt real sirlər
+      olmur.

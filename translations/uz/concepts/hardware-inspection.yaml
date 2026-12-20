@@ -1,0 +1,16 @@
+# uz translation of concepts/hardware-inspection (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: hardware-inspection
+status: machine
+strings:
+  title:
+    src: 7f0423bd0a85
+    text: Uskunani tekshirish
+  summary:
+    src: 5da3ed9486b6
+    text: lscpu, lsblk, lspci va shunga oʻxshashlar orqali uskuna haqida faqat oʻqish uchun maʼlumot.
+  intro:
+    src: ef8c706da2f7
+    text: Uskunani oʻqish; firmware/boot ga yozish yoʻllari bu qoʻllanmadan tashqarida.

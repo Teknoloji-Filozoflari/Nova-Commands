@@ -1,0 +1,14 @@
+# az translation of commands/ltrace (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: ltrace
+status: machine
+strings:
+  summary:
+    src: c25c401fbdfd
+    text: Kitabxana çağırışlarını izləyir.
+  description:
+    src: e9c2c544b6a4
+    text: 'strace-in qardaşı: sistem çağırışları əvəzinə proqramın libc kimi paylaşılan kitabxanalara
+      etdiyi çağırışları (malloc, strlen…) göstərir.'

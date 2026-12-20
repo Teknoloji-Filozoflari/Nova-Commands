@@ -1,0 +1,13 @@
+# kk translation of commands/tee (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: tee
+status: machine
+strings:
+  summary:
+    src: c0b52a300c62
+    text: Шығысты файлдарға және stdout-қа жазу.
+  description:
+    src: c206f083bc06
+    text: stdin-ді әрі қарай өткізе отырып, файлдарға көшірмесін жазады.

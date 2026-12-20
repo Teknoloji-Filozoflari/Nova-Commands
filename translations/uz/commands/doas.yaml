@@ -1,0 +1,15 @@
+# uz translation of commands/doas (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: doas
+status: machine
+strings:
+  summary:
+    src: 32877740050f
+    text: OpenBSD’ning minimal imtiyoz oshirish vositasi (sudo muqobili).
+  description:
+    src: 1c79bb2b3054
+    text: doas buyruqlarni OpenBSD’da doas.conf siyosati boʻyicha bajaradi. Linux/macOS sudo alohida yozuv
+      — sinonim emas. FreeBSD port sifatida mavjud boʻlishi mumkin, lekin bu bank birinchi navbatda OpenBSD’ga
+      moʻljallangan. Notoʻgʻri qoidalar sizni tizimga kira olmaydigan qilib qoʻyishi mumkin.

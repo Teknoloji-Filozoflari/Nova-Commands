@@ -1,0 +1,13 @@
+# uz translation of commands/whatis (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: whatis
+status: machine
+strings:
+  summary:
+    src: 5acad20be890
+    text: Buyruqning bir satrlik tavsifini koʻrsatish.
+  description:
+    src: c4bf3a2e6c04
+    text: Qoʻllanma sahifasining qisqacha tavsif satrini chiqaradi; buyruq nima qilishini tez bilish usuli.

@@ -1,0 +1,13 @@
+# kk translation of commands/wget (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: wget
+status: machine
+strings:
+  summary:
+    src: 08fe5e878858
+    text: Интерактивті емес желілік жүктеуші.
+  description:
+    src: b61410531a25
+    text: Қайталау және айналау (mirroring) мүмкіндіктері бар HTTP/HTTPS/FTP жүктеулері.

@@ -1,0 +1,13 @@
+# kk translation of commands/apt-cache (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: apt-cache
+status: machine
+strings:
+  summary:
+    src: 2f5fe79f5473
+    text: Debian/Ubuntu пакет метадеректерін сұрайды.
+  description:
+    src: c7f6930ed3a4
+    text: Жергілікті apt кэшінен іздейді, нұсқалар мен тәуелділіктерді көрсетеді. Ештеңені өзгертпейді.

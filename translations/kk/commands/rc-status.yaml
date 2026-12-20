@@ -1,0 +1,15 @@
+# kk translation of commands/rc-status (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: rc-status
+status: machine
+strings:
+  summary:
+    src: 1b53b7df292d
+    text: OpenRC қызметтерінің күйін тізімдеу (systemd емес).
+  description:
+    src: 112a197b4560
+    text: rc-status Alpine және Gentoo сияқты OpenRC хосттарында runlevel мен қызмет күйін көрсетеді.
+      Ол systemctl, Void sv/runit немесе BSD service/rcctl-ге балама **емес**. Күй сұраулары қауіпсіз;
+      start/stop rc-service арқылы жүреді.

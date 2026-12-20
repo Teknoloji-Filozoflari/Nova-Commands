@@ -1,0 +1,14 @@
+# az translation of commands/python3 (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: python3
+status: machine
+strings:
+  summary:
+    src: 75e8fe988f0c
+    text: Python 3 interpretatoru.
+  description:
+    src: 84738dad5a07
+    text: Skriptləri icra edir, REPL açır və modul alətləri üçün giriş nöqtəsidir. Arch-da paket adı adətən
+      python olur.

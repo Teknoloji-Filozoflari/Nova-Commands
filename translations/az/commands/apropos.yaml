@@ -1,0 +1,14 @@
+# az translation of commands/apropos (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: apropos
+status: machine
+strings:
+  summary:
+    src: 39172da7ca4e
+    text: Man səhifələrinin adlarında və təsvirlərində axtarış edir.
+  description:
+    src: 3aae5394e4f3
+    text: Adını bilmədiyiniz əmri onu təsvir edən bir sözlə tapmağa imkan verir. Heç nə çıxmırsa, indeksi
+      sudo mandb ilə yenidən qurun.

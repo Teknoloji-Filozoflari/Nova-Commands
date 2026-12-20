@@ -1,0 +1,14 @@
+# kk translation of commands/javac (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: javac
+status: machine
+strings:
+  summary:
+    src: 65179c404309
+    text: Java компиляторы (javac).
+  description:
+    src: 993855238a7f
+    text: .java бастапқы файлдарын байт-кодқа компиляциялайды. Көп модульді жобалар үшін mvn/gradle қолданған
+      жөн.

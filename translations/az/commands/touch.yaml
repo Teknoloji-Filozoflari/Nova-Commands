@@ -1,0 +1,13 @@
+# az translation of commands/touch (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: touch
+status: machine
+strings:
+  summary:
+    src: e6ea3ed9505f
+    text: Vaxt damğalarını yeniləyir və ya boş fayllar yaradır.
+  description:
+    src: b3fa6d082655
+    text: Boş fayllar yaradır və ya giriş/dəyişiklik vaxtlarını yeniləyir.

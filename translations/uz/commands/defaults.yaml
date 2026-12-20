@@ -1,0 +1,14 @@
+# uz translation of commands/defaults (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: defaults
+status: machine
+strings:
+  summary:
+    src: fd00dc77ff50
+    text: macOS foydalanuvchi sozlamalarini (plist) oʻqiydi/yozadi.
+  description:
+    src: fb0630c71139
+    text: defaults ilova domenlari sozlamalarini oʻqiydi/yozadi. Notoʻgʻri yozuvlar ilova sozlamalarini
+      buzadi. plist tekshiruvi uchun plutil alohida yozuv.

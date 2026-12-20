@@ -1,0 +1,14 @@
+# az translation of commands/git (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: git
+status: machine
+strings:
+  summary:
+    src: de229da9d6dd
+    text: Paylanmış versiya nəzarəti sistemi.
+  description:
+    src: 40df72b6f0ff
+    text: Paylanmış versiya nəzarəti. Alt əmrlərin (status, log, clone, diff, add, commit, push, pull)
+      öz təlimatları var. force-push və reset --hard işi silə bilər.

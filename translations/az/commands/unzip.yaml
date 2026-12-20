@@ -1,0 +1,14 @@
+# az translation of commands/unzip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: unzip
+status: machine
+strings:
+  summary:
+    src: 22dbd89f1bcd
+    text: ZIP arxivlərini açır.
+  description:
+    src: f50a88935322
+    text: ZIP arxivlərini siyahılayır və ya açır; arxiv iş axınlarında adətən zip ilə birlikdə istifadə
+      olunur.

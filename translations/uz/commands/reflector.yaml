@@ -1,0 +1,14 @@
+# uz translation of commands/reflector (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: reflector
+status: machine
+strings:
+  summary:
+    src: 7e1dc0b8b06b
+    text: Tez Arch koʻzgu serverlarini (mirror) tanlaydi.
+  description:
+    src: 51a62cb8a99c
+    text: Arch koʻzgu serverlari holatini oladi, mamlakat, protokol va tezlik boʻyicha saralaydi va natijani
+      mirrorlist ga yozishi mumkin.

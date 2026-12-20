@@ -1,0 +1,15 @@
+# az translation of commands/mkfs.xfs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: mkfs.xfs
+status: machine
+strings:
+  summary:
+    src: c9d1c0fc6e02
+    text: XFS fayl sistemi qurur (dağıdıcı).
+  description:
+    src: 1ecfcc220a34
+    text: xfsprogs `mkfs.xfs` cihazda XFS qurur. Mövcud imzanın üzərinə yazmaq adətən `-f` tələb edir
+      — səhv cihazda fəlakətlidir. `-N` yalnız məlumat çap edir (yazmır). XFS kiçildilə bilməz; nəzərdən
+      keçirilib, təsdiqlənməyib.

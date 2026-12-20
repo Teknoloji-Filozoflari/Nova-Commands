@@ -1,0 +1,13 @@
+# uz translation of commands/getent (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: getent
+status: machine
+strings:
+  summary:
+    src: a58f15174c91
+    text: Name Service Switch maʼlumotlar bazalarini soʻraydi.
+  description:
+    src: cbcdd8eea621
+    text: NSS yozuvlarini (passwd, group, hosts, …) oladi; LDAP/SSSD bilan ham ishlaydi.

@@ -1,0 +1,35 @@
+# uz translation of tasks/security-check-reverse-proxy-tls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: task
+id: security-check-reverse-proxy-tls
+status: machine
+strings:
+  name:
+    src: c7e2e9d18201
+    text: 7) Reverse proxy va TLS
+  summary:
+    src: 2aded6a317da
+    text: nginx/caddy konfiguratsiya testi + sertifikat/TLS handshake — reload shart emas.
+  description:
+    src: 5380d40466ee
+    text: 'Nima uchun: Buzilgan proxy/TLS uzilishlar va ogohlantirishlarga sabab boʻladi; muddati oʻtgan
+      sertifikatlar keng tarqalgan.
+
+
+      Nazorat roʻyxati holatlari (Nova lokal): unchecked / ok / review / na.
+
+      Misollar faqat hujjat uchun — hech qachon avtomatik ishga tushirilmaydi.
+
+
+      Platforma haqida halollik: nginx/caddy + systemctl Linuxga yoʻnaltirilgan. Windows/macOS/BSD da
+      proxy
+
+      boʻlmasa, openssl/curl orqali mahalliy :443 tekshiruvlari yetarli; IIS/ACME (certbot) bu yerda toʻliq
+      qoʻllab-quvvatlanmaydi.
+
+
+      Ixtiyoriy tuzatish: Yangilashdan oldin konfiguratsiya + sertifikatlarni zaxiralang. nginx -t / caddy
+      validate dan keyin reload qiling; xatolikda
+
+      konfiguratsiyani orqaga qaytaring.'

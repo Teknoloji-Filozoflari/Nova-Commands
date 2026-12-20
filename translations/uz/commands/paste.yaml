@@ -1,0 +1,14 @@
+# uz translation of commands/paste (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: paste
+status: machine
+strings:
+  summary:
+    src: 09f9aeca272f
+    text: Fayllar qatorlarini yonma-yon birlashtiradi.
+  description:
+    src: df884b85be0b
+    text: Har bir faylning mos qatorlarini tabulyatsiya belgisi bilan birlashtiradi; -s bilan bitta faylning
+      barcha qatorlarini bitta qatorga birlashtiradi.

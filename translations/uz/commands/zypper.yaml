@@ -1,0 +1,15 @@
+# uz translation of commands/zypper (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: zypper
+status: machine
+strings:
+  summary:
+    src: eaf1dd91bd9a
+    text: openSUSE/SUSE paket menejeri.
+  description:
+    src: f0b6affb12bf
+    text: Zypper — openSUSE Leap/Tumbleweed va SLES dagi yuqori darajali RPM paket menejeri. Kundalik
+      oʻrnatish/yangilash uchun undan foydalaning; past darajali soʻrovlar uchun rpm foydali boʻlib qoladi.
+      Tumbleweed da distributivni yangilash `dup` bilan bajariladi — Leapdagi `update` yoʻli bilan adashtirmang.

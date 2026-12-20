@@ -1,0 +1,14 @@
+# az translation of commands/newsyslog (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: newsyslog
+status: machine
+strings:
+  summary:
+    src: 3154fe17f749
+    text: BSD jurnal rotasiyası (newsyslog.conf).
+  description:
+    src: 5eeb57d367cc
+    text: newsyslog FreeBSD/OpenBSD/NetBSD-də jurnal fayllarını rotasiya edir. Linux logrotate ayrıca
+      alətdir. -n/-v sınaq işlərinə üstünlük verin; real rotasiya yazma əməliyyatıdır.

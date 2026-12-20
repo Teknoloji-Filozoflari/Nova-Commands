@@ -1,0 +1,14 @@
+# kk translation of commands/lsof (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: lsof
+status: machine
+strings:
+  summary:
+    src: 3775a45b644b
+    text: Ашық файлдар мен сокеттерді тізімдеу.
+  description:
+    src: 4a2edf796a33
+    text: Қай процесс файлдарды/порттарды ұстап тұрғанын көрсетеді; бос емес тіркеу нүктелері мен порт
+      қақтығыстары үшін таптырмас құрал.

@@ -1,0 +1,14 @@
+# az translation of commands/iw (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: iw
+status: machine
+strings:
+  summary:
+    src: 2b426a48e78d
+    text: Simsiz cihazları göstərir və idarə edir.
+  description:
+    src: 234053d41a2f
+    text: Wi-Fi kartının bağlantı vəziyyətini, siqnal gücünü və yaxındakı şəbəkələri göstərir. Skan etmək
+      root tələb edir; gündəlik qoşulma üçün nmcli daha asandır.

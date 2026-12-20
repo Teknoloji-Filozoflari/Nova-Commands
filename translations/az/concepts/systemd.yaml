@@ -1,0 +1,17 @@
+# az translation of concepts/systemd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: systemd
+status: machine
+strings:
+  title:
+    src: 4ca36a169b1b
+    text: systemd əsasları
+  summary:
+    src: 400357a9a0b8
+    text: systemctl və journalctl ilə unit-lər, target-lər və xidmət idarəetməsi.
+  intro:
+    src: d59fe9295c61
+    text: systemd unit-lərini və jurnallarını yoxlayın; Alpine/Void/Gentoo bunun əvəzinə OpenRC/runit
+      istifadə edir.

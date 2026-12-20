@@ -1,0 +1,13 @@
+# kk translation of commands/blkid (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: blkid
+status: machine
+strings:
+  summary:
+    src: beab0ebe28d4
+    text: Блоктық құрылғы атрибуттарын шығару.
+  description:
+    src: ce43a7750c92
+    text: UUID, LABEL, TYPE көрсетеді; fstab және шифрланған диск баптаулары үшін аса маңызды.

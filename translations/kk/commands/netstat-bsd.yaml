@@ -1,0 +1,14 @@
+# kk translation of commands/netstat-bsd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: netstat-bsd
+status: machine
+strings:
+  summary:
+    src: e268c5fa674f
+    text: BSD netstat — сокеттер және маршруттау кестесі.
+  description:
+    src: 56287a305be6
+    text: 'BSD netstat сокет/маршруттау статистикасын көрсетеді. Windows netstat жазбасы (id: netstat)
+      бөлек — бұл жазба BSD отбасына арналған. Linux ss — заманауи балама. -an / -r тек оқуға арналған.'

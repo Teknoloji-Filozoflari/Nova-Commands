@@ -1,0 +1,15 @@
+# az translation of commands/winget (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: winget
+status: machine
+strings:
+  summary:
+    src: 21dd2d2d1adb
+    text: Windows Paket Meneceri (WinGet) CLI.
+  description:
+    src: b765e60e8fb2
+    text: winget Microsoft-un Windows paket meneceridir. Chocolatey/Scoop ayrı qeydlərdir (hələ bankda
+      olmaya bilər). Quraşdırma/yeniləmə zamanı inzibatçı hüquqlarının tələb olunması əhatə dairəsindən
+      (scope) asılıdır. Arch/pacman ilə əlaqəsi yoxdur.

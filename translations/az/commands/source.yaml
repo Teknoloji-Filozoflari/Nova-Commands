@@ -1,0 +1,14 @@
+# az translation of commands/source (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: source
+status: machine
+strings:
+  summary:
+    src: 679fb0876671
+    text: Faylın əmrlərini cari shell-də icra edir.
+  description:
+    src: 26ba912bfb36
+    text: Faylı yeni shell başlatmadan icra edir, beləliklə onun dəyişənləri və ləqəbləri bu terminalda
+      qalır. POSIX forması nöqtə (.) əmridir.

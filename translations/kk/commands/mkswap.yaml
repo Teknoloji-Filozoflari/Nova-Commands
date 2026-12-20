@@ -1,0 +1,14 @@
+# kk translation of commands/mkswap (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: mkswap
+status: machine
+strings:
+  summary:
+    src: 05d69b6ed9af
+    text: Swap аймағын баптау.
+  description:
+    src: ca213907de95
+    text: Файлды немесе бөлімді swap ретінде пішімдейді. Оны бөлімде қолдану ондағы деректерді өшіреді;
+      әдетте swap файлы жеткілікті.

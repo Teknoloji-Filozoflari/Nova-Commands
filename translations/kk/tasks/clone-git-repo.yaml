@@ -1,0 +1,13 @@
+# kk translation of tasks/clone-git-repo (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: clone-git-repo
+status: machine
+strings:
+  name:
+    src: 9b1a2eeb5bc4
+    text: git репозиторийін клондау
+  summary:
+    src: 904baa1c34a3
+    text: Қашықтағы Git репозиторийін жергілікті клондау (бар git мысалы).

@@ -1,0 +1,14 @@
+# az translation of commands/pkill (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: pkill
+status: machine
+strings:
+  summary:
+    src: d5d270d696d3
+    text: Proseslərə ad şablonuna görə siqnal göndərir.
+  description:
+    src: 8216a80ae63d
+    text: pgrep ilə eyni seçicilər; uyğun gələn PID-lərə siqnal göndərir. Səhv şablon çoxlu prosesi dayandıra
+      bilər.

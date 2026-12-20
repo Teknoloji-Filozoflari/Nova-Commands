@@ -1,0 +1,13 @@
+# kk translation of tasks/transfer-files-ssh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: transfer-files-ssh
+status: machine
+strings:
+  name:
+    src: 26da5b3d2f20
+    text: SSH арқылы файлдарды тасымалдау
+  summary:
+    src: a0144c0a260b
+    text: scp немесе rsync арқылы қауіпсіз көшіру (оқыту мысалдары).

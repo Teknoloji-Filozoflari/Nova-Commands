@@ -1,0 +1,15 @@
+# kk translation of commands/sc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: sc
+status: machine
+strings:
+  summary:
+    src: b7e513454c41
+    text: Service Control — Windows қызметтерін басқару (орындалатын файл).
+  description:
+    src: dc2d11535584
+    text: sc.exe cmd.exe-ден қызметтерді сұрайды/басқарады. PowerShell Get-Service / Start-Service — бөлек
+      жазбалар. PowerShell-де sc — Set-Content бүркеншік аты, сондықтан әрқашан sc.exe деп шақырыңыз.
+      Жазу операцияларына Administrator (UAC) қажет.

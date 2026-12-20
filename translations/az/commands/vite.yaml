@@ -1,0 +1,14 @@
+# az translation of commands/vite (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: vite
+status: machine
+strings:
+  summary:
+    src: 9398a0813e0d
+    text: Vite — frontend yığma/tərtibat serveri.
+  description:
+    src: 1bcd68843074
+    text: Sürətli ESM tərtibat serveri və production üçün bundle yığma. Çox vaxt npx vite / npm create
+      vite ilə.

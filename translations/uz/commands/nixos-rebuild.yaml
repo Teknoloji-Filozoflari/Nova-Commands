@@ -1,0 +1,14 @@
+# uz translation of commands/nixos-rebuild (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: nixos-rebuild
+status: machine
+strings:
+  summary:
+    src: fdcfaf01e547
+    text: NixOS tizim konfiguratsiyasini qoʻllaydi.
+  description:
+    src: 610d63846fac
+    text: nixos-rebuild deklarativ NixOS tizim konfiguratsiyasini boot/switch/test orqali yigʻadi va qoʻllaydi.
+      U faqat NixOS xostlarida asosiy tizim vositasi hisoblanadi.

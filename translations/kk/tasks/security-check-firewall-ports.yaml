@@ -1,0 +1,37 @@
+# kk translation of tasks/security-check-firewall-ports (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: security-check-firewall-ports
+status: machine
+strings:
+  name:
+    src: 6309dfb50ab7
+    text: 4) Брандмауэр және тыңдап тұрған порттар
+  summary:
+    src: 2b83b7e37ce0
+    text: Жергілікті тыңдап тұрған порттар + брандмауэр күйі — ереже қосу/жою жоқ; қашықтан сканерлеу
+      жоқ.
+  description:
+    src: 77e93dcdc7a5
+    text: 'Неге: Қажетсіз тыңдаушылар — шабуыл беті; қате брандмауэр ережелері қызметтерді тоқтатады.
+
+
+      Тексеру тізімі күйлері (Nova жергілікті): unchecked / ok / review / na.
+
+      Мысалдар тек құжаттама үшін — ешқашан автоматты түрде іске қосылмайды.
+
+
+      Платформалар бойынша нақтылық: ufw — Debian/Ubuntu тобы; firewalld — Fedora/RHEL/openSUSE тобы;
+
+      nftables төменірек деңгейде (Alpine/Void/Gentoo және орауышсыз хосттар); pf — BSD; Windows
+
+      netsh/advfirewall қолданады. macOS Application Firewall (socketfilterfw) бөлек және бұл банкте
+
+      әлі жоқ; pfctl macOS-та бар, бірақ жұмыс үстелдерінде жиі белсенді емес.
+
+
+      Қосымша түзету: Ережелер қоспас бұрын саясаттың сақтық көшірмесін жасаңыз. Ойланбай ufw --force
+      reset / кең allow
+
+      ұсынылмайды. Өзгерістен кейін қызметті тексеріңіз; кері қайтару үшін алдыңғы ережелер жинағын сақтаңыз.'

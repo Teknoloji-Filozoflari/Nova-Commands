@@ -1,0 +1,15 @@
+# uz translation of commands/ifconfig (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: ifconfig
+status: machine
+strings:
+  summary:
+    src: a9b6ed8d190f
+    text: BSD tarmoq interfeysini sozlash / soʻrash.
+  description:
+    src: 109ad8332209
+    text: ifconfig BSD userland muhitida interfeys manzillarini koʻrsatadi/oʻrnatadi. Linuxda zamonaviy
+      muqobili ip alohida yozuv; Windows ipconfig / PowerShell Get-NetIPConfiguration ham alohida. Yozish
+      amallari (up/down/add address) xavfli boʻlishi mumkin — misollar faqat oʻqish uchun.

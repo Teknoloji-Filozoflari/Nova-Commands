@@ -1,0 +1,14 @@
+# uz translation of commands/system-profiler (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: system-profiler
+status: machine
+strings:
+  summary:
+    src: 9fbc6ac5f8fc
+    text: macOS tizim / apparat inventarizatsiyasi hisoboti.
+  description:
+    src: 2328715cd890
+    text: system_profiler — System Information ning CLI muqobili. Maʼlumot turlari (SPHardwareDataType
+      va h.k.) bilan filtrlang. lshw/lscpu taxallusi emas.

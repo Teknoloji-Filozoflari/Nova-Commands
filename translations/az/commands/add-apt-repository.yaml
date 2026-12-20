@@ -1,0 +1,14 @@
+# az translation of commands/add-apt-repository (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: add-apt-repository
+status: machine
+strings:
+  summary:
+    src: a5e976a7279f
+    text: Ubuntu-da repozitoriya və ya PPA əlavə edir.
+  description:
+    src: d00d4295b6f4
+    text: apt mənbələrinə repozitoriya və ya PPA əlavə edir və onun açarını yükləyir. Üçüncü tərəf repozitoriya
+      root səviyyəli paketlər quraşdıra bilər; yalnız etibar etdiklərinizi əlavə edin.

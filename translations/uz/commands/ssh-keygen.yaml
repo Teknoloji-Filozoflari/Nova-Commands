@@ -1,0 +1,13 @@
+# uz translation of commands/ssh-keygen (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: ssh-keygen
+status: machine
+strings:
+  summary:
+    src: 4b9c88d16ef1
+    text: SSH uchun autentifikatsiya kalitlarini yaratish.
+  description:
+    src: e00d81d83146
+    text: Ochiq/shaxsiy kalit juftlarini yaratadi yoki boshqaradi.

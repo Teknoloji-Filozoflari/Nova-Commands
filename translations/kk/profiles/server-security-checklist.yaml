@@ -1,0 +1,20 @@
+# kk translation of profiles/server-security-checklist (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: profile
+id: server-security-checklist
+status: machine
+strings:
+  name:
+    src: 9726ae9e6094
+    text: Сервер қауіпсіздігін тексеру тізімі
+  summary:
+    src: 38fec75da95a
+    text: Homelab/серверлерге арналған 10 кезеңді, тек оқитын қауіпсіздік тексеру реті. Ешқашан автоматты
+      іске қосылмайды; күйлер Nova-да жергілікті сақталады.
+  description:
+    src: f784e24607fc
+    text: 'Кезеңдер: ОЖ/тіркелгілер → жаңартулар → SSH → брандмауэр/порттар → пайдаланушылар/sudo → Docker
+      → кері прокси/TLS → DNS/VPN → сақтық көшірме/қалпына келтіру жаттығуы → журналдар/инцидент. Күйлер:
+      unchecked/ok/review/na. Порт сканерлеу/шабуыл қадамдары жоқ. Құпиясөзбен аутентификацияны/брандмауэрді
+      ойланбай бұғаттау жоқ.'

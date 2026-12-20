@@ -1,0 +1,14 @@
+# kk translation of commands/sshd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: sshd
+status: machine
+strings:
+  summary:
+    src: 7a028c1f42bb
+    text: OpenSSH сервер демоны / конфигурация тесті.
+  description:
+    src: 50c38c2bdf21
+    text: Қашықтан кіру сервері. Әдетте systemctl арқылы басқарылады; `sshd -t` / `sshd -T` — тек оқитын
+      конфигурация тесті/шығарылымы (жазу жоқ).

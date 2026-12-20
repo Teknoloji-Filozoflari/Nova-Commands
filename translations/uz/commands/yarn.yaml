@@ -1,0 +1,15 @@
+# uz translation of commands/yarn (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: yarn
+status: machine
+strings:
+  summary:
+    src: c965130c50e0
+    text: Yarn — muqobil Node paket menejeri.
+  description:
+    src: e15c058bf728
+    text: npm bilan mos ekotizimda bogʻliqliklar va skriptlarni boshqarish. Classic (v1) va Berry (v2+)
+      buyruqlari/oʻrnatish modeli bilan farq qiladi; misollar umumiy qismni qamraydi. Tizim paket menejeri
+      emas.

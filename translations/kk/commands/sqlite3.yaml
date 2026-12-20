@@ -1,0 +1,14 @@
+# kk translation of commands/sqlite3 (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: sqlite3
+status: machine
+strings:
+  summary:
+    src: 82860448cdbd
+    text: SQLite командалық жол shell-і.
+  description:
+    src: 2633d6d41992
+    text: Файлға негізделген SQL дерекқорларын сұрайды және басқарады. Сервер процесі жоқ; бір файлдық
+      ДҚ.

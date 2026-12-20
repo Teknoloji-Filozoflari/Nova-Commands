@@ -1,0 +1,14 @@
+# kk translation of commands/schtasks (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: schtasks
+status: machine
+strings:
+  summary:
+    src: c067dda437ac
+    text: Task Scheduler командалық жолы (орындалатын файл).
+  description:
+    src: 1761d2d3fd3c
+    text: schtasks.exe тапсырмаларды жасайды/сұрайды/жояды. PowerShell Get-ScheduledTask — бөлек жазба.
+      Өзгерістер әдетте әкімші құқығын талап етеді.

@@ -1,0 +1,14 @@
+# kk translation of commands/rg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: rg
+status: machine
+strings:
+  summary:
+    src: 7f6eafcda08e
+    text: Жылдам рекурсивті regex іздеу (ripgrep).
+  description:
+    src: 8e29c3c0a9a9
+    text: gitignore-ды ескеретін, өте жылдам мазмұн іздеу. Классикалық grep+find тіркесімдеріне заманауи
+      балама.

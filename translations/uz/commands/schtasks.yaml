@@ -1,0 +1,14 @@
+# uz translation of commands/schtasks (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: schtasks
+status: machine
+strings:
+  summary:
+    src: c067dda437ac
+    text: Task Scheduler buyruq satri (bajariladigan fayl).
+  description:
+    src: 1761d2d3fd3c
+    text: schtasks.exe vazifalarni yaratadi/soʻraydi/oʻchiradi. PowerShell Get-ScheduledTask alohida yozuv.
+      Oʻzgarishlar odatda administrator huquqlarini talab qiladi.

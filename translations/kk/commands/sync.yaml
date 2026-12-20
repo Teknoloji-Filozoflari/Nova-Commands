@@ -1,0 +1,13 @@
+# kk translation of commands/sync (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: sync
+status: machine
+strings:
+  summary:
+    src: c16dd291b66c
+    text: Файлдық жүйенің жазу кэштерін дискіге түсіру.
+  description:
+    src: 48e7d360b174
+    text: Күтудегі блоктық жазуларды аяқтайды; dd-ден кейін немесе тасығышты шығарар алдында жиі қолданылады.

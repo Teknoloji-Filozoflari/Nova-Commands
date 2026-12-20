@@ -1,0 +1,14 @@
+# az translation of commands/deno (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: deno
+status: machine
+strings:
+  summary:
+    src: 52585563c44b
+    text: Deno — təhlükəsiz JS/TS runtime.
+  description:
+    src: 95b0c6d03144
+    text: İcazə bayraqları və daxili alətlər dəsti olan Node alternativi runtime. npm uyğunluğu versiyadan
+      asılı olaraq dəyişir.

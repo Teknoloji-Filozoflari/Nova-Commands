@@ -1,0 +1,13 @@
+# uz translation of commands/clear (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: clear
+status: machine
+strings:
+  summary:
+    src: cd4b3fde81b5
+    text: Terminal ekranini tozalaydi.
+  description:
+    src: ed6fd83cb2f9
+    text: Ekrandagi matnni tozalaydi. Tezkor tugmasi Ctrl+L.

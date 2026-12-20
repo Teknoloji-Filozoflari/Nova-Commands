@@ -1,0 +1,15 @@
+# kk translation of commands/dism (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: dism
+status: machine
+strings:
+  summary:
+    src: c86f95dbc381
+    text: Deployment Image Servicing and Management құралы.
+  description:
+    src: 40a01decbd5e
+    text: DISM Windows бейнелеріне және онлайн компоненттер қоймасына қызмет көрсетеді. /Cleanup-Image
+      /RestoreHealth — жиі қолданылатын жөндеу жолы; әкімші құқығы қажет. Қате бейне жолдары жүйені зақымдауы
+      мүмкін.

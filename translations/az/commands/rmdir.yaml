@@ -1,0 +1,14 @@
+# az translation of commands/rmdir (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: rmdir
+status: machine
+strings:
+  summary:
+    src: 9aa1504f9423
+    text: Boş qovluqları silir.
+  description:
+    src: 917a271f43dc
+    text: Yalnız boş qovluqları silir, qovluqda məzmun olduqda isə xəta verir; bu da onu rm -r-dən daha
+      təhlükəsiz edir.

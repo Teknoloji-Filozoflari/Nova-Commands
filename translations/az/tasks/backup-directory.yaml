@@ -1,0 +1,13 @@
+# az translation of tasks/backup-directory (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: backup-directory
+status: machine
+strings:
+  name:
+    src: 417d6e9a16f4
+    text: Qovluğun ehtiyat nüsxəsini çıxarın
+  summary:
+    src: 9fd23115b7f7
+    text: rsync / restic / borg ilə qovluğun ehtiyat nüsxəsi (gizli açar nümunələri yoxdur).

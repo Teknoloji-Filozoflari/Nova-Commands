@@ -1,0 +1,13 @@
+# az translation of commands/at (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: at
+status: machine
+strings:
+  summary:
+    src: c36f90b50483
+    text: Əmri sonrakı vaxtda bir dəfə işə salır.
+  description:
+    src: 9cfc1c013721
+    text: Cron təkrarlanan işlər üçündür; at isə işi verilmiş vaxtda bir dəfə işə salır. atd xidməti işləməlidir.

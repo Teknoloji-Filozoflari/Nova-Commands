@@ -1,0 +1,13 @@
+# az translation of commands/groupadd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: groupadd
+status: machine
+strings:
+  summary:
+    src: dd7e09ed8f9d
+    text: Yeni qrup yaradır.
+  description:
+    src: a9382d47a647
+    text: Sistemə yeni qrup əlavə edir. İstifadəçini ona daxil etmək üçün usermod -aG istifadə edin.

@@ -1,0 +1,16 @@
+# uz translation of concepts/networking-basics (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: networking-basics
+status: machine
+strings:
+  title:
+    src: 589ac0925438
+    text: Tarmoq asoslari
+  summary:
+    src: 413b159f9aa0
+    text: Interfeyslar, IP, DNS, ulanishni tekshirish va keng tarqalgan Linux tarmoq vositalari.
+  intro:
+    src: 95e0cea7c4ec
+    text: Mahalliy IP, DNS, ulanishni tekshirish va marshrutlash — oʻqishga yoʻnaltirilgan tarmoq asoslari.

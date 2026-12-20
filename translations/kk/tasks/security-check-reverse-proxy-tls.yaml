@@ -1,0 +1,35 @@
+# kk translation of tasks/security-check-reverse-proxy-tls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: security-check-reverse-proxy-tls
+status: machine
+strings:
+  name:
+    src: c7e2e9d18201
+    text: 7) Кері прокси және TLS
+  summary:
+    src: 2aded6a317da
+    text: nginx/caddy конфигурациясын тексеру + сертификат/TLS handshake — reload қажет емес.
+  description:
+    src: 5380d40466ee
+    text: 'Неге: Бұзылған прокси/TLS іркілістер мен ескертулер тудырады; мерзімі өткен сертификаттар жиі
+      кездеседі.
+
+
+      Тексеру тізімі күйлері (Nova жергілікті): unchecked / ok / review / na.
+
+      Мысалдар тек құжаттама үшін — ешқашан автоматты түрде іске қосылмайды.
+
+
+      Платформалар бойынша нақтылық: nginx/caddy + systemctl Linux-ке бағытталған. Windows/macOS/BSD-де
+      прокси
+
+      болмаса, openssl/curl арқылы жергілікті :443 тексерулері жеткілікті; IIS/ACME (certbot) мұнда толық
+      қамтылмаған.
+
+
+      Қосымша түзету: Жаңартпас бұрын конфигурация + сертификаттардың сақтық көшірмесін жасаңыз. nginx
+      -t / caddy validate кейін reload жасаңыз;
+
+      сәтсіз болса, конфигурацияны кері қайтарыңыз.'

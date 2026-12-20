@@ -1,0 +1,14 @@
+# az translation of commands/xargs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: xargs
+status: machine
+strings:
+  summary:
+    src: 7d809b9d6bd4
+    text: Standart girişdən əmr sətirləri qurur.
+  description:
+    src: c011d384b452
+    text: find/grep çıxışını hissə-hissə digər əmrlərə ötürür. NUL ayırıcıları ilə -0 seçimindən istifadə
+      etmək üstündür.

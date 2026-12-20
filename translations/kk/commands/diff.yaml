@@ -1,0 +1,13 @@
+# kk translation of commands/diff (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: diff
+status: machine
+strings:
+  summary:
+    src: edc945ab2839
+    text: Файлдарды жол бойынша салыстыру.
+  description:
+    src: 08e36ae31b32
+    text: Файлдар немесе каталогтар арасындағы айырмашылықтарды көрсетеді.

@@ -1,0 +1,14 @@
+# az translation of commands/fzf (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: fzf
+status: machine
+strings:
+  summary:
+    src: cea7d8d01522
+    text: İnteraktiv qeyri-dəqiq (fuzzy) axtarış aləti.
+  description:
+    src: 498b23118a6b
+    text: Standart girişdən gələn istənilən siyahını yazdıqca filtrləyir və seçilmiş sətri çap edir. Faylları,
+      tarixçəni və ya prosesləri seçmək üçün digər əmrlərlə birləşdirilir.

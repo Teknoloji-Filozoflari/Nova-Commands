@@ -1,0 +1,35 @@
+# uz translation of tasks/security-check-backup-restore (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: task
+id: security-check-backup-restore
+status: machine
+strings:
+  name:
+    src: 6f2d23460868
+    text: 9) Zaxiralash va tiklash mashqi
+  summary:
+    src: 1291f6012fd3
+    text: Zaxira nusxalar mavjudmi/oʻqiladimi? Haqiqiy tiklashni nazorat qilinadigan muhitda rejalashtiring.
+  description:
+    src: 1859adbf36d3
+    text: 'Nima uchun: Yoʻq yoki tekshirilmagan zaxiralar falokatda ish bermaydi; koʻr-koʻrona tiklash
+      productionni oʻchirib yuborishi mumkin.
+
+
+      Nazorat roʻyxati holatlari (Nova lokal): unchecked / ok / review / na.
+
+      Misollar faqat hujjat uchun — hech qachon avtomatik ishga tushirilmaydi.
+
+
+      Platforma haqida halollik: restic CLI Linux/macOS/Windows/BSD da bir xil; yoʻllar/hisob maʼlumotlari
+
+      OT ga qarab farq qiladi. Windows wbadmin/VSS bu yerda toʻliq qoʻllab-quvvatlanmaydi — restic boʻlmasa,
+      na deb belgilang yoki
+
+      oʻz yoʻlingizni hujjatlashtiring. Misollarda maxfiy maʼlumotlar yoʻq.
+
+
+      Ixtiyoriy tuzatish: Mashq: boʻsh staging ga tiklang → namuna fayllar → prod ga tegishdan oldin xeshlarni
+
+      solishtiring. Muvaffaqiyatsizlikda faqat staging ni oʻchiring; prod ga tegmang.'

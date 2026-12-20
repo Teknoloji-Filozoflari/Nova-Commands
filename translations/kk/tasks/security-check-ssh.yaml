@@ -1,0 +1,37 @@
+# kk translation of tasks/security-check-ssh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: security-check-ssh
+status: machine
+strings:
+  name:
+    src: 88aef0b3b4d1
+    text: 3) SSH беті
+  summary:
+    src: 25df7684aace
+    text: sshd күйі және тиімді баптаулар — тек оқу; құпиясөзбен аутентификацияны ойланбай өшіру жоқ.
+  description:
+    src: ccf2b61ec0e9
+    text: 'Неге: SSH-қа кіруді бұғаттап алу хостқа қолжетімділікті үзеді; алдымен екінші сеанс пен конфигурацияның
+      сақтық көшірмесі қажет.
+
+
+      Тексеру тізімі күйлері (Nova жергілікті): unchecked / ok / review / na.
+
+      Мысалдар тек құжаттама үшін — ешқашан автоматты түрде іске қосылмайды.
+
+
+      Платформалар бойынша нақтылық: Linux systemctl unit-і дистрибутивке қарай ssh/sshd; BSD service/rc.d
+      қолданады; macOS
+
+      Remote Login/launchd қолданады; Windows Get-Service арқылы OpenSSH Server қолданады. Олардың бәрінде
+      `sshd -T`
+
+      OpenSSH орнатылған болса, ештеңе жазбайтын тиімді баптаулар дампы болып қала береді.
+
+
+      Қосымша түзету: Конфигурацияның сақтық көшірмесін жасаңыз. Өңдеуден кейін: sshd -t, қызметті reload
+      етіңіз, екінші сеанста тексеріңіз.
+
+      PasswordAuthentication өшірмес бұрын кілтпен кіру жұмыс істейтінін дәлелдеңіз.'

@@ -1,0 +1,14 @@
+# uz translation of commands/caddy (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: caddy
+status: machine
+strings:
+  summary:
+    src: 5c85dce053da
+    text: Avtomatik TLS’li veb-server.
+  description:
+    src: 9999da7c797e
+    text: Caddy — ACME orqali HTTPS olishi mumkin boʻlgan veb-server/proksi. Production’dagi Caddyfile
+      oʻzgarishlari ehtiyotkorlik talab qiladi.

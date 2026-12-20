@@ -1,0 +1,13 @@
+# kk translation of commands/findmnt (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: findmnt
+status: machine
+strings:
+  summary:
+    src: '337520131041'
+    text: Монтаждалған файлдық жүйелерді тізімдеу (libmount).
+  description:
+    src: 58be48055fb6
+    text: Шикі mount-қа қарағанда түсініктірек ағаш/JSON көрінісі; мақсат немесе көз бойынша сүзе алады.

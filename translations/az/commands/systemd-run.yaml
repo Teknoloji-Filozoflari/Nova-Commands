@@ -1,0 +1,14 @@
+# az translation of commands/systemd-run (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: systemd-run
+status: machine
+strings:
+  summary:
+    src: 2d5f22022849
+    text: Əmri müvəqqəti systemd unit-i kimi icra edir.
+  description:
+    src: 219360541fd6
+    text: Əmri xidmət kimi arxa planda, resurs limitləri ilə və ya daha sonra icra edir; onun logları
+      journalctl-a düşür.

@@ -1,0 +1,14 @@
+# az translation of commands/traceroute (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: traceroute
+status: machine
+strings:
+  summary:
+    src: 157da7915e9a
+    text: Paketlərin hosta getdiyi marşrutu çap edir.
+  description:
+    src: 1f5fef7f352c
+    text: TTL-i artıraraq yol üzərindəki routerləri siyahılayır. Gecikməni və yol qırılmalarını aşkarlamaq
+      üçün istifadə olunur.

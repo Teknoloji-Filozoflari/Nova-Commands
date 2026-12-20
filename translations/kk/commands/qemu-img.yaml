@@ -1,0 +1,14 @@
+# kk translation of commands/qemu-img (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: qemu-img
+status: machine
+strings:
+  summary:
+    src: 945b634802d6
+    text: QEMU диск бейнесі утилитасы.
+  description:
+    src: 75f939e13817
+    text: qcow2/raw диск бейнелерін жасайды/түрлендіреді/сұрайды. Қате convert деректерді жоғалтуы мүмкін
+      — мысалдар info-ға бағытталған.

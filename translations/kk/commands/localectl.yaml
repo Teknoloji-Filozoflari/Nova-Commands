@@ -1,0 +1,13 @@
+# kk translation of commands/localectl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: localectl
+status: machine
+strings:
+  summary:
+    src: f63be37e6643
+    text: Жүйе локалін және пернетақта орналасуын басқару.
+  description:
+    src: 7be418f9b8d4
+    text: systemd жүйелерінде жүйе тілін және консоль мен X11 пернетақта орналасуын көрсетеді және өзгертеді.

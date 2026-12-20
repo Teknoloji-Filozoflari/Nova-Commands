@@ -1,0 +1,13 @@
+# uz translation of commands/zip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: zip
+status: machine
+strings:
+  summary:
+    src: dd237aefa8fd
+    text: Fayllarni ZIP arxiviga joylash va siqish.
+  description:
+    src: 018c1c777d27
+    text: Windows bilan keng almashiladigan ZIP arxivlarini yaratadi.

@@ -1,0 +1,14 @@
+# uz translation of commands/bc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: bc
+status: machine
+strings:
+  summary:
+    src: 8e0b407db9de
+    text: Buyruq qatori kalkulyatori.
+  description:
+    src: 531fe7e4f3f3
+    text: Oʻnlik kasrlar bilan hisoblaydi; skriptlarda ishlatiladi, chunki shell’dagi $(( )) arifmetikasi
+      faqat butun sonlarni biladi.

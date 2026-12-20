@@ -1,0 +1,14 @@
+# uz translation of commands/renice (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: renice
+status: machine
+strings:
+  summary:
+    src: 593a6db93912
+    text: Ishlayotgan jarayonlarning nice qiymatini oʻzgartiradi.
+  description:
+    src: a1cf89b2af1a
+    text: Ustuvorlikni sozlaydi; nice qanchalik yuqori boʻlsa, CPU ustuvorligi shunchalik past. Boshqalarning
+      jarayonlarini oʻzgartirish odatda root talab qiladi.

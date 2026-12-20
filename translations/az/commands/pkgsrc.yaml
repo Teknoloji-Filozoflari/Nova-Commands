@@ -1,0 +1,15 @@
+# az translation of commands/pkgsrc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: pkgsrc
+status: machine
+strings:
+  summary:
+    src: d98a4d2fc3d0
+    text: NetBSD pkgsrc mənbə paketləri kolleksiyası.
+  description:
+    src: 42739e6195ee
+    text: pkgsrc NetBSD mənşəli portativ mənbə paket ağacıdır (bmake vasitəsilə). Binary pkgin frontend-i
+      ayrıdır. FreeBSD Ports və ya OpenBSD ports ilə eyni deyil. Dağıdıcı quraşdırma nümunələri yoxdur
+      — yalnız məlumat/axtarış yönümlüdür.

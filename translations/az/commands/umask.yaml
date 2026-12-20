@@ -1,0 +1,14 @@
+# az translation of commands/umask (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: umask
+status: machine
+strings:
+  summary:
+    src: be90514de262
+    text: Fayl yaradılma rejimi maskası.
+  description:
+    src: 80f071151e6b
+    text: Yeni faylların/qovluqların defolt rejimlərindən silinən bitləri təyin edir və ya göstərir. Shell-in
+      daxili əmridir; PATH aşkarlamasında görünməyə bilər.

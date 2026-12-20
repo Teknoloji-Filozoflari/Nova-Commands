@@ -1,0 +1,15 @@
+# uz translation of commands/ipconfig (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: ipconfig
+status: machine
+strings:
+  summary:
+    src: 1bf69198c951
+    text: CMD/Windows IP konfiguratsiyasini koʻrsatadi.
+  description:
+    src: 2c916208c467
+    text: ipconfig.exe — cmd.exe va PowerShell orqali chaqiriladigan klassik Windows IP sozlash vositasi.
+      PowerShell Get-NetIPConfiguration va Linux ip alohida yozuvlar — bayroqlar ekvivalent emas. /release
+      va /renew DHCP ga taʼsir qiladi.

@@ -1,0 +1,13 @@
+# kk translation of commands/seq (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: seq
+status: machine
+strings:
+  summary:
+    src: 708f6412b399
+    text: Сандар тізбегін шығару.
+  description:
+    src: 78ac11baa343
+    text: Басынан соңына дейін сандарды шығарады; циклдарда және файл атауларын жасауда қолданылады.

@@ -1,0 +1,14 @@
+# kk translation of commands/strings (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: strings
+status: machine
+strings:
+  summary:
+    src: 7a331202c820
+    text: Бинарлық файлдардағы басып шығарылатын жолдарды шығару.
+  description:
+    src: cfea9e41428e
+    text: Бағдарламалардан, кітапханалардан немесе белгісіз файлдардан оқылатын мәтінді алады; нұсқа ақпаратын
+      немесе хабарламаларды іздеу үшін қолданылады.

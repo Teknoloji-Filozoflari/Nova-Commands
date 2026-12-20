@@ -1,0 +1,14 @@
+# az translation of commands/snap (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: snap
+status: machine
+strings:
+  summary:
+    src: 47dd3db6a847
+    text: Snap paketlərini quraşdırır və idarə edir (Canonical).
+  description:
+    src: 24086ed87df8
+    text: Özünə kifayət edən, avtomatik yenilənən tətbiq paketləri. Ubuntu-da əvvəlcədən quraşdırılıb;
+      digər distributivlər snapd tələb edir.

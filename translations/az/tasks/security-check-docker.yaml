@@ -1,0 +1,35 @@
+# az translation of tasks/security-check-docker (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: security-check-docker
+status: machine
+strings:
+  name:
+    src: 31d4e8f899b1
+    text: 6) Docker / konteyner səthi
+  summary:
+    src: 9f55deab1314
+    text: İşləyən konteynerlər, açıq portlar, privileged flag-ları — yoxdursa na.
+  description:
+    src: 71011d9ab93f
+    text: 'Niyə: docker.sock / privileged / host network host səviyyəsində riskə bərabər ola bilər.
+
+
+      Yoxlama siyahısı vəziyyətləri (Nova lokal): unchecked / ok / review / na.
+
+      Nümunələr yalnız sənədləşmə üçündür — heç vaxt avtomatik işə salınmır.
+
+
+      Platforma dürüstlüyü: Linux docker.service (systemctl) istifadə edir; Windows/macOS Docker Desktop
+      eyni
+
+      `docker ps` CLI-dən istifadə edir, lakin xidmət modeli fərqlidir. BSD jails ≠ Docker — Docker
+
+      yoxdursa na qeyd edin; jail yoxlamaları ayrıca boşluqdur.
+
+
+      İstəyə bağlı düzəliş: Lazımsız privileged-i silin; compose/stack ehtiyat nüsxəsini çıxarın; rolling
+      restart ilə yoxlayın.
+
+      Prod-da kor-koranə docker rm -f təhlükəlidir.'

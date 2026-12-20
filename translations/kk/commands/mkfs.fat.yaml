@@ -1,0 +1,15 @@
+# kk translation of commands/mkfs.fat (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: mkfs.fat
+status: machine
+strings:
+  summary:
+    src: 71a62647d3be
+    text: FAT/VFAT файлдық жүйесін құру (деструктивті).
+  description:
+    src: fbede76503c3
+    text: dosfstools `mkfs.fat` (жиі `mkfs.vfat`-пен бірдей бинарлы файл) FAT12/16/32 құрады — USB, ESP
+      және SD карталар үшін кең таралған. Қате құрылғы деректерді өшіреді. `-n` белгіні орнатады, `-F`
+      FAT өлшемін таңдайды. Қаралған, расталмаған.

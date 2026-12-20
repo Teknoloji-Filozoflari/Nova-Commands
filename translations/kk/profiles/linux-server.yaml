@@ -1,0 +1,17 @@
+# kk translation of profiles/linux-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: profile
+id: linux-server
+status: machine
+strings:
+  name:
+    src: f736ae1e765f
+    text: Linux сервері (негіздер)
+  summary:
+    src: 0f4386d7221b
+    text: 'Жалпы мақсаттағы Linux сервері: қызметтер, желі, диск, жаңартулар, SSH.'
+  description:
+    src: f08088b6bd8b
+    text: Бағдар беретін анықтамалық жинақ; командаларды автоматты түрде іске қоспайды. Дистрибутивке
+      тән профильдермен (debian/fedora/arch) бірге қолданыңыз.

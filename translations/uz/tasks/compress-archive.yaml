@@ -1,0 +1,13 @@
+# uz translation of tasks/compress-archive (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: task
+id: compress-archive
+status: machine
+strings:
+  name:
+    src: 3f8120faf8bd
+    text: Arxiv yaratish
+  summary:
+    src: d1d3de0014f2
+    text: Katalogdan tar.gz arxivi yaratish (mavjud tar misoli).

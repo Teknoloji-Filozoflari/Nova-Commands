@@ -1,0 +1,14 @@
+# uz translation of commands/tar (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: tar
+status: machine
+strings:
+  summary:
+    src: 49cdb1536d72
+    text: Lenta arxivlarini yaratish yoki ochish.
+  description:
+    src: ad03c361d003
+    text: Fayl daraxtlarini arxivlaydi; koʻpincha gzip/xz bilan birga ishlatiladi. macOS/BSD tar parametrlari
+      GNU tar bilan 1:1 mos emas (masalan, --selinux yoʻq; baʼzi uzun parametrlar farq qiladi).

@@ -1,0 +1,35 @@
+# uz translation of tasks/security-check-updates (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: task
+id: security-check-updates
+status: machine
+strings:
+  name:
+    src: 7c6322cbf4ac
+    text: 2) Yangilanishlar
+  summary:
+    src: ab40f5564e36
+    text: Kutilayotgan xavfsizlik yangilanishlarini roʻyxatlash; upgrade shart emas (baʼzi yoʻllar yuklab
+      oladi yoki build rejalarini koʻrsatadi).
+  description:
+    src: e80c6f44f3bd
+    text: 'Nima uchun: Eskirgan paketlar maʼlum CVE larni ochiq qoldiradi; koʻr-koʻrona toʻliq upgrade
+      texnik xizmat oynasini talab qiladi.
+
+
+      Nazorat roʻyxati holatlari (Nova lokal): unchecked / ok / review / na.
+
+      Misollar faqat hujjat uchun — hech qachon avtomatik ishga tushirilmaydi.
+
+
+      Platforma haqida halollik: pacman ≠ apt ≠ dnf ≠ zypper ≠ apk ≠ xbps ≠ emerge; freebsd-update (baza)
+      ≠
+
+      pkg (paketlar); Nix ≠ NixOS — NixOS da asosiy yoʻl nix-env emas, nixos-rebuild.
+
+      Linux farqlanmaganda Arch/pacman yashirin standart sifatida olinmaydi.
+
+
+      Ixtiyoriy tuzatish: Mos paket menejeri bilan texnik xizmat oynasida upgrade qiling; avval snapshot/zaxira
+      oling.'

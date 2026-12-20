@@ -1,0 +1,14 @@
+# uz translation of commands/profiles (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: profiles
+status: machine
+strings:
+  summary:
+    src: 2cc56104c6c1
+    text: Konfiguratsiya profillarini (MDM) boshqarish.
+  description:
+    src: 619f0a2ca2a4
+    text: profiles qurilma/foydalanuvchi konfiguratsiya profillarini roʻyxatlaydi/oʻrnatadi. Korporativ
+      MDM muhitida muhim; olib tashlash siyosatga bogʻliq.

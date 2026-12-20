@@ -1,0 +1,14 @@
+# uz translation of commands/zsh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: zsh
+status: machine
+strings:
+  summary:
+    src: 7e0839997b95
+    text: Z shell — kuchli interaktiv shell.
+  description:
+    src: c057debd708b
+    text: macOS (Catalina+) da standart interaktiv shell. Linuxda pacman/apt/dnf orqali oʻrnatiladi. Sintaksisi
+      Bashga oʻxshaydi, lekin toʻldirish/sozlash farq qiladi — skriptlarni koʻr-koʻrona aralashtirmang.

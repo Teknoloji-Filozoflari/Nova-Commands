@@ -64,7 +64,8 @@ treat it as equivalent to a verified Release.
 
 | Bank field | UI use |
 |------------|--------|
-| `summary` / `description` / concept `body` | Locale from Nova settings (`tr` / `en`) |
+| `summary` / `description` / concept `body` | Locale from Nova settings: `tr` / `en` always present; `ru` / `az` / `uz` / `kk` / `tk` optional (fall back to `en`) |
+| `translations` (per entry) | `{lang: machine \| reviewed}` for merged translations — `machine` text is unreviewed; a UI hint is optional |
 | Topic-guide `intro` / `learning_path` / `subtopics` / `command_table` / `graded_examples` / `callouts` / `safe_exercises` / `next_steps` | Prefer when `format: topic-guide`; fall back to `body` |
 | `when_to_use` / `syntax` / `expected_effect` / `common_mistakes` | Command detail teaching sections — **omit if empty** |
 | `related_topics` (+ `nova.concepts`) | Cross-links into topic guides / chips |

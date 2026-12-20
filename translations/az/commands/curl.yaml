@@ -1,0 +1,13 @@
+# az translation of commands/curl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: curl
+status: machine
+strings:
+  summary:
+    src: 34c59bc41a53
+    text: Serverə və ya serverdən məlumat ötürür.
+  description:
+    src: 5b3df78b5075
+    text: Bir çox protokol, xüsusilə HTTP(S) üçün klient.

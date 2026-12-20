@@ -1,0 +1,14 @@
+# uz translation of commands/smartctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: smartctl
+status: machine
+strings:
+  summary:
+    src: 57509006809e
+    text: Disk holatini S.M.A.R.T. bilan tekshirish.
+  description:
+    src: 5a50d6307a40
+    text: Diskning oʻz holat yozuvlarini oʻqiydi; qayta ajratilgan sektorlar yoki xatolar disk ishdan
+      chiqa boshlaganini koʻrsatishi mumkin.

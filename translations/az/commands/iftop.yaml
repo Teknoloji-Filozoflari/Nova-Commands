@@ -1,0 +1,14 @@
+# az translation of commands/iftop (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: iftop
+status: machine
+strings:
+  summary:
+    src: 92a686f5fdb0
+    text: Hər bağlantı üzrə canlı trafik istifadəsi.
+  description:
+    src: b24f311bd3cf
+    text: İnterfeysdəki canlı bağlantıları və hər birinin istifadə etdiyi trafiki göstərir. Çıxmaq üçün
+      q basın.

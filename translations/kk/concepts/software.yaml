@@ -1,0 +1,20 @@
+# kk translation of concepts/software (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: software
+status: machine
+strings:
+  title:
+    src: c913e854862c
+    text: Бағдарламалық CLI құралдары
+  summary:
+    src: 0650646aa714
+    text: Әлемдік ауқымдағы орнатылатын бағдарламалық құралдар — тілдер, frontend/backend, деректер, бұлт,
+      редакторлар, ойындар.
+  intro:
+    src: 877fd386808e
+    text: Бағдарламалық құралдар бөлімі — жүйелік пакет менеджерлерінен (pacman/apt) бөлек, орнатылатын
+      қолданба/тіл/стек CLI құралдарының үйретуге арналған картасы. Салалар тегтер + ішкі тақырыптарды
+      қолданады; экожүйе схемасы өрісі жоқ. command_table ең көбі 32 жолдан тұрады — ауқым ішкі тақырыптардың
+      related тізімдерінде.

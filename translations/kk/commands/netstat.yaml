@@ -1,0 +1,14 @@
+# kk translation of commands/netstat (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: netstat
+status: machine
+strings:
+  summary:
+    src: 29cc6f952ea6
+    text: Windows TCP/UDP қосылымдары және тыңдау кестесі.
+  description:
+    src: 057f1b5b2fd0
+    text: netstat.exe қосылым статистикасын тізімдейді. Linux netstat/ss және PowerShell Get-NetTCPConnection
+      — жеке жазбалар. -b жоғары құқықтарды талап етеді.

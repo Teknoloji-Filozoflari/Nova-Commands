@@ -1,0 +1,14 @@
+# uz translation of commands/seq (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: seq
+status: machine
+strings:
+  summary:
+    src: 708f6412b399
+    text: Sonlar ketma-ketligini chiqarish.
+  description:
+    src: 78ac11baa343
+    text: Boshlangʻich sondan oxirgi songacha sonlarni chiqaradi; sikllarda va fayl nomlarini yaratishda
+      ishlatiladi.

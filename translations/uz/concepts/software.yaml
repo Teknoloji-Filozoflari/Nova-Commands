@@ -1,0 +1,20 @@
+# uz translation of concepts/software (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: software
+status: machine
+strings:
+  title:
+    src: c913e854862c
+    text: Dasturiy taʼminot CLI vositalari
+  summary:
+    src: 0650646aa714
+    text: Dunyo miqyosidagi oʻrnatiladigan dasturiy taʼminot vositalari — tillar, frontend/backend, maʼlumotlar,
+      bulut, muharrirlar, oʻyinlar.
+  intro:
+    src: 877fd386808e
+    text: Dasturiy taʼminot — tizim paket menejerlaridan (pacman/apt) alohida, oʻrnatiladigan ilova/til/stek
+      CLI vositalarining oʻrgatuvchi xaritasi. Sohalar teglar + kichik mavzulardan foydalanadi; ekotizim
+      uchun sxema maydoni yoʻq. command_table koʻpi bilan 32 qator — kenglik kichik mavzulardagi related
+      roʻyxatlarida.

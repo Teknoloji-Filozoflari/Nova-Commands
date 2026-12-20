@@ -1,0 +1,14 @@
+# az translation of commands/mysql (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: mysql
+status: machine
+strings:
+  summary:
+    src: 2a5685d7eb22
+    text: MySQL/MariaDB klient CLI.
+  description:
+    src: 8cb94507d63c
+    text: MySQL protokolu klienti (çox vaxt MariaDB `mariadb` klienti ilə uyğundur). Parolları argv-yə
+      yazmayın — interaktiv rejimdən və ya konfiqurasiya fayllarından istifadə edin.

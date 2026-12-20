@@ -1,0 +1,14 @@
+# kk translation of commands/port (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: port
+status: machine
+strings:
+  summary:
+    src: cf8d22c6b3ca
+    text: MacPorts пакет менеджерінің CLI-і.
+  description:
+    src: ee58c13c43ee
+    text: MacPorts (port) — macOS үшін ports-tree негізіндегі пакет менеджері. Бұл Homebrew brew емес
+      — бөлек жазба. Көп операцияға sudo қажет.

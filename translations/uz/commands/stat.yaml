@@ -1,0 +1,14 @@
+# uz translation of commands/stat (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: stat
+status: machine
+strings:
+  summary:
+    src: 8caebd85b053
+    text: Fayl holati va inode maʼlumotlarini koʻrsatish.
+  description:
+    src: 9e58efbc972c
+    text: Hajm, ruxsatlar, vaqt belgilari va fayl turi kabi metamaʼlumotlarni chiqaradi. macOS/BSD stat
+      format satrlari GNU `stat -c` bilan mos emas (`-f` va `-c`).

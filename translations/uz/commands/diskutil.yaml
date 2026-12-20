@@ -1,0 +1,15 @@
+# uz translation of commands/diskutil (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: diskutil
+status: machine
+strings:
+  summary:
+    src: dc37687eb6e5
+    text: macOS disk / APFS boshqaruv utilitasi.
+  description:
+    src: 1a6cd61827a0
+    text: diskutil tomlarni roʻyxatlaydi, ulaydi/boshqaradi va APFS amallarini bajaradi. eraseDisk buzuvchi
+      — misollardan chiqarib tashlangan. lsblk/fdisk alias’i emas. macOS disklarini roʻyxatlash uchun
+      diskutil list’dan foydalaning.

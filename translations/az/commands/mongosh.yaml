@@ -1,0 +1,14 @@
+# az translation of commands/mongosh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: mongosh
+status: machine
+strings:
+  summary:
+    src: 6dd8cd3fef03
+    text: MongoDB Shell (mongosh) — MongoDB-nin interaktiv shell-i.
+  description:
+    src: 9938b1ee726f
+    text: Müasir MongoDB interaktiv shell-i. Köhnə mongo shell ayrıdır/dəstəkdən çıxarılıb. Parolları
+      argv-yə yazmayın.

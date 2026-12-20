@@ -1,0 +1,14 @@
+# kk translation of commands/zsh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: zsh
+status: machine
+strings:
+  summary:
+    src: 7e0839997b95
+    text: Z shell — қуатты интерактивті shell.
+  description:
+    src: c057debd708b
+    text: macOS-тағы әдепкі интерактивті shell (Catalina+). Linux-ке pacman/apt/dnf арқылы орнатуға болады.
+      Синтаксисі Bash-қа ұқсас, бірақ толықтыру/конфигурация ерекшеленеді — скрипттерді ойланбай араластырмаңыз.

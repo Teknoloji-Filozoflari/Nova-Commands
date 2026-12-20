@@ -1,0 +1,15 @@
+# uz translation of commands/get-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: get-service
+status: machine
+strings:
+  summary:
+    src: dd960f94a5a6
+    text: Windows xizmatlarini roʻyxatlaydi yoki soʻraydi.
+  description:
+    src: '195273675770'
+    text: Get-Service SCM orqali Windows xizmatlari holatini koʻrsatadi. systemctl alias’i emas. Holatni
+      oʻzgartirish uchun Start/Stop/Restart/Set-Service’dan foydalaning; koʻpchilik yozish amallari Administrator
+      (UAC) huquqini talab qiladi.

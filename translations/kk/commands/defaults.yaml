@@ -1,0 +1,14 @@
+# kk translation of commands/defaults (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: defaults
+status: machine
+strings:
+  summary:
+    src: fd00dc77ff50
+    text: macOS пайдаланушы баптауларын (plist) оқу/жазу.
+  description:
+    src: fb0630c71139
+    text: defaults қолданба домендерінің баптауларын оқиды/жазады. Қате жазу қолданба баптауларын бұзады.
+      plist тексеруге арналған plutil — бөлек жазба.

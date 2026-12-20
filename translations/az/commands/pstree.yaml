@@ -1,0 +1,14 @@
+# az translation of commands/pstree (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: pstree
+status: machine
+strings:
+  summary:
+    src: ba96c681cf8b
+    text: İşləyən prosesləri ağac şəklində göstərir.
+  description:
+    src: d9a23e62235b
+    text: Hansı prosesin hansını başlatdığını ağac şəklində göstərir; xidmətin törəmə proseslərini anlamaq
+      üçün əlverişlidir.

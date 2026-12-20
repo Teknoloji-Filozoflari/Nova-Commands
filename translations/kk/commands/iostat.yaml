@@ -1,0 +1,13 @@
+# kk translation of commands/iostat (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: iostat
+status: machine
+strings:
+  summary:
+    src: 693a86d3f4c4
+    text: CPU және диск I/O статистикасы.
+  description:
+    src: c0100efbba94
+    text: sysstat пакетінен; әр құрылғы бойынша оқу/жазу және CPU жүктемесінің жиынтықтары.

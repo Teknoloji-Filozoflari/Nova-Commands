@@ -1,0 +1,17 @@
+# az translation of tasks/check-open-ports (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: check-open-ports
+status: machine
+strings:
+  name:
+    src: 5449cfbd9f0e
+    text: Dinləyən / açıq portları yoxlayın
+  summary:
+    src: 972a175d9a2f
+    text: ss/netstat və ya Get-NetTCPConnection ilə yerli dinləyən soketləri siyahılayın.
+  description:
+    src: 23a3b842f059
+    text: Uzaqdan skan (nmap) fərqli risk sinfidir; əvvəlcə yerli dinləyiciləri yoxlamağa üstünlük verin.
+      İcazəsiz skan etməyin.

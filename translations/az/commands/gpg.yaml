@@ -1,0 +1,13 @@
+# az translation of commands/gpg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: gpg
+status: machine
+strings:
+  summary:
+    src: 218c519e760b
+    text: OpenPGP şifrələmə və imzalama aləti.
+  description:
+    src: 3325af68fa50
+    text: Məlumatları və açarları şifrələmək, imzalamaq və yoxlamaq üçün GNU Privacy Guard.

@@ -1,0 +1,13 @@
+# uz translation of commands/gzip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: gzip
+status: machine
+strings:
+  summary:
+    src: 3f09810f30de
+    text: Fayllarni gzip bilan siqadi yoki ochadi.
+  description:
+    src: 96878f3da301
+    text: Bitta faylni siqish; kataloglar daraxti uchun tar -z’ni afzal koʻring.

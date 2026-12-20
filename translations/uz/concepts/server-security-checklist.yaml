@@ -1,0 +1,17 @@
+# uz translation of concepts/server-security-checklist (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: server-security-checklist
+status: machine
+strings:
+  title:
+    src: 9726ae9e6094
+    text: Server xavfsizligi nazorat roʻyxati
+  summary:
+    src: bb2930fe4623
+    text: Homelab/serverlar uchun 10 bosqichli, faqat oʻqishga asoslangan xavfsizlik tekshiruvi ketma-ketligi.
+  intro:
+    src: 4f9fb8a3e73b
+    text: Faqat oʻqishga asoslangan xavfsizlik nazorat roʻyxati bosqichlari; avtomatik ishga tushirish
+      yoʻq; yozish yoʻli qadamlari yoʻq.

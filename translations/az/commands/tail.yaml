@@ -1,0 +1,13 @@
+# az translation of commands/tail (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: tail
+status: machine
+strings:
+  summary:
+    src: 3fb99361f56d
+    text: Faylların sonunu göstərir.
+  description:
+    src: a4d447a8b3c8
+    text: Defolt olaraq son 10 sətir. -f əlavə edilən məlumatı izləyir.

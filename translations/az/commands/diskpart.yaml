@@ -1,0 +1,14 @@
+# az translation of commands/diskpart (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: diskpart
+status: machine
+strings:
+  summary:
+    src: 29d1ad32df6e
+    text: İnteraktiv disk bölmələmə aləti (dağıdıcı ola bilər).
+  description:
+    src: b69fe39d704f
+    text: diskpart.exe diskləri/bölmələri idarə edir. clean / səhv disk nömrələri məlumat itkisinə səbəb
+      olur. PowerShell Get-Disk ayrıdır. Burada dağıdıcı nümunə yoxdur — yalnız siyahı.

@@ -1,0 +1,13 @@
+# kk translation of commands/sudo (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: sudo
+status: machine
+strings:
+  summary:
+    src: d2b0218d2e6c
+    text: Команданы басқа пайдаланушы (әдетте root) атынан орындау.
+  description:
+    src: 1f72e668f7f0
+    text: Артықшылықты командаларды sudoers саясатына сәйкес орындайды. Абайлап қолданыңыз.

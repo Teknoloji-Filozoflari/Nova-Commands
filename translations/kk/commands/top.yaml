@@ -1,0 +1,13 @@
+# kk translation of commands/top (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: top
+status: machine
+strings:
+  summary:
+    src: fd1b05cdb078
+    text: Динамикалық нақты уақыттағы процесс көрсеткіші.
+  description:
+    src: 7936f12c97b8
+    text: CPU/жад пайдаланылуын интерактивті түрде жаңартып отырады. Шығу үшін q пернесін басыңыз.

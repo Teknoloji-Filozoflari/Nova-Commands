@@ -1,0 +1,14 @@
+# uz translation of commands/strings (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: strings
+status: machine
+strings:
+  summary:
+    src: 7a331202c820
+    text: Binar fayllardagi chop etiladigan satrlarni chiqarish.
+  description:
+    src: cfea9e41428e
+    text: Dasturlar, kutubxonalar yoki notanish fayllardan oʻqiladigan matnni ajratib oladi; versiya maʼlumotlari
+      yoki xabarlarni qidirishda ishlatiladi.

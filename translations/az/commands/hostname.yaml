@@ -1,0 +1,13 @@
+# az translation of commands/hostname (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: hostname
+status: machine
+strings:
+  summary:
+    src: e51b69eaf178
+    text: Sistemin hostname-ni göstərir və ya təyin edir.
+  description:
+    src: 088f6a160ae8
+    text: Göstərmək üçün arqumentsiz işə salın; təyin etmək adətən root tələb edir.

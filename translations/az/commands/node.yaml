@@ -1,0 +1,14 @@
+# az translation of commands/node (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: node
+status: machine
+strings:
+  summary:
+    src: 264e0b07cb4a
+    text: Node.js JavaScript icra mühiti üçün CLI.
+  description:
+    src: 89762b296a79
+    text: JavaScript/TypeScript alətlər zənciri üçün runtime. Skriptləri işə salır, REPL açır və versiya/flag-ları
+      bildirir. Layihə paketləri npm/yarn/pnpm/bun vasitəsilə gəlir; sistem paketi çox vaxt nodejs adlanır.

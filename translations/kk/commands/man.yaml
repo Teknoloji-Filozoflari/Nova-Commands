@@ -1,0 +1,14 @@
+# kk translation of commands/man (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: man
+status: machine
+strings:
+  summary:
+    src: 4cc0c7a4af67
+    text: Команданың анықтамалық (man) бетін көрсету.
+  description:
+    src: 0d2775986f42
+    text: Команданың ресми құжаттамасын ашады. Ішінен / арқылы іздеңіз, келесі сәйкестікке n арқылы өтіңіз,
+      q арқылы шығыңыз.

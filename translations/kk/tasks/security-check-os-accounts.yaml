@@ -1,0 +1,33 @@
+# kk translation of tasks/security-check-os-accounts (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: security-check-os-accounts
+status: machine
+strings:
+  name:
+    src: 537eda9d00e4
+    text: 1) ОЖ және тіркелгілер беті
+  summary:
+    src: 9ac6dc02fa3d
+    text: Дистрибутив/нұсқа, хост атауы және сеанстар беті — тек оқитын сәйкестендіру.
+  description:
+    src: 61b393fd9c0d
+    text: 'Неге: ОЖ/нұсқа туралы қате болжамдар кейінгі тексерулерді бұзады; күтпеген сеанстар — тәуекел
+      белгілері.
+
+
+      Тексеру тізімі күйлері (Nova жергілікті): unchecked / ok / review / na.
+
+      Мысалдар тек құжаттама үшін — ешқашан автоматты түрде іске қосылмайды.
+
+
+      Платформалар бойынша нақтылық: hostnamectl — systemd/Linux; sw_vers — macOS; Get-ComputerInfo —
+      Windows;
+
+      BSD uname + сеанс құралдарын қолданады. NixOS-та hostnamectl systemd-пен бірге келеді; пакет менеджері
+      бөлек.
+
+
+      Қосымша түзету: Тек түгендеу; мұнда тіркелгі қосу/жою жоқ. Хост атауын өзгерту екінші растауды +
+      құжаттаманы қажет етеді.'

@@ -1,0 +1,13 @@
+# kk translation of commands/groups (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: groups
+status: machine
+strings:
+  summary:
+    src: c2eb7c85a269
+    text: Пайдаланушы мүше болған топтарды шығару.
+  description:
+    src: eb3168a9bd49
+    text: Берілген (немесе ағымдағы) пайдаланушының топ атауларын тізімдейді.

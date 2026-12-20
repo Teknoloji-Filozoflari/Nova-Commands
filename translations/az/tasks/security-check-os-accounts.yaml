@@ -1,0 +1,32 @@
+# az translation of tasks/security-check-os-accounts (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: security-check-os-accounts
+status: machine
+strings:
+  name:
+    src: 537eda9d00e4
+    text: 1) ƏS və hesab səthi
+  summary:
+    src: 9ac6dc02fa3d
+    text: Distribusiya/versiya, hostname və sessiya səthi — yalnız oxuma rejimində kimlik.
+  description:
+    src: 61b393fd9c0d
+    text: 'Niyə: Yanlış ƏS/versiya fərziyyələri sonrakı yoxlamaları pozur; gözlənilməz sessiyalar risk
+      siqnalıdır.
+
+
+      Yoxlama siyahısı vəziyyətləri (Nova lokal): unchecked / ok / review / na.
+
+      Nümunələr yalnız sənədləşmə üçündür — heç vaxt avtomatik işə salınmır.
+
+
+      Platforma dürüstlüyü: hostnamectl systemd/Linux-a aiddir; sw_vers macOS-dur; Get-ComputerInfo Windows-dur;
+
+      BSD uname + sessiya alətlərindən istifadə edir. NixOS-da hostnamectl systemd ilə gəlir; paket meneceri
+      ayrıdır.
+
+
+      İstəyə bağlı düzəliş: Yalnız inventar; burada hesab əlavə/silmə yoxdur. Hostname dəyişiklikləri
+      ikinci təsdiq + sənədləşmə tələb edir.'

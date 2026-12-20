@@ -1,0 +1,16 @@
+# kk translation of commands/pkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: pkg
+status: machine
+strings:
+  summary:
+    src: e3168feff69e
+    text: FreeBSD бинарлық пакет менеджері (pkgng).
+  description:
+    src: 2f4392f499b7
+    text: FreeBSD pkg қашықтағы репозиторийлерден бинарлық пакеттерді орнатады/сұрайды. FreeBSD Ports
+      (ports жазбасы) — бастапқы код ағашы, бұл бірдей емес. OpenBSD pkg_add, NetBSD pkgin/pkgsrc және
+      DragonFly pkg — жеке экожүйелер; ұқсас атаулар бірдейлікті білдірмейді. Arch хосттарында жүйелік
+      пакет менеджері ретінде pacman қолданған жөн.

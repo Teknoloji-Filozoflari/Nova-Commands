@@ -1,0 +1,13 @@
+# uz translation of commands/mvn (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: mvn
+status: machine
+strings:
+  summary:
+    src: c46b0d7e0d92
+    text: Apache Maven yigʻish vositasi.
+  description:
+    src: 82154ba556b9
+    text: Java loyihalarini pom.xml orqali yigʻadi, test qiladi va paketlaydi. Gradle muqobil variant.

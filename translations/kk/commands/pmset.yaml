@@ -1,0 +1,14 @@
+# kk translation of commands/pmset (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: pmset
+status: machine
+strings:
+  summary:
+    src: b648f920f851
+    text: macOS қуат басқару баптаулары.
+  description:
+    src: 4749b9220e88
+    text: pmset ұйқы, гибернация және қуат профильдерін басқарады. Жазу әрекеттері sudo талап етеді; қате
+      баптаулар ноутбук батареясына және сервердің қолжетімділігіне әсер етеді.

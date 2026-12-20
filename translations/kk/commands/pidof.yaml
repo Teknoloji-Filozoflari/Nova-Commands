@@ -1,0 +1,14 @@
+# kk translation of commands/pidof (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: pidof
+status: machine
+strings:
+  summary:
+    src: 7c254d6b41b0
+    text: Іске қосылған бағдарламаның PID-ін табу.
+  description:
+    src: cb5a3f4e8b67
+    text: Бағдарламаны нақты атауы бойынша іздеп, оның PID-лерін шығарады. Ішінара атаулар үшін pgrep
+      икемдірек.

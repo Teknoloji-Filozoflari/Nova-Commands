@@ -1,0 +1,16 @@
+# az translation of concepts/backup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: backup
+status: machine
+strings:
+  title:
+    src: 0d95176f6551
+    text: Ehtiyat nüsxə alətləri
+  summary:
+    src: 9f5b0ccbd1bd
+    text: restic, Borg və rclone — giriş məlumatları qaydaları və risk.
+  intro:
+    src: e16efabff6c6
+    text: 'Ehtiyat nüsxə və arxivlər: rsync/tar yönümlü; bərpadan əvvəl yoxlayın.'

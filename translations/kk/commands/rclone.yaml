@@ -1,0 +1,14 @@
+# kk translation of commands/rclone (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: rclone
+status: machine
+strings:
+  summary:
+    src: 34c9819b8c21
+    text: Бұлттық сақтау орнымен синхрондау құралы.
+  description:
+    src: ad617d4212b4
+    text: Қашықтағы сақтау орнына (S3/Drive/SFTP/…) көшіреді/синхрондайды. Тіркелгі деректері rclone.conf
+      ішінде сақталады — мысалдарда нақты кілттер жоқ.

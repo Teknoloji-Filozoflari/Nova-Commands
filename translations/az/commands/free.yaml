@@ -1,0 +1,13 @@
+# az translation of commands/free (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: free
+status: machine
+strings:
+  summary:
+    src: '758533221140'
+    text: Boş və istifadə olunan yaddaşın miqdarını göstərir.
+  description:
+    src: bc3bda37e2ae
+    text: RAM və swap istifadəsini ümumiləşdirir; -h insan üçün oxunaqlı vahidlərlə çap edir.

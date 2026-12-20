@@ -1,0 +1,16 @@
+# kk translation of concepts/nix-guix (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: nix-guix
+status: machine
+strings:
+  title:
+    src: 5bf708686c88
+    text: Nix және GNU Guix
+  summary:
+    src: ef2ced85623c
+    text: Декларативті пакет/store моделі; заманауи Nix CLI мен ескі nix-env; Guix профильдері.
+  intro:
+    src: 67cb983a429b
+    text: Nix және Guix декларативті модельдері; nix ≠ NixOS; nixos-rebuild бөлек.

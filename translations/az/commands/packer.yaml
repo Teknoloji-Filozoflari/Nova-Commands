@@ -1,0 +1,14 @@
+# az translation of commands/packer (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: packer
+status: machine
+strings:
+  summary:
+    src: b6704b53542c
+    text: HashiCorp Packer — image-lərin build edilməsi.
+  description:
+    src: 2e90c60648e7
+    text: Maşın image-ləri (AMI/qcow2/…) build edir. build şəbəkədən və bulud etimadnamələrindən istifadə
+      edə bilər.

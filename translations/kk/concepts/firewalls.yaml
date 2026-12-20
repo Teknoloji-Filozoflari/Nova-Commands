@@ -1,0 +1,16 @@
+# kk translation of concepts/firewalls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: firewalls
+status: machine
+strings:
+  title:
+    src: 24d0947d64f0
+    text: Брандмауэр құралдары
+  summary:
+    src: 9a075152cfce
+    text: nftables, iptables, firewalld, ufw және BSD pfctl — қайсысын қашан қолдану, қауіпсіз оқу.
+  intro:
+    src: 7bdc93e13c85
+    text: Брандмауэрді оқу жолдары (ufw/firewalld/nft/pf/netsh); жазу жолдары сақ/жоба күйінде қалады.

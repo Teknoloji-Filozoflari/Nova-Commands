@@ -1,0 +1,15 @@
+# kk translation of commands/sv (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: sv
+status: machine
+strings:
+  summary:
+    src: aae354291dea
+    text: Void Linux runit қызметтерін басқару (systemd / OpenRC емес).
+  description:
+    src: 3ab173f9cdc8
+    text: sv runit бақылайтын қызметтерді status/up/down/restart арқылы басқарады. Бұл Void Linux-тағы
+      негізгі қызмет құралы. Ол systemctl, OpenRC rc-service/rc-status немесе BSD service/rcctl-ге балама
+      **емес**. status тек оқиды; up/down қызмет күйін өзгертеді.

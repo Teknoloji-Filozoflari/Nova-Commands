@@ -1,0 +1,14 @@
+# kk translation of commands/file (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: file
+status: machine
+strings:
+  summary:
+    src: 2e2943b66c3d
+    text: Файл түрін magic арқылы анықтау.
+  description:
+    src: 6c2c78a6a02c
+    text: Түрін/MIME-ді кеңейтуден емес, мазмұннан болжайды. Тексеру кезінде қате белгіленген файлдарды
+      байқауға көмектеседі.

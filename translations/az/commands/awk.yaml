@@ -1,0 +1,13 @@
+# az translation of commands/awk (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: awk
+status: machine
+strings:
+  summary:
+    src: 242abcd8c028
+    text: Nümunə axtarışı və mətn emalı dili.
+  description:
+    src: a274801b5088
+    text: Sahə əsaslı hesabatlar və çevirmələr üçün güclü mini-dil.

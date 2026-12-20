@@ -1,0 +1,14 @@
+# uz translation of commands/start-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: start-service
+status: machine
+strings:
+  summary:
+    src: 0cc333b761f0
+    text: Windows xizmatini ishga tushiradi.
+  description:
+    src: af05fa486056
+    text: Start-Service xizmat holati/xususiyatlarini SCM orqali oʻzgartiradi. systemctl taxallusi emas.
+      Administrator (UAC) talab qiladi. Holatni Get-Service bilan tekshiring.

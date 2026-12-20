@@ -1,0 +1,14 @@
+# kk translation of commands/shred (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: shred
+status: machine
+strings:
+  summary:
+    src: b65ece986f14
+    text: Қалпына келтіруді қиындату үшін файлды қайта жазу.
+  description:
+    src: 34414c5da326
+    text: Файл мазмұнын кездейсоқ деректермен бірнеше рет қайта жазады. SSD-де немесе журналдық файлдық
+      жүйелерде (ext4, btrfs) толық кепілдік бермейді.

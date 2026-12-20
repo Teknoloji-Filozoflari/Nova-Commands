@@ -1,0 +1,17 @@
+# az translation of concepts/linux-directory-structure (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: linux-directory-structure
+status: machine
+strings:
+  title:
+    src: a9e716433388
+    text: Linux qovluq strukturu
+  summary:
+    src: 0d010394c8ab
+    text: FHS xəritəsi — /, /etc, /home, /var, /usr, /tmp, /opt, /dev, /proc və naviqasiya.
+  intro:
+    src: 867e94eeccb8
+    text: Linux-da hər şey kökü `/` olan vahid ağacdan asılıdır. Bu bələdçi əsas qovluqları, mütləq/nisbi
+      yolları və təhlükəsiz kəşf əmrlərini öyrədir.

@@ -1,0 +1,13 @@
+# kk translation of tasks/install-package (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: install-package
+status: machine
+strings:
+  name:
+    src: 65d275511a06
+    text: Пакет орнату
+  summary:
+    src: 21ca7a72b6f7
+    text: Аталған пакетті платформаның пакет менеджерімен орнату (толтырғыш мысалдар).

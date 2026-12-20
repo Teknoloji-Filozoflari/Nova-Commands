@@ -1,0 +1,14 @@
+# uz translation of commands/apt-mark (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: apt-mark
+status: machine
+strings:
+  summary:
+    src: 7cbd885e2669
+    text: Paketlarni ushlab turadi yoki ularni manual/auto deb belgilaydi.
+  description:
+    src: 9f2a2206de90
+    text: apt-mark hold paketning yangilanishini toʻxtatadi; manual/auto belgilari autoremove nimalarni
+      oʻchirishi mumkinligini belgilaydi.

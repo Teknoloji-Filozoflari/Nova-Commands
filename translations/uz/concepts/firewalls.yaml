@@ -1,0 +1,17 @@
+# uz translation of concepts/firewalls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: firewalls
+status: machine
+strings:
+  title:
+    src: 24d0947d64f0
+    text: Firewall vositalari
+  summary:
+    src: 9a075152cfce
+    text: nftables, iptables, firewalld, ufw va BSD pfctl — qachon qaysi biri, xavfsiz oʻqish.
+  intro:
+    src: 7bdc93e13c85
+    text: Firewallni oʻqish yoʻllari (ufw/firewalld/nft/pf/netsh); yozish yoʻllari ehtiyotkor/qoralama
+      boʻlib qoladi.

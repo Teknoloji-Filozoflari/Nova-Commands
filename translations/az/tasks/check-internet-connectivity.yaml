@@ -1,0 +1,13 @@
+# az translation of tasks/check-internet-connectivity (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: check-internet-connectivity
+status: machine
+strings:
+  name:
+    src: 096fed27b9e7
+    text: İnternet bağlantısını yoxlayın
+  summary:
+    src: 53ace98df87d
+    text: ICMP ping və ya HTTPS ilə əsas əlçatanlıq yoxlaması.

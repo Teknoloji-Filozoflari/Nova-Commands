@@ -1,0 +1,14 @@
+# az translation of commands/go (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: go
+status: machine
+strings:
+  summary:
+    src: 3fb2b9d8e212
+    text: Go kompilyatoru və alətlər dəsti CLI-ı.
+  description:
+    src: c6f73a95540b
+    text: go əmri qurur, test edir, modulları idarə edir və alətləri işə salır. Formatlama go fmt (alt
+      əmr) ilə aparılır, burada ayrıca bank id-si deyil.

@@ -1,0 +1,14 @@
+# kk translation of commands/gdb (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: gdb
+status: machine
+strings:
+  summary:
+    src: 48f2fdaebae6
+    text: GNU жөндеуіші (debugger).
+  description:
+    src: 129d2c51c0cb
+    text: Бағдарламаны қадамдап іске қосады, тоқтау нүктелерін қояды және құлаған бағдарламаның қай жерде
+      тоқтағанын көрсетеді (backtrace).

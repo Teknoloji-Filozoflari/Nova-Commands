@@ -1,0 +1,14 @@
+# az translation of commands/jls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: jls
+status: machine
+strings:
+  summary:
+    src: 8ece7bbc1092
+    text: FreeBSD jail-lərini siyahılayır.
+  description:
+    src: da3ba43119a2
+    text: jls işləyən FreeBSD jail-lərini siyahılayır. Linux konteynerləri (Docker/Podman) və ya zone-lar
+      deyil. jexec ilə birlikdə jail idarəetməsinin oxuma yönümlü tərəfidir.

@@ -1,0 +1,14 @@
+# kk translation of commands/swapon (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: swapon
+status: machine
+strings:
+  summary:
+    src: c5a60473e3fa
+    text: Swap аймақтарын қосу немесе көрсету.
+  description:
+    src: 145389e319ec
+    text: Swap файлын немесе бөлімін іске қосады; --show белсенді swap-ты тізімдейді. Өшіру үшін swapoff
+      қолданыңыз.

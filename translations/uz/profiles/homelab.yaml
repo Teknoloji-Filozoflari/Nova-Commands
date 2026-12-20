@@ -1,0 +1,14 @@
+# uz translation of profiles/homelab (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: profile
+id: homelab
+status: machine
+strings:
+  name:
+    src: 31f3bc41f024
+    text: Homelab serveri
+  summary:
+    src: 89f75ae65532
+    text: 'Uy laboratoriyasi: Docker, reverse proxy, zaxiralash, SSH, tarmoq + Server xavfsizligi nazorat
+      roʻyxati bosqichlari.'

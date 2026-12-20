@@ -1,0 +1,14 @@
+# kk translation of commands/cmake (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: cmake
+status: machine
+strings:
+  summary:
+    src: c6c24055053c
+    text: Кросс-платформалық құрастыру конфигураторы.
+  description:
+    src: 9849b4bc5e18
+    text: Бастапқы код ағашынан нативті құрастыру файлдарын (Ninja/Make) жасайды. Конфигурациялау мен
+      құрастыру — бөлек кезеңдер.

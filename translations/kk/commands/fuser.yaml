@@ -1,0 +1,14 @@
+# kk translation of commands/fuser (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: fuser
+status: machine
+strings:
+  summary:
+    src: 53babb8d3ad2
+    text: Файлдарды немесе сокеттерді пайдаланатын процестерді анықтау.
+  description:
+    src: e05caacfaa51
+    text: '''device is busy'' немесе ''address already in use'' қатесіне тап болғанда файлды, монтаждау
+      нүктесін немесе портты қай процестің ұстап тұрғанын көрсетеді.'

@@ -1,0 +1,14 @@
+# uz translation of commands/column (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: column
+status: machine
+strings:
+  summary:
+    src: b2d8c13106f6
+    text: Kirishni tekislangan ustunlarga formatlaydi.
+  description:
+    src: dead45543a8e
+    text: Boʻshliqlar yoki berilgan ajratgich bilan boʻlingan matnni jadval koʻrinishida tekislaydi. CSV
+      fayllar yoki /etc/passwd’ni oʻqishga qulay qiladi.

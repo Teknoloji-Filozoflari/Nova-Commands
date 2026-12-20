@@ -1,0 +1,14 @@
+# uz translation of commands/apk (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: apk
+status: machine
+strings:
+  summary:
+    src: c910e45e23ef
+    text: Alpine Linux paket menejeri (apk).
+  description:
+    src: e6ae17109ff0
+    text: apk (Alpine Package Keeper) — Alpine Linux’ning tizim paket menejeri. U minimal konteyner obrazlarida
+      ham keng tarqalgan. Uni Android APK ilova paketlari bilan adashtirmang.

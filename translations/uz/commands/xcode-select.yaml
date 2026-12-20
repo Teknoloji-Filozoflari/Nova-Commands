@@ -1,0 +1,14 @@
+# uz translation of commands/xcode-select (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: xcode-select
+status: machine
+strings:
+  summary:
+    src: 95b25cbd0404
+    text: Faol Xcode / CLT dasturchi katalogini tanlaydi.
+  description:
+    src: f62c1c593abf
+    text: xcode-select kompilyator vositalari qaysi Developer katalogidan foydalanishini belgilaydi. xcrun
+      vositalarni shu tanlov asosida topadi. Notoʻgʻri yoʻl build jarayonini buzadi.

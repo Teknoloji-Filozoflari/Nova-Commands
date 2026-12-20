@@ -1,0 +1,13 @@
+# kk translation of tasks/check-container-logs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: check-container-logs
+status: machine
+strings:
+  name:
+    src: 719042cc5f9e
+    text: Контейнер журналдарын тексеру
+  summary:
+    src: 5c7e619fdda3
+    text: Runtime журнал ағындарын оқу (kubectl logs — бөлек оркестратор жолы).

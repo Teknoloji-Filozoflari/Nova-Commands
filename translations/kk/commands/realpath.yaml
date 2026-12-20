@@ -1,0 +1,14 @@
+# kk translation of commands/realpath (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: realpath
+status: machine
+strings:
+  summary:
+    src: 3fd3106ad1f0
+    text: Шешілген абсолютті жолды шығару.
+  description:
+    src: 766deb2d3a15
+    text: Салыстырмалы жолдарды, symlink-терді және .. бөліктерін нақты абсолютті жолға айналдырады. Скрипттерде
+      файлдың қайда екенін табу үшін қолданылады.

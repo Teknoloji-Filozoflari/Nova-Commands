@@ -1,0 +1,14 @@
+# kk translation of commands/get-nettcpconnection (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: get-nettcpconnection
+status: machine
+strings:
+  summary:
+    src: 915979a0b6bb
+    text: Windows TCP қосылымдарын тізімдейді.
+  description:
+    src: d010a888725c
+    text: Get-NetTCPConnection жергілікті TCP тыңдаушылары мен қосылымдарын көрсетеді. Linux ss/netstat
+      немесе CMD netstat-пен бірдей команда емес. Windows NetTCPIP модулін қажет етеді.
