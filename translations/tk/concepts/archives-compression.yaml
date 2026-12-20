@@ -1,0 +1,16 @@
+# tk translation of concepts/archives-compression (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: archives-compression
+status: machine
+strings:
+  title:
+    src: 2feee4dbd209
+    text: Arhiwler we gysyş
+  summary:
+    src: 1cbd473a24cf
+    text: tar, gzip, xz, zip — döretmek we açmak; üstünden ýazmaga seresap boluň.
+  intro:
+    src: 477ed72c7c6e
+    text: Arhiwlemek we açmak; nädogry -C ýa-da üstünden ýazmak maglumatlaryň ýitmegine getirip biler.

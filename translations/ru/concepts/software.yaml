@@ -1,0 +1,19 @@
+# ru translation of concepts/software (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: software
+status: machine
+strings:
+  title:
+    src: c913e854862c
+    text: CLI программного обеспечения
+  summary:
+    src: 0650646aa714
+    text: Устанавливаемые программные инструменты со всего мира — языки, фронтенд/бэкенд, данные, облако,
+      редакторы, игры.
+  intro:
+    src: 877fd386808e
+    text: Software — обучающая карта CLI устанавливаемых приложений, языков и стеков, отдельная от системных
+      пакетных менеджеров (pacman/apt). Области задаются тегами и подтемами; поля схемы для экосистемы
+      нет. command_table — максимум 32 строки; широта охвата — в списках связанных элементов подтем.

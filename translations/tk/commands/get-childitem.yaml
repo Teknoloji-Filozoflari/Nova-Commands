@@ -1,0 +1,14 @@
+# tk translation of commands/get-childitem (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: get-childitem
+status: machine
+strings:
+  summary:
+    src: c35b9f6b7cc2
+    text: Bukjanyň mazmunyny sanaýar (PowerShell).
+  description:
+    src: 8a1a0734dce9
+    text: Get-ChildItem faýllary/bukjalary sanaýar; dir/ls PowerShell aliaslarydyr. CMD dir we Linux ls
+      aýratyn ýazgylardyr — baýdaklar 1:1 gabat gelmeýär. Gizlin/ulgam elementleri üçin -Force ulanyň.

@@ -1,0 +1,17 @@
+# tk translation of profiles/linux-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: profile
+id: linux-server
+status: machine
+strings:
+  name:
+    src: f736ae1e765f
+    text: Linux serweri (esaslar)
+  summary:
+    src: 0f4386d7221b
+    text: 'Umumy maksatly Linux serweri: hyzmatlar, tor, disk, täzelenmeler, SSH.'
+  description:
+    src: f08088b6bd8b
+    text: Ugrukdyryjy salgylanma toplumy; buýruklary awtomatik işletmeýär. Distribusiýa mahsus profiller
+      (debian/fedora/arch) bilen bilelikde ulanyň.

@@ -1,0 +1,15 @@
+# ru translation of commands/node (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: node
+status: machine
+strings:
+  summary:
+    src: 264e0b07cb4a
+    text: CLI среды выполнения JavaScript Node.js.
+  description:
+    src: 89762b296a79
+    text: Среда выполнения для инструментов JavaScript/TypeScript. Запускает скрипты, открывает REPL и
+      сообщает версию/флаги. Пакеты проекта приходят через npm/yarn/pnpm/bun; системный пакет часто называется
+      nodejs.

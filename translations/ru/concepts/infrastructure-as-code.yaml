@@ -1,0 +1,16 @@
+# ru translation of concepts/infrastructure-as-code (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: infrastructure-as-code
+status: machine
+strings:
+  title:
+    src: 6154a9a566da
+    text: Инфраструктура как код (IaC) и автоматизация
+  summary:
+    src: aa77488636fe
+    text: Terraform и Ansible; облачные CLI и правила обращения с секретами.
+  intro:
+    src: 511e5895c921
+    text: Введение в IaC в стиле Terraform/Ansible; флаги остаются черновиками со ссылками на источники.

@@ -1,0 +1,18 @@
+# tk translation of tasks/update-system (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: update-system
+status: machine
+strings:
+  name:
+    src: 6b78a84075b4
+    text: Ulgam paketlerini täzelemek
+  summary:
+    src: d8d3c6ff239a
+    text: Distribusiýa mahsus paket dolandyryjysy bilen täzelemek (işi bozup biler).
+  description:
+    src: b143aa10df4c
+    text: Distribusiýanyň paket dolandyryjysyny ulanyň; tapawutlandyrylmadyk Linux üçin Arch/pacman dymyşlyk
+      bilen deslapky edilmeýär. Windows/macOS modelleri tapawutlanýar. Mysallar seresaplylyk/ýokary ygtyýarlyk
+      talap edýär; awtomatik ýerine ýetirilmeýär.

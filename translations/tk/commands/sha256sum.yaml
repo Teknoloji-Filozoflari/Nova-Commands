@@ -1,0 +1,14 @@
+# tk translation of commands/sha256sum (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: sha256sum
+status: machine
+strings:
+  summary:
+    src: f0bfc0726865
+    text: SHA-256 barlag jemlerini hasaplamak ýa-da barlamak.
+  description:
+    src: f601c346f4f2
+    text: Ýüklenen faýly neşir edijiniň barlag jemi bilen deňeşdirip, onuň bitewidigini we üýtgedilmändigini
+      tassyklamaga mümkinçilik berýär.

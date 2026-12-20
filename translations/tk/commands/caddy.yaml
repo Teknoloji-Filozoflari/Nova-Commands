@@ -1,0 +1,14 @@
+# tk translation of commands/caddy (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: caddy
+status: machine
+strings:
+  summary:
+    src: 5c85dce053da
+    text: Awtomatik TLS bilen web serwer.
+  description:
+    src: 9999da7c797e
+    text: Caddy ACME arkaly HTTPS alyp bilýän web serwer/proksi. Önümçilikdäki Caddyfile üýtgetmeleri
+      seresaplylyk talap edýär.

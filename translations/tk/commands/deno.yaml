@@ -1,0 +1,14 @@
+# tk translation of commands/deno (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: deno
+status: machine
+strings:
+  summary:
+    src: 52585563c44b
+    text: Deno — howpsuz JS/TS runtime.
+  description:
+    src: 95b0c6d03144
+    text: Rugsat baýdaklary we içine gurlan gurallar toplumy bolan, Node-a alternatiwa runtime. npm bilen
+      gabat gelşi wersiýa görä üýtgeýär.

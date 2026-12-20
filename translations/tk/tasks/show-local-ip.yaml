@@ -1,0 +1,17 @@
+# tk translation of tasks/show-local-ip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: show-local-ip
+status: machine
+strings:
+  name:
+    src: 17e1d7ccadb7
+    text: Ýerli IP salgysyny görkezmek
+  summary:
+    src: 887f1a4023f4
+    text: Platformalar boýunça ýerli IP / tor konfigurasiýasyny öwrenmek.
+  description:
+    src: f32500d4dc0a
+    text: Şol bir ulanyjy maksadyny Linux ip, Windows PowerShell/CMD we macOS/BSD ifconfig arkaly aýratyn
+      amala aşyrylyşlar hökmünde görkezýär. Buýruklar deňleşdirilmeýär.

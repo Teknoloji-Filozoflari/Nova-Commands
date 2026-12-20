@@ -1,0 +1,13 @@
+# tk translation of commands/minikube (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: minikube
+status: machine
+strings:
+  summary:
+    src: 2b57c77032c2
+    text: minikube — ýerli Kubernetes.
+  description:
+    src: 29361e167175
+    text: Bir düwünli ýerli K8s. Draýwer (docker/kvm2/…) gerek.

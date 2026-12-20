@@ -1,0 +1,17 @@
+# ru translation of concepts/firewalls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: firewalls
+status: machine
+strings:
+  title:
+    src: 24d0947d64f0
+    text: Инструменты межсетевого экрана
+  summary:
+    src: 9a075152cfce
+    text: nftables, iptables, firewalld, ufw и BSD pfctl — когда что использовать, безопасное чтение.
+  intro:
+    src: 7bdc93e13c85
+    text: Чтение настроек межсетевого экрана (ufw/firewalld/nft/pf/netsh); изменения — осторожно, на уровне
+      черновиков.

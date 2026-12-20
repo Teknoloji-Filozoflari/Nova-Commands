@@ -1,0 +1,14 @@
+# ru translation of commands/sort (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: sort
+status: machine
+strings:
+  summary:
+    src: 9eec6d7b6ce8
+    text: Сортировать строки текста.
+  description:
+    src: 9d548e0e860a
+    text: Сортирует строки текстовых файлов или stdin; поддерживает уникальность, числовую сортировку
+      и сортировку по ключу.

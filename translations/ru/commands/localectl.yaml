@@ -1,0 +1,13 @@
+# ru translation of commands/localectl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: localectl
+status: machine
+strings:
+  summary:
+    src: f63be37e6643
+    text: Управление системной локалью и раскладкой клавиатуры.
+  description:
+    src: 7be418f9b8d4
+    text: В системах с systemd показывает и изменяет язык системы и раскладку клавиатуры консоли и X11.

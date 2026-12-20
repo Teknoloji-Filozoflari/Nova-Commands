@@ -1,0 +1,14 @@
+# tk translation of commands/iptables (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: iptables
+status: machine
+strings:
+  summary:
+    src: 733bd084153f
+    text: Köne IPv4 netfilter dolandyryşy.
+  description:
+    src: a5c602e9d3a5
+    text: Köp ulgamda henizem bar; täze gurluşlarda nft/firewalld-y ileri tutuň. Zynjyrlary arassalamak
+      SSH-y kesip biler.

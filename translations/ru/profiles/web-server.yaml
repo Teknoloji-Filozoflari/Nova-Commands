@@ -1,0 +1,13 @@
+# ru translation of profiles/web-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: profile
+id: web-server
+status: machine
+strings:
+  name:
+    src: 29934b548585
+    text: Веб-сервер / сервер обратного прокси
+  summary:
+    src: 15e7c89571b6
+    text: nginx/Caddy + привычки работы с TLS и службами (сначала проверка конфигурации).

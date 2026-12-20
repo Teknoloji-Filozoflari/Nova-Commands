@@ -1,0 +1,14 @@
+# ru translation of commands/bc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: bc
+status: machine
+strings:
+  summary:
+    src: 8e0b407db9de
+    text: Калькулятор командной строки.
+  description:
+    src: 531fe7e4f3f3
+    text: Выполняет десятичные вычисления; используется в скриптах, поскольку арифметика оболочки $((
+      )) работает только с целыми числами.

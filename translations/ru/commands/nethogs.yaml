@@ -1,0 +1,14 @@
+# ru translation of commands/nethogs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: nethogs
+status: machine
+strings:
+  summary:
+    src: 837e636815c2
+    text: Использование сети по процессам.
+  description:
+    src: 726a09801f5c
+    text: В реальном времени показывает, сколько скачивает и отдаёт каждая программа; помогает найти,
+      что замедляет интернет.

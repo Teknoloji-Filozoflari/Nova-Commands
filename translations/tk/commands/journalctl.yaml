@@ -1,0 +1,15 @@
+# tk translation of commands/journalctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: journalctl
+status: machine
+strings:
+  summary:
+    src: 2a060da03015
+    text: systemd žurnalyny soraýar.
+  description:
+    src: 19d809ebe8f4
+    text: Hyzmat we ýadro žurnallaryny systemd journal-dan okaýar. OpenRC/syslog faýl ýollaryna (/var/log/messages)
+      ýa-da macOS log-a **deň däl**. -p err giňden ulanylýan ileri tutulyş süzgüjidir; aşa giň soraglar
+      artykmaç köp netije berip biler.

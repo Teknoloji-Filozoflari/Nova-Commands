@@ -1,0 +1,14 @@
+# ru translation of commands/upgradepkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: upgradepkg
+status: machine
+strings:
+  summary:
+    src: 2e20bb1eeaff
+    text: Низкоуровневое обновление пакетов Slackware.
+  description:
+    src: d044b6e6ed7f
+    text: upgradepkg обновляет/заменяет установленный пакет из локального файла пакета. Для работы с официальными
+      репозиториями предпочтительнее slackpkg.

@@ -1,0 +1,15 @@
+# tk translation of commands/rpm-ostree (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: rpm-ostree
+status: machine
+strings:
+  summary:
+    src: a05c3f9d893f
+    text: rpm-ostree atomik/ostree ulgam dolandyryşy.
+  description:
+    src: a3165ae7c67b
+    text: rpm-ostree Fedora Silverblue/Kinoite/IoT ýaly ostree esasly üýtgemeýän ulgamlarda paket gatlaklaryny
+      we täzelemeleri dolandyrýar. Ol nusgawy `dnf install` bilen birmeňzeş model däl; üýtgeşmeler köplenç
+      täzeden ýüklemegi talap edýär.

@@ -1,0 +1,14 @@
+# ru translation of commands/ip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: ip
+status: machine
+strings:
+  summary:
+    src: c5cfbc0e40ca
+    text: Показ и управление маршрутизацией, устройствами и туннелями.
+  description:
+    src: 9257db7655c0
+    text: Семейство iproute2. Подкоманды чтения (addr/link/route) обычно не требуют root; addr add/del
+      и link set опасны, а сохранение настроек зависит от дистрибутива (netplan/NetworkManager).

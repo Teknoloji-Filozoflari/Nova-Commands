@@ -1,0 +1,16 @@
+# tk translation of commands/get-executionpolicy (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: get-executionpolicy
+status: machine
+strings:
+  summary:
+    src: 2ae389c5184a
+    text: PowerShell skript ýerine ýetiriş syýasatyny görkezýär.
+  description:
+    src: 61fdf49883be
+    text: Get-ExecutionPolicy skriptleriň nähili işläp biljekdigini habar berýär. Set-ExecutionPolicy
+      ony üýtgedýär we administrator hukugyny talap edip biler / Group Policy tarapyndan ýatyrylyp biler
+      — bu ýazgy okamaga gönükdirilen. PowerShell 7+ bilen Windows PowerShell 5.1 arasynda gerimler tapawutlanyp
+      biler (CurrentUser vs MachinePolicy).

@@ -1,0 +1,14 @@
+# tk translation of commands/profiles (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: profiles
+status: machine
+strings:
+  summary:
+    src: 2cc56104c6c1
+    text: Konfigurasiýa profillerini (MDM) dolandyrmak.
+  description:
+    src: 619f0a2ca2a4
+    text: profiles enjam/ulanyjy konfigurasiýa profillerini sanawlaýar/gurnaýar. Korporatiw MDM-de möhümdir;
+      aýyrmak syýasata bagly.

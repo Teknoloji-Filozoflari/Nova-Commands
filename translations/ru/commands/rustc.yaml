@@ -1,0 +1,14 @@
+# ru translation of commands/rustc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: rustc
+status: machine
+strings:
+  summary:
+    src: 2c0d96e12315
+    text: Компилятор Rust (rustc).
+  description:
+    src: 6dce68a22697
+    text: Компилирует отдельные файлы/crate. Для повседневных проектов предпочтительнее cargo; rustc —
+      компонент тулчейна.

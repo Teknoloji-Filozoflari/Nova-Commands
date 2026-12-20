@@ -1,0 +1,15 @@
+# ru translation of commands/journalctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: journalctl
+status: machine
+strings:
+  summary:
+    src: 2a060da03015
+    text: Запросы к журналу systemd.
+  description:
+    src: 19d809ebe8f4
+    text: Читает журналы служб и ядра из журнала systemd. Это **не** эквивалент путей к файлам OpenRC/syslog
+      (/var/log/messages) или log в macOS. -p err — распространённый фильтр по приоритету; слишком широкие
+      запросы дают много шума.

@@ -1,0 +1,36 @@
+# ru translation of tasks/security-check-ssh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: security-check-ssh
+status: machine
+strings:
+  name:
+    src: 88aef0b3b4d1
+    text: 3) Поверхность SSH
+  summary:
+    src: 25df7684aace
+    text: Состояние sshd и действующие настройки — только чтение; без слепого отключения входа по паролю.
+  description:
+    src: ccf2b61ec0e9
+    text: 'Зачем: блокировка SSH отрезает доступ к хосту; сначала нужны второй сеанс и резервная копия
+      конфигурации.
+
+
+      Состояния чек-листа (локально в Nova): unchecked / ok / review / na.
+
+      Примеры — только документация, никогда не запускаются автоматически.
+
+
+      Честно о платформах: юнит systemctl в Linux называется ssh или sshd в зависимости от дистрибутива;
+      BSD использует service/rc.d; macOS использует
+
+      Remote Login/launchd; Windows использует OpenSSH Server через Get-Service. Везде `sshd -T` остаётся
+
+      выводом действующих настроек без записи, если OpenSSH установлен.
+
+
+      Необязательное исправление: сделайте резервную копию конфигурации. После правок: sshd -t, reload
+      службы, проверка во втором сеансе.
+
+      Убедитесь, что вход по ключу работает, прежде чем отключать PasswordAuthentication.'

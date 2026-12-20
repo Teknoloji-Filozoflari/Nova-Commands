@@ -1,0 +1,14 @@
+# ru translation of commands/route (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: route
+status: machine
+strings:
+  summary:
+    src: 56bd46c89edc
+    text: Инструмент таблицы маршрутизации IPv4 в Windows.
+  description:
+    src: 8ea536c8bf20
+    text: route.exe показывает или изменяет таблицу маршрутизации. route print только читает; add/delete
+      требуют прав администратора. Linux ip route — отдельная запись.

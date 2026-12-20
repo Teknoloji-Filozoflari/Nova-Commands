@@ -1,0 +1,13 @@
+# tk translation of commands/wc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: wc
+status: machine
+strings:
+  summary:
+    src: 9e4d553a0ce7
+    text: Setirleri, sözleri we baýtlary sanamak.
+  description:
+    src: 182b9c129e91
+    text: Täze setir, söz we baýt/nyşan sanlaryny habar berýär; shell pipeline-larynda giňden ýaýran.

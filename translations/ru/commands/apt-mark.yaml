@@ -1,0 +1,14 @@
+# ru translation of commands/apt-mark (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: apt-mark
+status: machine
+strings:
+  summary:
+    src: 7cbd885e2669
+    text: Удерживает пакеты или помечает их как manual/auto.
+  description:
+    src: 9f2a2206de90
+    text: apt-mark hold запрещает обновление пакета; пометки manual/auto определяют, что может удалить
+      autoremove.

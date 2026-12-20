@@ -1,0 +1,13 @@
+# ru translation of commands/touch (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: touch
+status: machine
+strings:
+  summary:
+    src: e6ea3ed9505f
+    text: Обновить временные метки или создать пустые файлы.
+  description:
+    src: b3fa6d082655
+    text: Создаёт пустые файлы или обновляет время доступа/изменения.

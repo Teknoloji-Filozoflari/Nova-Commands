@@ -1,0 +1,14 @@
+# tk translation of commands/docker (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: docker
+status: machine
+strings:
+  summary:
+    src: 4cca02d166fb
+    text: Docker konteýner CLI-y.
+  description:
+    src: 7242957c6134
+    text: Docker Engine CLI. docker toparyna agzalyk root-a ýakyn güýç berýär. Paket atlary distributiwe
+      görä üýtgeýär; Arch-da pacman -S docker ulanyň.

@@ -1,0 +1,14 @@
+# tk translation of commands/mysql (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: mysql
+status: machine
+strings:
+  summary:
+    src: 2a5685d7eb22
+    text: MySQL/MariaDB müşderi CLI.
+  description:
+    src: 8cb94507d63c
+    text: MySQL protokol müşderisi (köplenç MariaDB `mariadb` müşderisi bilen gabat gelýär). Parollary
+      argv-de ýazmaň — interaktiw girizmäni ýa-da konfigurasiýa faýllaryny ulanyň.

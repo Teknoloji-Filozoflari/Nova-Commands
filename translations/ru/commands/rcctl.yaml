@@ -1,0 +1,14 @@
+# ru translation of commands/rcctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: rcctl
+status: machine
+strings:
+  summary:
+    src: a2b9df48fc6e
+    text: Управление сервисами rc.d в OpenBSD (не systemd / FreeBSD service).
+  description:
+    src: 44bfccaf9a09
+    text: rcctl управляет сервисами rc.d в OpenBSD. FreeBSD service/sysrc и Linux systemctl — отдельные
+      модели, **не синонимы**. get/ls — безопасные запросы; enable/start меняют конфигурацию.

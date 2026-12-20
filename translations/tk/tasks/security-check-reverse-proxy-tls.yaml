@@ -1,0 +1,34 @@
+# tk translation of tasks/security-check-reverse-proxy-tls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: security-check-reverse-proxy-tls
+status: machine
+strings:
+  name:
+    src: c7e2e9d18201
+    text: 7) Ters proksi we TLS
+  summary:
+    src: 2aded6a317da
+    text: nginx/caddy konfigurasiýa barlagy + sertifikat/TLS el gysyşmasy — reload gerek däl.
+  description:
+    src: 5380d40466ee
+    text: 'Näme üçin: Bozuk proksi/TLS işden çykmalara we duýduryşlara sebäp bolýar; möhleti geçen sertifikatlar
+      köp duş gelýär.
+
+
+      Barlag sanawynyň ýagdaýlary (Nova-da ýerli): unchecked / ok / review / na.
+
+      Mysallar diňe resminama — hiç haçan awtomatik işledilmeýär.
+
+
+      Platforma dogruçyllygy: nginx/caddy + systemctl Linux-a gönükdirilen. Windows/macOS/BSD-de proksi
+
+      ýok bolsa, openssl/curl arkaly ýerli :443 barlaglary ýeterlik; IIS/ACME (certbot) bu ýerde doly
+      goldanylmaýar.
+
+
+      Islege bagly düzediş: Täzelemeden öň konfigurasiýanyň + sertifikatlaryň ätiýaçlyk nusgasyny alyň.
+      nginx -t / caddy validate-den soň reload ediň; şowsuz bolsa
+
+      konfigurasiýany yzyna gaýtaryň.'

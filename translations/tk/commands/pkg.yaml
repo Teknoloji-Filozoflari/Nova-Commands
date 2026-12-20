@@ -1,0 +1,16 @@
+# tk translation of commands/pkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: pkg
+status: machine
+strings:
+  summary:
+    src: e3168feff69e
+    text: FreeBSD binar paket dolandyryjysy (pkgng).
+  description:
+    src: 2f4392f499b7
+    text: FreeBSD pkg uzakdaky repozitoriýalardan binar paketleri gurnaýar/soraýar. FreeBSD Ports (ports
+      ýazgysy) çeşme agajydyr — şol bir zat däl. OpenBSD pkg_add, NetBSD pkgin/pkgsrc we DragonFly pkg
+      aýry ekoulgamlar; meňzeş atlar birmeňzeşligi aňlatmaýar. Arch hostlarynda ulgam PM-i hökmünde pacman-y
+      ileri tutuň.

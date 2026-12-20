@@ -1,0 +1,14 @@
+# tk translation of commands/ltrace (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: ltrace
+status: machine
+strings:
+  summary:
+    src: c25c401fbdfd
+    text: Kitaphana çagyryşlaryny yzarlaýar.
+  description:
+    src: e9c2c544b6a4
+    text: 'strace-iň dogany: ulgam çagyryşlarynyň ýerine programmanyň libc ýaly umumy kitaphanalara edýän
+      çagyryşlaryny (malloc, strlen…) görkezýär.'

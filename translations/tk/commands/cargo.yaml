@@ -1,0 +1,13 @@
+# tk translation of commands/cargo (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: cargo
+status: machine
+strings:
+  summary:
+    src: 593f32de4e3b
+    text: Rust paket dolandyryjysy we ýygnaýyş guraly.
+  description:
+    src: 7a68da37e6eb
+    text: Rust taslamalaryny döredýär, ýygnaýar we synaýar hem-de crates.io arkaly baglylyklary dolandyrýar.

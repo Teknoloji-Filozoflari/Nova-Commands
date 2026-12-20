@@ -1,0 +1,16 @@
+# tk translation of concepts/networking-basics (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: networking-basics
+status: machine
+strings:
+  title:
+    src: 589ac0925438
+    text: Tor esaslary
+  summary:
+    src: 413b159f9aa0
+    text: Interfeýsler, IP, DNS, birikme barlaglary we giňden ulanylýan Linux tor gurallary.
+  intro:
+    src: 95e0cea7c4ec
+    text: Ýerli IP, DNS, birikme barlaglary we marşrutlaşdyrma — okamaga gönükdirilen tor esaslary.

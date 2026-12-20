@@ -1,0 +1,13 @@
+# ru translation of commands/echo (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: echo
+status: machine
+strings:
+  summary:
+    src: e7cacab45059
+    text: Выводит строку текста.
+  description:
+    src: 88416cd4607c
+    text: Выводит текст в stdout; может быть встроенной командой или /bin/echo.

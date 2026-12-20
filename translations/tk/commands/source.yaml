@@ -1,0 +1,14 @@
+# tk translation of commands/source (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: source
+status: machine
+strings:
+  summary:
+    src: 679fb0876671
+    text: Faýlyň buýruklaryny häzirki shell-de işletmek.
+  description:
+    src: 26ba912bfb36
+    text: Faýly täze shell açman işledýär, şonuň üçin onuň üýtgeýänleri we lakamlary şu terminalda galýar.
+      POSIX görnüşi nokat (.) buýrugydyr.

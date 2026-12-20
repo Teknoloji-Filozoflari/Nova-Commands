@@ -1,0 +1,13 @@
+# ru translation of profiles/kubernetes (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: profile
+id: kubernetes
+status: machine
+strings:
+  name:
+    src: c49bfe21bd2d
+    text: Узел / оператор Kubernetes
+  summary:
+    src: 09a8c09a6589
+    text: Справка по kubectl/helm/crictl; помните о риске неверного контекста.

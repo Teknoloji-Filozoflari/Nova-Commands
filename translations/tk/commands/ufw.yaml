@@ -1,0 +1,14 @@
+# tk translation of commands/ufw (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: ufw
+status: machine
+strings:
+  summary:
+    src: 6786827cffea
+    text: Uncomplicated Firewall (iptables/nft üçin interfeýs).
+  description:
+    src: 286d8072ecbf
+    text: Ubuntu-da giňden ýaýran ýönekeý firewall interfeýsi. Nädogry sazlanan enable/default sizi daşarda
+      galdyryp biler; ilki status-y barlaň.

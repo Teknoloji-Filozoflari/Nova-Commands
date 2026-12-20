@@ -1,0 +1,15 @@
+# tk translation of commands/sed (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: sed
+status: machine
+strings:
+  summary:
+    src: c4821420e098
+    text: Akym redaktory.
+  description:
+    src: 58cbe4b79d49
+    text: 'Teksti setirme-setir süzýär/özgerdýär; ýerinde (-i) redaktirlemek seresaplyk talap edýär. macOS/BSD
+      sed GNU sed-den tapawutlanýar (mysal üçin ýerinde: BSD `sed -i ''''` we GNU `sed -i`). Platforma
+      mahsus opsiýalary aýratyn barlaň.'

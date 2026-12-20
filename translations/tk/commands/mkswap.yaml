@@ -1,0 +1,14 @@
+# tk translation of commands/mkswap (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: mkswap
+status: machine
+strings:
+  summary:
+    src: 05d69b6ed9af
+    text: Swap meýdançasyny sazlaýar.
+  description:
+    src: ca213907de95
+    text: Faýly ýa-da bölümi swap hökmünde formatlaýar. Ony bölümde ulanmak onuň maglumatlaryny pozýar;
+      adatça swap faýly ýeterlik.

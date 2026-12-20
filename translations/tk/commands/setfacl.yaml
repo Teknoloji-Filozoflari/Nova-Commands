@@ -1,0 +1,14 @@
+# tk translation of commands/setfacl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: setfacl
+status: machine
+strings:
+  summary:
+    src: f6553fd23d6e
+    text: Inçe (ACL) faýl rugsatlaryny belleýär.
+  description:
+    src: 83778fe490a1
+    text: chmod-yň eýe/topar/beýlekiler modeli ýeterlik bolmasa, belli bir ulanyja ýa-da topara rugsat
+      berýär.

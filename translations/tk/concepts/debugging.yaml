@@ -1,0 +1,16 @@
+# tk translation of concepts/debugging (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: debugging
+status: machine
+strings:
+  title:
+    src: 7a431d3405e6
+    text: Işleýiş wagtynda ýalňyşlyk gözlemek
+  summary:
+    src: 45e8e342c89f
+    text: strace, lsof, žurnallar we proses gurallary bilen “näme üçin şowsuz boldy?” soragyna çemeleşmek.
+  intro:
+    src: e58c0c19ae43
+    text: Ýalňyşlyk gözlemek üçin proses barlagy, yzarlaýyş görnüşli gurallar we žurnallar bilen tanyşlyk.

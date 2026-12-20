@@ -1,0 +1,14 @@
+# tk translation of commands/nix-shell (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: nix-shell
+status: machine
+strings:
+  summary:
+    src: 75d0dbcd5237
+    text: Klassiki Nix wagtlaýyn shell (köne ýol).
+  description:
+    src: e9b0a2bac10e
+    text: nix-shell wagtlaýyn Nix gurşawlaryny açýar. Täze iş akymlary üçin `nix shell` / `nix develop`-y
+      ileri tutuň; bu ýazgy klassiki buýrugy aýratyn saklaýar.

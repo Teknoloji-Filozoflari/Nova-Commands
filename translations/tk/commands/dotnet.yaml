@@ -1,0 +1,14 @@
+# tk translation of commands/dotnet (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: dotnet
+status: machine
+strings:
+  summary:
+    src: b2fe9869d105
+    text: .NET SDK CLI guraly — new, build, run, test, tool.
+  description:
+    src: 38e592171803
+    text: .NET taslamalaryny döredýär, ýygnaýar, işledýär we synaýar. `dotnet tool` global/ýerli gurallary
+      gurnaýar. Diňe runtime gurnalan ýagdaýynda SDK kiçi buýruklary bolmazlygy mümkin.

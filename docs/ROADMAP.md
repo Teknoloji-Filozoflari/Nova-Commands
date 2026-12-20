@@ -33,7 +33,7 @@ Do not treat registry rows or `draft` YAML as “full platform support.”
 | Package managers | 60 |
 | Catalog `schema_version` | 2 |
 | commands verified / reviewed / draft | 26 / 119 / 277 |
-| `content_sha256` | `2c5dd4c8568a7a5824b85d1508ef89fb61a54387dfc39141fcff3aae8f63bf54` |
+| `content_sha256` | `92c032febdb4c970e6f4191241a4ac30cc619f37fc50c853e711ab37fb086348` |
 
 ## Done (honest)
 
@@ -51,7 +51,7 @@ Do not treat registry rows or `draft` YAML as “full platform support.”
 | Production signed `catalog-v*` Release | Needs maintainer `MINISIGN_SECRET_KEY` + tag; workflow dry-runs until then |
 | Nova re-vendor after trust-audit digest bump | Separate Nova PR when `content_sha256` changes |
 | Mass `verified` promotions | Human review only — CI never auto-verifies |
-| Bank translations beyond headline text | az/uz/kk have `name`/`title`/`summary`/`intro`/`description` (machine); flags, examples and concept bodies, plus `ru`/`tk`, still fall back to `en` — see [I18N_COVERAGE.md](I18N_COVERAGE.md) |
+| Bank translations beyond headline text | ru/az/uz/kk/tk have `name`/`title`/`summary`/`intro`/`description` (machine); flags, examples and concept bodies still fall back to `en` — see [I18N_COVERAGE.md](I18N_COVERAGE.md) |
 | Human review of machine translations | Native speakers set `status: reviewed` per overlay file |
 | Concept human spot-check → selective `reviewed`/`verified` | Agent-authored articles stay `draft` until maintainer review |
 | illumos / Solaris / AIX **command banks** | Metadata skeletons only |

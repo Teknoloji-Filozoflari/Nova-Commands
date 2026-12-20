@@ -1,0 +1,14 @@
+# ru translation of commands/get-nettcpconnection (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: get-nettcpconnection
+status: machine
+strings:
+  summary:
+    src: 915979a0b6bb
+    text: Выводит список TCP-соединений Windows.
+  description:
+    src: d010a888725c
+    text: Get-NetTCPConnection показывает локальные TCP-прослушиватели и соединения. Это не та же команда,
+      что ss/netstat в Linux или netstat в CMD. Требуется модуль Windows NetTCPIP.

@@ -1,0 +1,14 @@
+# tk translation of commands/zstd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: zstd
+status: machine
+strings:
+  summary:
+    src: 8f7d6e3d0f89
+    text: Çalt Zstandard gysyşy.
+  description:
+    src: aef588559a79
+    text: Meňzeş tizlikde gzip-den gowy gysýar; Arch paketleri we köp ätiýaçlyk gurallary ony ulanýar.
+      Deslapky ýagdaýda asyl faýly saklaýar.

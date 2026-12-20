@@ -1,0 +1,13 @@
+# tk translation of commands/diff (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: diff
+status: machine
+strings:
+  summary:
+    src: edc945ab2839
+    text: Faýllary setirme-setir deňeşdirýär.
+  description:
+    src: 08e36ae31b32
+    text: Faýllaryň ýa-da bukjalaryň arasyndaky tapawutlary görkezýär.

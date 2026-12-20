@@ -1,0 +1,14 @@
+# ru translation of commands/apropos (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: apropos
+status: machine
+strings:
+  summary:
+    src: 39172da7ca4e
+    text: Поиск по названиям и описаниям страниц руководства.
+  description:
+    src: 3aae5394e4f3
+    text: Позволяет найти команду, имя которой вы не знаете, по описывающему её слову. Если ничего не
+      находится, перестройте индекс командой sudo mandb.

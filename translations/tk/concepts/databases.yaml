@@ -1,0 +1,16 @@
+# tk translation of concepts/databases (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: databases
+status: machine
+strings:
+  title:
+    src: c627427a0f2c
+    text: Maglumat bazasy müşderi CLI-leri
+  summary:
+    src: 92de331154f5
+    text: mysql, redis-cli, psql — serwer gurnamasy däl-de, müşderiler; argv-de parol ýok.
+  intro:
+    src: d529c81c8ccd
+    text: sqlite3/psql müşderi esaslary; önümçilikdäki shema üýtgetmeleri bu ýeriň çäginden daşarda.

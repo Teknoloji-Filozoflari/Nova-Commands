@@ -1,0 +1,14 @@
+# tk translation of commands/mktemp (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: mktemp
+status: machine
+strings:
+  summary:
+    src: 2f662980d290
+    text: Gaýtalanmaýan wagtlaýyn faýl ýa-da katalog döredýär.
+  description:
+    src: ad73779d26e1
+    text: /tmp içinde gapma-garşy gelmeýän wagtlaýyn faýl döredýär we onuň adyny çap edýär. Skriptlerde
+      /tmp adyny el bilen oýlap tapmakdan has howpsuz.

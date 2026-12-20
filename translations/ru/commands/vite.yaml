@@ -1,0 +1,13 @@
+# ru translation of commands/vite (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: vite
+status: machine
+strings:
+  summary:
+    src: 9398a0813e0d
+    text: Vite — сборщик и dev-сервер для фронтенда.
+  description:
+    src: 1bcd68843074
+    text: Быстрый dev-сервер на ESM и сборка для продакшена. Часто через npx vite / npm create vite.

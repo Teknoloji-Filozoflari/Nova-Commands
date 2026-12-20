@@ -1,0 +1,14 @@
+# tk translation of commands/losetup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: losetup
+status: machine
+strings:
+  summary:
+    src: 46df69078a81
+    text: Obraz faýllary üçin loop enjamlaryny sazlaýar.
+  description:
+    src: 1c5340c9f7ef
+    text: Disk obrazyny /dev/loopN ýaly blok enjamy hökmünde görkezýär, şeýlelikde onuň içindäki bölümleri
+      birikdirip (mount) bilersiňiz.

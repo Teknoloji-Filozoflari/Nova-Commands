@@ -1,0 +1,13 @@
+# tk translation of tasks/check-dns (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: check-dns
+status: machine
+strings:
+  name:
+    src: 018ff156e760
+    text: DNS çözülişini barlamak
+  summary:
+    src: 802921b120e7
+    text: dig / Resolve-DnsName görnüşli gurallar bilen adyň DNS ýazgylaryny soramak.

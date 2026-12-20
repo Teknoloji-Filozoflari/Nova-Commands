@@ -1,0 +1,14 @@
+# ru translation of commands/lsattr (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: lsattr
+status: machine
+strings:
+  summary:
+    src: 20dea30677a8
+    text: Показать атрибуты файлов в файловых системах Linux.
+  description:
+    src: 035011894f2c
+    text: Показывает флаги, установленные через chattr (i, a, e…). Помогает понять, почему даже root не
+      может удалить файл.

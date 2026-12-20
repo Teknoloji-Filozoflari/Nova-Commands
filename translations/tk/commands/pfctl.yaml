@@ -1,0 +1,14 @@
+# tk translation of commands/pfctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: pfctl
+status: machine
+strings:
+  summary:
+    src: 910ab08a1fa7
+    text: PF (Packet Filter) dolandyryşy — OpenBSD/FreeBSD.
+  description:
+    src: b34e50be9aad
+    text: pfctl BSD Packet Filter düzgünlerini ýükleýär/soraýar. Linux iptables/nft/ufw-a **deň däl**.
+      -s rules diňe okamak üçin; -f/-d ýazmak/öçürmek howply — mysallardan aýryldy.

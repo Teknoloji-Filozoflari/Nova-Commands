@@ -1,0 +1,14 @@
+# ru translation of commands/basename (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: basename
+status: machine
+strings:
+  summary:
+    src: a038be5ee489
+    text: Удаляет каталог (и суффикс) из пути.
+  description:
+    src: f111b9bd07e9
+    text: Отбрасывает каталожную часть пути и оставляет имя файла, при необходимости удаляя суффикс. Часто
+      используется в скриптах.

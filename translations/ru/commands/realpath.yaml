@@ -1,0 +1,14 @@
+# ru translation of commands/realpath (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: realpath
+status: machine
+strings:
+  summary:
+    src: 3fd3106ad1f0
+    text: Вывести разрешённый абсолютный путь.
+  description:
+    src: 766deb2d3a15
+    text: Разрешает относительные пути, симлинки и части .. в реальный абсолютный путь. Используется в
+      скриптах, чтобы узнать, где находится файл.

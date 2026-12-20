@@ -1,0 +1,17 @@
+# tk translation of concepts/containers-basics (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: containers-basics
+status: machine
+strings:
+  title:
+    src: 78fbafef3665
+    text: Konteýner esaslary
+  summary:
+    src: c5e27c6d06ed
+    text: docker/podman bilen ýagdaý, žurnallar we inspect; runtime tapawutlaryny dogruçyl görkeziň.
+  intro:
+    src: c0917759f7f9
+    text: Konteýner runtime-lary meňzeş CLI-leri hödürleýär, ýöne paketler/atlar/gurnama distribusiýa
+      görä tapawutlanýar.

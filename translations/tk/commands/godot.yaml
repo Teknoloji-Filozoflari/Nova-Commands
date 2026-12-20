@@ -1,0 +1,14 @@
+# tk translation of commands/godot (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: godot
+status: machine
+strings:
+  summary:
+    src: 15c1faca3a00
+    text: Godot Engine CLI guraly.
+  description:
+    src: b2c86000b05d
+    text: Açyk çeşmeli oýun hereketlendirijisi. Headless eksport/skript üçin CLI; redaktoryň GUI-y aýratyn.
+      Unity bu ýerde goşulmady — resmi Unity Editor CLI gurşawa/ygtyýarnama bagly.

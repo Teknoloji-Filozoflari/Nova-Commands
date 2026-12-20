@@ -1,0 +1,15 @@
+# tk translation of commands/freebsd-update (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: freebsd-update
+status: machine
+strings:
+  summary:
+    src: f9eba3b7bfea
+    text: FreeBSD esasy ulgamynyň binar täzeleýjisi.
+  description:
+    src: 613497090e26
+    text: freebsd-update FreeBSD esasy ulgamynyň (kernel/userland) binar patçlaryny dolandyrýar. pkg upgrade
+      paketleri täzeleýär — bu birmeňzeş däl. fetch/show diýen ýaly diňe okaýar; install täzelemeleri
+      ulanýar. systemd/apt däl.

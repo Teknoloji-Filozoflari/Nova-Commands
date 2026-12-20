@@ -1,0 +1,14 @@
+# tk translation of commands/ethtool (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: ethtool
+status: machine
+strings:
+  summary:
+    src: b6b3d1eca51b
+    text: Tor kartynyň baglanyşyk ýagdaýyny/sazlamalaryny soraýar.
+  description:
+    src: 99b9f6de2644
+    text: Linux tor kartynyň tizligi/duplex/offload maglumatlary. Ýazmak amallarynyň köpüsi ýokarlandyrylan
+      hukuk talap edýär; mysallar diňe okamak üçin.

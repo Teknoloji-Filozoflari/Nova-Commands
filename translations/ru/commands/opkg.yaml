@@ -1,0 +1,14 @@
+# ru translation of commands/opkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: opkg
+status: machine
+strings:
+  summary:
+    src: d4eb407f2dbd
+    text: Менеджер пакетов OpenWrt (opkg).
+  description:
+    src: 5e403e390c6e
+    text: opkg управляет пакетами ipk в средах маршрутизаторов/прошивок OpenWrt. Это не аналог настольных
+      apt/pacman; учитывайте ограничения по объёму flash-памяти и архитектуре.

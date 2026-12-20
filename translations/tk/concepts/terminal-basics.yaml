@@ -1,0 +1,17 @@
+# tk translation of concepts/terminal-basics (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: terminal-basics
+status: machine
+strings:
+  title:
+    src: b37c26ec5271
+    text: Terminal esaslary
+  summary:
+    src: 09fdbe40fee8
+    text: Shell, prompt, buýrugyň düzümi, çykyş kodlary, kömek we esasy nawigasiýa.
+  intro:
+    src: 160de553ea09
+    text: Terminal tekst kabul edýär; shell ony düşündirýär; buýruklar işi ýerine ýetirýär. Bu gollanma
+      prompty, setiriň görnüşini, çykyş ýagdaýyny we ilkinji howpsuz buýruklary öwredýär.

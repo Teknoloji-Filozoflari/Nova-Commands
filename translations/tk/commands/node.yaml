@@ -1,0 +1,15 @@
+# tk translation of commands/node (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: node
+status: machine
+strings:
+  summary:
+    src: 264e0b07cb4a
+    text: Node.js JavaScript işleýiş gurşawy CLI.
+  description:
+    src: 89762b296a79
+    text: JavaScript/TypeScript gurallar toplumy üçin işleýiş gurşawy. Skriptleri işledýär, REPL açýar
+      we wersiýany/flaglary habar berýär. Taslama paketleri npm/yarn/pnpm/bun arkaly gelýär; ulgam paketi
+      köplenç nodejs diýlip atlandyrylýar.

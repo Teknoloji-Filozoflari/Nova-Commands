@@ -1,0 +1,14 @@
+# ru translation of commands/openssl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: openssl
+status: machine
+strings:
+  summary:
+    src: d0c5e599a89f
+    text: Набор инструментов TLS/SSL и криптографии.
+  description:
+    src: 65fcd1028ddd
+    text: Просмотр сертификатов, хеши, генерация ключей и тесты TLS-клиента. Неправильное использование
+      enc может лишить доступа к данным.

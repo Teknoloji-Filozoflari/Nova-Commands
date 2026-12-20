@@ -1,0 +1,13 @@
+# tk translation of tasks/check-memory (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: check-memory
+status: machine
+strings:
+  name:
+    src: 63720e0d0e44
+    text: Ýat ulanylyşyny barlamak
+  summary:
+    src: f7d8a0de4f79
+    text: free / vm_stat görnüşli gurallar bilen ýat barada gysgaça maglumat (okamak).

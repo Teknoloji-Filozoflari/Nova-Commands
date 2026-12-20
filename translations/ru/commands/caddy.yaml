@@ -1,0 +1,14 @@
+# ru translation of commands/caddy (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: caddy
+status: machine
+strings:
+  summary:
+    src: 5c85dce053da
+    text: Веб-сервер с автоматическим TLS.
+  description:
+    src: 9999da7c797e
+    text: Caddy — веб-сервер/прокси, умеющий получать HTTPS через ACME. Изменения Caddyfile в продакшене
+      требуют осторожности.

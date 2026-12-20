@@ -1,0 +1,14 @@
+# tk translation of commands/snap (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: snap
+status: machine
+strings:
+  summary:
+    src: 47dd3db6a847
+    text: Snap paketlerini gurnaýar we dolandyrýar (Canonical).
+  description:
+    src: 24086ed87df8
+    text: Özbaşdak, awtomatik täzelenýän programma paketleri. Ubuntu-da öňünden gurnalan; beýleki distribusiýalarda
+      snapd gerek.

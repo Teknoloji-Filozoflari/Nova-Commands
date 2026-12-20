@@ -1,0 +1,13 @@
+# ru translation of commands/vagrant (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: vagrant
+status: machine
+strings:
+  summary:
+    src: 2c99aded71c2
+    text: Vagrant — менеджер виртуальных машин для разработки.
+  description:
+    src: 1ce3feece1d4
+    text: Локальные VM/окружения через Vagrantfile. Провайдер (VirtualBox/libvirt) нужен отдельно.

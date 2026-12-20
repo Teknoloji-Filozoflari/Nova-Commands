@@ -1,0 +1,15 @@
+# tk translation of commands/sv (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: sv
+status: machine
+strings:
+  summary:
+    src: aae354291dea
+    text: Void Linux runit hyzmatlaryny dolandyrmak (systemd / OpenRC däl).
+  description:
+    src: 3ab173f9cdc8
+    text: sv runit tarapyndan gözegçilik edilýän hyzmatlary status/up/down/restart arkaly dolandyrýar.
+      Ol Void Linux-da esasy hyzmat guralydyr. Ol systemctl, OpenRC rc-service/rc-status ýa-da BSD service/rcctl
+      bilen **deňgüýçli däl**. status diňe okaýar; up/down hyzmatyň ýagdaýyny üýtgedýär.

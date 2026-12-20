@@ -1,0 +1,13 @@
+# ru translation of commands/cargo (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: cargo
+status: machine
+strings:
+  summary:
+    src: 593f32de4e3b
+    text: Менеджер пакетов и инструмент сборки Rust.
+  description:
+    src: 7a68da37e6eb
+    text: Создаёт, собирает и тестирует проекты Rust и управляет зависимостями через crates.io.

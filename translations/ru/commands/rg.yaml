@@ -1,0 +1,14 @@
+# ru translation of commands/rg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: rg
+status: machine
+strings:
+  summary:
+    src: 7f6eafcda08e
+    text: Быстрый рекурсивный поиск по regex (ripgrep).
+  description:
+    src: 8e29c3c0a9a9
+    text: Очень быстрый поиск по содержимому с учётом gitignore. Современная альтернатива классическим
+      связкам grep+find.

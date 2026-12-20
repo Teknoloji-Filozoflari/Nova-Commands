@@ -1,0 +1,16 @@
+# tk translation of concepts/finding-files (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: finding-files
+status: machine
+strings:
+  title:
+    src: 672313f9f3f9
+    text: Faýllary tapmak
+  summary:
+    src: 7646f6101c84
+    text: find, locate, fd we at/ýol boýunça gözleg nusgalary.
+  intro:
+    src: 4967b940b81b
+    text: Faýllary ady, görnüşi we wagty boýunça tapyň; giň find aňlatmalaryna seresap boluň.

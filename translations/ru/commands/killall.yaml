@@ -1,0 +1,14 @@
+# ru translation of commands/killall (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: killall
+status: machine
+strings:
+  summary:
+    src: 7b02c0276817
+    text: Завершить процессы по имени.
+  description:
+    src: 2923c6013e05
+    text: Отправляет сигнал всем процессам с указанным именем. Искать PID не нужно, но затрагивается всё
+      с этим именем.

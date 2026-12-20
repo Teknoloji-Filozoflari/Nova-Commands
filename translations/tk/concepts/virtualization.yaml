@@ -1,0 +1,16 @@
+# tk translation of concepts/virtualization (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: virtualization
+status: machine
+strings:
+  title:
+    src: cb253c9d185e
+    text: Wirtualizasiýa (KVM / libvirt / QEMU)
+  summary:
+    src: 059c4b7c167f
+    text: Gipervizor gatlaklary we virsh/qemu-img — konteýner orkestrasiýasy däl.
+  intro:
+    src: 0f7827a9b853
+    text: libvirt/virsh we disk şekil gurallary bilen tanyşlyk; appliance CLI-leri çäkden daşarda.

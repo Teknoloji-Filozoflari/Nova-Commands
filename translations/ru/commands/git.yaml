@@ -1,0 +1,14 @@
+# ru translation of commands/git (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: git
+status: machine
+strings:
+  summary:
+    src: de229da9d6dd
+    text: Распределённая система контроля версий.
+  description:
+    src: 40df72b6f0ff
+    text: Распределённый контроль версий. У подкоманд (status, log, clone, diff, add, commit, push, pull)
+      есть собственные руководства. force-push и reset --hard могут уничтожить проделанную работу.

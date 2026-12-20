@@ -1,0 +1,14 @@
+# tk translation of commands/killall (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: killall
+status: machine
+strings:
+  summary:
+    src: 7b02c0276817
+    text: Prosesleri ady boýunça öldürýär.
+  description:
+    src: 2923c6013e05
+    text: Berlen atly ähli proseslere signal iberýär. PID gözlemek gerek däl, emma şol atly hemme zada
+      täsir edýär.

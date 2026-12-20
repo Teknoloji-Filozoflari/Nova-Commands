@@ -1,0 +1,15 @@
+# tk translation of commands/zsh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: zsh
+status: machine
+strings:
+  summary:
+    src: 7e0839997b95
+    text: Z shell — güýçli interaktiw shell.
+  description:
+    src: c057debd708b
+    text: macOS-da (Catalina+) deslapky interaktiw shell. Linux-da pacman/apt/dnf arkaly gurnalyp bilner.
+      Sintaksisi Bash-a meňzeş, ýöne awtomatik doldurma/konfigurasiýa tapawutly — skriptleri pikirlenmän
+      garyşdyrmaň.

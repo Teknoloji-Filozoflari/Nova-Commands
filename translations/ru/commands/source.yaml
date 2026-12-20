@@ -1,0 +1,14 @@
+# ru translation of commands/source (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: source
+status: machine
+strings:
+  summary:
+    src: 679fb0876671
+    text: Выполнить команды файла в текущей оболочке.
+  description:
+    src: 26ba912bfb36
+    text: Выполняет файл без запуска новой оболочки, поэтому его переменные и псевдонимы остаются в этом
+      терминале. В POSIX эта команда записывается точкой (.).

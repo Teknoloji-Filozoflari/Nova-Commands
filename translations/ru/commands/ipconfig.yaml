@@ -1,0 +1,15 @@
+# ru translation of commands/ipconfig (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: ipconfig
+status: machine
+strings:
+  summary:
+    src: 1bf69198c951
+    text: Показывает IP-конфигурацию CMD/Windows.
+  description:
+    src: 2c916208c467
+    text: ipconfig.exe — классический инструмент IP-конфигурации Windows, вызываемый из cmd.exe и PowerShell.
+      Get-NetIPConfiguration в PowerShell и ip в Linux — отдельные записи; флаги не эквивалентны. /release
+      и /renew влияют на DHCP.

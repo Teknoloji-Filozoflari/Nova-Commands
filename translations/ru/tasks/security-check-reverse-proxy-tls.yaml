@@ -1,0 +1,34 @@
+# ru translation of tasks/security-check-reverse-proxy-tls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: security-check-reverse-proxy-tls
+status: machine
+strings:
+  name:
+    src: c7e2e9d18201
+    text: 7) Обратный прокси и TLS
+  summary:
+    src: 2aded6a317da
+    text: Проверка конфигурации nginx/caddy + сертификат/рукопожатие TLS — reload не требуется.
+  description:
+    src: 5380d40466ee
+    text: 'Зачем: неисправный прокси/TLS вызывает сбои и предупреждения; просроченные сертификаты — частое
+      явление.
+
+
+      Состояния чек-листа (локально в Nova): unchecked / ok / review / na.
+
+      Примеры — только документация, никогда не запускаются автоматически.
+
+
+      Честно о платформах: nginx/caddy + systemctl ориентированы на Linux. В Windows/macOS/BSD, если прокси
+
+      нет, достаточно локальных проверок :443 через openssl/curl; IIS/ACME (certbot) здесь полноценно
+      не поддерживаются.
+
+
+      Необязательное исправление: перед продлением сделайте резервную копию конфигурации и сертификатов.
+      После nginx -t / caddy validate выполните reload; при сбое
+
+      откатите конфигурацию.'

@@ -1,0 +1,15 @@
+# tk translation of commands/aws (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: aws
+status: machine
+strings:
+  summary:
+    src: 80340b4fb0db
+    text: AWS buýruk setiri interfeýsi.
+  description:
+    src: 2538e89d0967
+    text: Amazon Web Services API müşderisi. Mysallar hiç haçan hakyky giriş açarlaryny, gizlin açarlary
+      ýa-da sessiýa tokenlerini öz içine almaýar. Autentifikasiýa `aws configure` ýa-da gurşaw üýtgeýänleri
+      arkaly.

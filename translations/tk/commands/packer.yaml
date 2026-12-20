@@ -1,0 +1,13 @@
+# tk translation of commands/packer (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: packer
+status: machine
+strings:
+  summary:
+    src: b6704b53542c
+    text: HashiCorp Packer — obraz ýygnamak.
+  description:
+    src: 2e90c60648e7
+    text: Maşyn obrazlaryny (AMI/qcow2/…) ýygnaýar. build tory we bulut giriş maglumatlaryny ulanyp biler.

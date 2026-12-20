@@ -1,0 +1,14 @@
+# tk translation of commands/apropos (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: apropos
+status: machine
+strings:
+  summary:
+    src: 39172da7ca4e
+    text: Gollanma sahypalarynyň atlarynda we düşündirişlerinde gözleýär.
+  description:
+    src: 3aae5394e4f3
+    text: Adyny bilmeýän buýrugyňyzy ony beýan edýän söz arkaly tapmaga mümkinçilik berýär. Hiç zat çykmasa,
+      indeksi sudo mandb bilen täzeden guruň.

@@ -1,0 +1,14 @@
+# ru translation of commands/psql (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: psql
+status: machine
+strings:
+  summary:
+    src: e5ac476b9b1b
+    text: Интерактивный терминал PostgreSQL.
+  description:
+    src: 060866b69b95
+    text: Подключается к серверу PostgreSQL; выполняет SQL и метакоманды (.\dt). Имена клиентских пакетов
+      зависят от дистрибутива.

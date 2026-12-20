@@ -1,0 +1,39 @@
+# ru translation of tasks/security-check-firewall-ports (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: security-check-firewall-ports
+status: machine
+strings:
+  name:
+    src: 6309dfb50ab7
+    text: 4) Межсетевой экран и прослушиваемые порты
+  summary:
+    src: 2b83b7e37ce0
+    text: Локальные прослушиваемые порты и состояние межсетевого экрана — без добавления/удаления правил;
+      без удалённого сканирования.
+  description:
+    src: 77e93dcdc7a5
+    text: 'Зачем: ненужные прослушивающие службы — поверхность атаки; неверные правила межсетевого экрана
+      выводят службы из строя.
+
+
+      Состояния чек-листа (локально в Nova): unchecked / ok / review / na.
+
+      Примеры — только документация, никогда не запускаются автоматически.
+
+
+      Честно о платформах: ufw — для семейства Debian/Ubuntu; firewalld — для семейства Fedora/RHEL/openSUSE;
+
+      nftables — более низкий уровень (Alpine/Void/Gentoo и хосты без обёрток); pf — BSD; Windows использует
+
+      netsh/advfirewall. Application Firewall в macOS (socketfilterfw) — отдельный инструмент, и его пока
+      нет в этом
+
+      банке; pfctl есть в macOS, но на десктопах часто неактивен.
+
+
+      Необязательное исправление: сделайте резервную копию политики перед добавлением правил. ufw --force
+      reset вслепую / широкие allow
+
+      не рекомендуются. После изменения проверьте службу; сохраните прежний набор правил для отката.'

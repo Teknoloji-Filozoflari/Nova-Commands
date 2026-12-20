@@ -1,0 +1,13 @@
+# tk translation of commands/fg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: fg
+status: machine
+strings:
+  summary:
+    src: 96195d81c802
+    text: Işi öň plana getirýär.
+  description:
+    src: 6ff91c31f017
+    text: Ctrl+Z bilen togtadylan ýa-da & bilen başladylan işi terminalyň öňüne gaýtaryp getirýär.

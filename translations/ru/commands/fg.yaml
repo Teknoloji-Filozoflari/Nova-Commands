@@ -1,0 +1,14 @@
+# ru translation of commands/fg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: fg
+status: machine
+strings:
+  summary:
+    src: 96195d81c802
+    text: Переводит задание на передний план.
+  description:
+    src: 6ff91c31f017
+    text: Возвращает на передний план терминала задание, приостановленное через Ctrl+Z или запущенное
+      с &.

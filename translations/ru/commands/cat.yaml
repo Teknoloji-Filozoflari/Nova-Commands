@@ -1,0 +1,13 @@
+# ru translation of commands/cat (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: cat
+status: machine
+strings:
+  summary:
+    src: 81fde7aa7fab
+    text: Объединяет и выводит файлы.
+  description:
+    src: afb64b89a6bd
+    text: Выводит содержимое файлов в стандартный вывод.

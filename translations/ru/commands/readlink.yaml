@@ -1,0 +1,14 @@
+# ru translation of commands/readlink (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: readlink
+status: machine
+strings:
+  summary:
+    src: f7490b435fcd
+    text: Показать, куда указывает символическая ссылка.
+  description:
+    src: df254f5e4e78
+    text: Показывает цель, записанную в симлинке; -f проходит по всем ссылкам цепочки и выдаёт полный
+      путь.

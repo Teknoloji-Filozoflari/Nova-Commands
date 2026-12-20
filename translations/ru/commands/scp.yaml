@@ -1,0 +1,14 @@
+# ru translation of commands/scp (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: scp
+status: machine
+strings:
+  summary:
+    src: 92ebf97459bb
+    text: Безопасное копирование файлов на удалённую машину через SSH.
+  description:
+    src: 223d9ac5f7bc
+    text: Копирует файлы через OpenSSH. В новых конфигурациях могут предпочитать sftp/rsync; scp по-прежнему
+      распространён.

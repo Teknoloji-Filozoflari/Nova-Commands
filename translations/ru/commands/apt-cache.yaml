@@ -1,0 +1,13 @@
+# ru translation of commands/apt-cache (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: apt-cache
+status: machine
+strings:
+  summary:
+    src: 2f5fe79f5473
+    text: Запрашивает метаданные пакетов Debian/Ubuntu.
+  description:
+    src: c7f6930ed3a4
+    text: Ищет в локальном кэше apt и показывает версии и зависимости. Ничего не изменяет.

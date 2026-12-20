@@ -1,0 +1,14 @@
+# tk translation of commands/alias (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: alias
+status: machine
+strings:
+  summary:
+    src: f5790358dfbc
+    text: Buýruklar üçin gysga atlary kesgitleýär.
+  description:
+    src: 14fb58e2bfae
+    text: Uzyn buýruklar üçin gysga ýollary kesgitleýär. Hemişelik saklamak üçin kesgitlemäni ~/.bashrc
+      ýa-da ~/.zshrc faýlyna goşuň.

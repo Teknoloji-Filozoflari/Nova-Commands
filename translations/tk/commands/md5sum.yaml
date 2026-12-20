@@ -1,0 +1,14 @@
+# tk translation of commands/md5sum (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: md5sum
+status: machine
+strings:
+  summary:
+    src: b90a7a2d29cb
+    text: MD5 barlag jemlerini hasaplaýar ýa-da barlaýar.
+  description:
+    src: fa61dff26599
+    text: 'Faýlyň MD5 barlag jemini çap edýär. Zaýalanmany tapmak üçin henizem ulanylýar, emma howpsuzlyk
+      üçin gowşak: bilkastlaýyn üýtgetmelere garşy sha256sum-y ileri tutuň.'

@@ -1,0 +1,15 @@
+# tk translation of commands/ports (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: ports
+status: machine
+strings:
+  summary:
+    src: 092669fb196f
+    text: FreeBSD Ports çeşme agajy (make esasly).
+  description:
+    src: dcefc37a00cd
+    text: FreeBSD Ports /usr/ports astyndaky çeşmeden gurnama agajydyr. Ikilik pkg bilen bulaşdyrmaň.
+      Bu ýazgy Ports iş tertibini beýan edýär; umumy make aýry ýazgydyr. Weýran ediji make install/deinstall
+      mysallary ýok — diňe gözleg/düşündiriş. OpenBSD ports we NetBSD pkgsrc aýrydyr.

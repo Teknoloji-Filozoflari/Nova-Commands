@@ -1,0 +1,15 @@
+# ru translation of commands/sc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: sc
+status: machine
+strings:
+  summary:
+    src: b7e513454c41
+    text: Service Control — управление службами Windows (исполняемый файл).
+  description:
+    src: dc2d11535584
+    text: sc.exe запрашивает сведения о службах и управляет ими из cmd.exe. PowerShell Get-Service / Start-Service
+      — отдельные записи. В PowerShell sc — псевдоним Set-Content, поэтому всегда вызывайте sc.exe. Операции
+      записи требуют прав администратора (UAC).

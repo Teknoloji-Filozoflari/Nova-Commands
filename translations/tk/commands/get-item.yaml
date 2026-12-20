@@ -1,0 +1,14 @@
+# tk translation of commands/get-item (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: get-item
+status: machine
+strings:
+  summary:
+    src: 1ecfb2678abb
+    text: Ýoldaky elementi obýekt hökmünde alýar.
+  description:
+    src: 8a2047ea38d3
+    text: Get-Item ýeke-täk elementi (faýl, bukja, reýestr açary we ş.m.) gaýtarýar. Get-ChildItem çagalyk
+      elementlerini sanaýar — olary garyşdyrmaň.

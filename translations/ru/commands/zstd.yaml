@@ -1,0 +1,14 @@
+# ru translation of commands/zstd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: zstd
+status: machine
+strings:
+  summary:
+    src: 8f7d6e3d0f89
+    text: Быстрое сжатие Zstandard.
+  description:
+    src: aef588559a79
+    text: Сжимает лучше gzip при сопоставимой скорости; его используют пакеты Arch и многие инструменты
+      резервного копирования. По умолчанию сохраняет исходный файл.

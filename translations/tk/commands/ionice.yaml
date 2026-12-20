@@ -1,0 +1,14 @@
+# tk translation of commands/ionice (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: ionice
+status: machine
+strings:
+  summary:
+    src: 7bffeb804a34
+    text: Prosesiň disk I/O ileri tutulyşyny belleýär.
+  description:
+    src: d5e3ddde60be
+    text: 'nice CPU üçin, ionice disk üçin: ätiýaçlyk nusga ýaly agyr işleriň diski eýelemeginiň öňüni
+      alýar.'

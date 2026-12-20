@@ -1,0 +1,14 @@
+# ru translation of commands/base64 (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: base64
+status: machine
+strings:
+  summary:
+    src: 7636a7ebd20e
+    text: Кодирует или декодирует данные в Base64.
+  description:
+    src: 297cd178a405
+    text: 'Кодирует двоичные данные в текст Base64, чтобы их можно было передавать как текст; -d декодирует.
+      Это не шифрование: декодировать может кто угодно.'

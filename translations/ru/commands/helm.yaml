@@ -1,0 +1,14 @@
+# ru translation of commands/helm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: helm
+status: machine
+strings:
+  summary:
+    src: b8f1fd960044
+    text: Менеджер пакетов для Kubernetes.
+  description:
+    src: 1dd88d36e296
+    text: Упаковывает и устанавливает приложения Kubernetes с помощью charts. Операции, изменяющие кластер,
+      требуют осторожности или опасны; примеры ограничены version/list.

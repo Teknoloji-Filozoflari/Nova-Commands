@@ -1,0 +1,14 @@
+# ru translation of commands/pkgin (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: pkgin
+status: machine
+strings:
+  summary:
+    src: e7659a5e044b
+    text: Инструмент бинарных пакетов NetBSD (интерфейс к pkgsrc).
+  description:
+    src: 92a99d4f6838
+    text: pkgin управляет бинарными пакетами pkgsrc в NetBSD. Дерево исходников pkgsrc — отдельная запись.
+      Не путайте с pkg во FreeBSD или pkg_add в OpenBSD.

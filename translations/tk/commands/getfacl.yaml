@@ -1,0 +1,14 @@
+# tk translation of commands/getfacl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: getfacl
+status: machine
+strings:
+  summary:
+    src: ae391704e050
+    text: Faýlyň ACL rugsatlaryny görkezýär.
+  description:
+    src: 4a63b7642091
+    text: ls -l çykyşynda + görkezýän faýllaryň goşmaça rugsatlaryny sanaýar. Onuň çykyşyny setfacl bilen
+      dikeldip bolýar.

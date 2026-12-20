@@ -1,0 +1,14 @@
+# ru translation of commands/gradle (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: gradle
+status: machine
+strings:
+  summary:
+    src: da27c01e0401
+    text: Инструмент сборки Gradle.
+  description:
+    src: 67ced1965fde
+    text: Собирает проекты JVM (и Android) с DSL на Groovy/Kotlin. Распространено использование обёртки
+      (./gradlew).

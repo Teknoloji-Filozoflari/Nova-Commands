@@ -1,0 +1,15 @@
+# ru translation of commands/sysrc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: sysrc
+status: machine
+strings:
+  summary:
+    src: 1775173c5e75
+    text: Помощник FreeBSD для безопасного чтения/записи rc.conf.
+  description:
+    src: 9f7ab0747fea
+    text: sysrc читает и записывает значения в /etc/rc.conf FreeBSD. Вместе с service это часть модели
+      сервисов на основе rc — **не systemd**. Ошибочная запись может нарушить загрузку; сначала предпочитайте
+      примеры запросов.

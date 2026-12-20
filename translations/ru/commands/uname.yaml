@@ -1,0 +1,13 @@
+# ru translation of commands/uname (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: uname
+status: machine
+strings:
+  summary:
+    src: d76dbc21c276
+    text: Вывести сведения о системе.
+  description:
+    src: 11bafce4749a
+    text: Показывает имя ядра, версию, архитектуру машины и другое.

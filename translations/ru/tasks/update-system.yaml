@@ -1,0 +1,18 @@
+# ru translation of tasks/update-system (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: update-system
+status: machine
+strings:
+  name:
+    src: 6b78a84075b4
+    text: Обновить системные пакеты
+  summary:
+    src: d8d3c6ff239a
+    text: Обновление пакетным менеджером конкретного дистрибутива (может нарушить работу).
+  description:
+    src: b143aa10df4c
+    text: Используйте пакетный менеджер дистрибутива; без молчаливого выбора Arch/pacman по умолчанию
+      для неуточнённого Linux. Модели Windows/macOS различаются. Примеры помечены как требующие осторожности/повышенных
+      прав; автоматически не выполняются.

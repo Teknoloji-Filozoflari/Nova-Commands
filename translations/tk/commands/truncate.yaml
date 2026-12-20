@@ -1,0 +1,14 @@
+# tk translation of commands/truncate (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: truncate
+status: machine
+strings:
+  summary:
+    src: cebff0b27eb9
+    text: Faýly belli bir ölçege çenli kiçeltmek ýa-da uzaltmak.
+  description:
+    src: 6c0e489cc98b
+    text: Faýlyň ölçegini göni belleýär. -s 0 faýly saklap, mazmunyny boşadýar; uly log faýllaryny boşatmak
+      üçin ulanylýar.

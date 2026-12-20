@@ -1,0 +1,14 @@
+# ru translation of commands/update-alternatives (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: update-alternatives
+status: machine
+strings:
+  summary:
+    src: 80272181e352
+    text: Выбирает программу по умолчанию среди выполняющих одну задачу.
+  description:
+    src: e2aa456d91ca
+    text: 'Система альтернатив Debian: управляет тем, на какую программу указывает общее имя вроде editor
+      или java, когда установлено несколько.'

@@ -1,0 +1,13 @@
+# tk translation of commands/az (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: az
+status: machine
+strings:
+  summary:
+    src: 477328d858cc
+    text: Azure CLI guraly.
+  description:
+    src: 1486a20d5cf9
+    text: Microsoft Azure dolandyryş CLI-y. Mysallarda hakyky tenant/abuna gizlin maglumatlary ýok.

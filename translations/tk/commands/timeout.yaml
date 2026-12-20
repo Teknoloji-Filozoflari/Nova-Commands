@@ -1,0 +1,14 @@
+# tk translation of commands/timeout (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: timeout
+status: machine
+strings:
+  summary:
+    src: 4ad898c8bdde
+    text: Buýrugy wagt çägi bilen işletmek.
+  description:
+    src: 9b05c4577c0a
+    text: Buýrugy belli bir wagtdan soň saklaýar (deslapky TERM). Asylyp galýan tor/diagnostika işleri
+      üçin peýdaly çäk.

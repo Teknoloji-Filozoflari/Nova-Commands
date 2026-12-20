@@ -1,0 +1,14 @@
+# ru translation of commands/apt-get (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: apt-get
+status: machine
+strings:
+  summary:
+    src: af9a396f3313
+    text: Пакетный инструмент Debian/Ubuntu, удобный для скриптов.
+  description:
+    src: 1d1c07481cb6
+    text: apt-get выполняет те же задачи, что и apt, со стабильным форматом вывода; используйте его вместо
+      apt в скриптах и Dockerfile.

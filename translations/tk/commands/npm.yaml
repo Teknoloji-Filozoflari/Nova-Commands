@@ -1,0 +1,14 @@
+# tk translation of commands/npm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: npm
+status: machine
+strings:
+  summary:
+    src: df5cc283dc95
+    text: Node.js paket dolandyryjysy (npm CLI).
+  description:
+    src: fc12508e7624
+    text: package.json garaşlylyklaryny gurnaýar, skriptleri işledýär we registr bilen aragatnaşyk saklaýar.
+      npx aýry ýazgy. Ulgam PM-i (pacman/apt) däl — dil/taslama derejesinde.

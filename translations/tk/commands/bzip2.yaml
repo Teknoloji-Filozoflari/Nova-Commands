@@ -1,0 +1,14 @@
+# tk translation of commands/bzip2 (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: bzip2
+status: machine
+strings:
+  summary:
+    src: b6c2cdfd0647
+    text: Faýllary bzip2 bilen gysýar ýa-da açýar.
+  description:
+    src: 2cd8bc759002
+    text: gzip-den gowy gysýar, ýöne haýal. Deslapky ýagdaýda asyl faýly .bz2 faýly bilen çalyşýar; -k
+      asyl faýly saklaýar.

@@ -1,0 +1,14 @@
+# ru translation of commands/ng (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: ng
+status: machine
+strings:
+  summary:
+    src: 49b8a48d0100
+    text: Angular CLI (`ng`) — создание каркаса, запуск, сборка.
+  description:
+    src: 97b3074191ca
+    text: Создаёт каркас Angular-проектов, запускает сервер разработки, генерирует компоненты и собирает
+      проект. Обычно устанавливается через npm-пакет `@angular/cli`; системные пакеты встречаются редко.

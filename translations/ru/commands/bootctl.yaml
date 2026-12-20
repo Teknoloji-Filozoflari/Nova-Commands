@@ -1,0 +1,14 @@
+# ru translation of commands/bootctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: bootctl
+status: machine
+strings:
+  summary:
+    src: 66bdcb692ad1
+    text: Управление прошивкой и записями systemd-boot.
+  description:
+    src: 76ec7fd23319
+    text: Управляет ESP, состоянием загрузчика и записями systemd-boot. Возможности ограничены в системах
+      на GRUB.

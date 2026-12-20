@@ -1,0 +1,13 @@
+# ru translation of commands/sha256sum (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: sha256sum
+status: machine
+strings:
+  summary:
+    src: f0bfc0726865
+    text: Вычислить или проверить контрольные суммы SHA-256.
+  description:
+    src: f601c346f4f2
+    text: Позволяет убедиться, что скачанный файл цел и не изменён, сравнив его с контрольной суммой издателя.

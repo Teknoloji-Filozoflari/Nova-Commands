@@ -1,0 +1,14 @@
+# ru translation of commands/npm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: npm
+status: machine
+strings:
+  summary:
+    src: df5cc283dc95
+    text: Менеджер пакетов Node.js (npm CLI).
+  description:
+    src: fc12508e7624
+    text: Устанавливает зависимости из package.json, запускает скрипты и работает с реестром. npx — отдельная
+      запись. Это не системный менеджер пакетов (pacman/apt) — область языка/проекта.

@@ -1,0 +1,15 @@
+# ru translation of commands/rpm-ostree (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: rpm-ostree
+status: machine
+strings:
+  summary:
+    src: a05c3f9d893f
+    text: Атомарное управление системой ostree через rpm-ostree.
+  description:
+    src: a3165ae7c67b
+    text: rpm-ostree управляет слоями пакетов и обновлениями в неизменяемых системах на основе ostree,
+      таких как Fedora Silverblue/Kinoite/IoT. Это не та же модель, что классический `dnf install`; изменения
+      часто требуют перезагрузки.

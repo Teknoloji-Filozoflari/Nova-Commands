@@ -1,0 +1,15 @@
+# tk translation of commands/parted (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: parted
+status: machine
+strings:
+  summary:
+    src: 36955cf61ab3
+    text: GNU Parted — bölüm tablisasyny üýtgediji (weýran ediji).
+  description:
+    src: abc8260f5a04
+    text: GPT/MBR bölümlerini döredýär, pozýar we ölçegini üýtgedýär. `parted -l` okamaga gönükdirilen;
+      `mklabel` / `mkpart` / `rm` maglumatlary ýok edýär. Skript tertibi (`-s`) soraglary geçýär — aýratyn
+      howply. Gözden geçirildi, tassyklanmady.

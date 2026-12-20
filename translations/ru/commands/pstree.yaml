@@ -1,0 +1,14 @@
+# ru translation of commands/pstree (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: pstree
+status: machine
+strings:
+  summary:
+    src: ba96c681cf8b
+    text: Показать запущенные процессы в виде дерева.
+  description:
+    src: d9a23e62235b
+    text: Показывает в виде дерева, какой процесс какой запустил; удобно для понимания дочерних процессов
+      сервиса.

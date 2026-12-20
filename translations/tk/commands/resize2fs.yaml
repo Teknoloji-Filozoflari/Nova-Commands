@@ -1,0 +1,14 @@
+# tk translation of commands/resize2fs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: resize2fs
+status: machine
+strings:
+  summary:
+    src: 6652818d29c4
+    text: ext2/3/4 faýl ulgamynyň ölçegini üýtgetmek.
+  description:
+    src: 213683e78280
+    text: Bölüm ýa-da LVM tomy ulaldylandan soň faýl ulgamyny ony doldurar ýaly giňeldýär. Kiçeltmek üçin
+      mount edilmedik faýl ulgamy we ätiýaçlyk nusga gerek.

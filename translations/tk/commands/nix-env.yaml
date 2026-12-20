@@ -1,0 +1,14 @@
+# tk translation of commands/nix-env (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: nix-env
+status: machine
+strings:
+  summary:
+    src: f7566f8d24e8
+    text: Köne Nix profil guraly (geçiş / miras).
+  description:
+    src: 8f587ab0b43b
+    text: nix-env ulanyjy profillerine paket goşýar/aýyrýar. Häzirki zaman Nix-de `nix profile`-y ileri
+      tutuň; häzirki resminamalarda ol esasy ýol däl. Köne gollanmalary häzirki zaman CLI bilen garyşdyrmaň.

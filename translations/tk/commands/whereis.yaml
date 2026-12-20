@@ -1,0 +1,13 @@
+# tk translation of commands/whereis (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: whereis
+status: machine
+strings:
+  summary:
+    src: dc203c2637b6
+    text: Ikilik, çeşme we man sahypalarynyň ýerleşýän ýerini tapýar.
+  description:
+    src: a27a7af6cba9
+    text: Standart iýerarhiýalarda ikilik/çeşme/gollanma ýollaryny görkezýär.

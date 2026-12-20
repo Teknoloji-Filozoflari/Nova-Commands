@@ -1,0 +1,13 @@
+# ru translation of tasks/inspect-network-interfaces (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: inspect-network-interfaces
+status: machine
+strings:
+  name:
+    src: d907b607c07a
+    text: Просмотреть сетевые интерфейсы
+  summary:
+    src: ab64b0f4ecca
+    text: Показать имена, состояние и адреса интерфейсов инструментами платформы.

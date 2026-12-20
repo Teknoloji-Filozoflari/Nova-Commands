@@ -1,0 +1,14 @@
+# tk translation of commands/eopkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: eopkg
+status: machine
+strings:
+  summary:
+    src: 2960ccd476bf
+    text: Solus paket dolandyryjysy (eopkg).
+  description:
+    src: aae54389083a
+    text: eopkg Solus-yň paket dolandyryjysydyr. Gurnamak, täzelemek, gözlemek we aýyrmak amallaryny ýerine
+      ýetirýär.

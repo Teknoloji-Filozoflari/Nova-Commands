@@ -1,0 +1,14 @@
+# ru translation of commands/rclone (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: rclone
+status: machine
+strings:
+  summary:
+    src: 34c9819b8c21
+    text: Инструмент синхронизации с облачными хранилищами.
+  description:
+    src: ad617d4212b4
+    text: Копирует и синхронизирует данные с удалёнными хранилищами (S3/Drive/SFTP/…). Учётные данные
+      хранятся в rclone.conf — в примерах нет настоящих ключей.

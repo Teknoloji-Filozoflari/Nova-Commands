@@ -1,0 +1,16 @@
+# ru translation of concepts/debugging (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: debugging
+status: machine
+strings:
+  title:
+    src: 7a431d3405e6
+    text: Отладка во время выполнения
+  summary:
+    src: 45e8e342c89f
+    text: Как разобраться, «почему не сработало», с помощью strace, lsof, логов и инструментов для процессов.
+  intro:
+    src: e58c0c19ae43
+    text: Введение в просмотр процессов, инструменты трассировки и логи для отладки.

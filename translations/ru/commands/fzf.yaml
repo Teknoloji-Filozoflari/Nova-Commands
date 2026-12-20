@@ -1,0 +1,14 @@
+# ru translation of commands/fzf (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: fzf
+status: machine
+strings:
+  summary:
+    src: cea7d8d01522
+    text: Интерактивный нечёткий поиск.
+  description:
+    src: 498b23118a6b
+    text: Фильтрует любой список со стандартного ввода по мере набора и выводит выбранную строку. Сочетается
+      с другими командами для выбора файлов, истории или процессов.

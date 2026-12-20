@@ -1,0 +1,14 @@
+# tk translation of commands/screen (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: screen
+status: machine
+strings:
+  summary:
+    src: cee3874418cc
+    text: Aýrylyp bilinýän terminal sessiýalary.
+  description:
+    src: 8381519bc1e7
+    text: Içindäki programmalar SSH kesilse-de işlemegini dowam edýär we soňra gaýtadan birikip bilersiňiz.
+      tmux has täze alternatiwadyr.

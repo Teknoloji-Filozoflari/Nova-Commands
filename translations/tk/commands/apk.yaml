@@ -1,0 +1,14 @@
+# tk translation of commands/apk (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: apk
+status: machine
+strings:
+  summary:
+    src: c910e45e23ef
+    text: Alpine Linux paket dolandyryjysy (apk).
+  description:
+    src: e6ae17109ff0
+    text: apk (Alpine Package Keeper) Alpine Linux-yň ulgam paket dolandyryjysydyr. Ol minimal konteýner
+      obrazlarynda hem giňden ýaýrandyr. Ony Android APK programma paketleri bilen garyşdyrmaň.

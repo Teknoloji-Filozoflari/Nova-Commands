@@ -1,0 +1,13 @@
+# ru translation of commands/loginctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: loginctl
+status: machine
+strings:
+  summary:
+    src: a6a300ca3697
+    text: Управление сеансами и пользователями systemd-logind.
+  description:
+    src: f1df1d6ff959
+    text: Выводит сеансы/рабочие места (seats)/пользователей; может блокировать или завершать сеансы.

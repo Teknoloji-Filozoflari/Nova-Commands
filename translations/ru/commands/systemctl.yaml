@@ -1,0 +1,14 @@
+# ru translation of commands/systemctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: systemctl
+status: machine
+strings:
+  summary:
+    src: ed3fac6657b6
+    text: Управление системой и менеджером сервисов systemd.
+  description:
+    src: f42279d17f91
+    text: Запускает, останавливает и опрашивает юниты systemd. Это **не** эквивалент OpenRC в Alpine/Gentoo
+      (rc-service/rc-status) или runit в Void (sv) — основной инструмент только на хостах с systemd.

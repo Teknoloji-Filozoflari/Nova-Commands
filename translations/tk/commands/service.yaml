@@ -1,0 +1,15 @@
+# tk translation of commands/service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: service
+status: machine
+strings:
+  summary:
+    src: d05b7085be3c
+    text: FreeBSD/NetBSD rc.d hyzmatlaryny dolandyrmak (systemd däl).
+  description:
+    src: 5897ec168691
+    text: service BSD rc.d skriptlerini başladýar/saklaýar/barlaýar. Ol Linux systemctl ýa-da OpenBSD
+      rcctl bilen **deňgüýçli däl**. service -e işjeňleşdirilen hyzmatlary sanawlaýar; start/stop ýokary
+      hukuk talap edýär we bökdeýji bolup biler.

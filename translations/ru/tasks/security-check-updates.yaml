@@ -1,0 +1,34 @@
+# ru translation of tasks/security-check-updates (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: security-check-updates
+status: machine
+strings:
+  name:
+    src: 7c6322cbf4ac
+    text: 2) Обновления
+  summary:
+    src: ab40f5564e36
+    text: Список ожидающих обновлений безопасности; обновление не требуется (некоторые пути загружают
+      данные или показывают планы сборки).
+  description:
+    src: e80c6f44f3bd
+    text: 'Зачем: устаревшие пакеты оставляют открытыми известные CVE; полное обновление вслепую требует
+      окна обслуживания.
+
+
+      Состояния чек-листа (локально в Nova): unchecked / ok / review / na.
+
+      Примеры — только документация, никогда не запускаются автоматически.
+
+
+      Честно о платформах: pacman ≠ apt ≠ dnf ≠ zypper ≠ apk ≠ xbps ≠ emerge; freebsd-update (база) ≠
+
+      pkg (пакеты); Nix ≠ NixOS — в NixOS основной путь — nixos-rebuild, а не nix-env.
+
+      Без молчаливого выбора Arch/pacman по умолчанию, если Linux не уточнён.
+
+
+      Необязательное исправление: обновляйте в окно обслуживания соответствующим пакетным менеджером;
+      сначала снимок/резервная копия.'

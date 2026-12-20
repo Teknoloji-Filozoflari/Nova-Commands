@@ -1,0 +1,14 @@
+# ru translation of commands/btop (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: btop
+status: machine
+strings:
+  summary:
+    src: cdf9de03c016
+    text: Графический монитор ресурсов в терминале.
+  description:
+    src: eac94a9e19d0
+    text: Показывает CPU, память, диски, сеть и процессы с графиками на одном экране; более наглядная
+      альтернатива htop. Поддерживает мышь.

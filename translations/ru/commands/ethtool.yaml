@@ -1,0 +1,14 @@
+# ru translation of commands/ethtool (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: ethtool
+status: machine
+strings:
+  summary:
+    src: b6b3d1eca51b
+    text: Запрос состояния и настроек сетевой карты.
+  description:
+    src: 99b9f6de2644
+    text: Сведения о скорости, дуплексе и offload сетевых карт в Linux. Большинство операций записи требуют
+      повышенных прав; примеры только на чтение.

@@ -1,0 +1,14 @@
+# tk translation of commands/ip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: ip
+status: machine
+strings:
+  summary:
+    src: c5cfbc0e40ca
+    text: Marşrutlaşdyrmany, enjamlary we tunelleri görkezýär we dolandyrýar.
+  description:
+    src: 9257db7655c0
+    text: iproute2 maşgalasy. Okaýan kiçi buýruklar (addr/link/route) adatça root talap etmeýär; addr
+      add/del we link set howply, hemişelik saklamak bolsa distributiwe bagly (netplan/NetworkManager).

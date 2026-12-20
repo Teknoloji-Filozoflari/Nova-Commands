@@ -1,0 +1,32 @@
+# ru translation of tasks/security-check-os-accounts (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: security-check-os-accounts
+status: machine
+strings:
+  name:
+    src: 537eda9d00e4
+    text: 1) Поверхность ОС и учётных записей
+  summary:
+    src: 9ac6dc02fa3d
+    text: Дистрибутив/версия, имя хоста и поверхность сеансов — идентификация только для чтения.
+  description:
+    src: 61b393fd9c0d
+    text: 'Зачем: неверные предположения об ОС/версии ломают последующие проверки; неожиданные сеансы
+      — сигналы риска.
+
+
+      Состояния чек-листа (локально в Nova): unchecked / ok / review / na.
+
+      Примеры — только документация, никогда не запускаются автоматически.
+
+
+      Честно о платформах: hostnamectl — systemd/Linux; sw_vers — macOS; Get-ComputerInfo — Windows;
+
+      BSD использует uname + инструменты сеансов. В NixOS hostnamectl поставляется с systemd; пакетный
+      менеджер — отдельно.
+
+
+      Необязательное исправление: только инвентаризация; без добавления/удаления учётных записей. Смена
+      имени хоста требует второго подтверждения + документации.'

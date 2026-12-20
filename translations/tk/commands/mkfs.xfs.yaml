@@ -1,0 +1,15 @@
+# tk translation of commands/mkfs.xfs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: mkfs.xfs
+status: machine
+strings:
+  summary:
+    src: c9d1c0fc6e02
+    text: XFS faýl ulgamyny gurýar (weýran ediji).
+  description:
+    src: 1ecfcc220a34
+    text: xfsprogs `mkfs.xfs` enjamda XFS gurýar. Bar bolan signaturanyň üstünden ýazmak üçin adatça `-f`
+      gerek — nädogry enjamda heläkçilikli. `-N` diňe maglumat çap edýär (ýazmaýar). XFS-i kiçeldip bolmaýar;
+      gözden geçirildi, tassyklanmady.

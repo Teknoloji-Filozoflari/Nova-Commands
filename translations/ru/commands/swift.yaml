@@ -1,0 +1,14 @@
+# ru translation of commands/swift (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: swift
+status: machine
+strings:
+  summary:
+    src: 69e35ec245a7
+    text: CLI компилятора и тулчейна Swift.
+  description:
+    src: 8674c8146b61
+    text: swift запускает код и управляет пакетами (SwiftPM). На платформах Apple — вместе с Xcode; в
+      Linux — официальный тулчейн.

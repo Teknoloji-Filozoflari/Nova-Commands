@@ -1,0 +1,14 @@
+# tk translation of commands/systemctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: systemctl
+status: machine
+strings:
+  summary:
+    src: ed3fac6657b6
+    text: systemd ulgam we hyzmat dolandyryjysyny dolandyrmak.
+  description:
+    src: f42279d17f91
+    text: systemd birliklerini başladýar/saklaýar/barlaýar. Ol Alpine/Gentoo OpenRC (rc-service/rc-status)
+      ýa-da Void runit (sv) bilen **deňgüýçli däl** — diňe systemd hostlarynda esasydyr.

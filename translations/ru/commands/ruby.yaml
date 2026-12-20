@@ -1,0 +1,13 @@
+# ru translation of commands/ruby (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: ruby
+status: machine
+strings:
+  summary:
+    src: 027991f8b60e
+    text: Интерпретатор Ruby.
+  description:
+    src: 1f782a602877
+    text: Запускает скрипты Ruby. Gem-пакеты управляются через gem/bundle.

@@ -1,0 +1,13 @@
+# ru translation of commands/nslookup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: nslookup
+status: machine
+strings:
+  summary:
+    src: 44bce6c056ed
+    text: Запросы DNS-записей.
+  description:
+    src: 4ae76357fc3c
+    text: Находит IP-адрес домена или имя по IP. Есть и в Windows; для подробных запросов лучше dig.

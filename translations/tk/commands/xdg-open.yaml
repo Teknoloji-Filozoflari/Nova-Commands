@@ -1,0 +1,14 @@
+# tk translation of commands/xdg-open (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: xdg-open
+status: machine
+strings:
+  summary:
+    src: a2db0ac2fae1
+    text: Faýly ýa-da URL-i deslapky programmada açýar.
+  description:
+    src: 1764f92f6a1f
+    text: 'Iki gezek basmagyň terminaldaky görnüşi: PDF-i resminama görkezijisinde, salgylanmany brauzerde
+      açýar.'

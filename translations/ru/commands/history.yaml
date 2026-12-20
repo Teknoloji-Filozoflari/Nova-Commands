@@ -1,0 +1,13 @@
+# ru translation of commands/history (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: history
+status: machine
+strings:
+  summary:
+    src: 45b92d8cf8f4
+    text: Показать историю команд (встроенная команда).
+  description:
+    src: d382773409f2
+    text: Показывает историю shell; поведение зависит от shell.

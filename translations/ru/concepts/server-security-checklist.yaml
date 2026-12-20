@@ -1,0 +1,16 @@
+# ru translation of concepts/server-security-checklist (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: server-security-checklist
+status: machine
+strings:
+  title:
+    src: 9726ae9e6094
+    text: Чек-лист безопасности сервера
+  summary:
+    src: bb2930fe4623
+    text: Последовательность проверки безопасности из 10 этапов только для чтения для homelab/серверов.
+  intro:
+    src: 4f9fb8a3e73b
+    text: Этапы чек-листа безопасности только для чтения; без автозапуска; без шагов с записью.

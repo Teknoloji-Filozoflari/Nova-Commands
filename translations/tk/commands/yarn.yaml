@@ -1,0 +1,15 @@
+# tk translation of commands/yarn (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: yarn
+status: machine
+strings:
+  summary:
+    src: c965130c50e0
+    text: Yarn — alternatiw Node paket dolandyryjysy.
+  description:
+    src: e15c058bf728
+    text: npm bilen gabat gelýän ekoulgamda baglylyklary we skriptleri dolandyrmak. Classic (v1) we Berry
+      (v2+) buýruklar/gurnama modeli boýunça tapawutlanýar; mysallar umumy bölegi öz içine alýar. Ulgam
+      paket dolandyryjysy däl.

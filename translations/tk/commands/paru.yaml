@@ -1,0 +1,14 @@
+# tk translation of commands/paru (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: paru
+status: machine
+strings:
+  summary:
+    src: b1dfef12ba54
+    text: pacman-y örtýän AUR kömekçisi.
+  description:
+    src: 8fcd6773ab48
+    text: AUR paketlerini ýygnaýar/gurnaýar. Resmi pacman repozitoriýalarynda ýok; üçünji tarap — seresaply
+      ulanyň.

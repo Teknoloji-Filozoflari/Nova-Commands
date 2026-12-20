@@ -1,0 +1,20 @@
+# ru translation of profiles/server-security-checklist (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: profile
+id: server-security-checklist
+status: machine
+strings:
+  name:
+    src: 9726ae9e6094
+    text: Чек-лист безопасности сервера
+  summary:
+    src: 38fec75da95a
+    text: Проверка безопасности из 10 этапов только для чтения для homelab/серверов. Никогда не запускается
+      автоматически; состояния хранятся локально в Nova.
+  description:
+    src: f784e24607fc
+    text: 'Этапы: ОС/учётные записи → обновления → SSH → межсетевой экран/порты → пользователи/sudo →
+      Docker → обратный прокси/TLS → DNS/VPN → учения по резервному копированию/восстановлению → логи/инциденты.
+      Состояния: unchecked/ok/review/na. Без шагов сканирования портов/атак. Без слепой блокировки входа
+      по паролю/межсетевого экрана.'

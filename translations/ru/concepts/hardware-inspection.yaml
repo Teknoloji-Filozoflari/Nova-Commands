@@ -1,0 +1,16 @@
+# ru translation of concepts/hardware-inspection (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: hardware-inspection
+status: machine
+strings:
+  title:
+    src: 7f0423bd0a85
+    text: Просмотр оборудования
+  summary:
+    src: 5da3ed9486b6
+    text: Сведения об оборудовании только для чтения через lscpu, lsblk, lspci и аналоги.
+  intro:
+    src: ef8c706da2f7
+    text: Чтение сведений об оборудовании; запись в прошивку/загрузчик выходит за рамки этого руководства.

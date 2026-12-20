@@ -1,0 +1,14 @@
+# ru translation of commands/gcc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: gcc
+status: machine
+strings:
+  summary:
+    src: 2eb84589100e
+    text: Драйвер компилятора GNU C/C++.
+  description:
+    src: 1c1a8044d58c
+    text: Компилирует исходники C/C++ в объектные файлы или исполняемые файлы. Флаги влияют на ABI и уровни
+      предупреждений.

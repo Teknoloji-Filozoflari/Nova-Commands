@@ -45,8 +45,8 @@ targets. Trust-audit follow-up may bump the digest when warnings/status honesty 
 | `schema_version` | **2** |
 | verification (commands) | verified **26** / reviewed **119** / draft **277** |
 | verification (concepts) | reviewed **1** / draft **30** (no fake `verified`) |
-| Translations (az / uz / kk) | headline text 100% — **machine**, not human-reviewed ([coverage](docs/I18N_COVERAGE.md)) |
-| `content_sha256` | `2c5dd4c8568a7a5824b85d1508ef89fb61a54387dfc39141fcff3aae8f63bf54` |
+| Translations (ru / az / uz / kk / tk) | headline text 100% — **machine**, not human-reviewed ([coverage](docs/I18N_COVERAGE.md)) |
+| `content_sha256` | `92c032febdb4c970e6f4191241a4ac30cc619f37fc50c853e711ab37fb086348` |
 
 ```mermaid
 pie title Command verification.status (422)

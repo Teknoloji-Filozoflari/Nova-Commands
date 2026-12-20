@@ -1,0 +1,19 @@
+# tk translation of profiles/server-security-checklist (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: profile
+id: server-security-checklist
+status: machine
+strings:
+  name:
+    src: 9726ae9e6094
+    text: Serwer howpsuzlyk barlag sanawy
+  summary:
+    src: 38fec75da95a
+    text: Homelab/serwerler üçin 10 tapgyrly, diňe okamak üçin howpsuzlyk barlagy. Hiç haçan awtomatik
+      işlemeýär; ýagdaýlar Nova-da ýerli saklanýar.
+  description:
+    src: f784e24607fc
+    text: 'Tapgyrlar: OS/hasaplar → täzelenmeler → SSH → firewall/portlar → ulanyjylar/sudo → Docker →
+      ters proksi/TLS → DNS/VPN → ätiýaçlyk/dikeltme türgenleşigi → žurnallar/wakalar. Ýagdaýlar: unchecked/ok/review/na.
+      Port skanirlemek/hüjüm ädimleri ýok. Parol bilen tanamany/firewall-y pikirlenmän gulplamak ýok.'

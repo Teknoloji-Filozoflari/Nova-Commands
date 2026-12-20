@@ -1,0 +1,14 @@
+# ru translation of commands/column (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: column
+status: machine
+strings:
+  summary:
+    src: b2d8c13106f6
+    text: Форматирует ввод в выровненные столбцы.
+  description:
+    src: dead45543a8e
+    text: Выравнивает текст, разделённый пробелами или заданным разделителем, в таблицу. Делает читаемыми
+      файлы CSV или /etc/passwd.

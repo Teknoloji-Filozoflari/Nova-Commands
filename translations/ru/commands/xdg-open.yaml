@@ -1,0 +1,14 @@
+# ru translation of commands/xdg-open (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: xdg-open
+status: machine
+strings:
+  summary:
+    src: a2db0ac2fae1
+    text: Открыть файл или URL в приложении по умолчанию.
+  description:
+    src: 1764f92f6a1f
+    text: 'Терминальный аналог двойного щелчка: открывает PDF в программе просмотра документов, ссылку
+      — в браузере.'

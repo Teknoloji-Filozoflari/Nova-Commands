@@ -1,0 +1,35 @@
+# tk translation of tasks/security-check-updates (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: security-check-updates
+status: machine
+strings:
+  name:
+    src: 7c6322cbf4ac
+    text: 2) Täzelenmeler
+  summary:
+    src: ab40f5564e36
+    text: Garaşylýan howpsuzlyk täzelenmelerini sanawlamak; täzelemek gerek däl (käbir ýollar ýükläp alýar
+      ýa-da ýygnama meýilnamalaryny görkezýär).
+  description:
+    src: e80c6f44f3bd
+    text: 'Näme üçin: Köne paketler belli CVE-leri açyk goýýar; pikirlenmän doly täzelemek tehniki hyzmat
+      penjiresini talap edýär.
+
+
+      Barlag sanawynyň ýagdaýlary (Nova-da ýerli): unchecked / ok / review / na.
+
+      Mysallar diňe resminama — hiç haçan awtomatik işledilmeýär.
+
+
+      Platforma dogruçyllygy: pacman ≠ apt ≠ dnf ≠ zypper ≠ apk ≠ xbps ≠ emerge; freebsd-update (base)
+      ≠
+
+      pkg (paketler); Nix ≠ NixOS — NixOS-da esasy ýol nix-env däl-de, nixos-rebuild.
+
+      Linux görnüşi tapawutlandyrylmadyk bolsa, Arch/pacman dymyşlyk bilen deslapky edilmeýär.
+
+
+      Islege bagly düzediş: Laýyk paket dolandyryjysy bilen tehniki hyzmat penjiresinde täzeläň; ilki
+      snapshot/ätiýaçlyk nusgasyny alyň.'

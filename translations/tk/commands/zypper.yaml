@@ -1,0 +1,15 @@
+# tk translation of commands/zypper (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: zypper
+status: machine
+strings:
+  summary:
+    src: eaf1dd91bd9a
+    text: openSUSE/SUSE paket dolandyryjysy.
+  description:
+    src: f0b6affb12bf
+    text: Zypper openSUSE Leap/Tumbleweed we SLES-de ýokary derejeli RPM paket dolandyryjysydyr. Gündelik
+      gurnamak/täzelemek üçin ony ulanyň; pes derejeli soraglar üçin rpm peýdaly bolmagynda galýar. Tumbleweed-de
+      distribusiýa täzelenmeleri `dup` ulanýar — Leap-iň `update` ýoly bilen garyşdyrmaň.

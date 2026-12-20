@@ -1,0 +1,13 @@
+# ru translation of commands/lspci (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: lspci
+status: machine
+strings:
+  summary:
+    src: 355155f0a851
+    text: Список PCI-устройств.
+  description:
+    src: de21c8133b40
+    text: Показывает PCI-устройства, например GPU и сетевые карты (NIC).

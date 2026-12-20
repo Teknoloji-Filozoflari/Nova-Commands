@@ -1,0 +1,15 @@
+# ru translation of commands/mkfs.ext4 (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: mkfs.ext4
+status: machine
+strings:
+  summary:
+    src: 3760938d01c2
+    text: Создать файловую систему ext4 (разрушительно).
+  description:
+    src: dcbc9a30e04b
+    text: '`mke2fs` / `mkfs.ext4` (e2fsprogs) создаёт ext4 на блочном устройстве и уничтожает существующие
+      сигнатуры/данные. Неверный `/dev/...` означает безвозвратную потерю. Для метки используйте `-L`.
+      Запись reviewed, не verified; примеры сосредоточены на заполнителях и предупреждениях.'

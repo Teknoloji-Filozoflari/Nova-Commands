@@ -1,0 +1,14 @@
+# tk translation of commands/apt-get (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: apt-get
+status: machine
+strings:
+  summary:
+    src: af9a396f3313
+    text: Skriptler üçin amatly Debian/Ubuntu paket guraly.
+  description:
+    src: 1d1c07481cb6
+    text: apt-get apt bilen birmeňzeş işleri durnukly çykyş formaty bilen ýerine ýetirýär; skriptlerde
+      we Dockerfile-larda apt-yň ýerine şony ulanyň.

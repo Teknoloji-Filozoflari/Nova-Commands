@@ -1,0 +1,14 @@
+# tk translation of commands/chattr (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: chattr
+status: machine
+strings:
+  summary:
+    src: 179f07d06f75
+    text: Linux faýl ulgamlarynda faýl atributlaryny üýtgedýär.
+  description:
+    src: ecf063a6a87e
+    text: ext4 ýaly faýl ulgamlarynda ýörite baýdaklary goýýar. +i (immutable) bolan faýly -i goýulýança
+      hatda root hem pozup bilmeýär.

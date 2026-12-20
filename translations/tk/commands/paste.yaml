@@ -1,0 +1,14 @@
+# tk translation of commands/paste (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: paste
+status: machine
+strings:
+  summary:
+    src: 09f9aeca272f
+    text: Faýllaryň setirlerini ýanaşyk birleşdirýär.
+  description:
+    src: df884b85be0b
+    text: Her faýlyň degişli setirlerini tab bilen birleşdirýär; -s bilen bir faýlyň ähli setirlerini
+      bir setire birleşdirýär.

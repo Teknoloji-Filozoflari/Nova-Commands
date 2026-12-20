@@ -1,0 +1,15 @@
+# ru translation of commands/rc-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: rc-service
+status: machine
+strings:
+  summary:
+    src: 4dd34791b12d
+    text: Управление сервисами OpenRC (не systemctl).
+  description:
+    src: 4b0cb8865676
+    text: rc-service управляет init-скриптами OpenRC через status/start/stop/restart. Распространён в
+      Alpine и Gentoo. Это **не** синоним Linux systemctl, Void sv или BSD service/rcctl. status только
+      читает; start/stop требуют повышенных прав и могут нарушить работу сервисов.
