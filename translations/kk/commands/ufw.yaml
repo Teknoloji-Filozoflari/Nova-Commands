@@ -1,0 +1,14 @@
+# kk translation of commands/ufw (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: ufw
+status: machine
+strings:
+  summary:
+    src: 6786827cffea
+    text: Uncomplicated Firewall (iptables/nft интерфейсі).
+  description:
+    src: 286d8072ecbf
+    text: Ubuntu-да кең таралған қарапайым файрвол интерфейсі. enable/default қате бапталса, қол жеткізусіз
+      қалуыңыз мүмкін; алдымен status-ты тексеріңіз.

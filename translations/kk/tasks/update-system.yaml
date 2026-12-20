@@ -1,0 +1,18 @@
+# kk translation of tasks/update-system (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: update-system
+status: machine
+strings:
+  name:
+    src: 6b78a84075b4
+    text: Жүйе пакеттерін жаңарту
+  summary:
+    src: d8d3c6ff239a
+    text: Дистрибутивке тән пакет менеджері арқылы жаңарту (жұмысқа кедергі келтіруі мүмкін).
+  description:
+    src: b143aa10df4c
+    text: Дистрибутивтің пакет менеджерін қолданыңыз; нақтыланбаған Linux үшін үнсіз Arch/pacman әдепкісі
+      жоқ. Windows/macOS модельдері ерекшеленеді. Мысалдар сақтық/жоғары құқық деңгейінде; автоматты түрде
+      орындалмайды.

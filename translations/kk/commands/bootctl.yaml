@@ -1,0 +1,14 @@
+# kk translation of commands/bootctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: bootctl
+status: machine
+strings:
+  summary:
+    src: 66bdcb692ad1
+    text: Микробағдарлама мен systemd-boot жазбаларын басқару.
+  description:
+    src: 76ec7fd23319
+    text: ESP-ді, жүктеуші күйін және systemd-boot жазбаларын басқарады. GRUB-қа негізделген жүйелерде
+      мүмкіндігі шектеулі.

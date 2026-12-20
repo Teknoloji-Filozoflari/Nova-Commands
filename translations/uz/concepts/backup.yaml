@@ -1,0 +1,16 @@
+# uz translation of concepts/backup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: backup
+status: machine
+strings:
+  title:
+    src: 0d95176f6551
+    text: Zaxiralash vositalari
+  summary:
+    src: 9f5b0ccbd1bd
+    text: restic, Borg va rclone — hisob maʼlumotlari qoidalari va xavf.
+  intro:
+    src: e16efabff6c6
+    text: 'Zaxiralash va arxivlar: rsync/tar ga yoʻnaltirilgan; tiklashdan oldin tekshiring.'

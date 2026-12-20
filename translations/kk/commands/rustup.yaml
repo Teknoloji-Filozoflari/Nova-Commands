@@ -1,0 +1,13 @@
+# kk translation of commands/rustup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: rustup
+status: machine
+strings:
+  summary:
+    src: 859843a90610
+    text: Rust toolchain орнатушысы/менеджері (rustup).
+  description:
+    src: 037416c81b08
+    text: rustc/cargo арналарын орнатады және басқарады. Ресми жол дистрибутивтің rust пакеттерінен бөлек.

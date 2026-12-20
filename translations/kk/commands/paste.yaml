@@ -1,0 +1,14 @@
+# kk translation of commands/paste (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: paste
+status: machine
+strings:
+  summary:
+    src: 09f9aeca272f
+    text: Файлдардың жолдарын қатар біріктіру.
+  description:
+    src: df884b85be0b
+    text: Әр файлдың сәйкес жолдарын табуляция арқылы біріктіреді; -s арқылы бір файлдың барлық жолдарын
+      бір жолға біріктіреді.

@@ -1,0 +1,14 @@
+# kk translation of commands/go (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: go
+status: machine
+strings:
+  summary:
+    src: 3fb2b9d8e212
+    text: Go компиляторы және құралдар жиынтығының CLI-і.
+  description:
+    src: c6f73a95540b
+    text: go командасы құрастырады, тестілейді, модульдерді басқарады және құралдарды іске қосады. Пішімдеу
+      go fmt (ішкі команда) арқылы жасалады, мұнда бөлек банк id емес.

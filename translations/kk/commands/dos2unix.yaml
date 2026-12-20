@@ -1,0 +1,14 @@
+# kk translation of commands/dos2unix (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: dos2unix
+status: machine
+strings:
+  summary:
+    src: ab278fe6ddb7
+    text: Windows жол соңдарын Unix форматына түрлендіру.
+  description:
+    src: 0518860e97a2
+    text: 'CRLF жол соңдарын LF-ке айналдырады; Windows-та жазылған скрипттердің ''\r: command not found''
+      қатесін түзетеді. Файлды орнында өңдейді.'

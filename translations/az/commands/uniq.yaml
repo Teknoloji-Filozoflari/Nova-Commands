@@ -1,0 +1,13 @@
+# az translation of commands/uniq (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: uniq
+status: machine
+strings:
+  summary:
+    src: 93d93c488f45
+    text: Təkrarlanan qonşu sətirləri bildirir və ya buraxır.
+  description:
+    src: 8703902a8ba0
+    text: Adətən sort ilə birlikdə istifadə olunur; yalnız qonşu dublikatları aşkarlayır.

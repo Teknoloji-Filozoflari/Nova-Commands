@@ -1,0 +1,14 @@
+# az translation of commands/socat (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: socat
+status: machine
+strings:
+  summary:
+    src: 5013a9e3bd2f
+    text: İki axın arasında məlumat ötürür.
+  description:
+    src: fe30ac4dc9a0
+    text: 'Təkmilləşdirilmiş nc: TCP, UDP, Unix soketləri, fayllar və ya terminallar kimi iki son nöqtə
+      arasında məlumat ötürür. Port yönləndirmə və soket testi üçün faydalıdır.'

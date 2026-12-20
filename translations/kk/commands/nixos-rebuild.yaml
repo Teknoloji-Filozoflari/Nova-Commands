@@ -1,0 +1,14 @@
+# kk translation of commands/nixos-rebuild (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: nixos-rebuild
+status: machine
+strings:
+  summary:
+    src: fdcfaf01e547
+    text: NixOS жүйе конфигурациясын қолдану.
+  description:
+    src: 610d63846fac
+    text: nixos-rebuild декларативті NixOS жүйе конфигурациясын boot/switch/test арқылы құрастырады және
+      қолданады. Бұл тек NixOS хосттарындағы негізгі жүйе құралы.

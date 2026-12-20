@@ -1,0 +1,16 @@
+# uz translation of concepts/finding-files (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: finding-files
+status: machine
+strings:
+  title:
+    src: 672313f9f3f9
+    text: Fayllarni topish
+  summary:
+    src: 7646f6101c84
+    text: find, locate, fd hamda nom/yoʻl boʻyicha qidiruv namunalari.
+  intro:
+    src: 4967b940b81b
+    text: Fayllarni nom, tur va vaqt boʻyicha toping; keng find ifodalariga ehtiyot boʻling.

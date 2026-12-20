@@ -63,6 +63,17 @@ python scripts/migrate_v1_to_v2.py --check
 
 Fixtures under `fixtures/schema-v2/` stay `draft` and are **not** in the catalog hash.
 
+## Translations (ru / az / uz / kk / tk)
+
+Localized mappings require `tr` + `en`; the schemas also accept optional
+`ru` / `az` / `uz` / `kk` / `tk` (same length limits) because the **built**
+catalog carries them. Source YAML does not: those strings live in
+`translations/<lang>/<kind>/<id>.yaml` overlays and are merged by
+`scripts/build_catalog.py` before `content_sha256` is computed. Each merged
+entry gets a build-only `translations: {<lang>: machine|reviewed}` block.
+Coverage: [I18N_COVERAGE.md](I18N_COVERAGE.md). Workflow:
+[CONTRIBUTING — Translations](../CONTRIBUTING.md#translations-i18n).
+
 ## Non-goals of Faz 3 (historical)
 
 - Adding Windows/macOS/BSD **command content** (done in Faz 5–6)

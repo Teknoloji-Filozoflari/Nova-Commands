@@ -1,0 +1,14 @@
+# az translation of commands/visudo (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: visudo
+status: machine
+strings:
+  summary:
+    src: 9520ef52b908
+    text: sudoers faylını təhlükəsiz redaktə edir.
+  description:
+    src: 3f2a3cd1641a
+    text: Girişin bağlanmasının qarşısını almaq üçün sudoers-i kilidləmə və sintaksis yoxlaması ilə redaktə
+      edir. Yalnız yoxlama üçün -c istifadə edin. NOPASSWD/ALL-u düşünmədən əlavə etməyin.

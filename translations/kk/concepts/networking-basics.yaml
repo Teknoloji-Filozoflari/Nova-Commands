@@ -1,0 +1,16 @@
+# kk translation of concepts/networking-basics (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: networking-basics
+status: machine
+strings:
+  title:
+    src: 589ac0925438
+    text: Желі негіздері
+  summary:
+    src: 413b159f9aa0
+    text: Интерфейстер, IP, DNS, байланысты тексеру және жиі қолданылатын Linux желі құралдары.
+  intro:
+    src: 95e0cea7c4ec
+    text: Жергілікті IP, DNS, байланысты тексеру және маршруттау — оқуға бағытталған желі негіздері.

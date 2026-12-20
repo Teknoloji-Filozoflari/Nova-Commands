@@ -33,7 +33,7 @@ Do not treat registry rows or `draft` YAML as “full platform support.”
 | Package managers | 60 |
 | Catalog `schema_version` | 2 |
 | commands verified / reviewed / draft | 26 / 119 / 277 |
-| `content_sha256` | `92f5356ee8b6844b489f27268de35a4d69e38318384cce613bbfa5ae0aa0f0da` |
+| `content_sha256` | `2c5dd4c8568a7a5824b85d1508ef89fb61a54387dfc39141fcff3aae8f63bf54` |
 
 ## Done (honest)
 
@@ -51,6 +51,8 @@ Do not treat registry rows or `draft` YAML as “full platform support.”
 | Production signed `catalog-v*` Release | Needs maintainer `MINISIGN_SECRET_KEY` + tag; workflow dry-runs until then |
 | Nova re-vendor after trust-audit digest bump | Separate Nova PR when `content_sha256` changes |
 | Mass `verified` promotions | Human review only — CI never auto-verifies |
+| Bank translations beyond headline text | az/uz/kk have `name`/`title`/`summary`/`intro`/`description` (machine); flags, examples and concept bodies, plus `ru`/`tk`, still fall back to `en` — see [I18N_COVERAGE.md](I18N_COVERAGE.md) |
+| Human review of machine translations | Native speakers set `status: reviewed` per overlay file |
 | Concept human spot-check → selective `reviewed`/`verified` | Agent-authored articles stay `draft` until maintainer review |
 | illumos / Solaris / AIX **command banks** | Metadata skeletons only |
 | Full vendor appliance CLIs | Proxmox `qm`, RouterOS, Cisco IOS, … not claimed |
@@ -78,6 +80,7 @@ Do not treat registry rows or `draft` YAML as “full platform support.”
 | [catalog-signing.md](catalog-signing.md) | Signed Releases |
 | [NOVA_INTEGRATION.md](NOVA_INTEGRATION.md) | Client consume contract |
 | [DATA_SCHEMA.md](DATA_SCHEMA.md) | Live schema policy |
+| [I18N_COVERAGE.md](I18N_COVERAGE.md) | Translation coverage (generated) |
 | [COVERAGE_MATRIX.md](COVERAGE_MATRIX.md) | Area×platform gaps (honest) |
 | [TEACHABLE_TOPICS.md](TEACHABLE_TOPICS.md) | Topic guides vs command records (NV-123) |
 | [SERVER_SECURITY_CHECKLIST.md](SERVER_SECURITY_CHECKLIST.md) | 10-stage Sunucu güvenlik kontrolü |

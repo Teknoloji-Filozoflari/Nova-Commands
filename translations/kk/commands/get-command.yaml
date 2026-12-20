@@ -1,0 +1,15 @@
+# kk translation of commands/get-command (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: get-command
+status: machine
+strings:
+  summary:
+    src: 96f0dd84638a
+    text: PowerShell-де cmdlet, функция, бүркеншік ат немесе орындалатын файлды табады.
+  description:
+    src: 2a5c9396a4e8
+    text: Get-Command PowerShell сеансында қандай командалар қолжетімді екенін тізімдейді. Бұл Linux which/type
+      бүркеншік аты емес — бөлек жазба. PowerShell 7+ (pwsh) және Windows PowerShell 5.1-де жұмыс істейді;
+      кейбір модульдер тек Windows-қа арналған.

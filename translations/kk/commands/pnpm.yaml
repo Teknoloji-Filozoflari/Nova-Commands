@@ -1,0 +1,14 @@
+# kk translation of commands/pnpm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: pnpm
+status: machine
+strings:
+  summary:
+    src: 35f154994e4e
+    text: pnpm — мазмұн бойынша адрестелетін Node пакет менеджері.
+  description:
+    src: c34cba37438f
+    text: Мазмұн бойынша адрестелетін қойма арқылы жылдам, қайталанатын орнатулар. Монорепозиторийлер
+      үшін кең таралған (pnpm-workspace). npm/Yarn-ға балама; жүйелік пакет менеджері емес.

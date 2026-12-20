@@ -1,0 +1,13 @@
+# az translation of commands/which (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: which
+status: machine
+strings:
+  summary:
+    src: 35c37956ed26
+    text: PATH-da əmrin yerini tapır.
+  description:
+    src: ef5696552a7c
+    text: İcra ediləcək icra faylının yolunu çap edir.

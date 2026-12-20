@@ -1,0 +1,14 @@
+# az translation of commands/strings (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: strings
+status: machine
+strings:
+  summary:
+    src: 7a331202c820
+    text: Binar fayllardakı çap edilə bilən sətirləri çap edir.
+  description:
+    src: cfea9e41428e
+    text: Proqramlardan, kitabxanalardan və ya naməlum fayllardan oxunaqlı mətni çıxarır; versiya məlumatı
+      və ya mesajlar axtarmaq üçün istifadə olunur.

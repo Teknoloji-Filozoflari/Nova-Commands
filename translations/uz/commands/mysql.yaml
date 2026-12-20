@@ -1,0 +1,14 @@
+# uz translation of commands/mysql (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: mysql
+status: machine
+strings:
+  summary:
+    src: 2a5685d7eb22
+    text: MySQL/MariaDB mijoz CLI.
+  description:
+    src: 8cb94507d63c
+    text: MySQL protokoli mijozi (koʻpincha MariaDB `mariadb` mijozi bilan mos). Parollarni argv ga qoʻymang
+      — interaktiv kiritish yoki konfiguratsiya fayllaridan foydalaning.

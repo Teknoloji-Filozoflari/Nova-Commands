@@ -1,0 +1,14 @@
+# az translation of commands/xbps-query (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: xbps-query
+status: machine
+strings:
+  summary:
+    src: 30d730158ecd
+    text: Void Linux XBPS sorğu aləti.
+  description:
+    src: 8951bf2f27c5
+    text: xbps-query yerli və uzaq XBPS paket verilənlər bazalarını yoxlayır. Paket quraşdırmır; yalnız
+      oxuma sorğuları təhlükəsizdir.

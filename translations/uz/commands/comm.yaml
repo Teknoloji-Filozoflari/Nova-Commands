@@ -1,0 +1,14 @@
+# uz translation of commands/comm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: comm
+status: machine
+strings:
+  summary:
+    src: 0042acc23b8e
+    text: Ikki saralangan faylni qatorma-qator solishtiradi.
+  description:
+    src: ed2005882422
+    text: 'Uch ustun chiqaradi: faqat 1-faylda, faqat 2-faylda va ikkalasida ham bor qatorlar. Kirish
+      fayllari oldindan saralangan boʻlishi kerak.'

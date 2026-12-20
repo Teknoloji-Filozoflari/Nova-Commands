@@ -1,0 +1,14 @@
+# kk translation of commands/iptables (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: iptables
+status: machine
+strings:
+  summary:
+    src: 733bd084153f
+    text: Ескі IPv4 netfilter басқаруы.
+  description:
+    src: a5c602e9d3a5
+    text: Көптеген жүйелерде әлі бар; жаңа орнатуларда nft/firewalld қолданған жөн. Тізбектерді тазалау
+      SSH-ты үзуі мүмкін.

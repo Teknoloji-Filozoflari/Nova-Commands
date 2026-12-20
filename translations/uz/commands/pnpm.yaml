@@ -1,0 +1,14 @@
+# uz translation of commands/pnpm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: pnpm
+status: machine
+strings:
+  summary:
+    src: 35f154994e4e
+    text: pnpm — kontent-adreslangan Node paket menejeri.
+  description:
+    src: c34cba37438f
+    text: Kontent-adreslangan store orqali tez va takrorlanuvchan oʻrnatishlar. Monorepolar uchun keng
+      tarqalgan (pnpm-workspace). npm/Yarn ga muqobil; tizim paket menejeri emas.

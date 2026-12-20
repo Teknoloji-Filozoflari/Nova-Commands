@@ -1,0 +1,14 @@
+# az translation of commands/rcctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: rcctl
+status: machine
+strings:
+  summary:
+    src: a2b9df48fc6e
+    text: OpenBSD rc.d xidmət idarəsi (systemd / FreeBSD service deyil).
+  description:
+    src: 44bfccaf9a09
+    text: rcctl OpenBSD rc.d xidmətlərini idarə edir. FreeBSD service/sysrc və Linux systemctl ayrı modellərdir
+      — **sinonim deyil**. get/ls təhlükəsiz sorğulardır; enable/start konfiqurasiyanı dəyişir.

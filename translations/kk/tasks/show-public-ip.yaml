@@ -1,0 +1,17 @@
+# kk translation of tasks/show-public-ip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: show-public-ip
+status: machine
+strings:
+  name:
+    src: 26ede3faba1f
+    text: Жалпыға ортақ (WAN) IP мекенжайын көрсету
+  summary:
+    src: 8095cc92a645
+    text: Көрінетін жалпыға ортақ IP үшін сыртқы HTTPS нүктесіне сұрау жіберу.
+  description:
+    src: 62a354b24e5b
+    text: Үшінші тарап нүктелеріне тәуелді; құпиялылық пен сұрау шектеулерін ескеріңіз. Жергілікті IP
+      тапсырмасымен шатастырмаңыз.

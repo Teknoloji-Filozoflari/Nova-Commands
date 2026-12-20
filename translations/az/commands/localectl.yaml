@@ -1,0 +1,13 @@
+# az translation of commands/localectl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: localectl
+status: machine
+strings:
+  summary:
+    src: f63be37e6643
+    text: Sistem locale-ini və klaviatura düzümünü idarə edir.
+  description:
+    src: 7be418f9b8d4
+    text: systemd sistemlərində sistem dilini, konsol və X11 klaviatura düzümünü göstərir və dəyişir.

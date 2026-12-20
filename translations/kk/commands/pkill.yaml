@@ -1,0 +1,14 @@
+# kk translation of commands/pkill (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: pkill
+status: machine
+strings:
+  summary:
+    src: d5d270d696d3
+    text: Процестерге атау үлгісі бойынша сигнал жібереді.
+  description:
+    src: 8216a80ae63d
+    text: pgrep-пен бірдей селекторлар; сәйкес PID-терге сигнал жібереді. Қате үлгі көптеген процестерді
+      жоюы мүмкін.

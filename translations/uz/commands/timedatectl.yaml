@@ -1,0 +1,13 @@
+# uz translation of commands/timedatectl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: timedatectl
+status: machine
+strings:
+  summary:
+    src: d1a1995a769b
+    text: Tizim vaqti va vaqt mintaqasini boshqarish.
+  description:
+    src: 59f2671df8d1
+    text: 'systemd vaqt sozlamalari: vaqt mintaqasi, NTP sinxronlash va RTC.'

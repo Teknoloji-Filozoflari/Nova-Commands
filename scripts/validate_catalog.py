@@ -13,6 +13,8 @@ Checks (CI gate):
   - learning_level (optional; independent of risk; missing → unspecified at build)
   - examples[].difficulty (optional pedagogy label; not derived from risk)
   - i18n consistency: every localized object has non-empty tr and en
+  - translation overlays (translations/<lang>/): structure, target entry and
+    path exist, inline `code` kept; stale strings are reported as warnings
   - nova.concepts / related_topics / concept related_* reference known registry or article ids
   - Concept/topic-guide articles under concepts/; id == filename; related_commands exist
   - Topic-guide structured refs (learning_path, command_table, graded_examples, …) resolve
@@ -37,6 +39,10 @@ from typing import Any
 import yaml
 from jsonschema import Draft202012Validator
 from referencing import Registry, Resource
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_catalog  # noqa: E402
+from bank_i18n import apply_overlays, load_overlays  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 COMMANDS_DIR = ROOT / "commands"
@@ -501,6 +507,31 @@ def main() -> int:
             errors.append(
                 f"metadata/concepts.yaml: concept {cid!r} article {article!r} "
                 "has no concepts/<id>.yaml"
+            )
+
+    # --- translation overlays (ru/az/uz/kk/tk) ---
+    overlays, overlay_errors = load_overlays()
+    errors.extend(overlay_errors)
+    if commands_dir == COMMANDS_DIR and concepts_dir == CONCEPTS_DIR:
+        entries_by_kind = {
+            "command": build_catalog.load_yaml_dir_commands(commands_dir),
+            "concept": build_catalog.load_concepts(concepts_dir),
+            "task": build_catalog.load_tasks(build_catalog.TASKS_DIR),
+            "profile": build_catalog.load_profiles(build_catalog.PROFILES_DIR),
+        }
+        for kind, items in entries_by_kind.items():
+            for item in items:
+                if "translations" in item:
+                    errors.append(
+                        f"{kind} {item.get('id')!r}: `translations` is build-only "
+                        "(put text under translations/<lang>/)"
+                    )
+        report = apply_overlays(entries_by_kind, overlays)
+        errors.extend(f"translations/{p}" for p in report.problems())
+        for stale in report.stale:
+            print(
+                f"warning: translations/{stale} is stale (source changed)",
+                file=sys.stderr,
             )
 
     if errors:

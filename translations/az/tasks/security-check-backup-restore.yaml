@@ -1,0 +1,35 @@
+# az translation of tasks/security-check-backup-restore (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: security-check-backup-restore
+status: machine
+strings:
+  name:
+    src: 6f2d23460868
+    text: 9) Ehtiyat nüsxə və bərpa məşqi
+  summary:
+    src: 1291f6012fd3
+    text: Ehtiyat nüsxələr mövcuddurmu/oxunurmu? Real bərpanı nəzarətli mühitdə planlaşdırın.
+  description:
+    src: 1859adbf36d3
+    text: 'Niyə: Olmayan/yoxlanılmamış ehtiyat nüsxələr fəlakət zamanı işə yaramır; kor-koranə bərpa production-u
+      silə bilər.
+
+
+      Yoxlama siyahısı vəziyyətləri (Nova lokal): unchecked / ok / review / na.
+
+      Nümunələr yalnız sənədləşmə üçündür — heç vaxt avtomatik işə salınmır.
+
+
+      Platforma dürüstlüyü: restic CLI Linux/macOS/Windows/BSD-də eynidir; yollar/giriş məlumatları
+
+      ƏS-ə görə fərqlənir. Windows wbadmin/VSS burada tam dəstəklənmir — restic yoxdursa, na qeyd edin
+      və ya
+
+      öz yolunuzu sənədləşdirin. Nümunələrdə sirr yoxdur.
+
+
+      İstəyə bağlı düzəliş: Məşq: boş staging-ə bərpa → nümunə fayllar → prod-a toxunmazdan əvvəl
+
+      hash-ləri müqayisə edin. Uğursuzluq olduqda yalnız staging-i silin; prod-a toxunmayın.'

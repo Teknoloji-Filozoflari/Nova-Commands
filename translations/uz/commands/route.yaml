@@ -1,0 +1,14 @@
+# uz translation of commands/route (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: route
+status: machine
+strings:
+  summary:
+    src: 56bd46c89edc
+    text: Windows IPv4 marshrutlash jadvali vositasi.
+  description:
+    src: 8ea536c8bf20
+    text: route.exe marshrutlash jadvalini koʻrsatadi yoki oʻzgartiradi. route print faqat oʻqiydi; add/delete
+      administrator huquqlarini talab qiladi. Linux ip route alohida yozuv.

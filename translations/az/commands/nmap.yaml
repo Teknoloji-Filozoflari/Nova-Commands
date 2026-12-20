@@ -1,0 +1,14 @@
+# az translation of commands/nmap (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: nmap
+status: machine
+strings:
+  summary:
+    src: 077cb74338b5
+    text: Şəbəkə kəşfi və port skanı.
+  description:
+    src: bc995045f2d1
+    text: Host/port kəşfi və xidmətlərin barmaq izinin müəyyənləşdirilməsi. Yalnız icazəli hədəflərdə
+      istifadə edin; icazəsiz skan qanunsuz ola bilər. Nümunələr TEST-NET / localhost ilə məhdudlaşır.

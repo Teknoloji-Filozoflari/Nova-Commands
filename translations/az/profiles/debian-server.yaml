@@ -1,0 +1,13 @@
+# az translation of profiles/debian-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: profile
+id: debian-server
+status: machine
+strings:
+  name:
+    src: 92633fb9eb18
+    text: Debian / Ubuntu serveri
+  summary:
+    src: 1bda40d3f650
+    text: 'apt əsaslı server: xidmətlər, ufw, loglar, yeniləmələr.'

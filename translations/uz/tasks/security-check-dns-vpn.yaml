@@ -1,0 +1,34 @@
+# uz translation of tasks/security-check-dns-vpn (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: task
+id: security-check-dns-vpn
+status: machine
+strings:
+  name:
+    src: 2463aa42b858
+    text: 8) DNS va VPN yuzasi
+  summary:
+    src: a4985491e841
+    text: Resolver / DNS holati; vosita boʻlmasa VPN ni na deb belgilang (WireGuard hali ham boʻshliq).
+  description:
+    src: a5faf9bdc01d
+    text: 'Nima uchun: Zaharlangan/notoʻgʻri DNS marshrutlashni buzadi; VPN nosozligi boshqaruv kirishini
+      uzib qoʻyishi mumkin.
+
+
+      Nazorat roʻyxati holatlari (Nova lokal): unchecked / ok / review / na.
+
+      Misollar faqat hujjat uchun — hech qachon avtomatik ishga tushirilmaydi.
+
+
+      Platforma haqida halollik: Linux resolvectl;/etc/resolv.conf; macOS scutil --dns; Windows ipconfig
+      /all;
+
+      BSD /etc/resolv.conf + dig. VPN (wg/wg-quick) bankda boʻshliq boʻlib qolmoqda — mavjud boʻlsa, faqat
+      oʻqishni afzal koʻring.
+
+
+      Ixtiyoriy tuzatish: resolv/NetworkManager zaxirasini olmasdan DNS ni doimiy oʻzgartirmang. VPN kill-switch
+
+      larni koʻr-koʻrona yoqmang — boshqaruv yoʻlini sinab koʻring.'

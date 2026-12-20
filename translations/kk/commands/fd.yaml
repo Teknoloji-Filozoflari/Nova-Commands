@@ -1,0 +1,14 @@
+# kk translation of commands/fd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: fd
+status: machine
+strings:
+  summary:
+    src: e9e0ac093555
+    text: find-тың жылдам, пайдаланушыға ыңғайлы баламасы.
+  description:
+    src: d05d7a490b79
+    text: Файлдарды атауы бойынша табады; әдепкі бойынша .gitignore-ды ескереді және жасырын файлдарды
+      өткізіп жібереді. Debian мен Ubuntu-да команда fdfind деп аталады.

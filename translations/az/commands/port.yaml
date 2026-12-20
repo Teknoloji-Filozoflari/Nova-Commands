@@ -1,0 +1,14 @@
+# az translation of commands/port (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: port
+status: machine
+strings:
+  summary:
+    src: cf8d22c6b3ca
+    text: MacPorts paket meneceri CLI.
+  description:
+    src: ee58c13c43ee
+    text: MacPorts (port) macOS üçün ports ağacına əsaslanan paket menecerdir. Homebrew brew deyil — ayrıca
+      qeyddir. Əksər əməliyyatlar sudo tələb edir.

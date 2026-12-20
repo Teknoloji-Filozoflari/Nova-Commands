@@ -1,0 +1,14 @@
+# uz translation of commands/dmidecode (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: dmidecode
+status: machine
+strings:
+  summary:
+    src: b38a8d9d6c55
+    text: BIOS’dan (DMI) apparat maʼlumotlarini oʻqiydi.
+  description:
+    src: fe625a4b8bc2
+    text: BIOS jadvallaridan ona plata modeli, BIOS versiyasi, seriya raqami va oʻrnatilgan RAM modullarini
+      oʻqiydi.

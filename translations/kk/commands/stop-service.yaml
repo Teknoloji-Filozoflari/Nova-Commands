@@ -1,0 +1,14 @@
+# kk translation of commands/stop-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: stop-service
+status: machine
+strings:
+  summary:
+    src: 442f65251126
+    text: Windows қызметін тоқтатады.
+  description:
+    src: edc7eeb2b639
+    text: Stop-Service қызмет күйін/қасиеттерін SCM арқылы өзгертеді. systemctl-дің бүркеншік аты емес.
+      Маңызды қызметтерді тоқтату сессияларды немесе рөлдерді бұзуы мүмкін. UAC қажет.

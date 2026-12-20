@@ -1,0 +1,14 @@
+# az translation of commands/lsattr (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: lsattr
+status: machine
+strings:
+  summary:
+    src: 20dea30677a8
+    text: Linux fayl sistemlərində fayl atributlarını siyahılayır.
+  description:
+    src: 035011894f2c
+    text: chattr ilə təyin edilmiş flag-ları (i, a, e…) göstərir. Faylı niyə hətta root-un belə silə bilmədiyini
+      tapmaq üçün istifadə olunur.

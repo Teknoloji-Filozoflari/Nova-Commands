@@ -1,0 +1,17 @@
+# az translation of tasks/list-running-services (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: list-running-services
+status: machine
+strings:
+  name:
+    src: 7c1183cadcb9
+    text: İşləyən xidmətləri siyahılayın
+  summary:
+    src: c38f73cc3ee4
+    text: systemd / BSD service / Windows Get-Service / launchctl ilə xidmət vəziyyəti.
+  description:
+    src: 74fb56cfb7f8
+    text: 'Xidmət modelləri eyniləşdirilmir: systemctl ≠ rc-status/rc-service ≠ sv ≠ service ≠ Get-Service
+      ≠ launchctl.'

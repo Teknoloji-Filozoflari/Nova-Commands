@@ -1,0 +1,16 @@
+# az translation of concepts/databases (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: databases
+status: machine
+strings:
+  title:
+    src: c627427a0f2c
+    text: Verilənlər bazası klient CLI-ləri
+  summary:
+    src: 92de331154f5
+    text: mysql, redis-cli, psql — server quraşdırması deyil, klientlər; argv-də parol yoxdur.
+  intro:
+    src: d529c81c8ccd
+    text: sqlite3/psql klient əsasları; production sxem dəyişiklikləri burada əhatə olunmur.

@@ -1,0 +1,13 @@
+# kk translation of commands/make (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: make
+status: machine
+strings:
+  summary:
+    src: a75596a1766c
+    text: Бағдарламалар топтарын жүргізуге арналған GNU make утилитасы.
+  description:
+    src: 8763d99df11f
+    text: Мақсаттарды тәуелділік графтарына сәйкес құрастырады.

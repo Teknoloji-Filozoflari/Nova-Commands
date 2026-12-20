@@ -1,0 +1,15 @@
+# kk translation of commands/freebsd-update (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: freebsd-update
+status: machine
+strings:
+  summary:
+    src: f9eba3b7bfea
+    text: FreeBSD базалық жүйесінің бинарлық жаңартқышы.
+  description:
+    src: 613497090e26
+    text: freebsd-update FreeBSD базасының (kernel/userland) бинарлық патчтарын басқарады. pkg upgrade
+      пакеттерді жаңартады — бұл бір нәрсе емес. fetch/show тек оқуға жақын; install жаңартуларды қолданады.
+      systemd/apt емес.

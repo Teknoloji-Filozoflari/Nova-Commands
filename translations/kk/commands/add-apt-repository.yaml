@@ -1,0 +1,14 @@
+# kk translation of commands/add-apt-repository (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: add-apt-repository
+status: machine
+strings:
+  summary:
+    src: a5e976a7279f
+    text: Ubuntu жүйесінде репозиторий немесе PPA қосады.
+  description:
+    src: d00d4295b6f4
+    text: Репозиторийді немесе PPA-ны apt көздеріне қосып, оның кілтін жүктейді. Үшінші тарап репозиторийі
+      root деңгейіндегі пакеттерді орната алады; тек сенімді репозиторийлерді қосыңыз.

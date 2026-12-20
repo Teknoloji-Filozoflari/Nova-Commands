@@ -1,0 +1,14 @@
+# kk translation of commands/get-computerinfo (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: get-computerinfo
+status: machine
+strings:
+  summary:
+    src: e77a499b6a8b
+    text: Windows жүйесі / жабдығы туралы жиынтық ақпарат.
+  description:
+    src: adc3b673b159
+    text: Get-ComputerInfo ОЖ, BIOS және жабдық туралы жиынтықты бір объектіге біріктіреді. Түгендеу үшін
+      Windows Server мен клиентте пайдалы. uname/hostnamectl бүркеншік аты емес.

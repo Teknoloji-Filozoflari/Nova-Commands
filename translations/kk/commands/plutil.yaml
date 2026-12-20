@@ -1,0 +1,14 @@
+# kk translation of commands/plutil (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: plutil
+status: machine
+strings:
+  summary:
+    src: 9ef8fa4f1276
+    text: Сипаттар тізімі (plist) файлдарын тексеру және түрлендіру.
+  description:
+    src: 610b3670cc21
+    text: plutil plist-терді тексереді және xml1/binary1/json арасында түрлендіреді. defaults баптауларды
+      жазуға арналған — оларды шатастырмаңыз.

@@ -1,0 +1,14 @@
+# az translation of commands/ionice (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: ionice
+status: machine
+strings:
+  summary:
+    src: 7bffeb804a34
+    text: Prosesin disk I/O prioritetini təyin edir.
+  description:
+    src: d5e3ddde60be
+    text: 'nice CPU üçün, ionice disk üçündür: ehtiyat nüsxə kimi ağır işlərin diski zəbt etməsinin qarşısını
+      alır.'

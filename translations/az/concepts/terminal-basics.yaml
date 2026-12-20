@@ -1,0 +1,17 @@
+# az translation of concepts/terminal-basics (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: terminal-basics
+status: machine
+strings:
+  title:
+    src: b37c26ec5271
+    text: Terminal əsasları
+  summary:
+    src: 09fdbe40fee8
+    text: Shell, prompt, əmrin anatomiyası, çıxış kodları, kömək və əsas naviqasiya.
+  intro:
+    src: 160de553ea09
+    text: Terminal mətn qəbul edir; shell onu şərh edir; işi əmrlər görür. Bu bələdçi prompt-u, sətir
+      formasını, çıxış statusunu və ilk təhlükəsiz əmrləri öyrədir.

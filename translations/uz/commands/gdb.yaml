@@ -1,0 +1,14 @@
+# uz translation of commands/gdb (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: gdb
+status: machine
+strings:
+  summary:
+    src: 48f2fdaebae6
+    text: GNU debugger (nosozliklarni tuzatuvchi).
+  description:
+    src: 129d2c51c0cb
+    text: Dasturni qadamma-qadam bajaradi, toʻxtash nuqtalarini qoʻyadi va ishdan chiqqan dastur qayerda
+      toʻxtaganini koʻrsatadi (backtrace).

@@ -1,0 +1,14 @@
+# kk translation of commands/caddy (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: caddy
+status: machine
+strings:
+  summary:
+    src: 5c85dce053da
+    text: Автоматты TLS бар веб-сервер.
+  description:
+    src: 9999da7c797e
+    text: Caddy — ACME арқылы HTTPS ала алатын веб-сервер/прокси. Production Caddyfile өзгерістері сақтықты
+      қажет етеді.

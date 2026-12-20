@@ -1,0 +1,13 @@
+# uz translation of commands/pactree (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: pactree
+status: machine
+strings:
+  summary:
+    src: 51724287b426
+    text: Paket bogʻliqliklari daraxtini chizadi.
+  description:
+    src: 8ed7e5feae58
+    text: Paket nimalarga bogʻliqligini yoki -r bilan unga nimalar bogʻliqligini daraxt koʻrinishida koʻrsatadi.

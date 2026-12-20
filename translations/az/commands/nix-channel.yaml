@@ -1,0 +1,13 @@
+# az translation of commands/nix-channel (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: nix-channel
+status: machine
+strings:
+  summary:
+    src: f28cfdee7808
+    text: Nix kanallarını (paket mənbələrini) idarə edir.
+  description:
+    src: 9c6ddf2f665a
+    text: Kanal nixpkgs buraxılışına işarə edir. Flake-lər olmadan yeniləmələr kanallar vasitəsilə gəlir.

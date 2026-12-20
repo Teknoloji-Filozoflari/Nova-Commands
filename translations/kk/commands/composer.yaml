@@ -1,0 +1,14 @@
+# kk translation of commands/composer (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: composer
+status: machine
+strings:
+  summary:
+    src: 488f80db114c
+    text: Composer — PHP тәуелділік менеджері.
+  description:
+    src: 8e50bea2770c
+    text: composer.json арқылы пакеттерді орнатады. Ғаламдық composer.phar немесе дистрибутив пакеті ретінде
+      болады.

@@ -1,0 +1,16 @@
+# az translation of concepts/archives-compression (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: archives-compression
+status: machine
+strings:
+  title:
+    src: 2feee4dbd209
+    text: Arxivlər və sıxılma
+  summary:
+    src: 1cbd473a24cf
+    text: tar, gzip, xz, zip — yaratma və açma; üzərinə yazmaya diqqət edin.
+  intro:
+    src: 477ed72c7c6e
+    text: Arxivləmə və açma; yanlış -C və ya üzərinə yazma məlumat itkisinə səbəb ola bilər.

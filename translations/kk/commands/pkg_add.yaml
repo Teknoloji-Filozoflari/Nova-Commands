@@ -1,0 +1,15 @@
+# kk translation of commands/pkg_add (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: pkg_add
+status: machine
+strings:
+  summary:
+    src: 98b0f9bb01e7
+    text: OpenBSD пакет орнатқышы (pkg_* отбасы).
+  description:
+    src: 3c1410cb851d
+    text: OpenBSD pkg_add ресми пакеттерді орнатады. FreeBSD pkg немесе NetBSD pkgin-мен бірдей емес.
+      Сұрау pkg_info, жою pkg_delete арқылы жасалады — бұлар жеке құралдар; бұл жазба орнатуға бағытталған.
+      Тек оқуға арналған мысалдарды қолданған жөн.

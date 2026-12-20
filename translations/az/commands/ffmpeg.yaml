@@ -1,0 +1,14 @@
+# az translation of commands/ffmpeg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: ffmpeg
+status: machine
+strings:
+  summary:
+    src: 007b71116d24
+    text: FFmpeg — media çevirmə CLI-ı.
+  description:
+    src: ffd48e7b31c6
+    text: Audio/video çevirir və təhlil edir. Oyun/media pipeline-larında geniş yayılıb; pygame kimi kitabxanalar
+      CLI deyil — runtime/pip vasitəsilə quraşdırın.

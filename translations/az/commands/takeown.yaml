@@ -1,0 +1,14 @@
+# az translation of commands/takeown (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: takeown
+status: machine
+strings:
+  summary:
+    src: 735283a30ea0
+    text: Fayl və ya qovluğun sahibliyini götürür.
+  description:
+    src: 6bac8d2021a4
+    text: takeown sahibliyi cari istifadəçiyə verir; icacls yenə də lazım ola bilər. Sistem fayllarında
+      təhlükəlidir — Administrator (UAC) tələb edir.

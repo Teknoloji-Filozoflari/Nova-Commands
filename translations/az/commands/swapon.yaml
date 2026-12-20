@@ -1,0 +1,14 @@
+# az translation of commands/swapon (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: swapon
+status: machine
+strings:
+  summary:
+    src: c5a60473e3fa
+    text: Swap sahələrini aktivləşdirir və ya göstərir.
+  description:
+    src: 145389e319ec
+    text: Swap faylını və ya bölməsini aktivləşdirir; --show aktiv swap-ı siyahılayır. Söndürmək üçün
+      swapoff istifadə edin.

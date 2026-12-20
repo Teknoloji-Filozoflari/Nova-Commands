@@ -1,0 +1,14 @@
+# uz translation of commands/bootctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: bootctl
+status: machine
+strings:
+  summary:
+    src: 66bdcb692ad1
+    text: Firmware va systemd-boot yozuvlarini boshqaradi.
+  description:
+    src: 76ec7fd23319
+    text: ESP, yuklovchi holati va systemd-boot yozuvlarini boshqaradi. GRUB’ga asoslangan tizimlarda
+      imkoniyatlari cheklangan.

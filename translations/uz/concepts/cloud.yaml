@@ -1,0 +1,17 @@
+# uz translation of concepts/cloud (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: cloud
+status: machine
+strings:
+  title:
+    src: cd8313f9009d
+    text: Bulut provayderlari CLI vositalari
+  summary:
+    src: 7f5d60407eb0
+    text: aws, az, gcloud — boshqaruv qatlami (control plane) vositalari; haqiqiy API kalitlari yoʻq.
+  intro:
+    src: db89a64e615f
+    text: Bulut CLI vositalari (masalan, aws) manbali qoralama boʻlib qoladi; paket nomlari distributivlar
+      boʻyicha toʻqib chiqarilmaydi.

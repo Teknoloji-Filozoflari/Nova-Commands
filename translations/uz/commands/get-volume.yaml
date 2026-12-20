@@ -1,0 +1,14 @@
+# uz translation of commands/get-volume (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: get-volume
+status: machine
+strings:
+  summary:
+    src: 6ebf70cb7c91
+    text: Tomlarni roʻyxatlaydi — disk harfi / fayl tizimi.
+  description:
+    src: 83f66da33d7c
+    text: Get-Volume Windows tomlarini (NTFS/ReFS va h.k.) roʻyxatlaydi. df alias’i emas. Xotira qurilmalarini
+      inventarizatsiya qilish uchun Get-Disk bilan birga ishlatiladi.

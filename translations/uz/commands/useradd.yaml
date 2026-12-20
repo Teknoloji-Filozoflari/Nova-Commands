@@ -1,0 +1,13 @@
+# uz translation of commands/useradd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: useradd
+status: machine
+strings:
+  summary:
+    src: e24b4bc7a04e
+    text: Yangi foydalanuvchi hisobini yaratish.
+  description:
+    src: aa6797e4d0ab
+    text: Quyi darajali hisob yaratish. Debian/Ubuntu da koʻpincha adduser afzal koʻriladi.

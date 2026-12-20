@@ -1,0 +1,14 @@
+# uz translation of commands/lsattr (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: lsattr
+status: machine
+strings:
+  summary:
+    src: 20dea30677a8
+    text: Linux fayl tizimlarida fayl atributlarini roʻyxatlaydi.
+  description:
+    src: 035011894f2c
+    text: chattr bilan oʻrnatilgan bayroqlarni (i, a, e…) koʻrsatadi. Nega hatto root ham faylni oʻchira
+      olmasligini aniqlash uchun ishlatiladi.

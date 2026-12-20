@@ -1,0 +1,15 @@
+# az translation of commands/get-command (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: get-command
+status: machine
+strings:
+  summary:
+    src: 96f0dd84638a
+    text: PowerShell-də cmdlet, funksiya, ləqəb və ya icra olunan faylı tapır.
+  description:
+    src: 2a5c9396a4e8
+    text: Get-Command PowerShell sessiyasında hansı əmrlərin mövcud olduğunu siyahıya salır. Linux which/type
+      ləqəbi deyil — ayrıca qeyddir. PowerShell 7+ (pwsh) və Windows PowerShell 5.1-də işləyir; bəzi modullar
+      yalnız Windows üçündür.

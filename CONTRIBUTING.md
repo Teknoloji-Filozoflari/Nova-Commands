@@ -122,6 +122,39 @@ Every localized mapping needs non-empty **`tr` and `en`**. Validator and CI
 reject empty strings. Prefer consistent terminology with existing entries;
 open a **Translation** issue for large sweeps.
 
+### Other Nova languages (ru / az / uz / kk / tk)
+
+Source YAML stays bilingual. Nova's other UI languages live in **overlay
+files** that `scripts/build_catalog.py` merges into the catalog:
+
+```
+translations/<lang>/<commands|concepts|tasks|profiles>/<id>.yaml
+```
+
+Each string is keyed by its path in the source entry (`summary`,
+`flags/0/meaning`, …) and pins `src`, a hash of the tr/en text it was
+translated from. If that source text changes, the translation goes **stale**:
+the build skips it (Nova falls back to `en`) and
+[docs/I18N_COVERAGE.md](docs/I18N_COVERAGE.md) counts it until it is redone.
+
+```bash
+python scripts/translate_bank.py todo --lang az --fields summary,description --out az.json
+# fill each item's "text"; keep "src" as is
+python scripts/translate_bank.py apply az.json
+python scripts/build_catalog.py      # also rewrites docs/I18N_COVERAGE.md
+```
+
+- Keep inline `` `code` `` (commands, flags, paths) byte-for-byte; the
+  validator rejects a translation that drops one.
+- Scripts: `az` Latin, `uz` Latin with `oʻ`/`gʻ` (U+02BB), `kk` Cyrillic,
+  `tk` Latin, `ru` Cyrillic — the same as Nova's `assets/i18n/<lang>.toml`.
+- `status: machine` = not read by a human. `translate_bank.py apply` always
+  writes `machine`. Set `status: reviewed` **by hand, only after a speaker of
+  that language has read every string in the file** — the same rule as
+  `verification`: tooling never marks its own output reviewed.
+- Never put `translations:` or extra language keys in the source YAML; the
+  catalog's per-entry `translations: {az: machine, …}` is build output.
+
 ## Required fields
 
 | Field | Rule |

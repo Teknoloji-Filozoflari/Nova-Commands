@@ -1,0 +1,14 @@
+# az translation of commands/sfc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: sfc
+status: machine
+strings:
+  summary:
+    src: 1839b244838a
+    text: System File Checker — sistem fayllarını yoxlama aləti (Windows).
+  description:
+    src: 84a4611f2f9d
+    text: sfc.exe qorunan sistem fayllarını skan edir/bərpa edir. /scannow uzun çəkir və administrator
+      hüquqları tələb edir. Çox vaxt DISM ilə birlikdə istifadə olunur; diskpart ilə qarışdırmayın.

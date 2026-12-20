@@ -1,0 +1,14 @@
+# az translation of commands/get-process (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: get-process
+status: machine
+strings:
+  summary:
+    src: a0d863a24809
+    text: Lokal prosesləri siyahıya salır (PowerShell).
+  description:
+    src: f7d5af659aa1
+    text: Get-Process işləyən prosesləri obyekt kimi qaytarır. Linux ps ləqəbi deyil — ayrıca qeyddir.
+      Məqsədi Windows-dakı Task Manager / tasklist-ə bənzəyir. PowerShell 7+ və Windows PowerShell 5.1.

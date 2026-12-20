@@ -1,0 +1,14 @@
+# az translation of commands/type (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: type
+status: machine
+strings:
+  summary:
+    src: e99373e5d96d
+    text: Adın necə icra ediləcəyini göstərir.
+  description:
+    src: e00399bcb1de
+    text: Adın alias, daxili əmr, funksiya və ya fayl olduğunu bildirir. which-dən fərqli olaraq alias-ları
+      və daxili əmrləri də tanıyır.

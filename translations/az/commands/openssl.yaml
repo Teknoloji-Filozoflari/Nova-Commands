@@ -1,0 +1,14 @@
+# az translation of commands/openssl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: openssl
+status: machine
+strings:
+  summary:
+    src: d0c5e599a89f
+    text: TLS/SSL və kriptoqrafiya alətlər dəsti.
+  description:
+    src: 65fcd1028ddd
+    text: Sertifikatların yoxlanılması, digest-lər, açar generasiyası və TLS klient testləri. Səhv istifadə
+      edilən enc məlumatlara girişinizi itirməyinizə səbəb ola bilər.

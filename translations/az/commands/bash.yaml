@@ -1,0 +1,14 @@
+# az translation of commands/bash (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: bash
+status: machine
+strings:
+  summary:
+    src: 63de957a2c98
+    text: GNU Bourne-Again SHell (bash).
+  description:
+    src: bf7fe925d88c
+    text: İnteraktiv shell və skript interpretatoru. Daxili əmrlər (cd, umask, …) bash-ın içində işləyir;
+      PATH kəşfi bash binar faylını tapa bilər, lakin daxili əmrləri siyahıya salmır.

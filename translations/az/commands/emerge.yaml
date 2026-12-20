@@ -1,0 +1,14 @@
+# az translation of commands/emerge (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: emerge
+status: machine
+strings:
+  summary:
+    src: de8bef0c5bf0
+    text: Gentoo Portage paket aləti (emerge).
+  description:
+    src: f07cfe088524
+    text: emerge Gentoo-nun Portage sisteminin əsas CLI-ıdır. Mənbədən qurma, USE bayraqları və `@world`
+      yeniləmələri vacibdir. `ebuild` aşağı səviyyəli köməkçidir; gündəlik işdə emerge istifadə olunur.

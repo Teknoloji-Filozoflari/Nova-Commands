@@ -1,0 +1,13 @@
+# uz translation of commands/mv (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: mv
+status: machine
+strings:
+  summary:
+    src: 085ce1a53dee
+    text: Fayl va kataloglarni koʻchiradi yoki qayta nomlaydi.
+  description:
+    src: bb9c18ff3f24
+    text: Manbani manzilga koʻchiradi; bir xil fayl tizimida bu qayta nomlash hisoblanadi.

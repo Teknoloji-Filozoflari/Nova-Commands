@@ -1,0 +1,15 @@
+# kk translation of commands/networksetup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: networksetup
+status: machine
+strings:
+  summary:
+    src: a5a78ff2acdb
+    text: macOS желі қызметін баптау (System Settings CLI).
+  description:
+    src: 9d707871028d
+    text: networksetup желі орналасуларын, DNS және проксилерді басқарады. Linux ip немесе ifconfig-пен
+      бірдей емес; BSD ifconfig macOS-та да басқа модельмен бар. Жазу әрекеттері әкімші құқығын талап
+      етеді.

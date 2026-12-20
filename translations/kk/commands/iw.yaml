@@ -1,0 +1,14 @@
+# kk translation of commands/iw (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: iw
+status: machine
+strings:
+  summary:
+    src: 2b426a48e78d
+    text: Сымсыз құрылғыларды көрсету және басқару.
+  description:
+    src: 234053d41a2f
+    text: Wi-Fi картасының байланыс күйін, сигнал күшін және жақын желілерді көрсетеді. Сканерлеу root
+      талап етеді; күнделікті қосылу үшін nmcli оңайырақ.

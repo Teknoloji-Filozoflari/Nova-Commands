@@ -1,0 +1,20 @@
+# uz translation of profiles/server-security-checklist (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: profile
+id: server-security-checklist
+status: machine
+strings:
+  name:
+    src: 9726ae9e6094
+    text: Server xavfsizligi nazorat roʻyxati
+  summary:
+    src: 38fec75da95a
+    text: Homelab/serverlar uchun 10 bosqichli, faqat oʻqishga asoslangan xavfsizlik tekshiruvi. Avtomatik
+      ishga tushmaydi; holatlar Novada lokal saqlanadi.
+  description:
+    src: f784e24607fc
+    text: 'Bosqichlar: OT/hisoblar → yangilanishlar → SSH → firewall/portlar → foydalanuvchilar/sudo →
+      Docker → reverse proxy/TLS → DNS/VPN → zaxiralash/tiklash mashqi → loglar/hodisalar. Holatlar: unchecked/ok/review/na.
+      Port skanerlash/hujum qadamlari yoʻq. Parol autentifikatsiyasi/firewallni koʻr-koʻrona qulflash
+      yoʻq.'

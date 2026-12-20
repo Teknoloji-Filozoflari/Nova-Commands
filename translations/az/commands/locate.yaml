@@ -1,0 +1,13 @@
+# az translation of commands/locate (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: locate
+status: machine
+strings:
+  summary:
+    src: a8bc5a9a2c0d
+    text: Əvvəlcədən qurulmuş verilənlər bazası vasitəsilə faylları ada görə tapır.
+  description:
+    src: fdbced0f4a53
+    text: updatedb verilənlər bazası vasitəsilə sürətli ad axtarışı; nəticələr köhnəlmiş ola bilər.

@@ -1,0 +1,16 @@
+# az translation of concepts/debugging (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: debugging
+status: machine
+strings:
+  title:
+    src: 7a431d3405e6
+    text: İş vaxtında sazlama (debugging)
+  summary:
+    src: 45e8e342c89f
+    text: “Niyə uğursuz oldu?” sualına strace, lsof, loglar və proses alətləri ilə yanaşma.
+  intro:
+    src: e58c0c19ae43
+    text: Sazlama üçün proses yoxlaması, tracing tipli alətlər və loglara giriş.

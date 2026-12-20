@@ -1,0 +1,15 @@
+# kk translation of commands/ports (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: ports
+status: machine
+strings:
+  summary:
+    src: 092669fb196f
+    text: FreeBSD Ports бастапқы код ағашы (make негізінде).
+  description:
+    src: dcefc37a00cd
+    text: FreeBSD Ports — /usr/ports астындағы бастапқы кодтан құрастыру ағашы. Бинарлық pkg-мен шатастырмаңыз.
+      Бұл жазба Ports жұмыс ағынын сипаттайды; жалпы make — бөлек жазба. Деструктивті make install/deinstall
+      мысалдары жоқ — тек іздеу/сипаттау. OpenBSD ports және NetBSD pkgsrc бөлек.

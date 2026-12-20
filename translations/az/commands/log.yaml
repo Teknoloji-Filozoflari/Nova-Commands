@@ -1,0 +1,14 @@
+# az translation of commands/log (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: log
+status: machine
+strings:
+  summary:
+    src: 8d73bfb3cedc
+    text: macOS vahid jurnal sistemi (unified logging) üçün CLI.
+  description:
+    src: 4d69ca00d7e5
+    text: log aləti unified logging axınını göstərir/toplayır. journalctl-in ləqəbi deyil. log show ağır
+      ola bilər; predicate filtrlərindən istifadə edin.

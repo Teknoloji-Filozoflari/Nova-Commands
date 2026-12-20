@@ -1,0 +1,14 @@
+# uz translation of commands/ncdu (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: ncdu
+status: machine
+strings:
+  summary:
+    src: 91669c5b7f6d
+    text: Interaktiv disk bandligi tahlilchisi.
+  description:
+    src: f3f15d1d6ad0
+    text: Papkalarni hajmi boʻyicha saralaydi; strelka tugmalari bilan koʻrib chiqing va d bilan oʻchiring.
+      Diskni nima toʻldirayotganini topishning eng tezkor yoʻli.

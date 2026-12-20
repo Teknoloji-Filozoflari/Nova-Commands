@@ -1,0 +1,15 @@
+# az translation of commands/networksetup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: networksetup
+status: machine
+strings:
+  summary:
+    src: a5a78ff2acdb
+    text: macOS şəbəkə xidməti konfiqurasiyası (System Settings CLI).
+  description:
+    src: 9d707871028d
+    text: networksetup şəbəkə məkanlarını, DNS-i və proxy-ləri idarə edir. Linux ip və ya ifconfig ilə
+      eyni deyil; macOS-da BSD ifconfig də fərqli modellə mövcuddur. Yazma əməliyyatları admin hüquqları
+      tələb edir.

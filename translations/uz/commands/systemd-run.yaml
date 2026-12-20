@@ -1,0 +1,14 @@
+# uz translation of commands/systemd-run (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: systemd-run
+status: machine
+strings:
+  summary:
+    src: 2d5f22022849
+    text: Buyruqni vaqtinchalik systemd uniti sifatida ishga tushiradi.
+  description:
+    src: 219360541fd6
+    text: Buyruqni fonda xizmat kabi, resurs cheklovlari bilan yoki keyinroq ishga tushiradi; uning loglari
+      journalctl ga tushadi.

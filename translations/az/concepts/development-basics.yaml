@@ -1,0 +1,16 @@
+# az translation of concepts/development-basics (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: development-basics
+status: machine
+strings:
+  title:
+    src: '261914554185'
+    text: Proqram hazırlama əsasları
+  summary:
+    src: e71eb9e805ac
+    text: git, kompilyatorlar və dil alətlərinə giriş; ƏS SDK-ları ayrıdır.
+  intro:
+    src: 8ebf970cef0c
+    text: Versiya nəzarəti və build alətləri; xcode-select kimi platforma SDK-ları ayrıca qeyd olunur.

@@ -1,0 +1,15 @@
+# uz translation of commands/guix (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: guix
+status: machine
+strings:
+  summary:
+    src: d15b92afa49a
+    text: GNU Guix paket va tizim menejeri.
+  description:
+    src: 90904b820faf
+    text: GNU Guix — Nix’dan ilhomlangan, ammo GNU ekotizimiga asoslangan deklarativ paket menejeri. Foydalanuvchi
+      profillari (`guix package` / `guix install`), `guix shell`, `guix pull`, `guix time-machine` va
+      Guix System uchun `guix system` bitta CLI’dan foydalanadi.

@@ -1,0 +1,13 @@
+# az translation of profiles/database-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: profile
+id: database-server
+status: machine
+strings:
+  name:
+    src: f65d2a6ad68f
+    text: Verilənlər bazası serveri
+  summary:
+    src: c1ab030ab1bc
+    text: Klient CLI yönümlü VB profili (argv-də parol yoxdur).

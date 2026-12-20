@@ -1,0 +1,17 @@
+# uz translation of concepts/debugging (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: debugging
+status: machine
+strings:
+  title:
+    src: 7a431d3405e6
+    text: Ishlash vaqtida nosozliklarni tuzatish
+  summary:
+    src: 45e8e342c89f
+    text: “Nega ishlamay qoldi?” savoliga strace, lsof, loglar va jarayon vositalari bilan yondashish.
+  intro:
+    src: e58c0c19ae43
+    text: Nosozliklarni tuzatish uchun jarayonlarni tekshirish, trace uslubidagi vositalar va loglarga
+      kirish.

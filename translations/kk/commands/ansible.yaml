@@ -1,0 +1,14 @@
+# kk translation of commands/ansible (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: ansible
+status: machine
+strings:
+  summary:
+    src: 66f8199423d7
+    text: Ansible автоматтандыру қозғалтқышы.
+  description:
+    src: 1b764e670587
+    text: SSH/WinRM арқылы конфигурацияны автоматтандыру. Playbook-тарды іске қосу қашықтағы жүйелерді
+      өзгертеді — мысалдар нұсқа/inventory-ге арналған. `ansible-playbook` бөлек бинарлық файл болуы мүмкін.

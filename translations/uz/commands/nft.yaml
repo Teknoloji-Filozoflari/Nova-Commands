@@ -1,0 +1,14 @@
+# uz translation of commands/nft (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: nft
+status: machine
+strings:
+  summary:
+    src: 0e5545d63c0e
+    text: nftables qoidalar toʻplamini boshqarish.
+  description:
+    src: 52245f20aece
+    text: Zamonaviy Linux paket filtri. Notoʻgʻri flush/add masofaviy kirishni uzib qoʻyishi mumkin; avval
+      roʻyxatlang va zaxira nusxa oling.

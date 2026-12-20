@@ -1,0 +1,15 @@
+# uz translation of commands/get-scheduledtask (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: get-scheduledtask
+status: machine
+strings:
+  summary:
+    src: 3f045756e672
+    text: Rejalashtirilgan vazifalarni roʻyxatlaydi (Task Scheduler).
+  description:
+    src: 9d09f26feff7
+    text: Get-ScheduledTask Windows Task Scheduler vazifalarini roʻyxatlaydi. schtasks.exe alohida bajariladigan
+      fayl yozuvi. Vazifalarni yaratish/oʻchirish administrator huquqini talab qilishi mumkin; bu yozuv
+      soʻrovlarga qaratilgan.

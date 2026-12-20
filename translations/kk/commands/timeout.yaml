@@ -1,0 +1,14 @@
+# kk translation of commands/timeout (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: timeout
+status: machine
+strings:
+  summary:
+    src: 4ad898c8bdde
+    text: Команданы уақыт шектеуімен орындау.
+  description:
+    src: 9b05c4577c0a
+    text: Команданы белгілі бір уақыттан кейін тоқтатады (әдепкі TERM). Қатып қалатын желі/диагностика
+      командаларын шектеуге пайдалы.

@@ -1,0 +1,15 @@
+# uz translation of commands/netstat-bsd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: netstat-bsd
+status: machine
+strings:
+  summary:
+    src: e268c5fa674f
+    text: BSD netstat — soketlar va marshrutlash jadvali.
+  description:
+    src: 56287a305be6
+    text: 'BSD netstat soket/marshrutlash statistikasini koʻrsatadi. Windows netstat yozuvi (id: netstat)
+      alohida — bu yozuv BSD oilasi uchun. Linuxdagi ss zamonaviy muqobil hisoblanadi. -an / -r faqat
+      oʻqish uchun.'

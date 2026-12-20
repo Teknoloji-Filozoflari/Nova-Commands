@@ -1,0 +1,14 @@
+# az translation of commands/xcrun (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: xcrun
+status: machine
+strings:
+  summary:
+    src: 146accf23fcc
+    text: Xcode toolchain-indəki alətləri işə salır / tapır.
+  description:
+    src: c23ad8146795
+    text: xcrun seçilmiş Developer qovluğundakı alətləri tapır və ya işə salır (məs. xcrun simctl). xcode-select
+      ilə birlikdə istifadə olunur.

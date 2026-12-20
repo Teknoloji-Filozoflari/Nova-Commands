@@ -1,0 +1,13 @@
+# az translation of commands/dpkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: dpkg
+status: machine
+strings:
+  summary:
+    src: 121881b52683
+    text: Debian paket menecerinin aşağı səviyyəli aləti.
+  description:
+    src: f491da3b6951
+    text: Aşağı səviyyəli .deb quraşdırma/sorğu aləti. Gündəlik istifadə üçün apt-a üstünlük verin.

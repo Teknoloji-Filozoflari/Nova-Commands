@@ -1,0 +1,14 @@
+# az translation of commands/restart-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: restart-service
+status: machine
+strings:
+  summary:
+    src: 2cea67039fef
+    text: Windows xidmətini yenidən başladır.
+  description:
+    src: 05d64b1ad6f5
+    text: Restart-Service xidmətin vəziyyətini/xassələrini SCM vasitəsilə dəyişir. systemctl ləqəbi deyil.
+      Qısa fasiləyə səbəb olur. Administrator (UAC) tələb edir.

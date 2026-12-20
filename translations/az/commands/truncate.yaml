@@ -1,0 +1,14 @@
+# az translation of commands/truncate (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: truncate
+status: machine
+strings:
+  summary:
+    src: cebff0b27eb9
+    text: Faylı müəyyən ölçüyə qədər kiçildir və ya böyüdür.
+  description:
+    src: 6c0e489cc98b
+    text: Faylın ölçüsünü birbaşa təyin edir. -s 0 məzmunu boşaldır, lakin faylı saxlayır; böyük log fayllarını
+      boşaltmaq üçün istifadə olunur.

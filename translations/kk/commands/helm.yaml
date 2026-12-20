@@ -1,0 +1,14 @@
+# kk translation of commands/helm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: helm
+status: machine
+strings:
+  summary:
+    src: b8f1fd960044
+    text: Kubernetes пакет менеджері.
+  description:
+    src: 1dd88d36e296
+    text: Kubernetes қолданбаларын chart-тар арқылы пакеттейді/орнатады. Кластерді өзгертетін операциялар
+      сақтықты/қауіпті санатқа жатады; мысалдар version/list-ке арналған.

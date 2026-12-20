@@ -1,0 +1,15 @@
+# kk translation of commands/ipconfig (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: ipconfig
+status: machine
+strings:
+  summary:
+    src: 1bf69198c951
+    text: CMD/Windows IP конфигурациясын көрсетеді.
+  description:
+    src: 2c916208c467
+    text: ipconfig.exe — cmd.exe және PowerShell-ден шақырылатын классикалық Windows IP конфигурация құралы.
+      PowerShell Get-NetIPConfiguration және Linux ip — жеке жазбалар; жалаушалар бірдей емес. /release
+      және /renew DHCP-ге әсер етеді.

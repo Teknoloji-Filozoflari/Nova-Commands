@@ -1,0 +1,14 @@
+# az translation of commands/route (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: route
+status: machine
+strings:
+  summary:
+    src: 56bd46c89edc
+    text: Windows IPv4 marşrutlaşdırma cədvəli aləti.
+  description:
+    src: 8ea536c8bf20
+    text: route.exe marşrutlaşdırma cədvəlini göstərir və ya dəyişir. route print yalnız oxuyur; add/delete
+      administrator hüquqları tələb edir. Linux ip route ayrıca qeyddir.

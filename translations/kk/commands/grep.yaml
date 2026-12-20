@@ -1,0 +1,13 @@
+# kk translation of commands/grep (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: grep
+status: machine
+strings:
+  summary:
+    src: ee01398d3f4c
+    text: Үлгіге сәйкес келетін жолдарды шығару.
+  description:
+    src: 72063cad1e53
+    text: Файлдардан немесе stdin-нен regex немесе тұрақты жолдарды іздейді.

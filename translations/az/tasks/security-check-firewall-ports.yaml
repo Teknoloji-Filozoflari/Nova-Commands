@@ -1,0 +1,36 @@
+# az translation of tasks/security-check-firewall-ports (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: security-check-firewall-ports
+status: machine
+strings:
+  name:
+    src: 6309dfb50ab7
+    text: 4) Firewall və dinləyən portlar
+  summary:
+    src: 2b83b7e37ce0
+    text: Yerli dinləyən portlar + firewall statusu — qayda əlavə/silmə yoxdur; uzaqdan skan yoxdur.
+  description:
+    src: 77e93dcdc7a5
+    text: 'Niyə: Lazımsız dinləyicilər hücum səthidir; yanlış firewall qaydaları xidmətləri dayandırır.
+
+
+      Yoxlama siyahısı vəziyyətləri (Nova lokal): unchecked / ok / review / na.
+
+      Nümunələr yalnız sənədləşmə üçündür — heç vaxt avtomatik işə salınmır.
+
+
+      Platforma dürüstlüyü: ufw Debian/Ubuntu ailəsinə aiddir; firewalld Fedora/RHEL/openSUSE ailəsinə;
+
+      nftables daha aşağı səviyyəlidir (Alpine/Void/Gentoo və üst qatsız host-lar); pf BSD-dir; Windows
+
+      netsh/advfirewall istifadə edir. macOS Application Firewall (socketfilterfw) ayrıdır və hələ bu
+
+      bankda yoxdur; pfctl macOS-da mövcuddur, lakin masaüstü sistemlərdə çox vaxt qeyri-aktivdir.
+
+
+      İstəyə bağlı düzəliş: Qayda əlavə etməzdən əvvəl siyasətin ehtiyat nüsxəsini çıxarın. Kor-koranə
+      ufw --force reset / geniş allow
+
+      tövsiyə olunmur. Dəyişiklikdən sonra xidməti yoxlayın; geri qaytarmaq üçün əvvəlki ruleset-i saxlayın.'

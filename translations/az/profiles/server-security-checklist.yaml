@@ -1,0 +1,20 @@
+# az translation of profiles/server-security-checklist (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: profile
+id: server-security-checklist
+status: machine
+strings:
+  name:
+    src: 9726ae9e6094
+    text: Server təhlükəsizliyi yoxlama siyahısı
+  summary:
+    src: 38fec75da95a
+    text: Homelab/serverlər üçün 10 mərhələli, yalnız oxuma təhlükəsizlik yoxlaması. Heç vaxt avtomatik
+      işə düşmür; vəziyyətlər Nova-da lokal qalır.
+  description:
+    src: f784e24607fc
+    text: 'Mərhələlər: ƏS/hesablar → yeniləmələr → SSH → firewall/portlar → istifadəçilər/sudo → Docker
+      → reverse proxy/TLS → DNS/VPN → ehtiyat nüsxə/bərpa məşqi → loglar/insident. Vəziyyətlər: unchecked/ok/review/na.
+      Port skanı/hücum addımları yoxdur. Parol autentifikasiyasının/firewall-un kor-koranə bağlanması
+      yoxdur.'

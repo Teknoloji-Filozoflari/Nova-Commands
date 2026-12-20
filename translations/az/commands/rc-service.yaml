@@ -1,0 +1,15 @@
+# az translation of commands/rc-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: rc-service
+status: machine
+strings:
+  summary:
+    src: 4dd34791b12d
+    text: OpenRC xidmətlərini idarə edir (systemctl deyil).
+  description:
+    src: 4b0cb8865676
+    text: rc-service OpenRC init skriptlərini status/start/stop/restart vasitəsilə idarə edir. Alpine
+      və Gentoo-da geniş yayılıb. Linux systemctl, Void sv və ya BSD service/rcctl-in sinonimi **deyil**.
+      status yalnız oxuyur; start/stop yüksəldilmiş hüquq tələb edir və xidmətləri poza bilər.

@@ -1,0 +1,13 @@
+# kk translation of profiles/windows-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: profile
+id: windows-server
+status: machine
+strings:
+  name:
+    src: 6eff8c090f4c
+    text: Windows сервері / әкімшілік негіздері
+  summary:
+    src: fbc80f4e35d4
+    text: PowerShell-ге бағытталған қызметтер, желі, диск және WinGet арқылы жаңарту анықтамалығы.

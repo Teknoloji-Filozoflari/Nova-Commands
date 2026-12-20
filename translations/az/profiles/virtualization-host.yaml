@@ -1,0 +1,13 @@
+# az translation of profiles/virtualization-host (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: profile
+id: virtualization-host
+status: machine
+strings:
+  name:
+    src: a175737f4c6f
+    text: Virtuallaşdırma host-u
+  summary:
+    src: 5ff182f5c709
+    text: 'libvirt/QEMU host-u: virsh / qemu-img (konteynerlərlə eyniləşdirilmir).'

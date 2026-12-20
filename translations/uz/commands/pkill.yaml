@@ -1,0 +1,14 @@
+# uz translation of commands/pkill (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: pkill
+status: machine
+strings:
+  summary:
+    src: d5d270d696d3
+    text: Nom naqshi boʻyicha jarayonlarga signal yuboradi.
+  description:
+    src: 8216a80ae63d
+    text: pgrep bilan bir xil selektorlar; mos PIDlarga signal yuboradi. Notoʻgʻri naqsh koʻplab jarayonlarni
+      oʻldirishi mumkin.

@@ -1,0 +1,14 @@
+# uz translation of commands/sysctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: sysctl
+status: machine
+strings:
+  summary:
+    src: 8c9f66d69974
+    text: Yadro parametrlarini oʻqish va oʻzgartirish.
+  description:
+    src: be65cf310970
+    text: Ishlayotgan yadro sozlamalarini (/proc/sys) koʻrsatadi va oʻzgartiradi. -w bilan kiritilgan
+      oʻzgarishlar qayta ishga tushirishda yoʻqoladi; doimiy qilish uchun /etc/sysctl.d/ dan foydalaning.

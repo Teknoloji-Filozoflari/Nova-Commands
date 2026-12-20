@@ -1,0 +1,14 @@
+# kk translation of commands/xcode-select (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: xcode-select
+status: machine
+strings:
+  summary:
+    src: 95b25cbd0404
+    text: Белсенді Xcode / CLT developer каталогын таңдайды.
+  description:
+    src: f62c1c593abf
+    text: xcode-select компилятор құралдары қай Developer каталогын қолданатынын орнатады. xcrun құралдарды
+      осы таңдау бойынша табады. Қате жол құрастыруды бұзады.

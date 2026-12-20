@@ -1,0 +1,35 @@
+# kk translation of tasks/security-check-updates (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: security-check-updates
+status: machine
+strings:
+  name:
+    src: 7c6322cbf4ac
+    text: 2) Жаңартулар
+  summary:
+    src: ab40f5564e36
+    text: Күтудегі қауіпсіздік жаңартуларын тізімдеу; жаңарту қажет емес (кейбір жолдар жүктеп алады немесе
+      құрастыру жоспарларын көрсетеді).
+  description:
+    src: e80c6f44f3bd
+    text: 'Неге: Ескірген пакеттер белгілі CVE-лерді ашық қалдырады; ойланбай толық жаңарту (full-upgrade)
+      техникалық қызмет көрсету терезесін қажет етеді.
+
+
+      Тексеру тізімі күйлері (Nova жергілікті): unchecked / ok / review / na.
+
+      Мысалдар тек құжаттама үшін — ешқашан автоматты түрде іске қосылмайды.
+
+
+      Платформалар бойынша нақтылық: pacman ≠ apt ≠ dnf ≠ zypper ≠ apk ≠ xbps ≠ emerge; freebsd-update
+      (base) ≠
+
+      pkg (пакеттер); Nix ≠ NixOS — NixOS-та негізгі жол nix-env емес, nixos-rebuild.
+
+      Linux нақтыланбаған кезде үнсіз Arch/pacman әдепкісі жоқ.
+
+
+      Қосымша түзету: Тиісті пакет менеджерімен техникалық қызмет көрсету терезесінде жаңартыңыз; алдымен
+      snapshot/сақтық көшірме жасаңыз.'

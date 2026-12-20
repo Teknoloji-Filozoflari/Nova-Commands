@@ -1,0 +1,14 @@
+# az translation of commands/pmset (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: pmset
+status: machine
+strings:
+  summary:
+    src: b648f920f851
+    text: macOS enerji idarəetməsi parametrləri.
+  description:
+    src: 4749b9220e88
+    text: pmset yuxu, hibernasiya və enerji profillərini idarə edir. Yazma əməliyyatları sudo tələb edir;
+      səhv parametrlər noutbuk batareyasına və serverin əlçatanlığına təsir edir.

@@ -1,0 +1,14 @@
+# uz translation of commands/scutil (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: scutil
+status: machine
+strings:
+  summary:
+    src: ce44cd0ee35e
+    text: Tizim konfiguratsiyasi freymvorki vositasi (DNS/proxy va h.k.).
+  description:
+    src: a6ac8bd38609
+    text: scutil dinamik ombor (dynamic store) va DNS konfiguratsiyasini tekshiradi. networksetup — yuqoriroq
+      darajadagi tarmoq xizmatlari CLI; ular bir-birini toʻldiradi, bir xil emas.

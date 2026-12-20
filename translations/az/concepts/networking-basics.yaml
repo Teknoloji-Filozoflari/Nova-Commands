@@ -1,0 +1,16 @@
+# az translation of concepts/networking-basics (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: concept
+id: networking-basics
+status: machine
+strings:
+  title:
+    src: 589ac0925438
+    text: Şəbəkə əsasları
+  summary:
+    src: 413b159f9aa0
+    text: İnterfeyslər, IP, DNS, bağlantı yoxlamaları və geniş yayılmış Linux şəbəkə alətləri.
+  intro:
+    src: 95e0cea7c4ec
+    text: Yerli IP, DNS, bağlantı yoxlamaları və marşrutlaşdırma — oxuma yönümlü şəbəkə əsasları.

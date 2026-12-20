@@ -1,0 +1,14 @@
+# az translation of commands/scp (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: scp
+status: machine
+strings:
+  summary:
+    src: 92ebf97459bb
+    text: SSH üzərindən təhlükəsiz uzaq fayl kopyalama.
+  description:
+    src: 223d9ac5f7bc
+    text: Faylları OpenSSH üzərindən kopyalayır. Yeni quraşdırmalarda sftp/rsync-ə üstünlük verilə bilər;
+      scp hələ də geniş yayılıb.

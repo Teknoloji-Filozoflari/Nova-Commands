@@ -1,0 +1,13 @@
+# az translation of tasks/check-firewall-status (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: check-firewall-status
+status: machine
+strings:
+  name:
+    src: d69d8093fb60
+    text: Firewall statusunu yoxlayın
+  summary:
+    src: b16e0e8e7079
+    text: ufw / firewall-cmd / pfctl / netsh ilə statusu oxuyun (qayda silinmir).

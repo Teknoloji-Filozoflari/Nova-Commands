@@ -1,0 +1,14 @@
+# uz translation of commands/port (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: port
+status: machine
+strings:
+  summary:
+    src: cf8d22c6b3ca
+    text: MacPorts paket menejeri CLI.
+  description:
+    src: ee58c13c43ee
+    text: MacPorts (port) — macOS uchun ports-tree asosidagi paket menejeri. U Homebrew brew bilan bir
+      xil emas — alohida yozuv. Koʻpchilik amallar sudo talab qiladi.

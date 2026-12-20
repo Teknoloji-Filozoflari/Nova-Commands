@@ -1,0 +1,16 @@
+# uz translation of concepts/shell-pipes-redirection (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: shell-pipes-redirection
+status: machine
+strings:
+  title:
+    src: 3019a88560b1
+    text: Pipe va yoʻnaltirish
+  summary:
+    src: c3300e44c82d
+    text: stdin/stdout/stderr, `>`, `>>`, `<` va `|` pipeline lari.
+  intro:
+    src: 9fa678cd643d
+    text: Pipe (|) va yoʻnaltirish (>, >>, <, 2>) buyruqlarni birlashtiradi va maʼlumot oqimini boshqaradi.

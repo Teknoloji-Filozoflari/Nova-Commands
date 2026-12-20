@@ -1,0 +1,14 @@
+# az translation of commands/shutdown (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: shutdown
+status: machine
+strings:
+  summary:
+    src: 498a957a0239
+    text: Sistemi söndürür və ya yenidən başladır.
+  description:
+    src: 66e9caf99cd9
+    text: Maşını dərhal və ya cədvəl üzrə söndürür və sistemə daxil olmuş istifadəçiləri xəbərdar edir.
+      Planlaşdırılmış söndürməni -c ilə ləğv edin.

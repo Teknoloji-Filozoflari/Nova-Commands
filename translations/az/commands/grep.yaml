@@ -1,0 +1,13 @@
+# az translation of commands/grep (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: grep
+status: machine
+strings:
+  summary:
+    src: ee01398d3f4c
+    text: Nümunəyə uyğun gələn sətirləri çap edir.
+  description:
+    src: 72063cad1e53
+    text: Fayllarda və ya stdin-də regex və ya sabit sətirləri axtarır.

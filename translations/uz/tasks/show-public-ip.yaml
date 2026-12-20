@@ -1,0 +1,17 @@
+# uz translation of tasks/show-public-ip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: task
+id: show-public-ip
+status: machine
+strings:
+  name:
+    src: 26ede3faba1f
+    text: Ommaviy (WAN) IP manzilni koʻrsatish
+  summary:
+    src: 8095cc92a645
+    text: Koʻrinadigan ommaviy IP uchun tashqi HTTPS endpointga soʻrov yuborish.
+  description:
+    src: 62a354b24e5b
+    text: Uchinchi tomon endpointlariga bogʻliq; maxfiylik va soʻrov cheklovlarini hisobga oling. Mahalliy
+      IP vazifasi bilan adashtirmang.

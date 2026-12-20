@@ -1,0 +1,15 @@
+# az translation of commands/sc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: sc
+status: machine
+strings:
+  summary:
+    src: b7e513454c41
+    text: Service Control — Windows xidmətlərinin idarəsi (icra faylı).
+  description:
+    src: dc2d11535584
+    text: sc.exe cmd.exe-dən xidmətləri sorğulayır/idarə edir. PowerShell Get-Service / Start-Service
+      ayrıca qeydlərdir. PowerShell-də sc Set-Content-in ləqəbidir — həmişə sc.exe çağırın. Yazma əməliyyatları
+      Administrator (UAC) tələb edir.

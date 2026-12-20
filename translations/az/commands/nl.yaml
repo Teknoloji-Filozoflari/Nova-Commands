@@ -1,0 +1,14 @@
+# az translation of commands/nl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: nl
+status: machine
+strings:
+  summary:
+    src: a046e56e6626
+    text: Fayl sətirlərini nömrələyir.
+  description:
+    src: 48db1c826d93
+    text: Faylı sətir nömrələri ilə çap edir. Standart olaraq boş sətirlər nömrələnmir; -ba hər sətri
+      nömrələyir.

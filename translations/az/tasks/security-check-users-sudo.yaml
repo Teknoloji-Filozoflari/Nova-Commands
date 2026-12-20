@@ -1,0 +1,33 @@
+# az translation of tasks/security-check-users-sudo (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: security-check-users-sudo
+status: machine
+strings:
+  name:
+    src: 5997564faf7a
+    text: 5) İstifadəçilər və sudo
+  summary:
+    src: a55319998afd
+    text: Kim login/sudo edə bilər — yalnız oxuma; sudoers-ə kor-koranə yazmaq yoxdur.
+  description:
+    src: f3d05c8f07ef
+    text: 'Niyə: Lazımsız sudo/NOPASSWD lateral hərəkəti asanlaşdırır; sınmış sudoers sizi kənarda qoya
+      bilər.
+
+
+      Yoxlama siyahısı vəziyyətləri (Nova lokal): unchecked / ok / review / na.
+
+      Nümunələr yalnız sənədləşmə üçündür — heç vaxt avtomatik işə salınmır.
+
+
+      Platforma dürüstlüyü: Linux getent/sudo/visudo; macOS dscl + sudo; OpenBSD doas (sudo deyil); Windows-da
+
+      sudo yoxdur — whoami /groups ilə Administrators/UAC. Get-LocalUser hələ bankda yoxdur.
+
+
+      İstəyə bağlı düzəliş: visudo/doas.conf ilə redaktə edin; sintaksisi yoxlayın; ikinci root sessiyasını
+      açıq saxlayın. Hesabın
+
+      silinməsi burada əhatə olunmur.'

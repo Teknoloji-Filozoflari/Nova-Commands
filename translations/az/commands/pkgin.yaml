@@ -1,0 +1,14 @@
+# az translation of commands/pkgin (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: pkgin
+status: machine
+strings:
+  summary:
+    src: e7659a5e044b
+    text: NetBSD binary paket aləti (pkgsrc frontend-i).
+  description:
+    src: 92a99d4f6838
+    text: pkgin NetBSD pkgsrc binary paketlərini idarə edir. pkgsrc mənbə ağacı ayrıca qeyddir. FreeBSD
+      pkg və ya OpenBSD pkg_add ilə qarışdırmayın.

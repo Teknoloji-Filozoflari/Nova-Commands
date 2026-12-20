@@ -1,0 +1,14 @@
+# az translation of commands/removepkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: removepkg
+status: machine
+strings:
+  summary:
+    src: a5d1d79a6747
+    text: Slackware aşağı səviyyəli paket silmə aləti.
+  description:
+    src: 10d9b336062c
+    text: removepkg quraşdırılmış Slackware paketini silir. Asılılıqları təhlil etmir; ehtiyatla istifadə
+      edin.

@@ -1,0 +1,13 @@
+# az translation of tasks/find-files (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: find-files
+status: machine
+strings:
+  name:
+    src: a00fd4832261
+    text: Faylları tapın
+  summary:
+    src: 9d2e8a3877f1
+    text: Faylları/qovluqları ad və ya tipə görə axtarın (yalnız oxuma find nümunələri).

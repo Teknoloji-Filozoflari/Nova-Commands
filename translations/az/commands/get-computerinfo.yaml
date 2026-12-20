@@ -1,0 +1,14 @@
+# az translation of commands/get-computerinfo (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: get-computerinfo
+status: machine
+strings:
+  summary:
+    src: e77a499b6a8b
+    text: Windows sistem / aparat icmal məlumatı.
+  description:
+    src: adc3b673b159
+    text: Get-ComputerInfo OS, BIOS və aparat icmalını bir obyektdə toplayır. Windows Server və klientdə
+      inventar üçün faydalıdır. uname/hostnamectl ləqəbi deyil.

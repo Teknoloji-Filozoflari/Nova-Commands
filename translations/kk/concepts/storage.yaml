@@ -1,0 +1,16 @@
+# kk translation of concepts/storage (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: storage
+status: machine
+strings:
+  title:
+    src: e1fc029cd9e3
+    text: Сақтау және дискілер
+  summary:
+    src: 3d1385efd0d2
+    text: Блоктық құрылғылар, тіркеу (mount), пайдалану және аса сақтықты қажет ететін диск құралдары.
+  intro:
+    src: b4dfc1a6134f
+    text: Диск пайдалану, тіркеу нүктелері және файлдық жүйелер — деструктивті mkfs жаттығуларға енгізілмейді.

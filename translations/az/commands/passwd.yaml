@@ -1,0 +1,13 @@
+# az translation of commands/passwd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: passwd
+status: machine
+strings:
+  summary:
+    src: 1c418e87ccec
+    text: İstifadəçi parolunu dəyişir.
+  description:
+    src: b9112c11e990
+    text: Öz parolunuzu və ya (root kimi) başqa istifadəçinin parolunu təyin edir. Siyasət PAM-dan gəlir.

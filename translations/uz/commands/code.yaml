@@ -1,0 +1,15 @@
+# uz translation of commands/code (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: code
+status: machine
+strings:
+  summary:
+    src: 5744961ee555
+    text: Visual Studio Code buyruq qatori (`code`).
+  description:
+    src: ac3b29096260
+    text: 'Muharrirni fayl/papkalarda ochadi, farqlarni koʻrsatadi, kengaytmalarni roʻyxatlaydi/oʻrnatadi.
+      Shell buyrugʻi PATH’ga VS Code’dagi “Shell Command: Install ''code''” orqali qoʻshiladi. Linux’da
+      Code - OSS (`code`) Microsoft yigʻmasidan farq qilishi mumkin.'

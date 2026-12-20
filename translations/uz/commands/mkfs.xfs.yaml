@@ -1,0 +1,15 @@
+# uz translation of commands/mkfs.xfs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: mkfs.xfs
+status: machine
+strings:
+  summary:
+    src: c9d1c0fc6e02
+    text: XFS fayl tizimini yaratadi (destruktiv).
+  description:
+    src: 1ecfcc220a34
+    text: xfsprogs `mkfs.xfs` qurilmada XFS yaratadi. Mavjud imzoning ustidan yozish odatda `-f` ni talab
+      qiladi — notoʻgʻri qurilmada halokatli. `-N` faqat maʼlumot chiqaradi (yozmaydi). XFS hajmini kichraytirib
+      boʻlmaydi; koʻrib chiqilgan, tasdiqlanmagan.

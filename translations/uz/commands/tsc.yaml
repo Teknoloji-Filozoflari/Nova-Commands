@@ -1,0 +1,13 @@
+# uz translation of commands/tsc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: tsc
+status: machine
+strings:
+  summary:
+    src: 9e450b6d23af
+    text: TypeScript kompilyatori (tsc).
+  description:
+    src: e078fe7e62b9
+    text: typescript npm paketidagi CLI. Loyiha ichida npx tsc orqali ishlatish keng tarqalgan.

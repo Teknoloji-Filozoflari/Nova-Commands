@@ -1,0 +1,14 @@
+# kk translation of commands/lsblk (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: lsblk
+status: machine
+strings:
+  summary:
+    src: 6073fa8712c9
+    text: Блоктық құрылғыларды тізімдеу.
+  description:
+    src: 7ceb99ac0a27
+    text: Блоктық құрылғыларды ағаш түрінде тізімдейді, -f арқылы тіркеу нүктелері мен файлдық жүйе түрлерін
+      қоса.

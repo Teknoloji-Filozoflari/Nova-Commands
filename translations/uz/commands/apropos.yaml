@@ -1,0 +1,14 @@
+# uz translation of commands/apropos (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: apropos
+status: machine
+strings:
+  summary:
+    src: 39172da7ca4e
+    text: Qoʻllanma sahifalari nomlari va tavsiflaridan qidiradi.
+  description:
+    src: 3aae5394e4f3
+    text: Nomini bilmagan buyruqni uni tavsiflovchi soʻz orqali topishga yordam beradi. Hech narsa chiqmasa,
+      indeksni sudo mandb bilan qayta yarating.

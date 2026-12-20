@@ -1,0 +1,15 @@
+# uz translation of commands/get-help (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: get-help
+status: machine
+strings:
+  summary:
+    src: 2c40eeb99de1
+    text: PowerShell yordam mavzularini koʻrsatadi.
+  description:
+    src: 23c336224612
+    text: Get-Help cmdlet’lar va konseptual mavzular boʻyicha yordamni koʻrsatadi. Avval Update-Help kerak
+      boʻlishi mumkin. man/--help bilan bir xil emas — PowerShell’ga xos. PowerShell 7+ va Windows PowerShell
+      5.1 da mavjud.

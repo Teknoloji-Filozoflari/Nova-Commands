@@ -1,0 +1,14 @@
+# az translation of commands/nethogs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: nethogs
+status: machine
+strings:
+  summary:
+    src: 837e636815c2
+    text: Hər proses üzrə trafik istifadəsi.
+  description:
+    src: 726a09801f5c
+    text: Hər proqramın nə qədər yüklədiyini və göndərdiyini canlı göstərir; interneti nəyin yavaşlatdığını
+      tapmaq üçün istifadə olunur.

@@ -1,0 +1,14 @@
+# kk translation of commands/md5sum (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: md5sum
+status: machine
+strings:
+  summary:
+    src: b90a7a2d29cb
+    text: MD5 бақылау сомаларын есептеу немесе тексеру.
+  description:
+    src: fa61dff26599
+    text: 'Файлдың MD5 бақылау сомасын шығарады. Бүлінуді анықтау үшін әлі қолданылады, бірақ қауіпсіздік
+      үшін әлсіз: әдейі өзгертуден қорғау үшін sha256sum қолданған жөн.'

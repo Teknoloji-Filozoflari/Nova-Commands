@@ -61,7 +61,7 @@ jobs:
         run: |
           set -euo pipefail
           python scripts/validate_generated_artifacts.py
-          git diff --exit-code -- metadata/catalog.json metadata/manifest.json metadata/search-index.json
+          git diff --exit-code -- metadata/catalog.json metadata/manifest.json metadata/search-index.json docs/I18N_COVERAGE.md
 
       - name: Community / contrib / signing files present
         if: matrix.os == 'ubuntu-latest'

@@ -1,0 +1,15 @@
+# kk translation of commands/sysrc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: sysrc
+status: machine
+strings:
+  summary:
+    src: 1775173c5e75
+    text: FreeBSD rc.conf үшін қауіпсіз get/set көмекшісі.
+  description:
+    src: 9f7ab0747fea
+    text: sysrc FreeBSD /etc/rc.conf мәндерін оқиды/жазады. service-пен бірге rc негізіндегі қызмет моделінің
+      бөлігі — **systemd емес**. Қате жазу жүктелуді бұзуы мүмкін; алдымен сұрау мысалдарын қолданған
+      жөн.

@@ -1,0 +1,13 @@
+# kk translation of commands/dart (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: dart
+status: machine
+strings:
+  summary:
+    src: ab9345353047
+    text: Dart SDK CLI құралы.
+  description:
+    src: d2f261dbcb28
+    text: Dart тілінің құралдары (run, test, pub). Flutter SDK-мен бірге де келеді.

@@ -1,0 +1,13 @@
+# kk translation of commands/pactree (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: pactree
+status: machine
+strings:
+  summary:
+    src: 51724287b426
+    text: Пакет тәуелділіктерінің ағашын салады.
+  description:
+    src: 8ed7e5feae58
+    text: Пакет неге тәуелді екенін немесе -r арқылы оған не тәуелді екенін ағаш түрінде көрсетеді.

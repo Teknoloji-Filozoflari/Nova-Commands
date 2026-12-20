@@ -1,0 +1,16 @@
+# kk translation of concepts/text-processing (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: text-processing
+status: machine
+strings:
+  title:
+    src: 8c6bbf0dcb68
+    text: Мәтінді өңдеу
+  summary:
+    src: 48fa63765575
+    text: cat, grep, sed, awk және жол құралдарымен мәтінді сүзу.
+  intro:
+    src: ddf3b335cb79
+    text: Мәтін файлдарын оқу, сүзу және түрлендіру — күнделікті CLI жұмысының негізі.

@@ -1,0 +1,14 @@
+# kk translation of commands/robocopy (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: robocopy
+status: machine
+strings:
+  summary:
+    src: 300b9da16872
+    text: Сенімді Windows файл көшіру утилитасы.
+  description:
+    src: 6ce9536e1296
+    text: robocopy үлкен және атрибуттарды ескеретін көшірулерге арналған. rsync-тің бүркеншік аты емес.
+      Қате /MIR мақсаттары файлдарды жоюы мүмкін — абай болыңыз.

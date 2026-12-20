@@ -1,0 +1,14 @@
+# kk translation of commands/security (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: security
+status: machine
+strings:
+  summary:
+    src: 86a693fc8f77
+    text: macOS Keychain командалық жол құралы.
+  description:
+    src: fb69a09487a6
+    text: security keychain элементтерін тізімдейді/басқарады. Құпия кілт операциялары сақтықты талап
+      етеді; мысалдар тек тізімдеуге бағытталған.

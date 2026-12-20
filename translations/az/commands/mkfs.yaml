@@ -1,0 +1,15 @@
+# az translation of commands/mkfs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: mkfs
+status: machine
+strings:
+  summary:
+    src: 09326742c753
+    text: Linux fayl sistemi yaratmaq üçün frontend (dağıdıcı).
+  description:
+    src: 01c2a66c4ef9
+    text: util-linux `mkfs` əmri `mkfs.<type>` köməkçilərinə yönləndirir. Standart tip çox vaxt ext2-dir;
+      birbaşa `mkfs.ext4` / `mkfs.xfs` / `mkfs.btrfs` çağırmağa üstünlük verin. Səhv cihaz bütün məlumatları
+      silir. Yalnız güclü xəbərdarlıqlarla nəzərdən keçirilmiş (təsdiqlənməmiş) saxlanılır.

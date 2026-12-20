@@ -1,0 +1,14 @@
+# az translation of commands/shellcheck (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: shellcheck
+status: machine
+strings:
+  summary:
+    src: bacc41b9717a
+    text: Shell skriptlərində xətaları tapır.
+  description:
+    src: 05987cf45bc0
+    text: bash/sh skriptlərini icra etmədən təhlil edir və dırnaqsız dəyişənlər və ya səhv şərtlər kimi
+      yayğın səhvləri izah edir.

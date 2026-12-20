@@ -1,0 +1,14 @@
+# uz translation of commands/at (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: at
+status: machine
+strings:
+  summary:
+    src: c36f90b50483
+    text: Buyruqni keyinroq bir marta ishga tushiradi.
+  description:
+    src: 9cfc1c013721
+    text: Cron takrorlanuvchi vazifalar uchun; at esa vazifani belgilangan vaqtda bir marta bajaradi.
+      atd xizmati ishlab turishi kerak.

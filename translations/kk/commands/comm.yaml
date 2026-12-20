@@ -1,0 +1,14 @@
+# kk translation of commands/comm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: comm
+status: machine
+strings:
+  summary:
+    src: 0042acc23b8e
+    text: Екі сұрыпталған файлды жол бойынша салыстыру.
+  description:
+    src: ed2005882422
+    text: 'Үш баған шығарады: тек 1-файлдағы жолдар, тек 2-файлдағы жолдар және екеуінде де бар жолдар.
+      Кірістер алдымен сұрыпталуы керек.'

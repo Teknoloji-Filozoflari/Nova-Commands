@@ -1,0 +1,16 @@
+# kk translation of concepts/systemd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: systemd
+status: machine
+strings:
+  title:
+    src: 4ca36a169b1b
+    text: systemd негіздері
+  summary:
+    src: 400357a9a0b8
+    text: systemctl және journalctl арқылы unit-тер, target-тер және қызметтерді басқару.
+  intro:
+    src: d59fe9295c61
+    text: systemd unit-тері мен журналдарын тексеру; Alpine/Void/Gentoo оның орнына OpenRC/runit қолданады.

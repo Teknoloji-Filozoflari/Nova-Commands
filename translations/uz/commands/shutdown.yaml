@@ -1,0 +1,14 @@
+# uz translation of commands/shutdown (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: shutdown
+status: machine
+strings:
+  summary:
+    src: 498a957a0239
+    text: Tizimni oʻchirish yoki qayta ishga tushirish.
+  description:
+    src: 66e9caf99cd9
+    text: Mashinani hozir yoki jadval boʻyicha oʻchiradi va tizimga kirgan foydalanuvchilarni ogohlantiradi.
+      Rejalashtirilgan oʻchirishni -c bilan bekor qiling.

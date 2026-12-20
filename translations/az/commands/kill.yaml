@@ -1,0 +1,13 @@
+# az translation of commands/kill (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: kill
+status: machine
+strings:
+  summary:
+    src: a8e488300b10
+    text: Prosesə siqnal göndərir.
+  description:
+    src: 07030ea060d9
+    text: PID-ə siqnal göndərir. Standart SIGTERM-dir; -9 SIGKILL-dir.

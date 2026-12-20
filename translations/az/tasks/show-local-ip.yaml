@@ -1,0 +1,17 @@
+# az translation of tasks/show-local-ip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: show-local-ip
+status: machine
+strings:
+  name:
+    src: 17e1d7ccadb7
+    text: Yerli IP ünvanını göstərin
+  summary:
+    src: 887f1a4023f4
+    text: Platformalar üzrə yerli IP / şəbəkə konfiqurasiyasını öyrənin.
+  description:
+    src: f32500d4dc0a
+    text: Eyni istifadəçi məqsədini Linux ip, Windows PowerShell/CMD və macOS/BSD ifconfig ilə ayrı-ayrı
+      həllər kimi göstərir. Əmrlər eyniləşdirilmir.

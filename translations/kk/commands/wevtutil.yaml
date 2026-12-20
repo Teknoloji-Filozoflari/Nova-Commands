@@ -1,0 +1,14 @@
+# kk translation of commands/wevtutil (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: wevtutil
+status: machine
+strings:
+  summary:
+    src: f39ee6729a36
+    text: Windows Event Log командалық жол құралы.
+  description:
+    src: fe9bf09105b0
+    text: wevtutil.exe оқиғалар журналдарын сұрайды/экспорттайды. PowerShell Get-WinEvent бөлек. cl (clear)
+      деструктивті — мысалдардан алынып тасталған.

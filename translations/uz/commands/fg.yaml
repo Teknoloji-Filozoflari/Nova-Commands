@@ -1,0 +1,14 @@
+# uz translation of commands/fg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: fg
+status: machine
+strings:
+  summary:
+    src: 96195d81c802
+    text: Vazifani oldingi planga olib chiqadi.
+  description:
+    src: 6ff91c31f017
+    text: Ctrl+Z bilan pauza qilingan yoki & bilan ishga tushirilgan vazifani terminalning oldingi planiga
+      qaytaradi.

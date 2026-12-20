@@ -1,0 +1,14 @@
+# az translation of commands/htop (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: htop
+status: machine
+strings:
+  summary:
+    src: b69b11959dc3
+    text: İnteraktiv proses baxıcısı.
+  description:
+    src: f9797c6cf107
+    text: Klassik top-dan daha rahat TUI; prosesləri dayandıra (kill) və onların prioritetini (renice)
+      dəyişə bilir.

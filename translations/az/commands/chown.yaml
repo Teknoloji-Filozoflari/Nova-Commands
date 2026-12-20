@@ -1,0 +1,13 @@
+# az translation of commands/chown (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: chown
+status: machine
+strings:
+  summary:
+    src: d57943b31d61
+    text: Faylın sahibini və qrupunu dəyişir.
+  description:
+    src: 335bec8b7373
+    text: Sahibi və/və ya qrupu təyin edir; adətən root tələb edir.

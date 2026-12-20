@@ -1,0 +1,14 @@
+# kk translation of commands/ls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: ls
+status: machine
+strings:
+  summary:
+    src: 0df1fd14fdc6
+    text: Каталог мазмұнын тізімдеу.
+  description:
+    src: a524a70ba4ac
+    text: Файлдар мен каталогтарды тізімдейді. GNU coreutils нұсқасы ұзын пішімді, адамға оқылатын өлшемдерді
+      және түсті қолдайды.

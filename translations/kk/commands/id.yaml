@@ -1,0 +1,13 @@
+# kk translation of commands/id (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: id
+status: machine
+strings:
+  summary:
+    src: 9e8e33964cda
+    text: Пайдаланушы және топ ID-лерін шығару.
+  description:
+    src: a88d80ff2388
+    text: Нақты/тиімді пайдаланушы және топ ID-лерін және қосымша топтарды шығарады.

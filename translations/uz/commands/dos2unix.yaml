@@ -1,0 +1,14 @@
+# uz translation of commands/dos2unix (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: dos2unix
+status: machine
+strings:
+  summary:
+    src: ab278fe6ddb7
+    text: Windows qator oxirlarini Unix formatiga oʻgiradi.
+  description:
+    src: 0518860e97a2
+    text: 'CRLF qator oxirlarini LF’ga aylantiradi; Windows’da yozilgan skriptlardagi ''\r: command not
+      found'' xatosini tuzatadi. Faylni joyida tahrirlaydi.'

@@ -1,0 +1,14 @@
+# az translation of commands/security (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: security
+status: machine
+strings:
+  summary:
+    src: 86a693fc8f77
+    text: macOS Keychain əmr sətri aləti.
+  description:
+    src: fb69a09487a6
+    text: security keychain elementlərini siyahılayır/idarə edir. Gizli açar əməliyyatları ehtiyat tələb
+      edir; nümunələr yalnız siyahılamaya yönəlib.

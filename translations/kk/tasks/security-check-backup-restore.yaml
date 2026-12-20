@@ -1,0 +1,35 @@
+# kk translation of tasks/security-check-backup-restore (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: security-check-backup-restore
+status: machine
+strings:
+  name:
+    src: 6f2d23460868
+    text: 9) Сақтық көшірме және қалпына келтіру жаттығуы
+  summary:
+    src: 1291f6012fd3
+    text: Сақтық көшірмелер бар ма/оқыла ма? Нақты қалпына келтіруді бақыланатын ортада жоспарлаңыз.
+  description:
+    src: 1859adbf36d3
+    text: 'Неге: Жоқ/тексерілмеген сақтық көшірмелер апат кезінде іске жарамайды; ойланбай қалпына келтіру
+      production-ды өшіріп жіберуі мүмкін.
+
+
+      Тексеру тізімі күйлері (Nova жергілікті): unchecked / ok / review / na.
+
+      Мысалдар тек құжаттама үшін — ешқашан автоматты түрде іске қосылмайды.
+
+
+      Платформалар бойынша нақтылық: restic CLI Linux/macOS/Windows/BSD-де бірдей; жолдар/кіру деректері
+
+      ОЖ-ге қарай ерекшеленеді. Windows wbadmin/VSS мұнда толық қамтылмаған — restic жоқ болса, na белгілеңіз
+      немесе
+
+      өз жолыңызды құжаттаңыз. Мысалдарда құпиялар жоқ.
+
+
+      Қосымша түзету: Жаттығу: бос staging-ке қалпына келтіру → үлгі файлдар → prod-қа тимес бұрын
+
+      хэштерді салыстыру. Сәтсіз болса, тек staging-ті жойыңыз; prod-қа тимеңіз.'

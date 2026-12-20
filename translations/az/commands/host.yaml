@@ -1,0 +1,13 @@
+# az translation of commands/host (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: host
+status: machine
+strings:
+  summary:
+    src: ead87f6de7fb
+    text: Sadə DNS sorğu aləti.
+  description:
+    src: da0de54472c2
+    text: dig-dən daha sadə DNS sorğuları. Ad↔ünvan yoxlamalarını tez etmək üçün əlverişlidir.

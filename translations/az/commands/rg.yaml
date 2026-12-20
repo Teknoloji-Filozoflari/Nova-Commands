@@ -1,0 +1,14 @@
+# az translation of commands/rg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: rg
+status: machine
+strings:
+  summary:
+    src: 7f6eafcda08e
+    text: Sürətli rekursiv regex axtarışı (ripgrep).
+  description:
+    src: 8e29c3c0a9a9
+    text: gitignore-u nəzərə alan, çox sürətli məzmun axtarışı. Klassik grep+find birləşmələrinə müasir
+      alternativ.

@@ -1,0 +1,13 @@
+# az translation of commands/head (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: head
+status: machine
+strings:
+  summary:
+    src: e676cb62e081
+    text: Faylların əvvəlini göstərir.
+  description:
+    src: 99a552c076ac
+    text: Faylların və ya stdin-in ilk sətirlərini çap edir; bir çox implementasiyada defolt 10 sətirdir.

@@ -1,0 +1,34 @@
+# az translation of tasks/security-check-updates (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: security-check-updates
+status: machine
+strings:
+  name:
+    src: 7c6322cbf4ac
+    text: 2) Yeniləmələr
+  summary:
+    src: ab40f5564e36
+    text: Gözləyən təhlükəsizlik yeniləmələrini siyahılayın; upgrade tələb olunmur (bəzi yollar yükləmə
+      edir və ya build planlarını göstərir).
+  description:
+    src: e80c6f44f3bd
+    text: 'Niyə: Köhnəlmiş paketlər məlum CVE-ləri açıq qoyur; kor-koranə full-upgrade texniki xidmət
+      pəncərəsi tələb edir.
+
+
+      Yoxlama siyahısı vəziyyətləri (Nova lokal): unchecked / ok / review / na.
+
+      Nümunələr yalnız sənədləşmə üçündür — heç vaxt avtomatik işə salınmır.
+
+
+      Platforma dürüstlüyü: pacman ≠ apt ≠ dnf ≠ zypper ≠ apk ≠ xbps ≠ emerge; freebsd-update (baza) ≠
+
+      pkg (paketlər); Nix ≠ NixOS — NixOS-da əsas yol nix-env deyil, nixos-rebuild-dir.
+
+      Linux fərqləndirilmədikdə Arch/pacman gizlicə standart qəbul edilmir.
+
+
+      İstəyə bağlı düzəliş: Uyğun paket meneceri ilə texniki xidmət pəncərəsində yeniləyin; əvvəlcə snapshot/ehtiyat
+      nüsxə.'

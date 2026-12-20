@@ -1,0 +1,16 @@
+# uz translation of commands/mkfs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: mkfs
+status: machine
+strings:
+  summary:
+    src: 09326742c753
+    text: Linux fayl tizimini yaratish uchun frontend (destruktiv).
+  description:
+    src: 01c2a66c4ef9
+    text: util-linux `mkfs` `mkfs.<type>` yordamchilariga yoʻnaltiradi. Standart tur koʻpincha ext2; `mkfs.ext4`
+      / `mkfs.xfs` / `mkfs.btrfs` ni bevosita chaqirish afzal. Notoʻgʻri qurilma barcha maʼlumotlarni
+      oʻchirib yuboradi. Faqat kuchli ogohlantirishlar bilan koʻrib chiqilgan (tasdiqlanmagan) holatda
+      saqlanadi.

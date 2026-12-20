@@ -1,0 +1,14 @@
+# uz translation of commands/mktemp (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: mktemp
+status: machine
+strings:
+  summary:
+    src: 2f662980d290
+    text: Noyob vaqtinchalik fayl yoki katalog yaratadi.
+  description:
+    src: ad73779d26e1
+    text: /tmp ostida nomi toʻqnashmaydigan vaqtinchalik fayl yaratadi va uning nomini chiqaradi. Skriptlarda
+      /tmp nomini qoʻlda oʻylab topishdan xavfsizroq.

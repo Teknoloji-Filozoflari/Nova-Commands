@@ -1,0 +1,38 @@
+# az translation of tasks/security-check-ssh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: security-check-ssh
+status: machine
+strings:
+  name:
+    src: 88aef0b3b4d1
+    text: 3) SSH səthi
+  summary:
+    src: 25df7684aace
+    text: sshd statusu və effektiv parametrlər — yalnız oxuma; parol autentifikasiyasını kor-koranə söndürmək
+      yoxdur.
+  description:
+    src: ccf2b61ec0e9
+    text: 'Niyə: SSH-ın bağlanması host-a girişi kəsir; əvvəlcə ikinci sessiya və konfiqurasiya ehtiyat
+      nüsxəsi lazımdır.
+
+
+      Yoxlama siyahısı vəziyyətləri (Nova lokal): unchecked / ok / review / na.
+
+      Nümunələr yalnız sənədləşmə üçündür — heç vaxt avtomatik işə salınmır.
+
+
+      Platforma dürüstlüyü: Linux-da systemctl unit-i distribusiyadan asılı olaraq ssh/sshd-dir; BSD service/rc.d
+      istifadə edir; macOS
+
+      Remote Login/launchd istifadə edir; Windows Get-Service vasitəsilə OpenSSH Server istifadə edir.
+      Hamısında OpenSSH quraşdırılıbsa, `sshd -T`
+
+      heç nə yazmayan effektiv parametr çıxarışı olaraq qalır.
+
+
+      İstəyə bağlı düzəliş: Konfiqurasiyanın ehtiyat nüsxəsini çıxarın. Dəyişikliklərdən sonra: sshd -t,
+      xidməti reload edin, ikinci sessiyada yoxlayın.
+
+      PasswordAuthentication-ı söndürməzdən əvvəl açarla girişin işlədiyini sübut edin.'

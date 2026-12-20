@@ -1,0 +1,14 @@
+# uz translation of commands/firewall-cmd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: firewall-cmd
+status: machine
+strings:
+  summary:
+    src: 941e60dd94cb
+    text: firewalld buyruq qatori mijozi.
+  description:
+    src: 864d061b3d02
+    text: firewalld zonalari, xizmatlari va portlarini boshqaradi. Doimiy oʻzgarishlar uchun --permanent
+      va qayta yuklash kerak.

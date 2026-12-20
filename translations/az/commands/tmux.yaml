@@ -1,0 +1,14 @@
+# az translation of commands/tmux (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: tmux
+status: machine
+strings:
+  summary:
+    src: a5b2c6e44934
+    text: Terminal multipleksoru (sessiyalar/pəncərələr/panellər).
+  description:
+    src: 8a934f280f86
+    text: SSH bağlantısının kəsilməsinə davam gətirən qalıcı terminal sessiyaları. Server işi üçün geniş
+      yayılmış screen alternativi.

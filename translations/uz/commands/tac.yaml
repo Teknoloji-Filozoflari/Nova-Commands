@@ -1,0 +1,14 @@
+# uz translation of commands/tac (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: tac
+status: machine
+strings:
+  summary:
+    src: 46659a52ac40
+    text: Fayl satrlarini teskari tartibda chiqarish.
+  description:
+    src: 65e00e5da9be
+    text: 'cat ning teskarisi: oxirgi satrdan boshlab chiqaradi. Eng yangi log yozuvlarini birinchi koʻrish
+      uchun qulay.'

@@ -1,0 +1,14 @@
+# az translation of commands/sysctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: sysctl
+status: machine
+strings:
+  summary:
+    src: 8c9f66d69974
+    text: Nüvə parametrlərini oxuyur və dəyişir.
+  description:
+    src: be65cf310970
+    text: İşləyən nüvənin parametrlərini (/proc/sys) göstərir və dəyişir. -w ilə edilən dəyişikliklər
+      yenidən başlatmada itir; qalıcı etmək üçün /etc/sysctl.d/ istifadə edin.

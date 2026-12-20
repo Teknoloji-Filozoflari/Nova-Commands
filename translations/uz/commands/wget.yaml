@@ -1,0 +1,13 @@
+# uz translation of commands/wget (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: wget
+status: machine
+strings:
+  summary:
+    src: 08fe5e878858
+    text: Interaktiv boʻlmagan tarmoq yuklab oluvchisi.
+  description:
+    src: b61410531a25
+    text: Qayta urinish va koʻzgulash (mirroring) imkoniyatlari bilan HTTP/HTTPS/FTP yuklab olish.

@@ -1,0 +1,38 @@
+# uz translation of tasks/security-check-ssh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: task
+id: security-check-ssh
+status: machine
+strings:
+  name:
+    src: 88aef0b3b4d1
+    text: 3) SSH yuzasi
+  summary:
+    src: 25df7684aace
+    text: sshd holati va amaldagi sozlamalar — faqat oʻqish uchun; parol autentifikatsiyasini koʻr-koʻrona
+      oʻchirmaslik.
+  description:
+    src: ccf2b61ec0e9
+    text: 'Nima uchun: SSH dan chiqib qolish hostga kirishni uzadi; avval ikkinchi sessiya va konfiguratsiya
+      zaxirasi kerak.
+
+
+      Nazorat roʻyxati holatlari (Nova lokal): unchecked / ok / review / na.
+
+      Misollar faqat hujjat uchun — hech qachon avtomatik ishga tushirilmaydi.
+
+
+      Platforma haqida halollik: Linux systemctl uniti distributivga qarab ssh/sshd; BSD service/rc.d
+      dan foydalanadi; macOS
+
+      Remote Login/launchd dan; Windows Get-Service orqali OpenSSH Server dan foydalanadi. Ularning barchasida
+      `sshd -T`
+
+      OpenSSH oʻrnatilgan boʻlsa, hech narsa yozmaydigan amaldagi sozlamalar chiqishi boʻlib qoladi.
+
+
+      Ixtiyoriy tuzatish: Konfiguratsiyani zaxiralang. Tahrirdan keyin: sshd -t, xizmatni reload qiling,
+      ikkinchi sessiyada tekshiring.
+
+      PasswordAuthentication ni oʻchirishdan oldin kalit bilan kirish ishlashini isbotlang.'

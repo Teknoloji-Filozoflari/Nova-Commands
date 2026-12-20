@@ -1,0 +1,13 @@
+# az translation of commands/userdel (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: userdel
+status: machine
+strings:
+  summary:
+    src: 5fdbcd43ece2
+    text: İstifadəçi hesabını silir.
+  description:
+    src: fae7941c5e13
+    text: Hesabı istifadəçi bazasından silir; -r ev qovluğunu da silir — geri qaytarmaq çətindir.

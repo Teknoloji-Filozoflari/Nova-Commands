@@ -1,0 +1,16 @@
+# kk translation of concepts/package-managers-comparison (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: package-managers-comparison
+status: machine
+strings:
+  title:
+    src: b2568e6968bc
+    text: Пакет менеджерлерін салыстыру кестелері
+  summary:
+    src: 15327bcaa08a
+    text: Linux + Win/macOS + BSD пакет менеджерлері қатар (көбіне жоба).
+  intro:
+    src: e6d534877d40
+    text: Пакет менеджерлерін қатар салыстыру; топтарды араластырмаңыз.

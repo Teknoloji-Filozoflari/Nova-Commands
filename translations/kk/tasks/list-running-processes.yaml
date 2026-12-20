@@ -1,0 +1,13 @@
+# kk translation of tasks/list-running-processes (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: list-running-processes
+status: machine
+strings:
+  name:
+    src: 1011e0d85dbd
+    text: Жұмыс істеп тұрған процестерді тізімдеу
+  summary:
+    src: 1f78b83fd673
+    text: ps / Get-Process / top арқылы процестер тізімі.

@@ -7,6 +7,7 @@
   "additionalProperties": false,
   "required": ["id", "name", "summary", "verification"],
   "properties": {
+    "translations": { "$ref": "#/$defs/translationStatus" },
     "schema_version": {
       "type": "integer",
       "const": 2
@@ -99,6 +100,12 @@
     }
   },
   "$defs": {
+    "translationStatus": {
+      "type": "object",
+      "description": "Build-only (scripts/build_catalog.py): status of translations merged from translations/<lang>/. machine = not reviewed by a human; reviewed = a human checked it. Do not set in source YAML.",
+      "propertyNames": { "enum": ["ru", "az", "uz", "kk", "tk"] },
+      "additionalProperties": { "enum": ["machine", "reviewed"] }
+    },
     "registryId": {
       "type": "string",
       "minLength": 1,
@@ -111,7 +118,12 @@
       "required": ["tr", "en"],
       "properties": {
         "tr": { "type": "string", "minLength": 1, "maxLength": 160 },
-        "en": { "type": "string", "minLength": 1, "maxLength": 160 }
+        "en": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "ru": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "az": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "uz": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "kk": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "tk": { "type": "string", "minLength": 1, "maxLength": 160 }
       }
     },
     "localizedLong": {
@@ -120,7 +132,12 @@
       "required": ["tr", "en"],
       "properties": {
         "tr": { "type": "string", "minLength": 1, "maxLength": 2000 },
-        "en": { "type": "string", "minLength": 1, "maxLength": 2000 }
+        "en": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "ru": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "az": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "uz": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "kk": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "tk": { "type": "string", "minLength": 1, "maxLength": 2000 }
       }
     }
   }

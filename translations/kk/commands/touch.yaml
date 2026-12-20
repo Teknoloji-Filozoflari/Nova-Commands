@@ -1,0 +1,13 @@
+# kk translation of commands/touch (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: touch
+status: machine
+strings:
+  summary:
+    src: e6ea3ed9505f
+    text: Уақыт белгілерін жаңарту немесе бос файлдар жасау.
+  description:
+    src: b3fa6d082655
+    text: Бос файлдар жасайды немесе қол жеткізу/өзгерту уақыттарын жаңартады.

@@ -1,0 +1,13 @@
+# uz translation of commands/ssh-copy-id (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: ssh-copy-id
+status: machine
+strings:
+  summary:
+    src: 6fca0024446b
+    text: Ochiq kalitni masofaviy authorized_keys ga oʻrnatish.
+  description:
+    src: 6cce50dbced0
+    text: Kalit asosida kirishni yoqish uchun ochiq kalitingizni masofaviy hisobga nusxalaydi.

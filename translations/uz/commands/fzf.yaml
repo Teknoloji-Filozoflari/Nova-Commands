@@ -1,0 +1,14 @@
+# uz translation of commands/fzf (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: fzf
+status: machine
+strings:
+  summary:
+    src: cea7d8d01522
+    text: Interaktiv noaniq (fuzzy) qidiruv vositasi.
+  description:
+    src: 498b23118a6b
+    text: Standart kirishdan kelgan istalgan roʻyxatni yozish jarayonida filtrlaydi va tanlangan qatorni
+      chiqaradi. Fayllar, tarix yoki jarayonlarni tanlash uchun boshqa buyruqlar bilan birga ishlatiladi.

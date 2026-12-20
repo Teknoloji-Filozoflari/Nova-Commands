@@ -1,0 +1,13 @@
+# kk translation of commands/bg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: bg
+status: machine
+strings:
+  summary:
+    src: 3757036cf47b
+    text: Тоқтатылған тапсырманы фонда жалғастыру.
+  description:
+    src: 1e45e6480535
+    text: Ctrl+Z арқылы кідіртілген тапсырманы фонда жалғастырып, терминалды басқа жұмысқа босатады.

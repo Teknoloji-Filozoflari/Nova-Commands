@@ -1,0 +1,13 @@
+# kk translation of commands/dnf (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: dnf
+status: machine
+strings:
+  summary:
+    src: fc971a5cbc68
+    text: Fedora/RHEL пакет менеджері.
+  description:
+    src: 7fb82dcefaaa
+    text: Fedora/RHEL отбасылары үшін пакет менеджері; орнатады, жаңартады және репозиторийлерді сұрайды.

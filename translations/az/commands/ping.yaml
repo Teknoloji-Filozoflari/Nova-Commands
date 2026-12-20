@@ -1,0 +1,13 @@
+# az translation of commands/ping (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: ping
+status: machine
+strings:
+  summary:
+    src: 83dde26cb719
+    text: Şəbəkə hostlarına ICMP ECHO_REQUEST göndərir.
+  description:
+    src: 2a37c9037749
+    text: Əlçatanlığı və gediş-gəliş vaxtını yoxlayır.

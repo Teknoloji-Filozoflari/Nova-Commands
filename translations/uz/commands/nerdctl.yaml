@@ -1,0 +1,14 @@
+# uz translation of commands/nerdctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: nerdctl
+status: machine
+strings:
+  summary:
+    src: b7252924caed
+    text: containerd uchun Docker bilan mos CLI.
+  description:
+    src: b177f5f3b96a
+    text: nerdctl containerd ustida Dockerga oʻxshash buyruqlarni taqdim etadi. Docker Engine bilan bir
+      xil daemon emas; Kubernetes tugunlarida keng tarqalgan.

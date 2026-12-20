@@ -1,0 +1,16 @@
+# uz translation of concepts/processes (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: processes
+status: machine
+strings:
+  title:
+    src: 7539f0410910
+    text: Jarayonlar
+  summary:
+    src: 772042be5fe0
+    text: ps, top, kill va jarayonlarni tekshirish; signallarga ehtiyot boʻling.
+  intro:
+    src: 26388d6947d7
+    text: Ishlayotgan jarayonlarni koʻring va signallarni xavfsiz yuboring.

@@ -1,0 +1,13 @@
+# az translation of commands/less (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: less
+status: machine
+strings:
+  summary:
+    src: 70d4ae7f274d
+    text: Mətni interaktiv olaraq səhifə-səhifə göstərir.
+  description:
+    src: 503d3c71203a
+    text: Böyük çıxışı sürüşdürülə bilən görünüşdə oxuyur. Çıxmaq üçün q basın.

@@ -1,0 +1,14 @@
+# az translation of commands/opkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: opkg
+status: machine
+strings:
+  summary:
+    src: d4eb407f2dbd
+    text: OpenWrt paket meneceri (opkg).
+  description:
+    src: 5e403e390c6e
+    text: opkg OpenWrt router/firmware mühitlərində ipk paketlərini idarə edir. Masaüstü apt/pacman ekvivalenti
+      deyil; flash yaddaş həcminə və arxitektura məhdudiyyətlərinə diqqət edin.

@@ -1,0 +1,14 @@
+# az translation of commands/whois (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: whois
+status: machine
+strings:
+  summary:
+    src: fbc54e11c4cf
+    text: Domen və IP qeydiyyat məlumatını axtarır.
+  description:
+    src: 6a2e8329c311
+    text: Domenin qeydiyyatçısını, bitmə tarixini və ad serverlərini, ya da IP blokunun kimə məxsus olduğunu
+      göstərir.

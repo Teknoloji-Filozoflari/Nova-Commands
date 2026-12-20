@@ -1,0 +1,14 @@
+# az translation of commands/rustup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: rustup
+status: machine
+strings:
+  summary:
+    src: 859843a90610
+    text: Rust alətlər dəsti quraşdırıcısı/meneceri (rustup).
+  description:
+    src: 037416c81b08
+    text: rustc/cargo kanallarını quraşdırır və idarə edir. Rəsmi yol distributivin rust paketlərindən
+      ayrıdır.

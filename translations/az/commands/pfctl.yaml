@@ -1,0 +1,14 @@
+# az translation of commands/pfctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: pfctl
+status: machine
+strings:
+  summary:
+    src: 910ab08a1fa7
+    text: PF (Packet Filter) idarəetməsi — OpenBSD/FreeBSD.
+  description:
+    src: b34e50be9aad
+    text: pfctl BSD Packet Filter qaydalarını yükləyir/sorğulayır. Linux iptables/nft/ufw-yə **ekvivalent
+      deyil**. -s rules yalnız oxuma üçündür; -f/-d yazma/söndürmə təhlükəlidir — nümunələrə daxil edilməyib.

@@ -1,0 +1,14 @@
+# kk translation of commands/nix-store (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: nix-store
+status: machine
+strings:
+  summary:
+    src: 5647fe26f674
+    text: Nix store-ды (/nix/store) сұрайды және тазалайды.
+  description:
+    src: a41e58f0f82b
+    text: Store жолдарының тәуелділіктері, ағаштары және қоқыс жинау үшін классикалық Nix құралы. Заманауи
+      CLI да `nix store` ішкі командаларын ұсынады.

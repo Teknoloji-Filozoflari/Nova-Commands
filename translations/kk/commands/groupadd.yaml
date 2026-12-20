@@ -1,0 +1,13 @@
+# kk translation of commands/groupadd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: groupadd
+status: machine
+strings:
+  summary:
+    src: dd7e09ed8f9d
+    text: Жаңа топ жасау.
+  description:
+    src: a9382d47a647
+    text: Жүйеге жаңа топ қосады. Пайдаланушыны оған қосу үшін usermod -aG қолданыңыз.

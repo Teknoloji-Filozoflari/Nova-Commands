@@ -1,0 +1,15 @@
+# uz translation of commands/mount (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: mount
+status: machine
+strings:
+  summary:
+    src: a97db5cf5e57
+    text: Fayl tizimini mount qiladi (ulaydi).
+  description:
+    src: efe514a4510f
+    text: Qurilma yoki obrazni katalog daraxtiga ulaydi. Argumentsiz `mount` jadvalni oʻqiydi (xavfsiz).
+      Yozish uchun mount qilish va loop ISO mount qilish ehtiyotkorlikni talab qiladi; notoʻgʻri qurilma
+      yoki opsiyalar tizimni buzishi mumkin.

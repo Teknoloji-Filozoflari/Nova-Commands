@@ -1,0 +1,15 @@
+# kk translation of commands/diskutil (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: diskutil
+status: machine
+strings:
+  summary:
+    src: dc37687eb6e5
+    text: macOS диск / APFS басқару утилитасы.
+  description:
+    src: 1a6cd61827a0
+    text: diskutil томдарды тізімдейді, монтаждайды/басқарады және APFS операцияларын орындайды. eraseDisk
+      деструктивті — мысалдардан алынып тасталған. lsblk/fdisk бүркеншік аты емес. macOS дискілерін тізімдеу
+      үшін diskutil list қолданыңыз.

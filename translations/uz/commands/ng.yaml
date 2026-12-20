@@ -1,0 +1,14 @@
+# uz translation of commands/ng (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: ng
+status: machine
+strings:
+  summary:
+    src: 49b8a48d0100
+    text: Angular CLI (`ng`) — karkas yaratish, ishga tushirish (serve), yigʻish (build).
+  description:
+    src: 97b3074191ca
+    text: Angular loyihalari karkasini yaratadi, dev serverni ishga tushiradi, komponentlar generatsiya
+      qiladi va yigʻadi. Odatda `@angular/cli` npm paketi orqali oʻrnatiladi; tizim paketlari kam uchraydi.

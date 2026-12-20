@@ -1,0 +1,13 @@
+# kk translation of commands/awk (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: awk
+status: machine
+strings:
+  summary:
+    src: 242abcd8c028
+    text: Үлгі бойынша іздеу және мәтін өңдеу тілі.
+  description:
+    src: a274801b5088
+    text: Өрістерге негізделген есептер мен түрлендірулерге арналған қуатты шағын тіл.

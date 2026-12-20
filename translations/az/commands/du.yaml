@@ -1,0 +1,13 @@
+# az translation of commands/du (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: du
+status: machine
+strings:
+  summary:
+    src: 6d1ec33f0b10
+    text: Faylların tutduğu sahəni təxmin edir.
+  description:
+    src: 13e8e237a696
+    text: Fayl/qovluqların istifadə etdiyi sahəni ümumiləşdirir.

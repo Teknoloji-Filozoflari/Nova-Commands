@@ -1,0 +1,16 @@
+# kk translation of concepts/virtualization (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: virtualization
+status: machine
+strings:
+  title:
+    src: cb253c9d185e
+    text: Виртуалдандыру (KVM / libvirt / QEMU)
+  summary:
+    src: 059c4b7c167f
+    text: Гипервизор деңгейлері және virsh/qemu-img — контейнер оркестрациясы емес.
+  intro:
+    src: 0f7827a9b853
+    text: libvirt/virsh және диск бейнесі құралдарына кіріспе; appliance CLI құралдары қамтылмайды.

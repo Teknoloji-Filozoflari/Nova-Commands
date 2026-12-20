@@ -45,7 +45,8 @@ targets. Trust-audit follow-up may bump the digest when warnings/status honesty 
 | `schema_version` | **2** |
 | verification (commands) | verified **26** / reviewed **119** / draft **277** |
 | verification (concepts) | reviewed **1** / draft **30** (no fake `verified`) |
-| `content_sha256` | `92f5356ee8b6844b489f27268de35a4d69e38318384cce613bbfa5ae0aa0f0da` |
+| Translations (az / uz / kk) | headline text 100% — **machine**, not human-reviewed ([coverage](docs/I18N_COVERAGE.md)) |
+| `content_sha256` | `2c5dd4c8568a7a5824b85d1508ef89fb61a54387dfc39141fcff3aae8f63bf54` |
 
 ```mermaid
 pie title Command verification.status (422)
@@ -147,6 +148,7 @@ flowchart LR
 ```
 commands/<category>/<id>.yaml     # source of truth (schema_version: 2)
 concepts/<id>.yaml                # learnable articles (TR/EN)
+translations/<lang>/<kind>/<id>.yaml  # ru/az/uz/kk/tk overlays, merged at build
 tasks/<id>.yaml                   # intent → multi-OS implementations
 profiles/<id>.yaml                # server / role reference collections
 

@@ -1,0 +1,15 @@
+# uz translation of commands/wipefs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: wipefs
+status: machine
+strings:
+  summary:
+    src: 0e25e516570f
+    text: Fayl tizimi/RAID imzolarini koʻrsatish yoki oʻchirish (destruktiv).
+  description:
+    src: 9b1c870ce9fd
+    text: util-linux `wipefs` diskdagi magic satrlarni koʻrsatadi; `-a` ularning barchasini oʻchiradi
+      (EHTIYOT BOʻLING). `-n` / `--no-act` yozmasdan simulyatsiya qiladi. Imzolarni oʻchirish fayl tizimini
+      koʻrinmas qilib, tiklashni qiyinlashtirishi mumkin. Koʻrib chiqilgan.

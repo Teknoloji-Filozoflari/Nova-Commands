@@ -1,0 +1,34 @@
+# kk translation of tasks/security-check-dns-vpn (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: task
+id: security-check-dns-vpn
+status: machine
+strings:
+  name:
+    src: 2463aa42b858
+    text: 8) DNS және VPN беті
+  summary:
+    src: a4985491e841
+    text: Резолвер / DNS күйі; құралдар жоқ болса, VPN-ді na деп белгілеңіз (WireGuard әлі де олқылық).
+  description:
+    src: a5faf9bdc01d
+    text: 'Неге: Уланған/қате DNS маршруттауды бұзады; VPN істен шықса, басқару қолжетімділігі үзілуі
+      мүмкін.
+
+
+      Тексеру тізімі күйлері (Nova жергілікті): unchecked / ok / review / na.
+
+      Мысалдар тек құжаттама үшін — ешқашан автоматты түрде іске қосылмайды.
+
+
+      Платформалар бойынша нақтылық: Linux resolvectl;/etc/resolv.conf; macOS scutil --dns; Windows ipconfig
+      /all;
+
+      BSD /etc/resolv.conf + dig. VPN (wg/wg-quick) банкте әлі олқылық болып қалады — бар болса, тек оқуды
+      таңдаңыз.
+
+
+      Қосымша түзету: resolv/NetworkManager сақтық көшірмесін жасамай DNS-ті тұрақты өзгертпеңіз.
+
+      VPN kill-switch-ті ойланбай қоспаңыз — басқару жолын тексеріңіз.'

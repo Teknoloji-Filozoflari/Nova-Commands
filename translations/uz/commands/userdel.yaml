@@ -1,0 +1,14 @@
+# uz translation of commands/userdel (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: userdel
+status: machine
+strings:
+  summary:
+    src: 5fdbcd43ece2
+    text: Foydalanuvchi hisobini oʻchirish.
+  description:
+    src: fae7941c5e13
+    text: Hisobni foydalanuvchilar bazasidan oʻchiradi; -r uy katalogini ham oʻchiradi — ortga qaytarish
+      qiyin.

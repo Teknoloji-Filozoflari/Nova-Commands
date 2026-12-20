@@ -1,0 +1,14 @@
+# uz translation of commands/shred (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: shred
+status: machine
+strings:
+  summary:
+    src: b65ece986f14
+    text: Tiklashni qiyinlashtirish uchun faylni ustidan yozish.
+  description:
+    src: 34414c5da326
+    text: Fayl mazmunini bir necha marta tasodifiy maʼlumotlar bilan ustidan yozadi. SSD yoki jurnalli
+      fayl tizimlarida (ext4, btrfs) toʻliq kafolat bermaydi.

@@ -1,0 +1,15 @@
+# kk translation of commands/get-help (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: get-help
+status: machine
+strings:
+  summary:
+    src: 2c40eeb99de1
+    text: PowerShell анықтама тақырыптарын көрсетеді.
+  description:
+    src: 23c336224612
+    text: Get-Help cmdlet-тер мен тұжырымдамалық тақырыптар бойынша анықтаманы көрсетеді. Алдымен Update-Help
+      қажет болуы мүмкін. man/--help-пен бірдей емес — PowerShell-ге тән. PowerShell 7+ және Windows PowerShell
+      5.1-де қолжетімді.

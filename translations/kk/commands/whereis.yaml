@@ -1,0 +1,13 @@
+# kk translation of commands/whereis (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: whereis
+status: machine
+strings:
+  summary:
+    src: dc203c2637b6
+    text: Бинарлық файлдарды, бастапқы кодты және man беттерін табу.
+  description:
+    src: a27a7af6cba9
+    text: Стандартты иерархиялардағы бинарлық/бастапқы код/анықтамалық жолдарын көрсетеді.

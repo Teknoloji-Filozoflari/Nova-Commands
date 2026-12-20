@@ -1,0 +1,13 @@
+# uz translation of commands/cd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: cd
+status: machine
+strings:
+  summary:
+    src: 6b1f63c1be0c
+    text: Shell ishchi katalogini oʻzgartiradi (ichki buyruq).
+  description:
+    src: 923f5ee996d7
+    text: Tashqi binar fayl emas; shell’ning ichki buyrugʻi. PATH discovery’da koʻrinmasligi mumkin.

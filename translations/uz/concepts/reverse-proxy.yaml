@@ -1,0 +1,16 @@
+# uz translation of concepts/reverse-proxy (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: concept
+id: reverse-proxy
+status: machine
+strings:
+  title:
+    src: 0a706f3ff6cb
+    text: Reverse proxy va veb-serverlar
+  summary:
+    src: 83e8c64a76c6
+    text: nginx va Caddy roli; TLS va konfiguratsiyani tekshirish odatlari.
+  intro:
+    src: 90f0e2c73b08
+    text: nginx/caddy reverse proxy ni oʻqish va TLS eslatmalari; ACME/certbot hali yetarli yoritilmagan.

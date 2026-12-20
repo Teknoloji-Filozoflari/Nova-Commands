@@ -1,0 +1,17 @@
+# kk translation of concepts/linux-directory-structure (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: linux-directory-structure
+status: machine
+strings:
+  title:
+    src: a9e716433388
+    text: Linux каталог құрылымы
+  summary:
+    src: 0d010394c8ab
+    text: FHS картасы — /, /etc, /home, /var, /usr, /tmp, /opt, /dev, /proc және навигация.
+  intro:
+    src: 867e94eeccb8
+    text: Linux-те бәрі түбірі `/` болатын бір ағашқа ілінеді. Бұл нұсқаулық негізгі каталогтарды, абсолютті/салыстырмалы
+      жолдарды және қауіпсіз зерттеу командаларын үйретеді.

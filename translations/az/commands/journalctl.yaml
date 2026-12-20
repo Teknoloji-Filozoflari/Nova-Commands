@@ -1,0 +1,15 @@
+# az translation of commands/journalctl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: journalctl
+status: machine
+strings:
+  summary:
+    src: 2a060da03015
+    text: systemd jurnalını sorğulayır.
+  description:
+    src: 19d809ebe8f4
+    text: Xidmət və kernel jurnallarını systemd jurnalından oxuyur. Bu, OpenRC/syslog fayl yollarına (/var/log/messages)
+      və ya macOS log-a **ekvivalent deyil**. -p err geniş yayılmış prioritet filtridir; həddən artıq
+      geniş sorğular çox səs-küylü ola bilər.

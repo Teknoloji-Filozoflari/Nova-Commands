@@ -1,0 +1,14 @@
+# az translation of commands/strace (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: strace
+status: machine
+strings:
+  summary:
+    src: 6af950cb10c4
+    text: Sistem çağırışlarını izləyir.
+  description:
+    src: 6ce615f4d780
+    text: Prosesin nüvə ilə necə danışdığını göstərir (open, read, connect…). “Niyə uğursuz oldu?” sualını
+      araşdırmaq üçün faydalıdır.

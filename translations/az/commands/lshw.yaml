@@ -1,0 +1,14 @@
+# az translation of commands/lshw (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: lshw
+status: machine
+strings:
+  summary:
+    src: 0babff2bc7b5
+    text: Ətraflı aparat konfiqurasiyasını siyahılayır.
+  description:
+    src: 82c6fd74cb72
+    text: Bütün aparatı (CPU, yaddaş, disklər, şəbəkə, qrafika) ətraflı siyahılayır; tam məlumat üçün
+      sudo ilə işə salın.

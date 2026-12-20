@@ -1,0 +1,14 @@
+# uz translation of commands/zstd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: zstd
+status: machine
+strings:
+  summary:
+    src: 8f7d6e3d0f89
+    text: Tezkor Zstandard siqish.
+  description:
+    src: aef588559a79
+    text: Shunga yaqin tezlikda gzip dan yaxshiroq siqadi; Arch paketlari va koʻplab zaxiralash vositalari
+      undan foydalanadi. Standart holatda asl faylni saqlab qoladi.

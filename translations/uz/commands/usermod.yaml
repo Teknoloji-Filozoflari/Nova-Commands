@@ -1,0 +1,13 @@
+# uz translation of commands/usermod (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: usermod
+status: machine
+strings:
+  summary:
+    src: 79e284e2ff14
+    text: Foydalanuvchi hisobini oʻzgartirish.
+  description:
+    src: 1ff1cb58999e
+    text: Shell, guruhlar, uy katalogi, bloklash holati va tegishli hisob maydonlarini yangilaydi.

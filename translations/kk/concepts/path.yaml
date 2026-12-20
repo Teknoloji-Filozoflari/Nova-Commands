@@ -1,0 +1,16 @@
+# kk translation of concepts/path (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: concept
+id: path
+status: machine
+strings:
+  title:
+    src: 33cebb189512
+    text: PATH және команданы іздеу
+  summary:
+    src: 90ad8ca604b9
+    text: Shell командаларды қай жерден іздейді; `which`, `type`, `command -v`.
+  intro:
+    src: 97b072943840
+    text: Shell командаларды PATH бойынша іздейді; қай бинарлы файл іске қосылатынын білу өте маңызды.

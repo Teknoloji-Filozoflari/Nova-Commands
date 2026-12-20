@@ -6,6 +6,18 @@ Dates are UTC merge days when known. Digests are `metadata/manifest.json`
 
 ## Unreleased
 
+- Bank translations for Nova's other UI languages. Localized text can now
+  carry `ru` / `az` / `uz` / `kk` / `tk` next to `tr` / `en` in the built
+  catalog (Nova already reads them). Translations live in
+  `translations/<lang>/` overlay files, pinned to the tr/en text they came
+  from, and are merged by `build_catalog.py`; stale ones are skipped. New
+  `scripts/translate_bank.py` (todo / apply), validator checks, per-entry
+  `translations` status and a generated `docs/I18N_COVERAGE.md`. First batch:
+  `name`, `title`, `summary`, `intro` and `description` of every command,
+  concept, task and profile in **az, uz and kk** (1055 strings each), all
+  `status: machine` — not reviewed by a speaker yet. Digest
+  `2c5dd4c8568a7a5824b85d1508ef89fb61a54387dfc39141fcff3aae8f63bf54`.
+
 - 74 everyday Linux commands that were missing from the bank, picked from the
   tldr-pages gap list: text (tr, paste, comm, nl, column, split, tac, base64,
   sha256sum, md5sum, iconv, strings, dos2unix), files (rmdir, realpath,

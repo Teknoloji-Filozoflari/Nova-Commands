@@ -1,0 +1,15 @@
+# az translation of commands/get-winevent (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: get-winevent
+status: machine
+strings:
+  summary:
+    src: 640dee8d582d
+    text: Windows Event Log qeydlərini sorğulayır.
+  description:
+    src: eaa72ea1ad9f
+    text: Get-WinEvent PowerShell-dən Event Viewer / Windows Event Log kanallarını oxuyur. journalctl
+      ləqəbi deyil. Performans üçün FilterHashtable-a üstünlük verin. Bəzi kanallar Administrator tələb
+      edir.

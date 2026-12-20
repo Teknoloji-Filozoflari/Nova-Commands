@@ -1,0 +1,13 @@
+# uz translation of commands/uptime (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: uptime
+status: machine
+strings:
+  summary:
+    src: 013042b33519
+    text: Tizim qancha vaqtdan beri ishlayotganini aytish.
+  description:
+    src: 7755068352e6
+    text: Ishlash vaqti, foydalanuvchilar soni va oʻrtacha yuklamani chiqaradi.

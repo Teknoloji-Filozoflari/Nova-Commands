@@ -1,0 +1,34 @@
+# az translation of tasks/security-check-logs-incident (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: task
+id: security-check-logs-incident
+status: machine
+strings:
+  name:
+    src: d5820d42a48a
+    text: 10) Loglar və insidentə cavab
+  summary:
+    src: f470a9231163
+    text: Auth/xidmət xətalarının yalnız oxuma rejimində nəzərdən keçirilməsi; sübutları qeyd edin — log
+      silinmir.
+  description:
+    src: d75de978bd15
+    text: 'Niyə: Loglardakı erkən siqnallar insidentləri kiçildir; logların silinməsi araşdırmaya zərər
+      verir və sui-istifadəni gizlədə bilər.
+
+
+      Yoxlama siyahısı vəziyyətləri (Nova lokal): unchecked / ok / review / na.
+
+      Nümunələr yalnız sənədləşmə üçündür — heç vaxt avtomatik işə salınmır.
+
+
+      Platforma dürüstlüyü: Linux journalctl; Windows Get-WinEvent; macOS unified `log show`; BSD dmesg/last
+
+      (+ newsyslog konfiqurasiyası — truncate yoxdur). journalctl ≠ log ≠ WinEvent.
+
+
+      İstəyə bağlı düzəliş: Sübutları kopyalayın. Xidmətləri yalnız kök səbəb fərziyyəsindən sonra yenidən
+      başladın. Logları
+
+      truncate etməyin/silməyin.'

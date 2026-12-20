@@ -1,0 +1,13 @@
+# uz translation of commands/tail (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: tail
+status: machine
+strings:
+  summary:
+    src: 3fb99361f56d
+    text: Fayllar oxirini koʻrsatish.
+  description:
+    src: a4d447a8b3c8
+    text: Standart boʻyicha oxirgi 10 satr. -f qoʻshilayotgan maʼlumotlarni kuzatib boradi.

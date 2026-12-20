@@ -1,0 +1,13 @@
+# az translation of commands/cp (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: cp
+status: machine
+strings:
+  summary:
+    src: 0ff2c8f2ff33
+    text: Faylları və qovluqları kopyalayır.
+  description:
+    src: dbaeb708da08
+    text: Mənbələri hədəfə kopyalayır. Qovluqlar üçün adətən -r/-R lazımdır.

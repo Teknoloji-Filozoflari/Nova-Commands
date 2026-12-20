@@ -1,0 +1,14 @@
+# az translation of commands/unshare (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: unshare
+status: machine
+strings:
+  summary:
+    src: 747f636b6367
+    text: Əmri yeni namespace-lərdə icra edir.
+  description:
+    src: 8ff082c412f6
+    text: 'Konteynerlərin tikinti bloku: əmri öz şəbəkə, PID və ya mount görünüşü ilə icra edir. Konteynerlərin
+      necə işlədiyini öyrənmək üçün əladır.'

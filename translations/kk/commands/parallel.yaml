@@ -1,0 +1,14 @@
+# kk translation of commands/parallel (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: parallel
+status: machine
+strings:
+  summary:
+    src: adb12e9f3b16
+    text: Командаларды параллель іске қосады.
+  description:
+    src: 6685c145c465
+    text: GNU parallel тізімнің әр элементі үшін команданы бірнеше ядрода бір уақытта іске қосады. xargs-тың
+      қуаттырақ нұсқасы.

@@ -1,0 +1,13 @@
+# az translation of commands/findmnt (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: findmnt
+status: machine
+strings:
+  summary:
+    src: '337520131041'
+    text: Qoşulmuş fayl sistemlərini siyahıya salır (libmount).
+  description:
+    src: 58be48055fb6
+    text: Xam mount-dan daha aydın ağac/JSON görünüşü; hədəfə və ya mənbəyə görə filtrləyə bilər.

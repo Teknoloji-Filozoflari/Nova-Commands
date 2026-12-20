@@ -1,0 +1,15 @@
+# az translation of commands/ipconfig (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: command
+id: ipconfig
+status: machine
+strings:
+  summary:
+    src: 1bf69198c951
+    text: CMD/Windows IP konfiqurasiyasını göstərir.
+  description:
+    src: 2c916208c467
+    text: ipconfig.exe cmd.exe və PowerShell-dən çağırıla bilən klassik Windows IP konfiqurasiya alətidir.
+      PowerShell Get-NetIPConfiguration və Linux ip ayrıca qeydlərdir — flag-lar ekvivalent deyil. /release
+      və /renew DHCP-yə təsir edir.

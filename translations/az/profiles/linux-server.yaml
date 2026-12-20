@@ -1,0 +1,17 @@
+# az translation of profiles/linux-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: az
+kind: profile
+id: linux-server
+status: machine
+strings:
+  name:
+    src: f736ae1e765f
+    text: Linux server (əsaslar)
+  summary:
+    src: 0f4386d7221b
+    text: 'Ümumi təyinatlı Linux server: xidmətlər, şəbəkə, disk, yeniləmələr, SSH.'
+  description:
+    src: f08088b6bd8b
+    text: İstiqamətləndirici arayış toplusu; əmrləri avtomatik işə salmır. Distribusiyaya xas profillərlə
+      (debian/fedora/arch) birlikdə istifadə edin.

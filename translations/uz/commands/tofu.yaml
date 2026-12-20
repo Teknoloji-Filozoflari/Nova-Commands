@@ -1,0 +1,13 @@
+# uz translation of commands/tofu (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: uz
+kind: command
+id: tofu
+status: machine
+strings:
+  summary:
+    src: 0e69bb730b54
+    text: OpenTofu — ochiq IaC (Terraform bilan mos).
+  description:
+    src: 21eda94aabad
+    text: Terraform forki. plan/apply infratuzilmani oʻzgartiradi. terraform yozuvi bilan bogʻliq.

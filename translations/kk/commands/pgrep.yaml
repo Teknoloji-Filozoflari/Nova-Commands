@@ -1,0 +1,13 @@
+# kk translation of commands/pgrep (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: kk
+kind: command
+id: pgrep
+status: machine
+strings:
+  summary:
+    src: a28d600df087
+    text: Процесс ID-лерін атауы бойынша табу.
+  description:
+    src: 7d3b55daec56
+    text: Атауға немесе үлгіге сәйкес келетін процесс ID-лерін табады; procps-тегі pkill-дің серігі.
