@@ -1,0 +1,16 @@
+# ru translation of commands/nix (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: nix
+status: machine
+strings:
+  summary:
+    src: 894db0a58e46
+    text: Менеджер пакетов Nix (современный CLI).
+  description:
+    src: 6a21065d6e6d
+    text: Nix — декларативный менеджер пакетов, который можно использовать не только в NixOS, но и в других
+      дистрибутивах Linux и в macOS. Современные сценарии строятся вокруг `nix profile`, `nix develop`,
+      `nix run`, `nix build`, `nix flake` и `nix shell`. Не смешивайте устаревшие `nix-env` / классический
+      `nix-shell` с современным CLI.

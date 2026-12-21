@@ -1,0 +1,14 @@
+# tk translation of commands/nmcli (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: nmcli
+status: machine
+strings:
+  summary:
+    src: ab17d16f344c
+    text: NetworkManager buýruk setiri müşderisi.
+  description:
+    src: fe003c067af3
+    text: Wi-Fi/Ethernet-i sanawlamak/birikmek we enjam ýagdaýyny dolandyrmak. Desktop/noutbuk Linux-da
+      giňden ýaýran.

@@ -1,0 +1,13 @@
+# tk translation of commands/pactree (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: pactree
+status: machine
+strings:
+  summary:
+    src: 51724287b426
+    text: Paket garaşlylyk agajyny çyzýar.
+  description:
+    src: 8ed7e5feae58
+    text: Paketiň nämä baglydygyny ýa-da -r bilen oňa nämäniň baglydygyny agaç görnüşinde görkezýär.

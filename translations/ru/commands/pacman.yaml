@@ -1,0 +1,14 @@
+# ru translation of commands/pacman (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: pacman
+status: machine
+strings:
+  summary:
+    src: 41c8c24a4319
+    text: Менеджер пакетов Arch Linux.
+  description:
+    src: 1d1267bfc8a8
+    text: Установка, обновление, удаление и запросы через pacman. Arch — предпочтительная целевая платформа
+      для Nova.

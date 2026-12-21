@@ -1,0 +1,13 @@
+# tk translation of profiles/kubernetes (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: profile
+id: kubernetes
+status: machine
+strings:
+  name:
+    src: c49bfe21bd2d
+    text: Kubernetes düwni / operator
+  summary:
+    src: 09a8c09a6589
+    text: kubectl/helm/crictl gollanmasy; nädogry kontekst töwekgelçiligine seresap boluň.

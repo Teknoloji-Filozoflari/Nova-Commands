@@ -1,0 +1,13 @@
+# ru translation of commands/id (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: id
+status: machine
+strings:
+  summary:
+    src: 9e8e33964cda
+    text: Вывести идентификаторы пользователя и групп.
+  description:
+    src: a88d80ff2388
+    text: Выводит реальные/эффективные идентификаторы пользователя и группы, а также дополнительные группы.

@@ -1,0 +1,15 @@
+# tk translation of commands/mkfs.fat (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: mkfs.fat
+status: machine
+strings:
+  summary:
+    src: 71a62647d3be
+    text: FAT/VFAT faýl ulgamyny döredýär (weýran ediji).
+  description:
+    src: fbede76503c3
+    text: dosfstools `mkfs.fat` (köplenç `mkfs.vfat` bilen şol bir binar faýl) FAT12/16/32 döredýär —
+      USB, ESP we SD kartlar üçin giňden ýaýran. Nädogry enjam maglumatlary pozýar. `-n` bellik belleýär,
+      `-F` FAT ölçegini saýlaýar. Gözden geçirildi, tassyklanmady.

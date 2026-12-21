@@ -1,0 +1,16 @@
+# tk translation of commands/brew (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: brew
+status: machine
+strings:
+  summary:
+    src: 62e78d360be7
+    text: Homebrew paket dolandyryjysy (macOS).
+  description:
+    src: 597e2fef5184
+    text: Homebrew (brew) macOS (we Linuxbrew) üçin ulanyjy giňişliginde işleýän paket dolandyryjysydyr.
+      MacPorts port aýratyn ýazgydyr. Formula bilen cask arasyndaky tapawuda üns beriň; softwareupdate
+      arkaly OS täzelemeleri bilen garyşdyrmaň. Arch ulgamlarynda ulgam paket dolandyryjysy hökmünde pacman-y
+      saýlaň.

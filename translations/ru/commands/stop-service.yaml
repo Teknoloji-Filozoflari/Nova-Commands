@@ -1,0 +1,14 @@
+# ru translation of commands/stop-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: stop-service
+status: machine
+strings:
+  summary:
+    src: 442f65251126
+    text: Останавливает службу Windows.
+  description:
+    src: edc7eeb2b639
+    text: Stop-Service меняет состояние/свойства службы через SCM. Не псевдоним systemctl. Остановка критически
+      важных служб может нарушить сеансы или роли. Требуется UAC.

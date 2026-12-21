@@ -1,0 +1,14 @@
+# ru translation of commands/wc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: wc
+status: machine
+strings:
+  summary:
+    src: 9e4d553a0ce7
+    text: Подсчитать строки, слова и байты.
+  description:
+    src: 182b9c129e91
+    text: Выводит количество переводов строк, слов и байтов/символов; часто используется в конвейерах
+      shell.

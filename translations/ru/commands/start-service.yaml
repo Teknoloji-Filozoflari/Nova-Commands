@@ -1,0 +1,14 @@
+# ru translation of commands/start-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: start-service
+status: machine
+strings:
+  summary:
+    src: 0cc333b761f0
+    text: Запускает службу Windows.
+  description:
+    src: af05fa486056
+    text: Start-Service меняет состояние/свойства службы через SCM. Не псевдоним systemctl. Требуются
+      права администратора (UAC). Проверяйте состояние через Get-Service.

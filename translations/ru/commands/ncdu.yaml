@@ -1,0 +1,14 @@
+# ru translation of commands/ncdu (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: ncdu
+status: machine
+strings:
+  summary:
+    src: 91669c5b7f6d
+    text: Интерактивный анализатор использования диска.
+  description:
+    src: f3f15d1d6ad0
+    text: Сортирует папки по размеру; навигация стрелками, удаление клавишей d. Самый быстрый способ найти,
+      что заполняет диск.

@@ -1,0 +1,17 @@
+# ru translation of tasks/show-public-ip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: show-public-ip
+status: machine
+strings:
+  name:
+    src: 26ede3faba1f
+    text: Показать публичный (WAN) IP-адрес
+  summary:
+    src: 8095cc92a645
+    text: Запросить внешний HTTPS-эндпоинт, чтобы узнать видимый публичный IP.
+  description:
+    src: 62a354b24e5b
+    text: Зависит от сторонних эндпоинтов; учитывайте приватность и ограничения частоты запросов. Не путайте
+      с задачей о локальном IP.

@@ -1,0 +1,14 @@
+# tk translation of commands/xbps-remove (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: xbps-remove
+status: machine
+strings:
+  summary:
+    src: 9c35427d7d2e
+    text: Void Linux XBPS aýyrma guraly.
+  description:
+    src: af7d6a3fd0c1
+    text: xbps-remove paketleri we islege görä baglylyklary/ýetim paketleri aýyrýar. Weýran ediji bolup
+      biler; `-o` bilen ýetim paketleri arassalamak seresaplylyk talap edýär.

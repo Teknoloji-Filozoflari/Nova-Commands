@@ -1,0 +1,13 @@
+# tk translation of commands/chmod (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: chmod
+status: machine
+strings:
+  summary:
+    src: fc92e5ee477c
+    text: Faýl režim bitlerini üýtgedýär.
+  description:
+    src: 2339c613d160
+    text: Rugsatlary simwoliki ýa-da sekizlik görnüşde belleýär. Ýalňyşlyklar elýeterliligi bozup biler.

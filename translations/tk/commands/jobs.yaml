@@ -1,0 +1,14 @@
+# tk translation of commands/jobs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: jobs
+status: machine
+strings:
+  summary:
+    src: 50710db6789e
+    text: Shell-iň fon işlerini sanawlaýar.
+  description:
+    src: 8da415da2f8b
+    text: Bu terminalda & bilen başladan ýa-da Ctrl+Z bilen saklan işleriňizi fg we bg-de ulanmak üçin
+      belgileri bilen görkezýär.

@@ -1,0 +1,13 @@
+# tk translation of commands/rpm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: rpm
+status: machine
+strings:
+  summary:
+    src: 09bc7f1bc277
+    text: RPM paket dolandyryjysy (pes derejeli).
+  description:
+    src: 556bcc5474b1
+    text: Fedora/RHEL maşgalasynda .rpm-i barlamak/gurnamak. Gündelik iş üçin dnf-i saýlaň.

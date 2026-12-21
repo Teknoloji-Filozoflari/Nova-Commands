@@ -1,0 +1,13 @@
+# tk translation of commands/timedatectl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: timedatectl
+status: machine
+strings:
+  summary:
+    src: d1a1995a769b
+    text: Ulgam wagtyny we wagt guşaklygyny dolandyrmak.
+  description:
+    src: 59f2671df8d1
+    text: 'systemd wagt sazlamalary: wagt guşaklygy, NTP sinhronlamasy we RTC.'

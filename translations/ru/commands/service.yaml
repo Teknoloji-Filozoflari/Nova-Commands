@@ -1,0 +1,15 @@
+# ru translation of commands/service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: service
+status: machine
+strings:
+  summary:
+    src: d05b7085be3c
+    text: Управление сервисами rc.d в FreeBSD/NetBSD (не systemd).
+  description:
+    src: 5897ec168691
+    text: service запускает, останавливает и опрашивает скрипты BSD rc.d. Это **не** эквивалент Linux
+      systemctl или OpenBSD rcctl. service -e выводит включённые сервисы; start/stop требуют повышенных
+      прав и могут нарушить работу.

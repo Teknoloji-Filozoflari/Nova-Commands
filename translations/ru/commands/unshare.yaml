@@ -1,0 +1,14 @@
+# ru translation of commands/unshare (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: unshare
+status: machine
+strings:
+  summary:
+    src: 747f636b6367
+    text: Запускает команду в новых пространствах имён.
+  description:
+    src: 8ff082c412f6
+    text: 'Строительный блок контейнеров: запускает команду со своим представлением сети, PID или точек
+      монтирования. Отлично подходит для изучения устройства контейнеров.'

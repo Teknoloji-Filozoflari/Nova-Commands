@@ -1,0 +1,13 @@
+# tk translation of commands/vmstat (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: vmstat
+status: machine
+strings:
+  summary:
+    src: aee5f9dcc280
+    text: Wirtual ýat we CPU statistikasyny habar bermek.
+  description:
+    src: f771386da8a6
+    text: Ulgamyň ýagdaýyny procs, memory, swap, io we cpu sütünleri arkaly jemleýär.

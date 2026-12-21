@@ -1,0 +1,15 @@
+# ru translation of commands/pkg_add (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: pkg_add
+status: machine
+strings:
+  summary:
+    src: 98b0f9bb01e7
+    text: Установщик пакетов OpenBSD (семейство pkg_*).
+  description:
+    src: 3c1410cb851d
+    text: pkg_add в OpenBSD устанавливает официальные пакеты. Это не то же самое, что pkg во FreeBSD или
+      pkgin в NetBSD. Запросы — через pkg_info, удаление — через pkg_delete, это отдельные инструменты;
+      эта запись ориентирована на установку. Лучше примеры только для чтения.

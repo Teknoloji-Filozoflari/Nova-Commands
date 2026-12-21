@@ -1,0 +1,13 @@
+# tk translation of tasks/inspect-routing-table (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: inspect-routing-table
+status: machine
+strings:
+  name:
+    src: f50652880b23
+    text: Marşrutlaşdyrma tablisasyny barlamak
+  summary:
+    src: 96fe203e6f98
+    text: Deslapky marşruty we marşrutlaşdyrma tablisasyny okamak (diňe okamak üçin).

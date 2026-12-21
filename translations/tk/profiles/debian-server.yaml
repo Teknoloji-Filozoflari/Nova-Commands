@@ -1,0 +1,13 @@
+# tk translation of profiles/debian-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: profile
+id: debian-server
+status: machine
+strings:
+  name:
+    src: 92633fb9eb18
+    text: Debian / Ubuntu serweri
+  summary:
+    src: 1bda40d3f650
+    text: 'apt esasly serwer: hyzmatlar, ufw, žurnallar, täzelenmeler.'

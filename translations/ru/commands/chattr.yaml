@@ -1,0 +1,14 @@
+# ru translation of commands/chattr (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: chattr
+status: machine
+strings:
+  summary:
+    src: 179f07d06f75
+    text: Изменяет атрибуты файлов в файловых системах Linux.
+  description:
+    src: ecf063a6a87e
+    text: Устанавливает специальные флаги в файловых системах вроде ext4. Файл с +i (immutable) не может
+      удалить даже root, пока атрибут не снят через -i.

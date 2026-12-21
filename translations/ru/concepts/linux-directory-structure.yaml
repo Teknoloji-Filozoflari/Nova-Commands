@@ -1,0 +1,17 @@
+# ru translation of concepts/linux-directory-structure (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: linux-directory-structure
+status: machine
+strings:
+  title:
+    src: a9e716433388
+    text: Структура каталогов Linux
+  summary:
+    src: 0d010394c8ab
+    text: Карта FHS — /, /etc, /home, /var, /usr, /tmp, /opt, /dev, /proc и навигация.
+  intro:
+    src: 867e94eeccb8
+    text: В Linux всё висит на одном дереве с корнем `/`. Это руководство знакомит с ключевыми каталогами,
+      абсолютными/относительными путями и безопасными командами для исследования.

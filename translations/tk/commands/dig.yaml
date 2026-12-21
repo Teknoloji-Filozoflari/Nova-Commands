@@ -1,0 +1,14 @@
+# tk translation of commands/dig (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: dig
+status: machine
+strings:
+  summary:
+    src: df7324dce2fe
+    text: DNS gözleg guraly (BIND).
+  description:
+    src: '884347748456'
+    text: DNS ýazgylaryny (A, AAAA, MX, TXT we ş.m.) soraýar. Tor näsazlyklaryny anyklamak üçin esasy
+      gural.

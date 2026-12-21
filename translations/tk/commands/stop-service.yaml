@@ -1,0 +1,14 @@
+# tk translation of commands/stop-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: stop-service
+status: machine
+strings:
+  summary:
+    src: 442f65251126
+    text: Windows hyzmatyny saklaýar.
+  description:
+    src: edc7eeb2b639
+    text: Stop-Service SCM arkaly hyzmatyň ýagdaýyny/häsiýetlerini üýtgedýär. systemctl-iň lakamy däl.
+      Möhüm hyzmatlary saklamak sessiýalary ýa-da rollary bozup biler. UAC talap edilýär.

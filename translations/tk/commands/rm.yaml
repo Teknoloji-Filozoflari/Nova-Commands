@@ -1,0 +1,13 @@
+# tk translation of commands/rm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: rm
+status: machine
+strings:
+  summary:
+    src: 5b6cca4ece1c
+    text: Faýllary ýa-da kataloglary aýyrmak.
+  description:
+    src: 3df98153cb82
+    text: Faýllary pozýar. Kataloglar üçin -r gerek. Zibil sebedi ýok — seresap boluň.

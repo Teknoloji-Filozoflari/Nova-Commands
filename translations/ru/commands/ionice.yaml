@@ -1,0 +1,14 @@
+# ru translation of commands/ionice (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: ionice
+status: machine
+strings:
+  summary:
+    src: 7bffeb804a34
+    text: Задаёт приоритет дискового ввода-вывода процесса.
+  description:
+    src: d5e3ddde60be
+    text: 'nice — для CPU, ionice — для диска: не даёт тяжёлым задачам вроде резервного копирования монополизировать
+      диск.'

@@ -1,0 +1,13 @@
+# tk translation of commands/apt-cache (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: apt-cache
+status: machine
+strings:
+  summary:
+    src: 2f5fe79f5473
+    text: Debian/Ubuntu paket metamaglumatlaryny soraýar.
+  description:
+    src: c7f6930ed3a4
+    text: Ýerli apt keşinde gözleýär we wersiýalary hem-de baglylyklary görkezýär. Hiç zady üýtgetmeýär.

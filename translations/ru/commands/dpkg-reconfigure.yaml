@@ -1,0 +1,14 @@
+# ru translation of commands/dpkg-reconfigure (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: dpkg-reconfigure
+status: machine
+strings:
+  summary:
+    src: d973299d4efc
+    text: Повторно задаёт вопросы настройки пакета.
+  description:
+    src: 0fd5967ca570
+    text: 'Заново открывает вопросы debconf, заданные при установке: используется для часового пояса,
+      локали, клавиатуры и подобных настроек.'

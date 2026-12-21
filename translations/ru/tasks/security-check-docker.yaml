@@ -1,0 +1,35 @@
+# ru translation of tasks/security-check-docker (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: security-check-docker
+status: machine
+strings:
+  name:
+    src: 31d4e8f899b1
+    text: 6) Поверхность Docker / контейнеров
+  summary:
+    src: 9f55deab1314
+    text: Запущенные контейнеры, опубликованные порты, флаги privileged — na, если отсутствует.
+  description:
+    src: 71011d9ab93f
+    text: 'Зачем: docker.sock / privileged / сеть хоста могут быть равны риску на уровне хоста.
+
+
+      Состояния чек-листа (локально в Nova): unchecked / ok / review / na.
+
+      Примеры — только документация, никогда не запускаются автоматически.
+
+
+      Честно о платформах: Linux использует docker.service (systemctl); Docker Desktop в Windows/macOS
+      использует тот же
+
+      CLI `docker ps`, но другую модель служб. BSD jails ≠ Docker — отметьте na, если Docker
+
+      отсутствует; проверки jail — отдельный пробел.
+
+
+      Необязательное исправление: уберите ненужный privileged; сделайте резервную копию compose/stack;
+      проверьте поэтапным перезапуском.
+
+      docker rm -f вслепую опасен в продакшене.'

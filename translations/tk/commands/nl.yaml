@@ -1,0 +1,14 @@
+# tk translation of commands/nl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: nl
+status: machine
+strings:
+  summary:
+    src: a046e56e6626
+    text: Faýllaryň setirlerini nomerleýär.
+  description:
+    src: 48db1c826d93
+    text: Faýly setir belgileri bilen çap edýär. Deslapky ýagdaýda boş setirler nomerlenmeýär; -ba her
+      setiri nomerleýär.

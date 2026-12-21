@@ -1,0 +1,17 @@
+# ru translation of concepts/containers-basics (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: containers-basics
+status: machine
+strings:
+  title:
+    src: 78fbafef3665
+    text: Основы контейнеров
+  summary:
+    src: c5e27c6d06ed
+    text: Статус, логи и inspect с docker/podman; честно о различиях сред выполнения.
+  intro:
+    src: c0917759f7f9
+    text: Среды выполнения контейнеров предлагают похожие CLI, но пакеты, имена и установка различаются
+      в зависимости от дистрибутива.

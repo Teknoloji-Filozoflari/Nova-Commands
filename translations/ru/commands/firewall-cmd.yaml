@@ -1,0 +1,14 @@
+# ru translation of commands/firewall-cmd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: firewall-cmd
+status: machine
+strings:
+  summary:
+    src: 941e60dd94cb
+    text: Клиент командной строки firewalld.
+  description:
+    src: 864d061b3d02
+    text: Управляет зонами, сервисами и портами firewalld. Для постоянных изменений нужны --permanent
+      и перезагрузка конфигурации (reload).

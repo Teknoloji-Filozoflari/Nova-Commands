@@ -1,0 +1,13 @@
+# tk translation of profiles/nas-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: profile
+id: nas-server
+status: machine
+strings:
+  name:
+    src: b69845010c7c
+    text: NAS / saklaýyş serweri
+  summary:
+    src: 9415c026bfea
+    text: Disk, paýlaşma we ätiýaçlyk nusgasyna gönükdirilen saklaýyş profili (öndüriji CLI banky däl).

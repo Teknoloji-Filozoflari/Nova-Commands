@@ -1,0 +1,15 @@
+# ru translation of commands/get-process (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: get-process
+status: machine
+strings:
+  summary:
+    src: a0d863a24809
+    text: Выводит список локальных процессов (PowerShell).
+  description:
+    src: f7d5af659aa1
+    text: Get-Process возвращает запущенные процессы в виде объектов. Это не псевдоним ps из Linux — отдельная
+      запись. По назначению похож на Диспетчер задач / tasklist в Windows. PowerShell 7+ и Windows PowerShell
+      5.1.

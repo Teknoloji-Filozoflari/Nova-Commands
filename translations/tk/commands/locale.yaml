@@ -1,0 +1,13 @@
+# tk translation of commands/locale (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: locale
+status: machine
+strings:
+  summary:
+    src: 57865ba9acfd
+    text: Dil we sebit sazlamalaryny görkezýär.
+  description:
+    src: 4bfaf722f597
+    text: LANG we LC_* üýtgeýänleriniň häzirki bahalaryny we ulgamda gurnalan lokallary sanawlaýar.

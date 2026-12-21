@@ -1,0 +1,13 @@
+# tk translation of commands/free (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: free
+status: machine
+strings:
+  summary:
+    src: '758533221140'
+    text: Boş we ulanylýan ýadyň mukdaryny görkezýär.
+  description:
+    src: bc3bda37e2ae
+    text: RAM we swap ulanylyşyny jemleýär; -h adam okap biler ýaly birliklerde çykarýar.

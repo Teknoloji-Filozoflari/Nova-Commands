@@ -46,8 +46,8 @@ dürüstlüğü digest’i güncelleyebilir.
 | `schema_version` | **2** |
 | `verification` (komut) | verified **26** / reviewed **119** / draft **277** |
 | `verification` (konsept) | reviewed **1** / draft **30** (sahte `verified` yok) |
-| Çeviriler (az / uz / kk) | başlık metinleri %100 — **makine çevirisi**, insan incelemesi yok ([kapsam](docs/I18N_COVERAGE.md)) |
-| `content_sha256` | `2c5dd4c8568a7a5824b85d1508ef89fb61a54387dfc39141fcff3aae8f63bf54` |
+| Çeviriler (ru / az / uz / kk / tk) | başlık metinleri %100 — **makine çevirisi**, insan incelemesi yok ([kapsam](docs/I18N_COVERAGE.md)) |
+| `content_sha256` | `92c032febdb4c970e6f4191241a4ac30cc619f37fc50c853e711ab37fb086348` |
 
 ```mermaid
 pie title Komut verification.status (422)

@@ -1,0 +1,15 @@
+# ru translation of commands/get-childitem (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: get-childitem
+status: machine
+strings:
+  summary:
+    src: c35b9f6b7cc2
+    text: Выводит содержимое каталога (PowerShell).
+  description:
+    src: 8a1a0734dce9
+    text: Get-ChildItem выводит файлы и папки; dir/ls — псевдонимы PowerShell. dir из CMD и ls из Linux
+      — отдельные записи, флаги не совпадают один к одному. Для скрытых/системных элементов используйте
+      -Force.

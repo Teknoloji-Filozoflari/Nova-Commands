@@ -1,0 +1,14 @@
+# ru translation of commands/paru (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: paru
+status: machine
+strings:
+  summary:
+    src: b1dfef12ba54
+    text: AUR-помощник поверх pacman.
+  description:
+    src: 8fcd6773ab48
+    text: Собирает и устанавливает пакеты из AUR. Его нет в официальных репозиториях pacman; сторонний
+      инструмент — используйте осторожно.

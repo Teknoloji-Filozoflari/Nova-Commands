@@ -1,0 +1,14 @@
+# ru translation of commands/set-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: set-service
+status: machine
+strings:
+  summary:
+    src: 5468d37484cb
+    text: Изменяет свойства службы Windows.
+  description:
+    src: fa97f37ca338
+    text: Set-Service меняет состояние/свойства службы через SCM. Не псевдоним systemctl. Меняет тип запуска
+      и т. п.; ошибочная настройка сохраняется. Требуется UAC.

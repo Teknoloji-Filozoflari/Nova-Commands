@@ -1,0 +1,14 @@
+# ru translation of commands/tcpdump (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: tcpdump
+status: machine
+strings:
+  summary:
+    src: cad7a62608d2
+    text: Захват пакетов (pcap).
+  description:
+    src: f5c70e2ed89f
+    text: Захватывает и фильтрует пакеты на интерфейсе. Для полноценного использования обычно нужен root.
+      Может содержать чувствительный трафик — храните вывод осторожно.

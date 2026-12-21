@@ -1,0 +1,14 @@
+# tk translation of commands/crontab (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: crontab
+status: machine
+strings:
+  summary:
+    src: aa3705e80616
+    text: Meýilleşdirilen işleri dolandyrýar.
+  description:
+    src: f7e54fc5d540
+    text: Buýruklary bellenen wagtlarda (her gün 03:00-da, her 5 minutdan…) awtomatik işletmek üçin cron
+      tablisaňyzy redaktirleýär.

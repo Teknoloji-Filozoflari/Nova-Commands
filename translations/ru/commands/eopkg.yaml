@@ -1,0 +1,13 @@
+# ru translation of commands/eopkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: eopkg
+status: machine
+strings:
+  summary:
+    src: 2960ccd476bf
+    text: Менеджер пакетов Solus (eopkg).
+  description:
+    src: aae54389083a
+    text: eopkg — менеджер пакетов Solus. Выполняет установку, обновление, поиск и удаление.

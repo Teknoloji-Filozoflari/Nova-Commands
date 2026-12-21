@@ -1,0 +1,13 @@
+# tk translation of commands/gem (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: gem
+status: machine
+strings:
+  summary:
+    src: b6069300c144
+    text: gem — RubyGems paket CLI-y.
+  description:
+    src: d21886b96df9
+    text: Ruby gem-lerini gurnaýar/sanaýar. Taslama baglylyklary üçin bundle-y saýlaň.

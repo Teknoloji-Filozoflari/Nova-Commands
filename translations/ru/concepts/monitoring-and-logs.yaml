@@ -1,0 +1,16 @@
+# ru translation of concepts/monitoring-and-logs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: monitoring-and-logs
+status: machine
+strings:
+  title:
+    src: df5a7ac57f76
+    text: Мониторинг и логи
+  summary:
+    src: df78d83180a5
+    text: journalctl, файлы syslog и использование ресурсов; честное разделение для систем без systemd.
+  intro:
+    src: a8f378da2040
+    text: Чтение логов и мониторинг ресурсов; в Alpine/Void/Gentoo journalctl не используется по умолчанию.

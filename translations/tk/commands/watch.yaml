@@ -1,0 +1,14 @@
+# tk translation of commands/watch (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: watch
+status: machine
+strings:
+  summary:
+    src: ff7b44e7d0c8
+    text: Buýrugy gaýtalap işletmek we çykyşy görkezmek.
+  description:
+    src: d84d58043470
+    text: Gözegçilik üçin buýrugy belli aralykda gaýtadan işledýär. Täsir edýän buýruklar bilen seresap
+      boluň.

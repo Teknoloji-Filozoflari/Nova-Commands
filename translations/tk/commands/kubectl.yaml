@@ -1,0 +1,14 @@
+# tk translation of commands/kubectl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: kubectl
+status: machine
+strings:
+  summary:
+    src: 6e664f7c8b0a
+    text: Kubernetes klasteri üçin CLI.
+  description:
+    src: 7588e2053551
+    text: Resurslary Kubernetes API arkaly dolandyrýar. kubeconfig kontekstine bagly; nädogry kontekst
+      önümçilige (production) täsir edip biler. Mysallar diňe okaýan amallary ileri tutýar.

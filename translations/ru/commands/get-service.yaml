@@ -1,0 +1,15 @@
+# ru translation of commands/get-service (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: get-service
+status: machine
+strings:
+  summary:
+    src: dd960f94a5a6
+    text: Выводит список служб Windows или запрашивает их состояние.
+  description:
+    src: '195273675770'
+    text: Get-Service сообщает состояние служб Windows через SCM. Это не псевдоним systemctl. Для изменения
+      состояния используйте Start/Stop/Restart/Set-Service; большинство операций записи требуют прав администратора
+      (UAC).

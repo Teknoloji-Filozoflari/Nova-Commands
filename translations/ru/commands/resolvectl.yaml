@@ -1,0 +1,13 @@
+# ru translation of commands/resolvectl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: resolvectl
+status: machine
+strings:
+  summary:
+    src: 651fdb1e8482
+    text: Разрешение доменных имён и управление systemd-resolved.
+  description:
+    src: c0b21db1c392
+    text: Просмотр и управление DNS через systemd-resolved, включая настройки для отдельных интерфейсов.

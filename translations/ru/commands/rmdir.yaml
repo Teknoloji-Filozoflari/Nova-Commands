@@ -1,0 +1,14 @@
+# ru translation of commands/rmdir (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: rmdir
+status: machine
+strings:
+  summary:
+    src: 9aa1504f9423
+    text: Удалить пустые каталоги.
+  description:
+    src: 917a271f43dc
+    text: Удаляет только пустые каталоги и завершается с ошибкой, если в каталоге есть содержимое, поэтому
+      безопаснее, чем rm -r.

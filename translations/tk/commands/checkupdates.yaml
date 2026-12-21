@@ -1,0 +1,14 @@
+# tk translation of commands/checkupdates (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: checkupdates
+status: machine
+strings:
+  summary:
+    src: e37ffe359fe6
+    text: Garaşylýan Arch täzelemelerini howpsuz sanap görkezýär.
+  description:
+    src: 1785fdb0da5d
+    text: Maglumatlar bazasynyň wagtlaýyn nusgasyny ulanýar, şonuň üçin pacman -Sy-yň bölekleýin täzeleme
+      howpy bolmazdan täzelenip bilinjek paketleri sanap görkezýär.

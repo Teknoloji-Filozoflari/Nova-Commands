@@ -1,0 +1,14 @@
+# ru translation of commands/prettier (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: prettier
+status: machine
+strings:
+  summary:
+    src: 524ae9341853
+    text: Prettier — форматировщик кода.
+  description:
+    src: d53362b3f3e8
+    text: Форматировщик для многих языков со строгими правилами. Часто запускается локально в проекте
+      через npx prettier.

@@ -1,0 +1,14 @@
+# ru translation of commands/iptables (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: iptables
+status: machine
+strings:
+  summary:
+    src: 733bd084153f
+    text: Устаревшее администрирование netfilter для IPv4.
+  description:
+    src: a5c602e9d3a5
+    text: Всё ещё присутствует во многих системах; на новых установках лучше использовать nft/firewalld.
+      Очистка цепочек может оборвать SSH.

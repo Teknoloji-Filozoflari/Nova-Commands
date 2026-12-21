@@ -27,7 +27,7 @@ from bank_i18n import (  # noqa: E402
 
 TRANSLATE = ROOT / "scripts" / "translate_bank.py"
 HEADLINE = {"name", "title", "summary", "intro", "description"}
-FIRST_BATCH = ("az", "uz", "kk")
+TRANSLATED = ("ru", "az", "uz", "kk", "tk")
 
 
 def _entries() -> dict[str, list[dict]]:
@@ -69,11 +69,11 @@ def test_catalog_has_first_batch_headline_text_with_status() -> None:
     for key in ("commands", "concepts", "tasks", "profiles"):
         for entry in cat[key]:
             status = entry.get("translations") or {}
-            for lang in FIRST_BATCH:
+            for lang in TRANSLATED:
                 assert status.get(lang) in {"machine", "reviewed"}, (key, entry["id"])
             for path, mapping in iter_localized(entry):
                 if path.split("/")[0] in HEADLINE and "/" not in path:
-                    for lang in FIRST_BATCH:
+                    for lang in TRANSLATED:
                         assert mapping.get(lang, "").strip(), (key, entry["id"], path, lang)
 
 
@@ -138,9 +138,9 @@ def test_coverage_doc_is_current() -> None:
     assert actual == expected, "run scripts/build_catalog.py to refresh docs/I18N_COVERAGE.md"
 
 
-@pytest.mark.parametrize("lang", FIRST_BATCH)
+@pytest.mark.parametrize("lang", TRANSLATED)
 def test_script_matches_nova_ui(lang: str) -> None:
-    """az/uz Latin, kk Cyrillic; uz uses U+02BB for oʻ/gʻ, not ASCII quotes."""
+    """az/uz/tk Latin, ru/kk Cyrillic; uz uses U+02BB for oʻ/gʻ, not ASCII quotes."""
     cyr = re.compile(r"[\u0400-\u04FF]")
     texts = [
         s["text"]
@@ -150,7 +150,7 @@ def test_script_matches_nova_ui(lang: str) -> None:
     ]
     assert texts
     plain = [re.sub(r"`[^`\n]+`", "", t) for t in texts]
-    if lang == "kk":
+    if lang in ("ru", "kk"):
         share = sum(bool(cyr.search(t)) for t in plain) / len(plain)
         assert share > 0.95
     else:

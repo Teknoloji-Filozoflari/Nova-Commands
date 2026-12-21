@@ -1,0 +1,13 @@
+# tk translation of commands/mv (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: mv
+status: machine
+strings:
+  summary:
+    src: 085ce1a53dee
+    text: Faýllary we kataloglary göçürýär ýa-da adyny üýtgedýär.
+  description:
+    src: bb9c18ff3f24
+    text: Çeşmäni barmaly ýere göçürýär; şol bir faýl ulgamynda bu adyny üýtgetmekdir.

@@ -1,0 +1,15 @@
+# tk translation of commands/pkgsrc (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: pkgsrc
+status: machine
+strings:
+  summary:
+    src: d98a4d2fc3d0
+    text: NetBSD pkgsrc çeşme paket kolleksiýasy.
+  description:
+    src: 42739e6195ee
+    text: pkgsrc NetBSD gelip çykyşly, göçürip bolýan çeşme paket agajydyr (bmake arkaly). Binar pkgin
+      frontend aýry. FreeBSD Ports ýa-da OpenBSD ports bilen birmeňzeş däl. Weýran ediji gurnama mysallary
+      ýok — diňe maglumat/gözlege gönükdirilen.

@@ -1,0 +1,14 @@
+# tk translation of commands/btop (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: btop
+status: machine
+strings:
+  summary:
+    src: cdf9de03c016
+    text: Grafiki terminal resurs monitory.
+  description:
+    src: eac94a9e19d0
+    text: CPU-ny, ýady, diskleri, tory we prosesleri bir ekranda grafikler bilen görkezýär; htop-a garanyňda
+      has wizual alternatiwa. Syçan bilen işleýär.

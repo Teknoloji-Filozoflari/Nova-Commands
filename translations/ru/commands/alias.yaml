@@ -1,0 +1,14 @@
+# ru translation of commands/alias (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: alias
+status: machine
+strings:
+  summary:
+    src: f5790358dfbc
+    text: Задаёт короткие имена для команд.
+  description:
+    src: 14fb58e2bfae
+    text: Задаёт сокращения для длинных команд. Чтобы сохранить определение, добавьте его в ~/.bashrc
+      или ~/.zshrc.

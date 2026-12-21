@@ -1,0 +1,13 @@
+# ru translation of commands/rm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: rm
+status: machine
+strings:
+  summary:
+    src: 5b6cca4ece1c
+    text: Удалить файлы или каталоги.
+  description:
+    src: 3df98153cb82
+    text: Удаляет файлы. Для каталогов нужен -r. Корзины нет — будьте осторожны.

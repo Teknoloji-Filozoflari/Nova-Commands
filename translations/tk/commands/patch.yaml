@@ -1,0 +1,14 @@
+# tk translation of commands/patch (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: patch
+status: machine
+strings:
+  summary:
+    src: 2e8c10c84f70
+    text: diff çykyşyny faýllara ulanýar.
+  description:
+    src: e001caab5ec5
+    text: unified/context diff-leri çeşme agajyna ulanýar. Nädogry katalog ýa-da ters ulanma faýllary
+      zaýalap biler.

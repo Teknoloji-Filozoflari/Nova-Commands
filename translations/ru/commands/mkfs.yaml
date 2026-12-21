@@ -1,0 +1,15 @@
+# ru translation of commands/mkfs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: mkfs
+status: machine
+strings:
+  summary:
+    src: 09326742c753
+    text: Обёртка для создания файловой системы Linux (разрушительно).
+  description:
+    src: 01c2a66c4ef9
+    text: '`mkfs` из util-linux передаёт работу вспомогательным `mkfs.<type>`. Тип по умолчанию часто
+      ext2; лучше напрямую вызывать `mkfs.ext4` / `mkfs.xfs` / `mkfs.btrfs`. Неверное устройство уничтожает
+      все данные. Запись оставлена в статусе reviewed (не verified) только с жёсткими предупреждениями.'

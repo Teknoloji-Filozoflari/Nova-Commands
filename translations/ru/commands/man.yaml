@@ -1,0 +1,14 @@
+# ru translation of commands/man (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: man
+status: machine
+strings:
+  summary:
+    src: 4cc0c7a4af67
+    text: Показать страницу руководства команды.
+  description:
+    src: 0d2775986f42
+    text: Открывает официальную документацию команды. Поиск внутри — через /, переход к следующему совпадению
+      — n, выход — q.

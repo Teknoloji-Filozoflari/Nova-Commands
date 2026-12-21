@@ -1,0 +1,13 @@
+# ru translation of commands/iostat (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: iostat
+status: machine
+strings:
+  summary:
+    src: 693a86d3f4c4
+    text: Статистика CPU и дискового ввода-вывода.
+  description:
+    src: c0100efbba94
+    text: Из пакета sysstat; сводки чтения/записи по устройствам и загрузки CPU.

@@ -1,0 +1,36 @@
+# tk translation of tasks/security-check-backup-restore (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: security-check-backup-restore
+status: machine
+strings:
+  name:
+    src: 6f2d23460868
+    text: 9) Ätiýaçlyk nusgasyny almak we dikeltmek türgenleşigi
+  summary:
+    src: 1291f6012fd3
+    text: Ätiýaçlyk nusgalary barmy/okalýarmy? Hakyky dikeltmäni gözegçilikdäki gurşawda meýilleşdiriň.
+  description:
+    src: 1859adbf36d3
+    text: 'Näme üçin: Ýok/barlanmadyk ätiýaçlyk nusgalary betbagtçylyk wagtynda işlemeýär; pikirlenmän
+      dikeltmek önümçiligi süpürip biler.
+
+
+      Barlag sanawynyň ýagdaýlary (Nova-da ýerli): unchecked / ok / review / na.
+
+      Mysallar diňe resminama — hiç haçan awtomatik işledilmeýär.
+
+
+      Platforma dogruçyllygy: restic CLI Linux/macOS/Windows/BSD-de birmeňzeş; ýollar/hasap maglumatlary
+
+      OS-a görä tapawutlanýar. Windows wbadmin/VSS bu ýerde doly goldanylmaýar — restic ýok bolsa, na
+      belläň ýa-da
+
+      öz ýoluňyzy resminamalaşdyryň. Mysallarda gizlin maglumat ýok.
+
+
+      Islege bagly düzediş: Türgenleşik: boş staging gurşawyna dikeldiň → nusga faýllar → prod-a degmezden
+      öň
+
+      heşleri deňeşdiriň. Şowsuz bolsa, diňe staging-i pozuň; prod-a degmäň.'

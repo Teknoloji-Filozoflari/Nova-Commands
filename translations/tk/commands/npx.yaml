@@ -1,0 +1,14 @@
+# tk translation of commands/npx (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: npx
+status: machine
+strings:
+  summary:
+    src: f7bd28dfe130
+    text: npm paket işledijisi (bir gezeklik CLI-ler).
+  description:
+    src: 6f486b3bfcd4
+    text: Paketi hemişelik global gurnamany talap etmezden ýerli ýa-da registrden ýükläp işledýär — create-*
+      karkaslary we gural CLI-leri üçin giňden ýaýran. npm bilen bile gelýär.

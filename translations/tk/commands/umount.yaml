@@ -1,0 +1,13 @@
+# tk translation of commands/umount (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: umount
+status: machine
+strings:
+  summary:
+    src: cbf739ccf343
+    text: Faýl ulgamlaryny aýyrmak (unmount).
+  description:
+    src: 9eb0c7abe924
+    text: Mount edilen enjamy/katalogy aýyrýar. Meşgul faýl ulgamlary ret eder (lsof/fuser serediň).

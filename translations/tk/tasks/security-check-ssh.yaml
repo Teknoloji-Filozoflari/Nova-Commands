@@ -1,0 +1,38 @@
+# tk translation of tasks/security-check-ssh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: security-check-ssh
+status: machine
+strings:
+  name:
+    src: 88aef0b3b4d1
+    text: 3) SSH meýdany
+  summary:
+    src: 25df7684aace
+    text: sshd ýagdaýy we hakyky sazlamalar — diňe okamak üçin; parol bilen tanamany pikirlenmän öçürmek
+      ýok.
+  description:
+    src: ccf2b61ec0e9
+    text: 'Näme üçin: SSH-dan gulplanyp galmak hosta girişi kesýär; ilki ikinji sessiýa we konfigurasiýanyň
+      ätiýaçlyk nusgasy gerek.
+
+
+      Barlag sanawynyň ýagdaýlary (Nova-da ýerli): unchecked / ok / review / na.
+
+      Mysallar diňe resminama — hiç haçan awtomatik işledilmeýär.
+
+
+      Platforma dogruçyllygy: Linux-da systemctl uniti distribusiýa görä ssh/sshd; BSD service/rc.d ulanýar;
+      macOS
+
+      Remote Login/launchd ulanýar; Windows Get-Service arkaly OpenSSH Server ulanýar. Olaryň hemmesinde
+      OpenSSH gurnalan bolsa, `sshd -T`
+
+      hiç zat ýazmazdan hakyky sazlamalary çykarýan gural bolup galýar.
+
+
+      Islege bagly düzediş: Konfigurasiýanyň ätiýaçlyk nusgasyny alyň. Üýtgetmelerden soň: sshd -t, hyzmaty
+      reload ediň, ikinji sessiýada barlaň.
+
+      PasswordAuthentication-y öçürmezden öň açar bilen girişiň işleýändigini subut ediň.'

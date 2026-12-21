@@ -1,0 +1,13 @@
+# ru translation of commands/whereis (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: whereis
+status: machine
+strings:
+  summary:
+    src: dc203c2637b6
+    text: Найти исполняемый файл, исходники и man-страницы.
+  description:
+    src: a27a7af6cba9
+    text: Показывает пути к исполняемым файлам, исходникам и руководствам в стандартных иерархиях.

@@ -1,0 +1,14 @@
+# ru translation of commands/pgrep (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: pgrep
+status: machine
+strings:
+  summary:
+    src: a28d600df087
+    text: Найти идентификаторы процессов по имени.
+  description:
+    src: 7d3b55daec56
+    text: Находит идентификаторы процессов, совпадающих с именем или шаблоном; парная к pkill утилита
+      из procps.

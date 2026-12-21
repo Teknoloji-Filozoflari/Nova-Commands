@@ -1,0 +1,15 @@
+# ru translation of commands/fsck (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: fsck
+status: machine
+strings:
+  summary:
+    src: 6490e6cadd58
+    text: Проверка и восстановление файловых систем Linux (фронтенд).
+  description:
+    src: b486912fb24a
+    text: 'util-linux `fsck` передаёт работу `fsck.<type>` (например, e2fsck). Восстановление смонтированной
+      ФС опасно; `-N` только показывает план, `-M` пропускает смонтированные. Неудачное восстановление
+      может привести к потере данных — dangerous. Статус: reviewed, не verified.'

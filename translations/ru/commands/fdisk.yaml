@@ -1,0 +1,13 @@
+# ru translation of commands/fdisk (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: fdisk
+status: machine
+strings:
+  summary:
+    src: 1925a632b610
+    text: Работа с таблицами разделов диска.
+  description:
+    src: 4fc9a8f327ed
+    text: Показывает и редактирует разделы GPT/MBR. Выбор неверного устройства уничтожает данные.

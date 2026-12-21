@@ -1,0 +1,14 @@
+# ru translation of commands/patch (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: patch
+status: machine
+strings:
+  summary:
+    src: 2e8c10c84f70
+    text: Применяет вывод diff к файлам.
+  description:
+    src: e001caab5ec5
+    text: Применяет unified/context diff к дереву исходников. Неверный каталог или обратное применение
+      могут повредить файлы.

@@ -1,0 +1,13 @@
+# tk translation of commands/hostnamectl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: hostnamectl
+status: machine
+strings:
+  summary:
+    src: 922af2ec0db4
+    text: Ulgamyň host ady sazlamalaryny soraýar ýa-da üýtgedýär.
+  description:
+    src: dd3e801c9888
+    text: systemd-hostnamed arkaly hemişelik host ady we korpus (chassis) maglumaty.

@@ -1,0 +1,14 @@
+# ru translation of commands/mkswap (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: mkswap
+status: machine
+strings:
+  summary:
+    src: 05d69b6ed9af
+    text: Настроить область подкачки (swap).
+  description:
+    src: ca213907de95
+    text: Форматирует файл или раздел как swap. При использовании на разделе его данные стираются; обычно
+      достаточно файла подкачки.

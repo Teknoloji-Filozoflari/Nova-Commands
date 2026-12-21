@@ -1,0 +1,14 @@
+# tk translation of commands/pmset (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: pmset
+status: machine
+strings:
+  summary:
+    src: b648f920f851
+    text: macOS energiýa dolandyryş sazlamalary.
+  description:
+    src: 4749b9220e88
+    text: pmset ukyny, gibernasiýany we energiýa profillerini dolandyrýar. Ýazmak sudo talap edýär; nädogry
+      sazlamalar noutbuk batareýasyna we serweriň elýeterliligine täsir edýär.

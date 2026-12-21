@@ -1,0 +1,33 @@
+# ru translation of tasks/security-check-users-sudo (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: security-check-users-sudo
+status: machine
+strings:
+  name:
+    src: 5997564faf7a
+    text: 5) Пользователи и sudo
+  summary:
+    src: a55319998afd
+    text: Кто может входить в систему и использовать sudo — только чтение; без слепой записи в sudoers.
+  description:
+    src: f3d05c8f07ef
+    text: 'Зачем: лишние sudo/NOPASSWD облегчают горизонтальное перемещение; сломанный sudoers может заблокировать
+      вам доступ.
+
+
+      Состояния чек-листа (локально в Nova): unchecked / ok / review / na.
+
+      Примеры — только документация, никогда не запускаются автоматически.
+
+
+      Честно о платформах: Linux getent/sudo/visudo; macOS dscl + sudo; OpenBSD doas (не sudo); в Windows
+
+      нет sudo — Administrators/UAC через whoami /groups. Get-LocalUser пока нет в банке.
+
+
+      Необязательное исправление: редактируйте через visudo/doas.conf; проверяйте синтаксис; держите второй
+      сеанс root. Удаление
+
+      учётных записей здесь не рассматривается.'

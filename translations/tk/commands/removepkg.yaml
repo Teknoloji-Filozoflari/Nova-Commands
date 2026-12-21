@@ -1,0 +1,13 @@
+# tk translation of commands/removepkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: removepkg
+status: machine
+strings:
+  summary:
+    src: a5d1d79a6747
+    text: Slackware pes derejeli paket aýyryjysy.
+  description:
+    src: 10d9b336062c
+    text: removepkg gurnalan Slackware paketini aýyrýar. Baglylyklary seljermeýär; seresaplyk bilen ulanyň.

@@ -1,0 +1,14 @@
+# tk translation of commands/at (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: at
+status: machine
+strings:
+  summary:
+    src: c36f90b50483
+    text: Buýrugy soňrak bir gezek işledýär.
+  description:
+    src: 9cfc1c013721
+    text: Cron gaýtalanýan işler üçin; at bolsa işi berlen wagtda bir gezek işledýär. atd hyzmaty işläp
+      durmalydyr.

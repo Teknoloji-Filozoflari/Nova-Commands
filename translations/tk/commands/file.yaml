@@ -1,0 +1,14 @@
+# tk translation of commands/file (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: file
+status: machine
+strings:
+  summary:
+    src: 2e2943b66c3d
+    text: Faýlyň görnüşini magic arkaly kesgitleýär.
+  description:
+    src: 6c2c78a6a02c
+    text: Görnüşi/MIME-ni giňeltmä däl-de, mazmuna görä çaklaýar. Barlag wagtynda nädogry bellenen faýllary
+      tapmaga kömek edýär.

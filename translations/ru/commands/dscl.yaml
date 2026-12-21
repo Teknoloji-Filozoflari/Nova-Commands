@@ -1,0 +1,14 @@
+# ru translation of commands/dscl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: dscl
+status: machine
+strings:
+  summary:
+    src: ecc3291eebd8
+    text: Командная строка Directory Service (пользователи/узлы).
+  description:
+    src: e6ecb54b9066
+    text: dscl читает и записывает узлы Open Directory и локального каталога. Создание и удаление пользователей
+      может быть деструктивным. Это не модель getent/useradd из Linux.

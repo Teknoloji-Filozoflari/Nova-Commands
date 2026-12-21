@@ -1,0 +1,13 @@
+# tk translation of commands/lsusb (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: lsusb
+status: machine
+strings:
+  summary:
+    src: e262bbe0d3e4
+    text: USB enjamlaryny sanawlaýar.
+  description:
+    src: 9709cea12866
+    text: USB enjam agajyny sanawlaýar; enjam inwentarizasiýasy we näsazlyklary düzetmek üçin peýdaly.

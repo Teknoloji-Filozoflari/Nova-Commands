@@ -1,0 +1,14 @@
+# ru translation of commands/xcrun (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: xcrun
+status: machine
+strings:
+  summary:
+    src: 146accf23fcc
+    text: Запускает / находит инструменты из тулчейна Xcode.
+  description:
+    src: c23ad8146795
+    text: xcrun находит или запускает инструменты в выбранном каталоге Developer (например, xcrun simctl).
+      Используется вместе с xcode-select.

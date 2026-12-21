@@ -1,0 +1,14 @@
+# tk translation of commands/shellcheck (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: shellcheck
+status: machine
+strings:
+  summary:
+    src: bacc41b9717a
+    text: Shell skriptlerindäki ýalňyşlary tapmak.
+  description:
+    src: 05987cf45bc0
+    text: bash/sh skriptlerini işletmezden seljerýär we tirnaksyz üýtgeýänler ýa-da nädogry şertler ýaly
+      ýygy ýalňyşlary düşündirýär.

@@ -1,0 +1,14 @@
+# ru translation of commands/systemd-run (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: systemd-run
+status: machine
+strings:
+  summary:
+    src: 2d5f22022849
+    text: Запускает команду как временный юнит systemd.
+  description:
+    src: 219360541fd6
+    text: Запускает команду в фоне как сервис, с ограничением ресурсов или в заданное время; её логи попадают
+      в journalctl.

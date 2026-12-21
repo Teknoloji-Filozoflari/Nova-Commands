@@ -1,0 +1,15 @@
+# tk translation of commands/mkfs.btrfs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: mkfs.btrfs
+status: machine
+strings:
+  summary:
+    src: 796d885aae2e
+    text: Btrfs faýl ulgamyny döredýär (weýran ediji).
+  description:
+    src: 62a47a9f6b2f
+    text: btrfs-progs `mkfs.btrfs` bir ýa-da birnäçe enjamda Btrfs döredýär. Üstünden ýazmak üçin `-f`
+      gerek. Köp diskli RAID profillerinde (`-d`/`-m`) ýalňyşmak aňsat — nädogry enjam sanawlary maglumatlary
+      ýok edýär. Gözden geçirildi, tassyklanmady.

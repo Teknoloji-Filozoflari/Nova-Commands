@@ -1,0 +1,34 @@
+# ru translation of tasks/security-check-dns-vpn (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: security-check-dns-vpn
+status: machine
+strings:
+  name:
+    src: 2463aa42b858
+    text: 8) Поверхность DNS и VPN
+  summary:
+    src: a4985491e841
+    text: Состояние резолвера / DNS; отметьте VPN как na, если инструментов нет (WireGuard пока пробел).
+  description:
+    src: a5faf9bdc01d
+    text: 'Зачем: отравленный/неверный DNS нарушает маршрутизацию; сбой VPN может отрезать доступ для
+      управления.
+
+
+      Состояния чек-листа (локально в Nova): unchecked / ok / review / na.
+
+      Примеры — только документация, никогда не запускаются автоматически.
+
+
+      Честно о платформах: Linux resolvectl;/etc/resolv.conf; macOS scutil --dns; Windows ipconfig /all;
+
+      BSD /etc/resolv.conf + dig. VPN (wg/wg-quick) остаётся пробелом банка — если есть, предпочтительно
+      только чтение.
+
+
+      Необязательное исправление: не меняйте DNS постоянно без резервной копии resolv/NetworkManager.
+      Не
+
+      включайте kill-switch VPN вслепую — проверьте путь управления.'

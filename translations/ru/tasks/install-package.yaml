@@ -1,0 +1,13 @@
+# ru translation of tasks/install-package (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: install-package
+status: machine
+strings:
+  name:
+    src: 65d275511a06
+    text: Установить пакет
+  summary:
+    src: 21ca7a72b6f7
+    text: Установить пакет по имени пакетным менеджером платформы (примеры с заполнителями).

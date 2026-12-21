@@ -1,0 +1,13 @@
+# ru translation of commands/awk (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: awk
+status: machine
+strings:
+  summary:
+    src: 242abcd8c028
+    text: Язык поиска по шаблонам и обработки текста.
+  description:
+    src: a274801b5088
+    text: Мощный мини-язык для отчётов и преобразований по полям.

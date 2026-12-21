@@ -1,0 +1,13 @@
+# tk translation of commands/zip (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: zip
+status: machine
+strings:
+  summary:
+    src: dd237aefa8fd
+    text: Faýllary ZIP arhiwine gaplaýar we gysýar.
+  description:
+    src: 018c1c777d27
+    text: Windows bilen köplenç paýlaşylýan ZIP arhiwlerini döredýär.

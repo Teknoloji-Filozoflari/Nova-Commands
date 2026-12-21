@@ -1,0 +1,14 @@
+# tk translation of commands/dpkg-reconfigure (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: dpkg-reconfigure
+status: machine
+strings:
+  summary:
+    src: d973299d4efc
+    text: Paketiň konfigurasiýa soraglaryny täzeden berýär.
+  description:
+    src: 0fd5967ca570
+    text: 'Gurnama wagtynda berlen debconf soraglaryny gaýtadan açýar: sagat guşagy, locale, klawiatura
+      we şuňa meňzeş sazlamalar üçin ulanylýar.'

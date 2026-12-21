@@ -1,0 +1,14 @@
+# tk translation of commands/nvim (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: nvim
+status: machine
+strings:
+  summary:
+    src: 72a02f9f5e3e
+    text: Neovim tekst redaktory.
+  description:
+    src: 39508af6a79e
+    text: Vim esasly häzirki zaman redaktor. Terminal ýa-da GUI; programma üpjünçiligini işläp düzmekde
+      giňden ýaýran.

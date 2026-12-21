@@ -1,0 +1,13 @@
+# ru translation of commands/gem (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: gem
+status: machine
+strings:
+  summary:
+    src: b6069300c144
+    text: gem — CLI пакетов RubyGems.
+  description:
+    src: d21886b96df9
+    text: Устанавливает gem-пакеты Ruby и выводит их список. Для зависимостей проекта предпочтителен bundle.

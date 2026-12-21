@@ -6,6 +6,12 @@ Dates are UTC merge days when known. Digests are `metadata/manifest.json`
 
 ## Unreleased
 
+- Bank translations, second batch: the same headline fields (`name`,
+  `title`, `summary`, `intro`, `description`) in **ru and tk** (1055 strings
+  each), all `status: machine`. All five Nova UI languages now have every
+  headline string. Digest
+  `92c032febdb4c970e6f4191241a4ac30cc619f37fc50c853e711ab37fb086348`.
+
 - Bank translations for Nova's other UI languages. Localized text can now
   carry `ru` / `az` / `uz` / `kk` / `tk` next to `tr` / `en` in the built
   catalog (Nova already reads them). Translations live in
@@ -15,7 +21,7 @@ Dates are UTC merge days when known. Digests are `metadata/manifest.json`
   `translations` status and a generated `docs/I18N_COVERAGE.md`. First batch:
   `name`, `title`, `summary`, `intro` and `description` of every command,
   concept, task and profile in **az, uz and kk** (1055 strings each), all
-  `status: machine` — not reviewed by a speaker yet. Digest
+  `status: machine` — not reviewed by a speaker yet (#54). Digest
   `2c5dd4c8568a7a5824b85d1508ef89fb61a54387dfc39141fcff3aae8f63bf54`.
 
 - 74 everyday Linux commands that were missing from the bank, picked from the

@@ -1,0 +1,14 @@
+# tk translation of commands/bcdedit (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: bcdedit
+status: machine
+strings:
+  summary:
+    src: 103dac1e4e3f
+    text: Boot Configuration Data (BCD) redaktory.
+  description:
+    src: eb6ad29c30ab
+    text: bcdedit ýüklenme ýazgylaryny görkezýär/üýtgedýär. Nädogry üýtgetmeler ulgamy ýüklenmez ýagdaýa
+      getirip biler. Administrator hukugy gerek; bu ýazgy diňe görkeziş mysalyny berýär.

@@ -1,0 +1,14 @@
+# ru translation of commands/reboot (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: reboot
+status: machine
+strings:
+  summary:
+    src: fb2eeda16b2c
+    text: Перезагрузить систему.
+  description:
+    src: 51ba3024a7df
+    text: Сразу перезапускает машину. На удалённом сервере сначала подумайте о запущенных задачах и доступе
+      по SSH.

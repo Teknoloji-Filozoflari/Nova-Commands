@@ -1,0 +1,16 @@
+# tk translation of concepts/infrastructure-as-code (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: infrastructure-as-code
+status: machine
+strings:
+  title:
+    src: 6154a9a566da
+    text: Kod görnüşindäki infrastruktura (IaC) we awtomatlaşdyrma
+  summary:
+    src: aa77488636fe
+    text: Terraform bilen Ansible deňeşdirmesi; bulut CLI-leri we gizlin maglumatlary işlemek düzgünleri.
+  intro:
+    src: 511e5895c921
+    text: Terraform/Ansible görnüşli IaC bilen tanyşlyk; flaglar çeşmeli garalama bolup galýar.

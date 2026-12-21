@@ -1,0 +1,14 @@
+# ru translation of commands/pmset (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: pmset
+status: machine
+strings:
+  summary:
+    src: b648f920f851
+    text: Настройки управления питанием macOS.
+  description:
+    src: 4749b9220e88
+    text: pmset управляет сном, гибернацией и профилями питания. Запись требует sudo; неверные настройки
+      влияют на батарею ноутбука и доступность сервера.

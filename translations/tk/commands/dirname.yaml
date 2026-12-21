@@ -1,0 +1,14 @@
+# tk translation of commands/dirname (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: dirname
+status: machine
+strings:
+  summary:
+    src: 7048804991b1
+    text: Ýoluň soňky bölegini aýyrýar.
+  description:
+    src: 02b9e33d9af6
+    text: Ýoluň soňky bölegini aýyrýar we onuň bukjasyny çykarýar. Köplenç skriptiň öz bukjasyny tapmak
+      üçin ulanylýar.

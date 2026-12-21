@@ -1,0 +1,16 @@
+# ru translation of concepts/kubernetes (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: kubernetes
+status: machine
+strings:
+  title:
+    src: 0edff8276b3c
+    text: Kubernetes и оркестрация контейнеров
+  summary:
+    src: ce212ad43fbe
+    text: Инструменты kubectl/Helm/CRI — модель кластера отличается от одного лишь Docker Engine.
+  intro:
+    src: b1db89256653
+    text: Чтение ресурсов кластера с kubectl; имена пакетов helm для дистрибутивов не выдумываются.

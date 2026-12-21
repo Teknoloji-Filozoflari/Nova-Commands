@@ -1,0 +1,13 @@
+# tk translation of commands/mtr (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: mtr
+status: machine
+strings:
+  summary:
+    src: 5b013ad952fe
+    text: traceroute + ping bilelikde.
+  description:
+    src: 1882878ef950
+    text: Ýol boýunça ýitgini/gijikmäni yzygiderli täzeleýär. traceroute we ping-i birleşdirýär.

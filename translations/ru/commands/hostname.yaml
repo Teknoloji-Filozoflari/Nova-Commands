@@ -1,0 +1,13 @@
+# ru translation of commands/hostname (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: hostname
+status: machine
+strings:
+  summary:
+    src: e51b69eaf178
+    text: Показать или задать имя хоста системы.
+  description:
+    src: 088f6a160ae8
+    text: Без аргументов выводит имя; для изменения обычно нужен root.

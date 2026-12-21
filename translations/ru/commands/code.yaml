@@ -1,0 +1,15 @@
+# ru translation of commands/code (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: code
+status: machine
+strings:
+  summary:
+    src: 5744961ee555
+    text: Командная строка Visual Studio Code (`code`).
+  description:
+    src: ac3b29096260
+    text: 'Открывает редактор для файлов/папок, сравнивает файлы, показывает и устанавливает расширения.
+      Команда оболочки добавляется в PATH через «Shell Command: Install ''code''» в VS Code. В Linux Code
+      - OSS (`code`) может отличаться от сборки Microsoft.'

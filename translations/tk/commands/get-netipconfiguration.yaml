@@ -1,0 +1,14 @@
+# tk translation of commands/get-netipconfiguration (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: get-netipconfiguration
+status: machine
+strings:
+  summary:
+    src: d028975c684f
+    text: Windows tor IP konfigurasiýasyny görkezýär.
+  description:
+    src: fd48eaba667e
+    text: PowerShell NetTCPIP cmdlet-i; Linux ip/ifconfig ýa-da CMD ipconfig aliasy däl — aýratyn ýazgylar.
+      Adatça Windows-da Windows PowerShell 5.1 we PowerShell 7+ bilen ulanylýar (NetTCPIP Windows-a mahsus).

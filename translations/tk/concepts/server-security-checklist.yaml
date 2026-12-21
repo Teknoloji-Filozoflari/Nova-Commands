@@ -1,0 +1,17 @@
+# tk translation of concepts/server-security-checklist (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: server-security-checklist
+status: machine
+strings:
+  title:
+    src: 9726ae9e6094
+    text: Serwer howpsuzlyk barlag sanawy
+  summary:
+    src: bb2930fe4623
+    text: Homelab/serwerler üçin 10 tapgyrly, diňe okamak üçin howpsuzlyk barlag yzygiderligi.
+  intro:
+    src: 4f9fb8a3e73b
+    text: Diňe okamak üçin howpsuzlyk barlag sanawynyň tapgyrlary; awtomatik işledilmeýär; ýazmak ýoly
+      ädimleri ýok.

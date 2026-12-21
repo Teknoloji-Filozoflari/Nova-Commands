@@ -1,0 +1,17 @@
+# ru translation of concepts/cloud (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: concept
+id: cloud
+status: machine
+strings:
+  title:
+    src: cd8313f9009d
+    text: CLI облачных провайдеров
+  summary:
+    src: 7f5d60407eb0
+    text: aws, az, gcloud — инструменты уровня управления (control plane); без реальных API-ключей.
+  intro:
+    src: db89a64e615f
+    text: Облачные CLI (например, aws) остаются черновиками со ссылками на источники; имена пакетов в
+      разных дистрибутивах не выдумываются.

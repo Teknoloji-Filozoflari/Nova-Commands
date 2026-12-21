@@ -1,0 +1,13 @@
+# ru translation of commands/hostnamectl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: hostnamectl
+status: machine
+strings:
+  summary:
+    src: 922af2ec0db4
+    text: Запросить или изменить настройки имени хоста системы.
+  description:
+    src: dd3e801c9888
+    text: Постоянное имя хоста и сведения о шасси через systemd-hostnamed.

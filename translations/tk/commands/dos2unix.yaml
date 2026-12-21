@@ -1,0 +1,14 @@
+# tk translation of commands/dos2unix (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: dos2unix
+status: machine
+strings:
+  summary:
+    src: ab278fe6ddb7
+    text: Windows setir soňlaryny Unix görnüşine öwürýär.
+  description:
+    src: 0518860e97a2
+    text: 'CRLF setir soňlaryny LF-e öwürýär; Windows-da ýazylan skriptleriň ''\r: command not found''
+      ýalňyşlygyny düzedýär. Faýly öz ýerinde üýtgedýär.'

@@ -1,0 +1,13 @@
+# ru translation of commands/xargs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: xargs
+status: machine
+strings:
+  summary:
+    src: 7d809b9d6bd4
+    text: Строить командные строки из стандартного ввода.
+  description:
+    src: c011d384b452
+    text: Передаёт вывод find/grep другим командам пакетами. Предпочтительно -0 с разделителями NUL.

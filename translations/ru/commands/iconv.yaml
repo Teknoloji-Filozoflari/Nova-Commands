@@ -1,0 +1,14 @@
+# ru translation of commands/iconv (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: iconv
+status: machine
+strings:
+  summary:
+    src: 8cb92a8b54da
+    text: Преобразование текста между кодировками символов.
+  description:
+    src: 9268ae0da93f
+    text: Используется для преобразования старых файлов в Windows-1254 или ISO-8859-9 (например, турецкого
+      текста) в UTF-8.

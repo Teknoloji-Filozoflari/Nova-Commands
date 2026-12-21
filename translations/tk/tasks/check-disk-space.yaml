@@ -1,0 +1,13 @@
+# tk translation of tasks/check-disk-space (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: check-disk-space
+status: machine
+strings:
+  name:
+    src: c0ac4a3d4e35
+    text: Disk ýerini barlamak
+  summary:
+    src: 556349a13bbb
+    text: df / Get-Volume bilen faýl ulgamynyň boş ýerini görkezmek.

@@ -1,0 +1,14 @@
+# ru translation of commands/flatpak (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: flatpak
+status: machine
+strings:
+  summary:
+    src: bd5f3b181eac
+    text: CLI развёртывания приложений Flatpak.
+  description:
+    src: 4af6990c56a3
+    text: Устанавливает и обновляет изолированные настольные приложения из удалённых репозиториев, например
+      Flathub.

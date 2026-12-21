@@ -1,0 +1,14 @@
+# ru translation of commands/cd (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: cd
+status: machine
+strings:
+  summary:
+    src: 6b1f63c1be0c
+    text: Изменяет рабочий каталог оболочки (встроенная команда).
+  description:
+    src: 923f5ee996d7
+    text: Не внешний бинарный файл, а встроенная команда оболочки. Может отсутствовать в результатах поиска
+      по PATH.

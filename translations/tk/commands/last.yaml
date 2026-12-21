@@ -1,0 +1,14 @@
+# tk translation of commands/last (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: last
+status: machine
+strings:
+  summary:
+    src: 3c1f41473bdb
+    text: Soňky giriş taryhyny görkezýär.
+  description:
+    src: d3f40102ed72
+    text: Geçen girişleri wtmp-den (ýa-da deňeçerinden) sanawlaýar. Şowsuz synanyşyklar üçin aýratyn lastb
+      ulanylýar.

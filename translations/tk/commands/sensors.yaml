@@ -1,0 +1,14 @@
+# tk translation of commands/sensors (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: sensors
+status: machine
+strings:
+  summary:
+    src: 7e05309b27e1
+    text: Enjam temperaturalaryny we wentilýator tizliklerini görkezmek.
+  description:
+    src: 60a793149746
+    text: CPU, GPU we disklerdäki temperatura, wentilýator we naprýaženiýe datçiklerini okaýar. Ilkinji
+      gezek sudo sensors-detect gerek bolup biler.

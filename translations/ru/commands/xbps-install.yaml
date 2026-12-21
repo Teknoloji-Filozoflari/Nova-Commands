@@ -1,0 +1,14 @@
+# ru translation of commands/xbps-install (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: xbps-install
+status: machine
+strings:
+  summary:
+    src: 6bb8520cfd2b
+    text: Инструмент установки XBPS в Void Linux.
+  description:
+    src: 4632def9d648
+    text: xbps-install устанавливает и обновляет пакеты в системе XBPS дистрибутива Void Linux. Для запросов
+      используйте xbps-query, для удаления — xbps-remove.

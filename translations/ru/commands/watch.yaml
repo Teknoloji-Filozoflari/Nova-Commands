@@ -1,0 +1,14 @@
+# ru translation of commands/watch (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: watch
+status: machine
+strings:
+  summary:
+    src: ff7b44e7d0c8
+    text: Повторно запускать команду и показывать вывод.
+  description:
+    src: d84d58043470
+    text: Перезапускает команду с заданным интервалом для наблюдения. Осторожно с командами, имеющими
+      побочные эффекты.

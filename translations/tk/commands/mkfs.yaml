@@ -1,0 +1,15 @@
+# tk translation of commands/mkfs (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: mkfs
+status: machine
+strings:
+  summary:
+    src: 09326742c753
+    text: Linux faýl ulgamyny döretmek üçin frontend (weýran ediji).
+  description:
+    src: 01c2a66c4ef9
+    text: util-linux `mkfs` işi `mkfs.<type>` kömekçilerine geçirýär. Deslapky görnüş köplenç ext2; `mkfs.ext4`
+      / `mkfs.xfs` / `mkfs.btrfs`-i göni çagyrmagy ileri tutuň. Nädogry enjam ähli maglumatlary pozýar.
+      Gözden geçirilen (tassyklanmadyk) ýagdaýda diňe güýçli duýduryşlar bilen saklanýar.

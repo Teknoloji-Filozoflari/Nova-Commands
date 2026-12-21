@@ -1,0 +1,14 @@
+# tk translation of commands/get-content (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: get-content
+status: machine
+strings:
+  summary:
+    src: 26ba705ed791
+    text: Faýlyň mazmunyny okaýar (PowerShell).
+  description:
+    src: 2e6c0cac6d22
+    text: Get-Content setirleýin ýa-da çig mazmuny okaýar (cat/type aliaslary). Linux cat we CMD type
+      aýratyn ýazgylardyr. Uly faýllar üçin -TotalCount / -Tail-i saýlaň.

@@ -1,0 +1,14 @@
+# ru translation of commands/borg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: borg
+status: machine
+strings:
+  summary:
+    src: a20ca9e438d4
+    text: Резервное копирование с дедупликацией BorgBackup.
+  description:
+    src: 52c053d85139
+    text: Borg создаёт сжатые архивы с дедупликацией. `borg create` записывает данные; примеры ограничены
+      info/list.

@@ -1,0 +1,14 @@
+# tk translation of commands/wget (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: wget
+status: machine
+strings:
+  summary:
+    src: 08fe5e878858
+    text: Interaktiw däl tor arkaly ýükläp alyjy.
+  description:
+    src: b61410531a25
+    text: Gaýtadan synanyşmak we aýna nusgasyny almak mümkinçilikleri bilen HTTP/HTTPS/FTP arkaly ýükläp
+      alýar.

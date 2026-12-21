@@ -1,0 +1,14 @@
+# tk translation of commands/update-alternatives (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: update-alternatives
+status: machine
+strings:
+  summary:
+    src: 80272181e352
+    text: Şol bir işi edýän programmalaryň arasynda deslapkysyny saýlaýar.
+  description:
+    src: e2aa456d91ca
+    text: 'Debian alternatiwalar ulgamy: birnäçe programma gurnalan bolsa, editor ýa-da java ýaly umumy
+      adyň haýsy programma görkezýändigini dolandyrýar.'

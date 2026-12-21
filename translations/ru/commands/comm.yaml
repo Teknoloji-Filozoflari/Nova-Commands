@@ -1,0 +1,14 @@
+# ru translation of commands/comm (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: comm
+status: machine
+strings:
+  summary:
+    src: 0042acc23b8e
+    text: Построчно сравнивает два отсортированных файла.
+  description:
+    src: ed2005882422
+    text: 'Выводит три столбца: строки только из файла 1, только из файла 2 и общие для обоих. Входные
+      файлы должны быть предварительно отсортированы.'

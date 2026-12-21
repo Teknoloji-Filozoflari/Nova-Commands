@@ -1,0 +1,13 @@
+# tk translation of commands/export (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: export
+status: machine
+strings:
+  summary:
+    src: 4b5e33fbf665
+    text: Shell üýtgeýänleri üçin eksport atributyny belleýär (içki buýruk).
+  description:
+    src: 9354ae380ff5
+    text: Çagalyk proseslerine görünýän gurşaw üýtgeýänlerini kesgitleýär.

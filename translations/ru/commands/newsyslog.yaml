@@ -1,0 +1,14 @@
+# ru translation of commands/newsyslog (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: newsyslog
+status: machine
+strings:
+  summary:
+    src: 3154fe17f749
+    text: Ротация журналов в BSD (newsyslog.conf).
+  description:
+    src: 5eeb57d367cc
+    text: newsyslog выполняет ротацию файлов журналов во FreeBSD/OpenBSD/NetBSD. logrotate в Linux — отдельный
+      инструмент. Лучше пробные запуски с -n/-v; реальная ротация выполняет запись.

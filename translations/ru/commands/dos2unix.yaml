@@ -1,0 +1,14 @@
+# ru translation of commands/dos2unix (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: dos2unix
+status: machine
+strings:
+  summary:
+    src: ab278fe6ddb7
+    text: Преобразует окончания строк Windows в формат Unix.
+  description:
+    src: 0518860e97a2
+    text: 'Превращает окончания строк CRLF в LF; устраняет ошибку ''\r: command not found'' у скриптов,
+      написанных в Windows. Изменяет файл на месте.'

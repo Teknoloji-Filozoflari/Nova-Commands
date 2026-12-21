@@ -1,0 +1,13 @@
+# tk translation of tasks/inspect-network-interfaces (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: inspect-network-interfaces
+status: machine
+strings:
+  name:
+    src: d907b607c07a
+    text: Tor interfeýslerini barlamak
+  summary:
+    src: ab64b0f4ecca
+    text: Platforma gurallary bilen interfeýs atlaryny, ýagdaýyny we salgylaryny görkezmek.

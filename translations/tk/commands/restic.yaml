@@ -1,0 +1,14 @@
+# tk translation of commands/restic (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: restic
+status: machine
+strings:
+  summary:
+    src: 9fc3e0fe73b3
+    text: Şifrlenen inkremental ätiýaçlyk nusgalar.
+  description:
+    src: acbd99eab86b
+    text: Gaýtalanmalary aýrylan, şifrlenen ätiýaçlyk nusgalar. Repo parolyny we backend hasaba alyş maglumatlaryny
+      gizlin saklaň; mysallarda hakyky gizlin maglumatlar ýok.

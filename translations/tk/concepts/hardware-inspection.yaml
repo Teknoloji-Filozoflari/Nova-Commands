@@ -1,0 +1,16 @@
+# tk translation of concepts/hardware-inspection (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: hardware-inspection
+status: machine
+strings:
+  title:
+    src: 7f0423bd0a85
+    text: Apparat enjamlaryny barlamak
+  summary:
+    src: 5da3ed9486b6
+    text: lscpu, lsblk, lspci we meňzeşleri arkaly diňe okamak üçin apparat maglumatlary.
+  intro:
+    src: ef8c706da2f7
+    text: Apparat maglumatlaryny okaň; firmware/ýüklenme ýazmak ýollary bu gollanmanyň çäginden daşarda.

@@ -1,0 +1,14 @@
+# tk translation of commands/xcrun (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: xcrun
+status: machine
+strings:
+  summary:
+    src: 146accf23fcc
+    text: Xcode gurallar toplumyndan gurallary işledýär / tapýar.
+  description:
+    src: c23ad8146795
+    text: xcrun saýlanan Developer bukjasynyň içindäki gurallary tapýar ýa-da işledýär (mysal üçin xcrun
+      simctl). xcode-select bilen bilelikde ulanylýar.

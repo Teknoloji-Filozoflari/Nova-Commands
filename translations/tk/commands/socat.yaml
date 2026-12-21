@@ -1,0 +1,14 @@
+# tk translation of commands/socat (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: socat
+status: machine
+strings:
+  summary:
+    src: 5013a9e3bd2f
+    text: Iki akymyň arasynda maglumatlary geçirýär.
+  description:
+    src: fe30ac4dc9a0
+    text: 'Ösen nc: TCP, UDP, Unix soketleri, faýllar ýa-da terminallar ýaly iki ahyrky nokadyň arasynda
+      maglumatlary geçirýär. Port ugrukdyrmak we soket barlamak üçin peýdaly.'

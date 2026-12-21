@@ -1,0 +1,14 @@
+# tk translation of commands/nslookup (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: nslookup
+status: machine
+strings:
+  summary:
+    src: 44bce6c056ed
+    text: DNS ýazgylaryny soraýar.
+  description:
+    src: 4ae76357fc3c
+    text: Domeniň IP salgysyny ýa-da IP-niň adyny tapýar. Windows-da hem bar; jikme-jik soraglar üçin
+      dig has gowy.

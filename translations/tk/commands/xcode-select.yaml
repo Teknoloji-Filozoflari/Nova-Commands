@@ -1,0 +1,14 @@
+# tk translation of commands/xcode-select (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: xcode-select
+status: machine
+strings:
+  summary:
+    src: 95b25cbd0404
+    text: Işjeň Xcode / CLT işläp düzüji bukjasyny saýlaýar.
+  description:
+    src: f62c1c593abf
+    text: xcode-select kompilýator gurallarynyň haýsy Developer bukjasyny ulanýandygyny kesgitleýär. xcrun
+      gurallary şol saýlawdan tapýar. Nädogry ýol ýygnamalary (build) bozýar.

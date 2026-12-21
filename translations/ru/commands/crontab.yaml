@@ -1,0 +1,14 @@
+# ru translation of commands/crontab (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: crontab
+status: machine
+strings:
+  summary:
+    src: aa3705e80616
+    text: Управляет запланированными заданиями.
+  description:
+    src: f7e54fc5d540
+    text: Редактирует вашу таблицу cron, чтобы автоматически запускать команды в заданное время (каждый
+      день в 03:00, каждые 5 минут…).

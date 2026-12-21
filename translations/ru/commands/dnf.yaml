@@ -1,0 +1,14 @@
+# ru translation of commands/dnf (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: dnf
+status: machine
+strings:
+  summary:
+    src: fc971a5cbc68
+    text: Менеджер пакетов Fedora/RHEL.
+  description:
+    src: 7fb82dcefaaa
+    text: Менеджер пакетов для семейств Fedora/RHEL; устанавливает, обновляет пакеты и выполняет запросы
+      к репозиториям.

@@ -1,0 +1,14 @@
+# ru translation of commands/tmux (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: tmux
+status: machine
+strings:
+  summary:
+    src: a5b2c6e44934
+    text: Терминальный мультиплексор (сессии/окна/панели).
+  description:
+    src: 8a934f280f86
+    text: Постоянные терминальные сессии, которые переживают обрыв SSH. Распространённая альтернатива
+      screen для работы на серверах.

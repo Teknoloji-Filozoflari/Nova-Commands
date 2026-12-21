@@ -1,0 +1,14 @@
+# tk translation of commands/crictl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: crictl
+status: machine
+strings:
+  summary:
+    src: 56f57e88fbd4
+    text: CRI runtime näsazlyk düzediş CLI-y.
+  description:
+    src: e480e11d8ea5
+    text: Kubernetes CRI (containerd/CRI-O) üçin pes derejeli diagnostika. Gündelik pod dolandyryşy üçin
+      kubectl-i saýlaň.

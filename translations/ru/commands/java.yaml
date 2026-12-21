@@ -1,0 +1,13 @@
+# ru translation of commands/java (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: java
+status: machine
+strings:
+  summary:
+    src: 55d4301b26fb
+    text: Запуск Java-приложений (java).
+  description:
+    src: f77fbf9a822c
+    text: Запускает классы/JAR на JVM. Компиляция — через javac; сборка обычно через mvn/gradle.

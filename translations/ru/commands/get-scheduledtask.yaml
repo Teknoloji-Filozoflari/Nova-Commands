@@ -1,0 +1,15 @@
+# ru translation of commands/get-scheduledtask (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: get-scheduledtask
+status: machine
+strings:
+  summary:
+    src: 3f045756e672
+    text: Выводит список запланированных задач (Планировщик заданий).
+  description:
+    src: 9d09f26feff7
+    text: Get-ScheduledTask выводит задачи Планировщика заданий Windows. schtasks.exe — отдельная запись
+      исполняемого файла. Создание и удаление задач может требовать прав администратора; эта запись посвящена
+      запросам.

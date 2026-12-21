@@ -1,0 +1,14 @@
+# ru translation of commands/installpkg (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: installpkg
+status: machine
+strings:
+  summary:
+    src: 32e5e18eb14c
+    text: Низкоуровневый установщик пакетов Slackware.
+  description:
+    src: c8b818bb7316
+    text: installpkg устанавливает локальный файл пакета .tgz/.txz. Он не разрешает зависимости; для повседневной
+      работы лучше использовать slackpkg.

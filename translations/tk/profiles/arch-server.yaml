@@ -1,0 +1,16 @@
+# tk translation of profiles/arch-server (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: profile
+id: arch-server
+status: machine
+strings:
+  name:
+    src: 533ea23043e2
+    text: Arch Linux serweri
+  summary:
+    src: 5e0d0814e443
+    text: 'pacman-a esaslanýan Arch serweri: yzygiderli (rolling) täzelenmeler, systemd, nft/ufw saýlawlary.'
+  description:
+    src: f9c2054dddaf
+    text: Gurnamak/täzelemek bellikleri pacman-y ileri tutýar (taslamanyň islegi).

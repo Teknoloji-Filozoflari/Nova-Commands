@@ -1,0 +1,14 @@
+# ru translation of commands/usermod (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: usermod
+status: machine
+strings:
+  summary:
+    src: 79e284e2ff14
+    text: Изменить учётную запись пользователя.
+  description:
+    src: 1ff1cb58999e
+    text: Обновляет оболочку, группы, домашний каталог, состояние блокировки и связанные поля учётной
+      записи.

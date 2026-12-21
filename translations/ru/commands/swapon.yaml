@@ -1,0 +1,14 @@
+# ru translation of commands/swapon (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: swapon
+status: machine
+strings:
+  summary:
+    src: c5a60473e3fa
+    text: Включить или показать области подкачки.
+  description:
+    src: 145389e319ec
+    text: Активирует файл или раздел подкачки; --show выводит активную подкачку. Для отключения используйте
+      swapoff.

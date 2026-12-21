@@ -1,0 +1,13 @@
+# tk translation of commands/locate (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: locate
+status: machine
+strings:
+  summary:
+    src: a8bc5a9a2c0d
+    text: Öňünden taýýarlanan maglumat bazasy arkaly faýllary ady boýunça tapýar.
+  description:
+    src: fdbced0f4a53
+    text: updatedb maglumat bazasy arkaly çalt at gözlegi; netijeler köne bolup biler.

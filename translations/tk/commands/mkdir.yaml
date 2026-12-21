@@ -1,0 +1,13 @@
+# tk translation of commands/mkdir (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: mkdir
+status: machine
+strings:
+  summary:
+    src: 6564d43d970b
+    text: Kataloglar döredýär.
+  description:
+    src: 5611d552bcfb
+    text: Kataloglar döredýär. -p zerur bolsa ýokary derejeli ýollary hem döredýär.

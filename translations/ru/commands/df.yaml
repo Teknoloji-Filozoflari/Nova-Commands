@@ -1,0 +1,13 @@
+# ru translation of commands/df (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: df
+status: machine
+strings:
+  summary:
+    src: c6ccff69ca4e
+    text: Показывает использование дискового пространства файловыми системами.
+  description:
+    src: e6eed67aac1c
+    text: Показывает занятое место в смонтированных файловых системах.

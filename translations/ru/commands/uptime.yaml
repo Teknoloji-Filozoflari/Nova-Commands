@@ -1,0 +1,13 @@
+# ru translation of commands/uptime (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: uptime
+status: machine
+strings:
+  summary:
+    src: 013042b33519
+    text: Показать, как долго работает система.
+  description:
+    src: 7755068352e6
+    text: Выводит время работы, число пользователей и средние значения нагрузки.

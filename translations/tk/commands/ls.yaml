@@ -1,0 +1,14 @@
+# tk translation of commands/ls (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: ls
+status: machine
+strings:
+  summary:
+    src: 0df1fd14fdc6
+    text: Katalogyň mazmunyny sanawlaýar.
+  description:
+    src: a524a70ba4ac
+    text: Faýllary we kataloglary sanawlaýar. GNU coreutils wersiýasy uzyn formaty, adam okap bilýän ölçegleri
+      we reňki goldaýar.

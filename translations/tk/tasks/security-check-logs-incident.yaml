@@ -1,0 +1,35 @@
+# tk translation of tasks/security-check-logs-incident (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: task
+id: security-check-logs-incident
+status: machine
+strings:
+  name:
+    src: d5820d42a48a
+    text: 10) Žurnallar we wakalara jogap bermek
+  summary:
+    src: f470a9231163
+    text: Auth/hyzmat ýalňyşlyklaryny diňe okamak üçin gözden geçirmek; subutnamalary belläň — žurnal
+      pozmak ýok.
+  description:
+    src: d75de978bd15
+    text: 'Näme üçin: Žurnallardaky irki alamatlar wakalary kiçeldýär; žurnallary pozmak derňewe zyýan
+      ýetirýär we hyýanatçylygy gizläp biler.
+
+
+      Barlag sanawynyň ýagdaýlary (Nova-da ýerli): unchecked / ok / review / na.
+
+      Mysallar diňe resminama — hiç haçan awtomatik işledilmeýär.
+
+
+      Platforma dogruçyllygy: Linux journalctl; Windows Get-WinEvent; macOS birleşdirilen `log show`;
+      BSD dmesg/last
+
+      (+ newsyslog konfigurasiýasy — truncate ýok). journalctl ≠ log ≠ WinEvent.
+
+
+      Islege bagly düzediş: Subutnamalary göçürip alyň. Hyzmatlary diňe kök sebäbi barada çaklama bolanyndan
+      soň täzeden başladyň. Žurnallary
+
+      truncate/wipe etmäň.'

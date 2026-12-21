@@ -1,0 +1,13 @@
+# ru translation of commands/curl (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: curl
+status: machine
+strings:
+  summary:
+    src: 34c59bc41a53
+    text: Передаёт данные на сервер или с сервера.
+  description:
+    src: 5b3df78b5075
+    text: Клиент для множества протоколов, особенно HTTP(S).

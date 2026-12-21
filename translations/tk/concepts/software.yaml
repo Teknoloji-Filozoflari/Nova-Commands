@@ -1,0 +1,19 @@
+# tk translation of concepts/software (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: concept
+id: software
+status: machine
+strings:
+  title:
+    src: c913e854862c
+    text: Programma üpjünçiligi CLI-leri
+  summary:
+    src: 0650646aa714
+    text: Dünýä derejesinde gurnalýan programma gurallary — diller, frontend/backend, maglumatlar, bulut,
+      redaktorlar, oýunlar.
+  intro:
+    src: 877fd386808e
+    text: Programma üpjünçiligi bölümi — ulgam paket dolandyryjylaryndan (pacman/apt) aýratyn, gurnalýan
+      programma/dil/stack CLI-leriniň öwrediji kartasy. Ugurlar teg + kiçi temalar ulanýar; ecosystem
+      shema meýdany ýok. command_table iň köp 32 setir — giňlik kiçi temalaryň related sanawlarynda saklanýar.

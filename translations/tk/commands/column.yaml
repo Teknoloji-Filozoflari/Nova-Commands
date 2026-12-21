@@ -1,0 +1,14 @@
+# tk translation of commands/column (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: column
+status: machine
+strings:
+  summary:
+    src: b2d8c13106f6
+    text: Girişi deňlenen sütünlere formatlaýar.
+  description:
+    src: dead45543a8e
+    text: Boşluklar ýa-da berlen bölüji bilen bölünen teksti tablisa görnüşinde deňleýär. CSV faýllaryny
+      ýa-da /etc/passwd-i okalýan edýär.

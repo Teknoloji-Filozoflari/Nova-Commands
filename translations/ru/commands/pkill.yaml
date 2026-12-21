@@ -1,0 +1,14 @@
+# ru translation of commands/pkill (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: pkill
+status: machine
+strings:
+  summary:
+    src: d5d270d696d3
+    text: Отправляет сигналы процессам по шаблону имени.
+  description:
+    src: 8216a80ae63d
+    text: Те же селекторы, что у pgrep; отправляет сигнал совпавшим PID. Неудачный шаблон может завершить
+      множество процессов.

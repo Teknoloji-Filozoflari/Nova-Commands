@@ -1,0 +1,14 @@
+# ru translation of commands/checkupdates (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: checkupdates
+status: machine
+strings:
+  summary:
+    src: e37ffe359fe6
+    text: Безопасно показывает ожидающие обновления Arch.
+  description:
+    src: 1785fdb0da5d
+    text: Использует временную копию базы данных, поэтому показывает пакеты для обновления без риска частичного
+      обновления, как у pacman -Sy.

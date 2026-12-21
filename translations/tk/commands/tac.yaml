@@ -1,0 +1,13 @@
+# tk translation of commands/tac (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: tac
+status: machine
+strings:
+  summary:
+    src: 46659a52ac40
+    text: Faýly ters setir tertibinde çap etmek.
+  description:
+    src: 65e00e5da9be
+    text: 'cat-yň tersi: soňky setirden başlap çap edýär. Iň täze log ýazgylaryny ilki görmek üçin amatly.'

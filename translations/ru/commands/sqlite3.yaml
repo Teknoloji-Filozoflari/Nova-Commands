@@ -1,0 +1,13 @@
+# ru translation of commands/sqlite3 (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: sqlite3
+status: machine
+strings:
+  summary:
+    src: 82860448cdbd
+    text: Командная оболочка SQLite.
+  description:
+    src: 2633d6d41992
+    text: Запросы к файловым SQL-базам данных и управление ими. Без серверного процесса; БД в одном файле.

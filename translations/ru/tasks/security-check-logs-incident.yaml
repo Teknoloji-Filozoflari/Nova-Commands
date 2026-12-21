@@ -1,0 +1,34 @@
+# ru translation of tasks/security-check-logs-incident (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: task
+id: security-check-logs-incident
+status: machine
+strings:
+  name:
+    src: d5820d42a48a
+    text: 10) Логи и реагирование на инциденты
+  summary:
+    src: f470a9231163
+    text: Обзор ошибок аутентификации/служб только для чтения; фиксируйте свидетельства — без удаления
+      логов.
+  description:
+    src: d75de978bd15
+    text: 'Зачем: ранние сигналы в логах уменьшают масштаб инцидентов; удаление логов мешает расследованию
+      и может скрыть злоупотребления.
+
+
+      Состояния чек-листа (локально в Nova): unchecked / ok / review / na.
+
+      Примеры — только документация, никогда не запускаются автоматически.
+
+
+      Честно о платформах: Linux journalctl; Windows Get-WinEvent; macOS единый `log show`; BSD dmesg/last
+
+      (+ конфигурация newsyslog — без усечения). journalctl ≠ log ≠ WinEvent.
+
+
+      Необязательное исправление: скопируйте свидетельства. Перезапускайте службы только после гипотезы
+      о первопричине. Не
+
+      усекайте/не стирайте логи.'

@@ -1,0 +1,15 @@
+# tk translation of commands/netsh (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: tk
+kind: command
+id: netsh
+status: machine
+strings:
+  summary:
+    src: 5645dfa309ca
+    text: Windows tor steki konfigurasiýa shell-i.
+  description:
+    src: '948106245948'
+    text: netsh interfeýs, firewall, WLAN we beýleki tor kontekstlerini dolandyrýar. Ýazýan buýruklar
+      Administrator (UAC) talap edýär. Diňe okaýan mysallary ileri tutuň; nädogry kontekst birikmäni kesip
+      biler.

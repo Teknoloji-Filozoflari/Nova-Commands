@@ -1,0 +1,14 @@
+# ru translation of commands/nice (status: machine). Generated strings are keyed by source path;
+# `src` pins the tr/en text each one was translated from (scripts/translate_bank.py).
+lang: ru
+kind: command
+id: nice
+status: machine
+strings:
+  summary:
+    src: f66077c94833
+    text: Запустить команду с изменённым значением niceness.
+  description:
+    src: 7fd2e83720a3
+    text: Запускает процесс с изменённым приоритетом CPU (niceness). Отрицательное значение nice обычно
+      требует root.
