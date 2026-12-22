@@ -12,3 +12,30 @@ strings:
     src: be65cf310970
     text: Показывает и изменяет настройки работающего ядра (/proc/sys). Изменения через -w теряются при
       перезагрузке; для сохранения используйте /etc/sysctl.d/.
+  flags/0/meaning:
+    src: beee48501aeb
+    text: Показать все значения.
+  flags/1/meaning:
+    src: 535d03bee734
+    text: Записать значение.
+  flags/2/meaning:
+    src: 06860bda16f1
+    text: Загрузить настройки из файла.
+  examples/0/title:
+    src: 01759e4bd061
+    text: Прочитать значение
+  examples/0/explanation:
+    src: 34ff5edb81ba
+    text: Показывает значение swappiness.
+  examples/1/title:
+    src: f48c87e95519
+    text: Изменить значение
+  examples/1/explanation:
+    src: f7e6c99ca503
+    text: Включает IP-переадресацию (сбрасывается при перезагрузке).
+  examples/2/title:
+    src: 4da72b49ca6b
+    text: Загрузить постоянные настройки
+  examples/2/explanation:
+    src: 5d918452c577
+    text: Применяет все файлы из /etc/sysctl.d.

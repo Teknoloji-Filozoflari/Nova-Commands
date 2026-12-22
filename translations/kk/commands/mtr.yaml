@@ -11,3 +11,27 @@ strings:
   description:
     src: 1882878ef950
     text: Жол бойындағы жоғалту/кідірісті үздіксіз жаңартады. traceroute мен ping-ті біріктіреді.
+  flags/0/meaning:
+    src: 6d5574e44445
+    text: Есеп режимі (бір реттік).
+  flags/1/meaning:
+    src: 11c23ff59c95
+    text: Циклдер саны.
+  flags/2/meaning:
+    src: a87fa372114e
+    text: DNS шешімінсіз.
+  examples/0/title:
+    src: 16610066d011
+    text: Есеп
+  examples/0/explanation:
+    src: c7390a1038d3
+    text: 5 циклдік мәтіндік есеп (DNS-сіз).
+  examples/1/title:
+    src: 19d7da224ab9
+    text: Үздіксіз бақылау
+  examples/1/output_note:
+    src: 0481e0a7d5dc
+    text: Тікелей толық экранды кестені ашады; шығу үшін q басыңыз.
+  examples/1/explanation:
+    src: f22305108ae7
+    text: Әр секірістегі жоғалтулар мен кідірісті интерактивті экранда тікелей көрсетеді; q шығады.

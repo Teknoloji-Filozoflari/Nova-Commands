@@ -11,3 +11,28 @@ strings:
   description:
     src: 96878f3da301
     text: Bitta faylni siqish; kataloglar daraxti uchun tar -z’ni afzal koʻring.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Siqilgan faylni ochish.
+  flags/1/meaning:
+    src: e6f74fb2cba6
+    text: Kirish fayllarini saqlab qolish (GNU).
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Siqish
+  examples/0/output_note:
+    src: 026e111a23aa
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. big.log.gz yaratiladi; -k big.log ni ham saqlab
+      qoladi.'
+  examples/0/explanation:
+    src: 7da0a11562b9
+    text: big.log.gz yaratadi va manba faylni saqlab qoladi.
+  examples/1/title:
+    src: 4da723d7b179
+    text: Faylni siqilgan holatdan chiqarish
+  examples/1/output_note:
+    src: f00693efbf7b
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. big.log tiklanadi; .gz fayl oʻchiriladi.'
+  examples/1/explanation:
+    src: c19c00e33498
+    text: big.log.gz ni qaytadan big.log ga ochadi.

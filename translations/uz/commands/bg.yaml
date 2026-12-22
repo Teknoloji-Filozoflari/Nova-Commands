@@ -12,3 +12,15 @@ strings:
     src: 1e45e6480535
     text: Ctrl+Z bilan pauza qilingan vazifani fonda davom ettiradi va terminalni boshqa ishlar uchun
       boʻshatadi.
+  examples/0/title:
+    src: 7ef9af2d130e
+    text: Fonda davom ettirish
+  examples/0/explanation:
+    src: 9604d844c846
+    text: Eng soʻnggi toʻxtatilgan vazifani fonda ishga tushiradi.
+  examples/1/title:
+    src: 61beab2f2fef
+    text: Muayyan vazifa
+  examples/1/explanation:
+    src: d3b564d6fc92
+    text: 1-vazifani fonda davom ettiradi.

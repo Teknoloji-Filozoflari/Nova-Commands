@@ -12,3 +12,28 @@ strings:
     src: 923f5ee996d7
     text: Не внешний бинарный файл, а встроенная команда оболочки. Может отсутствовать в результатах поиска
       по PATH.
+  examples/0/title:
+    src: 5721f70c71e8
+    text: Домой
+  examples/0/output_note:
+    src: 3dce2fc5b900
+    text: 'Вывода нет: при успехе команда ничего не печатает. Переходит в домашнюю папку; проверьте с
+      помощью pwd.'
+  examples/0/explanation:
+    src: 4132d8813545
+    text: Переходит в домашний каталог.
+  examples/1/title:
+    src: ab8ed51ddc82
+    text: На уровень выше
+  examples/1/output_note:
+    src: c0c2c523ff8e
+    text: 'Вывода нет: при успехе команда ничего не печатает. Переходит на одну папку выше.'
+  examples/1/explanation:
+    src: c7b6e5001b08
+    text: Поднимается на один уровень.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 9c6b1041afbb
+    text: Меняет папку; cd работает и в PowerShell.

@@ -11,3 +11,21 @@ strings:
   description:
     src: d53362b3f3e8
     text: Çoxdilli, öz qaydalarını tətbiq edən formatlayıcı. Layihəyə lokal npx prettier geniş yayılıb.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 2ed8db6ddf98
+    text: Prettier versiyası.
+  examples/1/title:
+    src: 07eafc69a982
+    text: Yoxla
+  examples/1/explanation:
+    src: e20eed262189
+    text: Formatlamanı yoxlayır.
+  examples/2/title:
+    src: 2f67dd949e3c
+    text: Yaz
+  examples/2/explanation:
+    src: 45bc41a0d834
+    text: Faylları formatlayır.

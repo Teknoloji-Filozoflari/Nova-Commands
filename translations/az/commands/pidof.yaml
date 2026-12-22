@@ -11,3 +11,24 @@ strings:
   description:
     src: cb5a3f4e8b67
     text: Proqramı dəqiq adına görə axtarır və PID-lərini çap edir. Qismən adlar üçün pgrep daha çevikdir.
+  flags/0/meaning:
+    src: 1c6fd169bb7f
+    text: Yalnız bir PID çap edir.
+  examples/0/title:
+    src: 7a6699a9f2f8
+    text: PID tapmaq
+  examples/0/explanation:
+    src: 5f4765b04439
+    text: nginx proseslərinin PID-lərini çap edir.
+  examples/1/title:
+    src: 8243963a78dd
+    text: Tək PID
+  examples/1/explanation:
+    src: 33a8840da669
+    text: Yalnız bir PID qaytarır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 2f550df6f96b
+    text: Prosesin ID-sini verir.

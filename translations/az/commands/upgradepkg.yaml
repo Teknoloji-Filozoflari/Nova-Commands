@@ -12,3 +12,15 @@ strings:
     src: d044b6e6ed7f
     text: upgradepkg quraşdırılmış paketi lokal paket faylından yeniləyir/əvəz edir. Rəsmi repo iş axınları
       üçün slackpkg-a üstünlük verin.
+  flags/0/meaning:
+    src: e0f96ed17929
+    text: Mövcud deyilsə quraşdır.
+  flags/1/meaning:
+    src: 70b241d6a802
+    text: Eyni versiyanı yenidən quraşdır.
+  examples/0/title:
+    src: c2e82b4a469a
+    text: Yenilə
+  examples/0/explanation:
+    src: b826c928a474
+    text: Yerli paket faylı ilə yeniləyir.

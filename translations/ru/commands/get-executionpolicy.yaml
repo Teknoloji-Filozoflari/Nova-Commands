@@ -14,3 +14,12 @@ strings:
       это может требовать прав администратора или переопределяться групповой политикой — эта запись посвящена
       чтению. Области действия в PowerShell 7+ и Windows PowerShell 5.1 могут различаться (CurrentUser
       и MachinePolicy).
+  flags/0/meaning:
+    src: da120adfdd9f
+    text: Показать все области.
+  examples/0/title:
+    src: cdfaedbea533
+    text: Список политик
+  examples/0/explanation:
+    src: 73b56e2e609c
+    text: Показывает значения ExecutionPolicy по областям.

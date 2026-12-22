@@ -12,3 +12,27 @@ strings:
     src: e63b8cad9567
     text: Bulut resurslaryny kod hökmünde dolandyrýar. Stack up/destroy howply bolup biler. Gizlin maglumatlar
       ýok.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Wersiýa.
+  examples/1/title:
+    src: 996da8345021
+    text: Whoami
+  examples/1/explanation:
+    src: 0822306eea5a
+    text: Ulgama giren ulanyjy.
+  examples/2/title:
+    src: 91e4c55f438d
+    text: Deslapky syn
+  examples/2/explanation:
+    src: 7b6200b7d0e5
+    text: Üýtgeşmeleriň deslapky syny.
+  examples/3/title:
+    src: 56ca38f93cf1
+    text: Stack ls
+  examples/3/explanation:
+    src: 434bbbeaf84e
+    text: Stack-leri sanawlaýar.

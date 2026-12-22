@@ -12,3 +12,33 @@ strings:
     src: 8674c8146b61
     text: swift kody işledýär we paketleri (SwiftPM) dolandyrýar. Apple platformalarynda Xcode bilen;
       Linux-da resmi toolchain.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 579a3ac4ac99
+    text: Swift wersiýasy.
+  examples/1/title:
+    src: 25f0e837af9a
+    text: REPL
+  examples/1/explanation:
+    src: 397e67032e35
+    text: Interaktiw REPL.
+  examples/2/title:
+    src: 180000da4298
+    text: Ýygna
+  examples/2/explanation:
+    src: 4b6cf1007fa9
+    text: Paketi ýygnaýar.
+  examples/3/title:
+    src: f908f9583012
+    text: Synag
+  examples/3/explanation:
+    src: a543c547ae2e
+    text: Synaglary işledýär.
+  examples/4/title:
+    src: 3f34ef8e01c0
+    text: Işlet
+  examples/4/explanation:
+    src: 951ebb7c7cc9
+    text: Paketi işledýär.

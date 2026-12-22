@@ -11,3 +11,27 @@ strings:
   description:
     src: 8e50bea2770c
     text: Paketleri composer.json arkaly gurnaýar. Global composer.phar ýa-da distributiw paketi.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 4c259ae35d5d
+    text: Composer wersiýasy.
+  examples/1/title:
+    src: c43b288401bc
+    text: Gurnamak
+  examples/1/explanation:
+    src: 1f33b9d221d4
+    text: Lock faýlyndan gurnaýar.
+  examples/2/title:
+    src: c4908bf8679b
+    text: Require
+  examples/2/explanation:
+    src: 274dbdf38edc
+    text: Paket goşýar.
+  examples/3/title:
+    src: 991cd7b7753b
+    text: Täzelemek
+  examples/3/explanation:
+    src: d04ebc4dff84
+    text: Baglylyklary täzeleýär.

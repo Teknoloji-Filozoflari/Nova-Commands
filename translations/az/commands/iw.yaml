@@ -12,3 +12,21 @@ strings:
     src: 234053d41a2f
     text: Wi-Fi kartının bağlantı vəziyyətini, siqnal gücünü və yaxındakı şəbəkələri göstərir. Skan etmək
       root tələb edir; gündəlik qoşulma üçün nmcli daha asandır.
+  examples/0/title:
+    src: 93fda4a0355f
+    text: Simsiz cihazlar
+  examples/0/explanation:
+    src: 2523e238bab1
+    text: Wi-Fi interfeyslərini siyahılayır.
+  examples/1/title:
+    src: 743a7b73b69a
+    text: Bağlantı vəziyyəti
+  examples/1/explanation:
+    src: 07eee24e90c5
+    text: Qoşulmuş şəbəkəni, siqnalı və bitrate-i göstərir.
+  examples/2/title:
+    src: 461516627f0c
+    text: Şəbəkələri skan et
+  examples/2/explanation:
+    src: 2e09c96161ea
+    text: Yaxınlıqdakı şəbəkələrin adlarını siyahılayır.

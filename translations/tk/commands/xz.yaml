@@ -11,3 +11,24 @@ strings:
   description:
     src: c631cb1ce21f
     text: Ýokary derejeli LZMA2 gysyşy; .tar.xz üçin köplenç tar bilen bilelikde ulanylýar.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Gysylan faýly aç.
+  flags/1/meaning:
+    src: 791de3c30cf5
+    text: Giriş faýlyny sakla.
+  flags/2/meaning:
+    src: 9d623290097f
+    text: Bitewiligi barla.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Gys
+  examples/0/explanation:
+    src: 19bf51d3b41d
+    text: file.tar.xz döredýär; -k çeşme faýly saklaýar.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Gysylany aç
+  examples/1/explanation:
+    src: 94ee1ea142f4
+    text: Açýar we .xz faýly saklaýar.

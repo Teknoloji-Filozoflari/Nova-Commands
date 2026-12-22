@@ -12,3 +12,30 @@ strings:
     src: 92a99d4f6838
     text: pkgin NetBSD pkgsrc binar paketlerini dolandyrýar. pkgsrc çeşme agajy aýry ýazgy. FreeBSD pkg
       ýa-da OpenBSD pkg_add bilen garyşdyrmaň.
+  flags/0/meaning:
+    src: 641a32e59674
+    text: Gözleg.
+  flags/1/meaning:
+    src: b0863791c5a4
+    text: Elýeterli uzakdaky paketler.
+  flags/2/meaning:
+    src: 54ae1c8eb36e
+    text: Gurnalanlary sanawla.
+  flags/3/meaning:
+    src: 168397e947dc
+    text: Indeksi täzele.
+  flags/4/meaning:
+    src: 3e681c694a9a
+    text: Gurnamak.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Gözleg
+  examples/0/explanation:
+    src: cf930fea0eb2
+    text: Binar repozitoriýde nginx-i gözleýär.
+  examples/1/title:
+    src: b9f602557a32
+    text: Gurnalanlary sanawla
+  examples/1/explanation:
+    src: 83b5a46f3da0
+    text: Gurnalan pkgin paketlerini sanawlaýar.

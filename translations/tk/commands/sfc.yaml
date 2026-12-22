@@ -12,3 +12,15 @@ strings:
     src: 84a4611f2f9d
     text: sfc.exe goralýan ulgam faýllaryny skanirleýär/bejerýär. /scannow uzak dowam edýär we administrator
       talap edýär. Köplenç DISM bilen bile ulanylýar; diskpart bilen bulaşdyrmaň.
+  flags/0/meaning:
+    src: 70ef1b390839
+    text: Skanirle we bejermäge synanyş.
+  flags/1/meaning:
+    src: 7d8e1f16f6a9
+    text: Bejermezden barla.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Kömek
+  examples/0/explanation:
+    src: 4102fca09bed
+    text: Sintaksisi görkezýär.

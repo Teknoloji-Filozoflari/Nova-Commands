@@ -12,3 +12,33 @@ strings:
     src: c34cba37438f
     text: Mazmun boýunça salgylanýan ammar arkaly çalt, gaýtalap bolýan gurnamalar. Monorepolar üçin giňden
       ýaýran (pnpm-workspace). npm/Yarn-a alternatiwa; ulgam PM-i däl.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: dc98fad804e3
+    text: pnpm wersiýasyny görkezýär.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Gurnamak
+  examples/1/explanation:
+    src: 11dcc78103f6
+    text: Lockfile boýunça gurnaýar.
+  examples/2/title:
+    src: 6d324923a6bb
+    text: Paket goş
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Garaşlylyk goşýar.
+  examples/3/title:
+    src: d05a1d94d972
+    text: Exec
+  examples/3/explanation:
+    src: e2e23a71839b
+    text: Taslamanyň ýerli binar faýlyny işledýär (npx ýaly).
+  examples/4/title:
+    src: d1dd82570a48
+    text: Skript işlet
+  examples/4/explanation:
+    src: 39966eb68b12
+    text: package.json skriptini işledýär.

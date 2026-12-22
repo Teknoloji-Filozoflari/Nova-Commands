@@ -12,3 +12,24 @@ strings:
     src: 9bae4b25e0d7
     text: Қай процестер диск I/O-мен бос емес екенін көрсетеді. Жиі root қажет; кейбір ядро опциялары
       талап етіледі.
+  flags/0/meaning:
+    src: 0b0285e543ca
+    text: Тек I/O орындап жатқан процестер.
+  flags/1/meaning:
+    src: 77be2ecb83be
+    text: Жинақталған I/O.
+  flags/2/meaning:
+    src: 6221cf8e9811
+    text: Интерактивті емес / batch журналдау.
+  examples/0/title:
+    src: 797e201fae60
+    text: Нақты уақыттағы I/O
+  examples/0/explanation:
+    src: 116dc8042023
+    text: Белсенді I/O бар процестерді тізімдейді.
+  examples/1/title:
+    src: 7ff9b42b670f
+    text: Batch үлгісі
+  examples/1/explanation:
+    src: f0fe66f66489
+    text: Үш жаңарту, batch шығысы.

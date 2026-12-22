@@ -11,3 +11,15 @@ strings:
   description:
     src: 3325af68fa50
     text: GNU Privacy Guard для шифрования, подписи и проверки данных и ключей.
+  examples/0/title:
+    src: bfbcc71250ee
+    text: Список ключей
+  examples/0/explanation:
+    src: f380678b87f5
+    text: Выводит открытые ключи.
+  examples/1/title:
+    src: 552e1d4edbfb
+    text: Проверить подпись файла
+  examples/1/explanation:
+    src: 24bb3f2d26d6
+    text: Проверяет, что загруженный файл подписан ключом издателя.

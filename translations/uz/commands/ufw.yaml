@@ -12,3 +12,27 @@ strings:
     src: 286d8072ecbf
     text: Ubuntu tizimida keng tarqalgan oddiy firewall interfeysi. enable/default notoʻgʻri sozlansa,
       tizimga kira olmay qolishingiz mumkin; avval status ni tekshiring.
+  flags/0/meaning:
+    src: ab20b3771fbf
+    text: Holat (subbuyruq).
+  flags/1/meaning:
+    src: 77be12214898
+    text: Firewallʼni yoqish.
+  flags/2/meaning:
+    src: 290c1b2fc754
+    text: Taqiqlash qoidasi.
+  flags/3/meaning:
+    src: b4b9f08cc45f
+    text: Ruxsat qoidasi.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Holat
+  examples/0/explanation:
+    src: 0499f495d4cc
+    text: Faol qoidalar va standart sozlamalarni koʻrsatadi.
+  examples/1/title:
+    src: 9622fcf584ae
+    text: Ilova profillari
+  examples/1/explanation:
+    src: d1a717f1351d
+    text: Maʼlum ilova profillari.

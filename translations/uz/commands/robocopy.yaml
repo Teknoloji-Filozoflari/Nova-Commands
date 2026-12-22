@@ -12,3 +12,18 @@ strings:
     src: 6ce9536e1296
     text: robocopy katta hajmdagi va atributlarni hisobga oluvchi nusxalash uchun moʻljallangan. rsync
       taxallusi emas. Notoʻgʻri /MIR manzillari fayllarni oʻchirib yuborishi mumkin — ehtiyot boʻling.
+  flags/0/meaning:
+    src: 995bf9ee9454
+    text: Quyi kataloglar, boʻshlari ham.
+  flags/1/meaning:
+    src: 7ccd4dbd6e9e
+    text: Koʻzgu nusxa (ortiqchalarini oʻchiradi — xavfli).
+  flags/2/meaning:
+    src: ba1387c7d53f
+    text: Faqat roʻyxat, nusxalamaydi (sinov rejimi).
+  examples/0/title:
+    src: 9bfa8bd0cfb0
+    text: Sinov rejimi
+  examples/0/explanation:
+    src: dcf0917ecb07
+    text: Nima nusxalanishini roʻyxatlaydi; hech narsa yozmaydi.

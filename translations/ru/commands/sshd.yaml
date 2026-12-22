@@ -12,3 +12,24 @@ strings:
     src: 50c38c2bdf21
     text: Сервер удалённого входа. Обычно управляется через systemctl; `sshd -t` / `sshd -T` — проверка/вывод
       конфигурации только для чтения (без записи).
+  flags/0/meaning:
+    src: 548a99d96ba0
+    text: Проверить конфигурацию и выйти.
+  flags/1/meaning:
+    src: 950d204c5988
+    text: Вывести действующую конфигурацию.
+  flags/2/meaning:
+    src: 378e079e2887
+    text: Альтернативный файл конфигурации.
+  examples/0/title:
+    src: 2dd7848a4163
+    text: Проверка конфигурации
+  examples/0/explanation:
+    src: 3cc86ba86b39
+    text: Проверяет синтаксис sshd_config.
+  examples/1/title:
+    src: f759452d9afc
+    text: Действующие настройки
+  examples/1/explanation:
+    src: 1d0d5fb4c7f3
+    text: Вывод (только чтение) настроек, связанных с аутентификацией.

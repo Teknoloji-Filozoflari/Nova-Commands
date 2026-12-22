@@ -11,3 +11,18 @@ strings:
   description:
     src: 8d6a1092885b
     text: Показывает сообщения загрузки и драйверов; в некоторых системах могут потребоваться привилегии.
+  flags/0/meaning:
+    src: 602be50e52a8
+    text: Временные метки в удобочитаемом виде.
+  examples/0/title:
+    src: c890c166b532
+    text: Последние сообщения
+  examples/0/explanation:
+    src: cad9bfaf4321
+    text: Последние сообщения ядра.
+  examples/1/title:
+    src: 73e54eba877e
+    text: Показать только ошибки
+  examples/1/explanation:
+    src: 61b7e55727eb
+    text: Отбирает из сообщений ядра только ошибки и предупреждения.

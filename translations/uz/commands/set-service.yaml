@@ -12,3 +12,9 @@ strings:
     src: fa97f37ca338
     text: Set-Service xizmat holati/xususiyatlarini SCM orqali oʻzgartiradi. systemctl taxallusi emas.
       Ishga tushish turi va h.k.ni oʻzgartiradi; notoʻgʻri sozlama saqlanib qoladi. UAC talab qilinadi.
+  examples/0/title:
+    src: '216874580964'
+    text: Xavfsiz misol (nomni oʻzgartiring)
+  examples/0/explanation:
+    src: fc7ad7051760
+    text: -WhatIf bilan natijani taqlid qiladi; haqiqiy oʻzgarish kiritmaydi.

@@ -12,3 +12,15 @@ strings:
     src: 1dd88d36e296
     text: Упаковывает и устанавливает приложения Kubernetes с помощью charts. Операции, изменяющие кластер,
       требуют осторожности или опасны; примеры ограничены version/list.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: c329b429356c
+    text: Версия клиента Helm.
+  examples/1/title:
+    src: bab6cd09b177
+    text: Список релизов
+  examples/1/explanation:
+    src: f1a0d21c56bc
+    text: Релизы во всех пространствах имён (нужен доступ к кластеру).

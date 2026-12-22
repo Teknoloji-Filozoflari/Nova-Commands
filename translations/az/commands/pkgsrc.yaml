@@ -13,3 +13,15 @@ strings:
     text: pkgsrc NetBSD mənşəli portativ mənbə paket ağacıdır (bmake vasitəsilə). Binary pkgin frontend-i
       ayrıdır. FreeBSD Ports və ya OpenBSD ports ilə eyni deyil. Dağıdıcı quraşdırma nümunələri yoxdur
       — yalnız məlumat/axtarış yönümlüdür.
+  examples/0/title:
+    src: 83054245d6a4
+    text: Ağacın olub-olmadığını yoxla
+  examples/0/explanation:
+    src: 2e061348a4b8
+    text: pkgsrc kök qovluğunun mövcud olub-olmadığını yoxlayır.
+  examples/1/title:
+    src: e8f6bd3d17b7
+    text: Kateqoriyanı siyahıla
+  examples/1/explanation:
+    src: 319cbab75a38
+    text: Nümunə kateqoriyanın başlanğıcını siyahılayır (ağac yoxdursa boşdur).

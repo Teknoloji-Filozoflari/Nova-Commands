@@ -12,3 +12,33 @@ strings:
     src: 95b0c6d03144
     text: İcazə bayraqları və daxili alətlər dəsti olan Node alternativi runtime. npm uyğunluğu versiyadan
       asılı olaraq dəyişir.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 57655a26edbe
+    text: Deno versiyası.
+  examples/1/title:
+    src: 3f34ef8e01c0
+    text: İşə sal
+  examples/1/explanation:
+    src: 62d948098af8
+    text: Skripti işə salır (icazə soruşa bilər).
+  examples/2/title:
+    src: 11ea047e8955
+    text: İcazəli işə salma
+  examples/2/explanation:
+    src: bd23f8ff5cac
+    text: Şəbəkə icazəsi ilə işə salır.
+  examples/3/title:
+    src: a8f88a25bd32
+    text: Fmt
+  examples/3/explanation:
+    src: 7de0276f5ba3
+    text: Kodu formatlayır.
+  examples/4/title:
+    src: f908f9583012
+    text: Test
+  examples/4/explanation:
+    src: a543c547ae2e
+    text: Testləri işə salır.

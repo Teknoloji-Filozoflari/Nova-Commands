@@ -12,3 +12,18 @@ strings:
     src: 6ce9536e1296
     text: robocopy үлкен және атрибуттарды ескеретін көшірулерге арналған. rsync-тің бүркеншік аты емес.
       Қате /MIR мақсаттары файлдарды жоюы мүмкін — абай болыңыз.
+  flags/0/meaning:
+    src: 995bf9ee9454
+    text: Ішкі каталогтар, бостарын қоса.
+  flags/1/meaning:
+    src: 7ccd4dbd6e9e
+    text: Айналы көшіру (артықтарын жояды — қауіпті).
+  flags/2/meaning:
+    src: ba1387c7d53f
+    text: Тек тізімдеу, көшірмеу (dry run).
+  examples/0/title:
+    src: 9bfa8bd0cfb0
+    text: Сынақ іске қосу (dry run)
+  examples/0/explanation:
+    src: dcf0917ecb07
+    text: Не көшірілетінін тізімдейді; ештеңе жазбайды.

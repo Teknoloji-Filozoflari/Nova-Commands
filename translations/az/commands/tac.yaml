@@ -12,3 +12,21 @@ strings:
     src: 65e00e5da9be
     text: 'cat-in əksi: sonuncu sətirdən başlayaraq çap edir. Ən yeni log qeydlərini əvvəlcə görmək üçün
       əlverişlidir.'
+  examples/0/title:
+    src: 292b478db5f9
+    text: Tərsinə çap et
+  examples/0/explanation:
+    src: c9cb4259f473
+    text: Sonuncu sətir birinci gəlir.
+  examples/1/title:
+    src: dd82149e28f4
+    text: Çıxışı tərsinə çevir
+  examples/1/explanation:
+    src: 16015756bfee
+    text: Ən son əmrləri yuxarıda göstərir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: d0c6b3226048
+    text: Sətirləri massivə oxuyur və onu tərsinə çevirir.

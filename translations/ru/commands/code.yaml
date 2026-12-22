@@ -13,3 +13,39 @@ strings:
     text: 'Открывает редактор для файлов/папок, сравнивает файлы, показывает и устанавливает расширения.
       Команда оболочки добавляется в PATH через «Shell Command: Install ''code''» в VS Code. В Linux Code
       - OSS (`code`) может отличаться от сборки Microsoft.'
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 3dd9ad09830f
+    text: Выводит сведения о версии VS Code.
+  examples/1/title:
+    src: a02f84a1936a
+    text: Открыть папку
+  examples/1/explanation:
+    src: 6ac7410b6f6a
+    text: Открывает текущий каталог в редакторе.
+  examples/2/title:
+    src: 132d7bc05d3f
+    text: Открыть файл
+  examples/2/explanation:
+    src: fd6d0b3dc710
+    text: Открывает указанный файл.
+  examples/3/title:
+    src: b8a3637e1df4
+    text: Сравнение
+  examples/3/explanation:
+    src: ce65ef92f194
+    text: Сравнивает два файла бок о бок.
+  examples/4/title:
+    src: b26f93722e34
+    text: Список расширений
+  examples/4/explanation:
+    src: aefbc52be7b7
+    text: Выводит id установленных расширений.
+  examples/5/title:
+    src: a185a8b15a63
+    text: Установить расширение
+  examples/5/explanation:
+    src: 8db4007769ee
+    text: Устанавливает расширение из маркетплейса (нужна сеть).

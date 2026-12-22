@@ -11,3 +11,27 @@ strings:
   description:
     src: 9c6ddf2f665a
     text: Арна nixpkgs шығарылымына сілтейді. Flakes болмаса, жаңартулар арналар арқылы келеді.
+  flags/0/meaning:
+    src: 53c511cf9866
+    text: Арналарды тізімдеу.
+  flags/1/meaning:
+    src: ff6360414e47
+    text: Арна қосу.
+  flags/2/meaning:
+    src: e27d758ca93b
+    text: Арналарды жүктеп алу/жаңарту.
+  flags/3/meaning:
+    src: bc0f95d38537
+    text: Арнаның алдыңғы буынына қайтару.
+  examples/0/title:
+    src: ff20322e6bcc
+    text: Арналар
+  examples/0/explanation:
+    src: 892008bf2b0e
+    text: Анықталған арналар мен URL-дер.
+  examples/1/title:
+    src: bd01155a526f
+    text: Жаңарту
+  examples/1/explanation:
+    src: 8005907a6902
+    text: Ең соңғы nixpkgs алады; пакеттерді жаңарту — бөлек қадам.

@@ -12,3 +12,39 @@ strings:
     src: 97b3074191ca
     text: Angular жобаларының қаңқасын жасайды, әзірлеу серверін іске қосады, компоненттер генерациялайды
       және құрастырады. Әдетте `@angular/cli` npm пакеті арқылы орнатылады; жүйелік пакеттер сирек кездеседі.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 65f40f5e26c0
+    text: CLI нұсқасын және (жұмыс кеңістігінің ішінде) пакет нұсқаларын көрсетеді.
+  examples/1/title:
+    src: 8bfc9bc76018
+    text: Жаңа қолданба
+  examples/1/explanation:
+    src: e6f25e802d28
+    text: Интерактивті шебер арқылы жаңа Angular жұмыс кеңістігін жасайды (дискіге жазады).
+  examples/2/title:
+    src: bfad468dd4db
+    text: Әзірлеу сервері
+  examples/2/explanation:
+    src: eea4ce973d41
+    text: Жергілікті әзірлеу серверін іске қосады (желі портын ашады).
+  examples/3/title:
+    src: 8c6b6dc6de53
+    text: Компонент генерациялау
+  examples/3/explanation:
+    src: 9d5dcc9a4703
+    text: 'Компонент файлдарын генерациялайды (қысқаша: ng g c hello).'
+  examples/4/title:
+    src: 6ad2c8f394d4
+    text: Өнімдік құрастыру
+  examples/4/explanation:
+    src: f122b53cc398
+    text: Өнімдік бума жасайды (шығысы dist/ ішінде).
+  examples/5/title:
+    src: f908f9583012
+    text: Тест
+  examples/5/explanation:
+    src: 5872201f977b
+    text: Модульдік тесттерді іске қосады (жоба конфигурациясына байланысты).

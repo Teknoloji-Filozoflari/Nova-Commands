@@ -11,3 +11,21 @@ strings:
   description:
     src: e2a8a641c3a9
     text: Kakoune/Vim-dən təsirlənmiş müasir modal redaktor; daxili LSP yönümlüdür.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 5879427468ec
+    text: Helix versiyası.
+  examples/1/title:
+    src: abc93e29da78
+    text: Aç
+  examples/1/explanation:
+    src: a6a935c0b57a
+    text: Fayl açır.
+  examples/2/title:
+    src: c1d09dd5f9fb
+    text: Sağlamlıq
+  examples/2/explanation:
+    src: 10143632f037
+    text: Sağlamlıq yoxlaması.

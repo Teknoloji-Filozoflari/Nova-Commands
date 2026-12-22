@@ -11,3 +11,24 @@ strings:
   description:
     src: 11bafce4749a
     text: Показывает имя ядра, версию, архитектуру машины и другое.
+  flags/0/meaning:
+    src: f3533f2de50b
+    text: Вывести всю информацию.
+  examples/0/title:
+    src: 1b889dcac37c
+    text: Всё
+  examples/0/explanation:
+    src: 68a13639c3cd
+    text: Краткие сведения о системе.
+  examples/1/title:
+    src: 752143ef5f8a
+    text: Только версия ядра
+  examples/1/explanation:
+    src: c21c7a9e4194
+    text: Выводит версию работающего ядра.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 3a968a693470
+    text: Версия Windows.

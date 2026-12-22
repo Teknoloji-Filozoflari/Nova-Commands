@@ -12,3 +12,15 @@ strings:
     src: d010a888725c
     text: Get-NetTCPConnection lokal TCP dinləyicilərini və bağlantılarını göstərir. Linux ss/netstat
       və ya CMD netstat ilə eyni əmr deyil. Windows NetTCPIP modulunu tələb edir.
+  flags/0/meaning:
+    src: f5c92eb5b03e
+    text: Lokal porta görə süz.
+  flags/1/meaning:
+    src: 37df311c034d
+    text: Vəziyyətə görə süz.
+  examples/0/title:
+    src: 8083fcea0f31
+    text: Dinləyən portlar
+  examples/0/explanation:
+    src: dee53a8cffdf
+    text: Listen vəziyyətindəki TCP soketləri siyahılayır.

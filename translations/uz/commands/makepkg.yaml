@@ -12,3 +12,28 @@ strings:
     src: 18c722c273cd
     text: PKGBUILD ni (AUR dan yoki oʻzingiznikini) oʻqiydi va .pkg.tar.zst yigʻadi; -si bogʻliqliklarni
       va paketni oʻrnatadi.
+  flags/0/meaning:
+    src: bdc423572ba7
+    text: Yetishmayotgan bogʻliqliklarni pacman bilan oʻrnatish.
+  flags/1/meaning:
+    src: 1da9f4888837
+    text: Yigʻishdan keyin oʻrnatish.
+  flags/2/meaning:
+    src: 80f53466a2df
+    text: Yigʻishdan qolgan fayllarni tozalash.
+  flags/3/meaning:
+    src: 176a0479eba8
+    text: Faqat manbalarni yuklab olish/chiqarish.
+  examples/0/title:
+    src: 101a2c4ec51c
+    text: AUR paketini yigʻish va oʻrnatish
+  examples/0/explanation:
+    src: 3fd2886b2e52
+    text: Shu papkadagi PKGBUILD ni yigʻadi, bogʻliqliklar va paketni oʻrnatadi (oddiy foydalanuvchi sifatida
+      ishga tushiring).
+  examples/1/title:
+    src: 44ad7d0dff89
+    text: Avval oʻqing
+  examples/1/explanation:
+    src: ecf84203952a
+    text: Yigʻishdan oldin nima yuklab olinishi va ishga tushirilishini oʻqib chiqing.

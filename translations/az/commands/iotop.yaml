@@ -12,3 +12,24 @@ strings:
     src: 9bae4b25e0d7
     text: Hansı proseslərin disk I/O ilə məşğul olduğunu göstərir. Çox vaxt root tələb edir; bəzi kernel
       seçimləri lazımdır.
+  flags/0/meaning:
+    src: 0b0285e543ca
+    text: Yalnız I/O edən proseslər.
+  flags/1/meaning:
+    src: 77be2ecb83be
+    text: Yığılmış I/O.
+  flags/2/meaning:
+    src: 6221cf8e9811
+    text: İnteraktiv olmayan / batch loglama.
+  examples/0/title:
+    src: 797e201fae60
+    text: Canlı I/O
+  examples/0/explanation:
+    src: 116dc8042023
+    text: Aktiv I/O olan prosesləri siyahılayır.
+  examples/1/title:
+    src: 7ff9b42b670f
+    text: Batch nümunəsi
+  examples/1/explanation:
+    src: f0fe66f66489
+    text: Üç yeniləmə, batch çıxışı.

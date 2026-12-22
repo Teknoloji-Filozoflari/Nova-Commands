@@ -12,3 +12,30 @@ strings:
     src: 7588e2053551
     text: Управляет ресурсами через Kubernetes API. Зависит от контекста kubeconfig; неверный контекст
       может затронуть production. В примерах предпочтение отдано операциям только для чтения.
+  flags/0/meaning:
+    src: 6b2cd6176cf4
+    text: Показать ресурсы.
+  flags/1/meaning:
+    src: f680de55cf35
+    text: Подробное состояние.
+  flags/2/meaning:
+    src: fcd0fbb6c04c
+    text: Пространство имён.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: ab8be65a8125
+    text: Версия клиента (кластер не нужен).
+  examples/1/title:
+    src: 066ee36f95cc
+    text: Поды
+  examples/1/explanation:
+    src: bbd908acebf9
+    text: Поды во всех пространствах имён (нужен доступ к кластеру).
+  examples/2/title:
+    src: 1d0f219ea150
+    text: Контексты
+  examples/2/explanation:
+    src: 59aaba6c4a76
+    text: Выводит контексты kubeconfig.

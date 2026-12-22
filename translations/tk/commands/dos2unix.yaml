@@ -12,3 +12,24 @@ strings:
     src: 0518860e97a2
     text: 'CRLF setir soňlaryny LF-e öwürýär; Windows-da ýazylan skriptleriň ''\r: command not found''
       ýalňyşlygyny düzedýär. Faýly öz ýerinde üýtgedýär.'
+  flags/0/meaning:
+    src: 5a149b5f9ab6
+    text: Netijäni täze faýla ýazmak.
+  examples/0/title:
+    src: 62b1b0b5fc40
+    text: Ýerinde öwürmek
+  examples/0/explanation:
+    src: 4a9316031eeb
+    text: Faýldaky CRLF setir soňlaryny LF-e öwürýär.
+  examples/1/title:
+    src: 6fd6acc4cc24
+    text: Täze faýl ýazmak
+  examples/1/explanation:
+    src: 2c5e2b65600e
+    text: Asyl faýla degmezden öwürýär.
+  examples/2/title:
+    src: 14fd6de78f00
+    text: Beýleki ugur
+  examples/2/explanation:
+    src: 2756d29b3557
+    text: LF setir soňlaryny Windows formatyna öwürýär.

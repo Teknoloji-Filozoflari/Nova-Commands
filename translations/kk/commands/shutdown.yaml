@@ -12,3 +12,36 @@ strings:
     src: 66e9caf99cd9
     text: Машинаны дереу немесе кесте бойынша өшіреді және жүйеге кірген пайдаланушыларды ескертеді. Жоспарланған
       өшіруді -c арқылы болдырмаңыз.
+  flags/0/meaning:
+    src: 2af01200d525
+    text: Қуатты өшіру.
+  flags/1/meaning:
+    src: d0ad694abc5e
+    text: Қайта жүктеу.
+  flags/2/meaning:
+    src: e794f07abe02
+    text: Жоспарланған өшіруден бас тарту.
+  examples/0/title:
+    src: 95b36559b738
+    text: Қазір өшіру
+  examples/0/explanation:
+    src: a228f0e8d539
+    text: Бірден өшіреді.
+  examples/1/title:
+    src: 01f96f63018b
+    text: 10 минуттан кейін қайта жүктеу
+  examples/1/explanation:
+    src: 2145d641975a
+    text: 10 минуттан кейін қайта жүктейді және пайдаланушыларға ескертеді.
+  examples/2/title:
+    src: 8ce8c7f78363
+    text: Бас тарту
+  examples/2/explanation:
+    src: 6bc5a126f6bf
+    text: Жоспарланған өшіруден бас тартады.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: 3ebbe1b23235
+    text: Windows-ты өшіреді.

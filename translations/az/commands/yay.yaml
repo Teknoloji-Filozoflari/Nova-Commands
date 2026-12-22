@@ -12,3 +12,27 @@ strings:
     src: d41c7a913a28
     text: pacman-ın etdiyini edir, əlavə olaraq AUR paketlərini də build edir. Üçüncü tərəf alətidir;
       AUR paketlərini nəzərdən keçirmədən quraşdırmayın.
+  flags/0/meaning:
+    src: 767a128ad1ed
+    text: Repozitoriyalardan və ya AUR-dan quraşdır.
+  flags/1/meaning:
+    src: e8dd761f0683
+    text: Sistemi və AUR paketlərini yenilə.
+  flags/2/meaning:
+    src: 7d08aa130b0a
+    text: Repozitoriyalarda + AUR-da axtar.
+  flags/3/meaning:
+    src: 8ac10116437e
+    text: Lazımsız asılılıqları təmizlə.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Axtar
+  examples/0/explanation:
+    src: 8c7118016e2f
+    text: Rəsmi repozitoriyalarda və AUR-da axtarır.
+  examples/1/title:
+    src: 3efe41c98da0
+    text: Tam yeniləmə
+  examples/1/explanation:
+    src: e422a86d63d5
+    text: pacman yeniləməsi və AUR paketləri; sudo-nu özü soruşur.

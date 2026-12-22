@@ -12,3 +12,24 @@ strings:
     src: e00399bcb1de
     text: Adın alias, daxili əmr, funksiya və ya fayl olduğunu bildirir. which-dən fərqli olaraq alias-ları
       və daxili əmrləri də tanıyır.
+  flags/0/meaning:
+    src: 5386918b0863
+    text: Hər uyğunluğu göstər.
+  examples/0/title:
+    src: 5ca0dabea4d6
+    text: Nə olduğunu öyrən
+  examples/0/explanation:
+    src: 7c96e367573a
+    text: ll-in alias olduğunu və nəyə uyğun gəldiyini göstərir.
+  examples/1/title:
+    src: 3c042b454e75
+    text: Hər yer
+  examples/1/explanation:
+    src: 9a880403f157
+    text: PATH-dakı hər python3-ü göstərir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: d52d2cc6da00
+    text: PowerShell-də adın nəyə uyğun gəldiyini göstərir.

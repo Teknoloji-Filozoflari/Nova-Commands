@@ -13,3 +13,21 @@ strings:
     text: Get-Service SCM арқылы Windows қызметтерінің күйін хабарлайды. systemctl бүркеншік аты емес.
       Күйін өзгерту үшін Start/Stop/Restart/Set-Service қолданыңыз; жазу операцияларының көбі Administrator
       (UAC) құқығын қажет етеді.
+  flags/0/meaning:
+    src: b2024245c4fe
+    text: Қызмет атауы / шаблон (wildcard).
+  flags/1/meaning:
+    src: bd3d253a4ee9
+    text: Көрсетілетін атау.
+  examples/0/title:
+    src: 8bf4ea711f37
+    text: Барлық қызметтер
+  examples/0/explanation:
+    src: a2a8844b7adf
+    text: Жергілікті қызметтерді тізімдейді.
+  examples/1/title:
+    src: d4e177d28945
+    text: Атау бойынша
+  examples/1/explanation:
+    src: 2cb39735a287
+    text: Windows Update қызметінің күйін көрсетеді.

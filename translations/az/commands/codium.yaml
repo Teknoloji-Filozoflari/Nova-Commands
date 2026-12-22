@@ -11,3 +11,21 @@ strings:
   description:
     src: f3017b399f59
     text: Telemetriyasız VS Code OSS buildinin CLI-ı. code-a bənzəyir; genişlənmə marketi fərqlidir.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Versiya.
+  examples/1/title:
+    src: abc93e29da78
+    text: Aç
+  examples/1/explanation:
+    src: a647cc22cb29
+    text: Qovluğu açır.
+  examples/2/title:
+    src: 1f603a5a0fcf
+    text: Genişləndirmələr
+  examples/2/explanation:
+    src: 9667a77ebf41
+    text: Genişləndirmə siyahısı.

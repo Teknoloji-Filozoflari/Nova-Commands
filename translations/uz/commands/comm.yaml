@@ -12,3 +12,36 @@ strings:
     src: ed2005882422
     text: 'Uch ustun chiqaradi: faqat 1-faylda, faqat 2-faylda va ikkalasida ham bor qatorlar. Kirish
       fayllari oldindan saralangan boʻlishi kerak.'
+  flags/0/meaning:
+    src: 9a929a492a91
+    text: Faqat 1-faylda bor qatorlarni yashirish.
+  flags/1/meaning:
+    src: 2427b808a77f
+    text: Faqat 2-faylda bor qatorlarni yashirish.
+  flags/2/meaning:
+    src: a4a189602a5e
+    text: Ikkalasida umumiy qatorlarni yashirish.
+  examples/0/title:
+    src: 88bcb5f7b465
+    text: Umumiy qatorlar
+  examples/0/explanation:
+    src: bf2fb8d4f502
+    text: Faqat ikkala faylda ham mavjud qatorlarni chiqaradi.
+  examples/1/title:
+    src: b2b54f354623
+    text: Faqat birinchi faylda
+  examples/1/explanation:
+    src: 9d3eaa49cb10
+    text: a.txt da bor, lekin b.txt da yoʻq qatorlar.
+  examples/2/title:
+    src: a4fef124cd21
+    text: Saralab solishtirish
+  examples/2/explanation:
+    src: 42bd96f97cc2
+    text: Saralanmagan fayllarni darhol saralaydi, soʻng solishtiradi (bash/zsh).
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/3/explanation:
+    src: 9f657d9866a1
+    text: Ikki roʻyxatning farqlari va umumiy qatorlarini koʻrsatadi.

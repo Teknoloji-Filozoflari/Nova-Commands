@@ -13,3 +13,33 @@ strings:
     text: JavaScript/TypeScript vositalar zanjiri uchun runtime. Skriptlarni ishga tushiradi, REPL ochadi
       va versiya/bayroqlar haqida maʼlumot beradi. Loyiha paketlari npm/yarn/pnpm/bun orqali keladi; tizim
       paketi koʻpincha nodejs deb nomlanadi.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 78847d531600
+    text: Oʻrnatilgan Node versiyasini chiqaradi.
+  examples/1/title:
+    src: 676fd882b602
+    text: Bir qatorli ifodani bajarish
+  examples/1/explanation:
+    src: 3507b8893c07
+    text: Qisqa JS ifodasini bajaradi.
+  examples/2/title:
+    src: 13fd3a590444
+    text: Skriptni ishga tushirish
+  examples/2/explanation:
+    src: 8cc4bee09a3b
+    text: Mahalliy app.js faylini ishga tushiradi.
+  examples/3/title:
+    src: af262ce63793
+    text: Sintaksis tekshiruvi
+  examples/3/explanation:
+    src: 8229122b62b4
+    text: Skript sintaksisini bajarmasdan tekshiradi.
+  examples/4/title:
+    src: 25f0e837af9a
+    text: REPL (interaktiv rejim)
+  examples/4/explanation:
+    src: 96d07d620d7d
+    text: Interaktiv Node shellini ochadi (.exit yoki Ctrl-D bilan chiqiladi).

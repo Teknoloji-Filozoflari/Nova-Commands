@@ -12,3 +12,9 @@ strings:
     src: 83f66da33d7c
     text: Get-Volume Windows tomlaryny (NTFS/ReFS we ş.m.) sanaýar. df aliasy däl. Ammar inwentary üçin
       Get-Disk bilen bilelikde ulanylýar.
+  examples/0/title:
+    src: 64bf95c66581
+    text: Tomlary sanawla
+  examples/0/explanation:
+    src: 40043df2c40c
+    text: Disk harpyny, faýl ulgamyny we boş ýeri sanawlaýar.

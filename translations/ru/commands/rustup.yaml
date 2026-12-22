@@ -12,3 +12,27 @@ strings:
     src: 037416c81b08
     text: Устанавливает каналы rustc/cargo и управляет ими. Официальный путь, отдельный от пакетов rust
       в дистрибутивах.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 39cbd66777db
+    text: Версия rustup.
+  examples/1/title:
+    src: 1351d2b1c7ad
+    text: Сводка (show)
+  examples/1/explanation:
+    src: 0d762ffe0843
+    text: Сводка по активному toolchain.
+  examples/2/title:
+    src: 991cd7b7753b
+    text: Обновление
+  examples/2/explanation:
+    src: 262cfb54f5b3
+    text: Обновляет установленные toolchain.
+  examples/3/title:
+    src: 8efda82fa855
+    text: По умолчанию
+  examples/3/explanation:
+    src: 73dc92a572a1
+    text: Делает stable каналом по умолчанию.

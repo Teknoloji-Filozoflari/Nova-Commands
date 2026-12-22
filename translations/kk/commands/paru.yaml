@@ -12,3 +12,21 @@ strings:
     src: 8fcd6773ab48
     text: AUR пакеттерін құрастырады/орнатады. Ресми pacman репозиторийлерінде жоқ; үшінші тарап — абайлап
       қолданыңыз.
+  flags/0/meaning:
+    src: 0a5e5e856f56
+    text: Орнату/синхрондау (pacman сияқты).
+  flags/1/meaning:
+    src: 5fb49327f5b3
+    text: Жүйені + AUR жаңарту.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/0/explanation:
+    src: f23530182a83
+    text: Репозиторий + AUR бойынша іздеу (орнатылған болса).
+  examples/1/title:
+    src: a5b5b22c2512
+    text: AUR пакетін орнату
+  examples/1/explanation:
+    src: 380bf48189f4
+    text: PKGBUILD іске қосады — бастапқы кодты тексеріңіз.

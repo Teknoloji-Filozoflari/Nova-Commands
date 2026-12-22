@@ -12,3 +12,27 @@ strings:
     src: 4a2edf796a33
     text: Показывает, какой процесс держит файлы/порты; незаменим при занятых точках монтирования и конфликтах
       портов.
+  flags/0/meaning:
+    src: c70a9b281e7d
+    text: Интернет-файлы/сокеты.
+  flags/1/meaning:
+    src: b63e5844ea13
+    text: Фильтр по PID.
+  flags/2/meaning:
+    src: dda666525a95
+    text: Не разрешать имена хостов.
+  flags/3/meaning:
+    src: af39b41635e3
+    text: Не разрешать имена портов.
+  examples/0/title:
+    src: 1ce9b7c3422f
+    text: Порт 22
+  examples/0/explanation:
+    src: bb98a3edf8f3
+    text: Процесс, слушающий порт 22.
+  examples/1/title:
+    src: 3f41aca3434c
+    text: Кто использует каталог
+  examples/1/explanation:
+    src: 24e9c2f80491
+    text: Диагностика занятой точки монтирования (может быть медленной).

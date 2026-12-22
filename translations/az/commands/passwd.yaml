@@ -11,3 +11,30 @@ strings:
   description:
     src: b9112c11e990
     text: Öz parolunuzu və ya (root kimi) başqa istifadəçinin parolunu təyin edir. Siyasət PAM-dan gəlir.
+  flags/0/meaning:
+    src: 23fb7cce35a6
+    text: Parolun vəziyyəti.
+  flags/1/meaning:
+    src: 4d6523f01421
+    text: Kilidləyir (root).
+  flags/2/meaning:
+    src: 1f7281172df2
+    text: Kilidi açır (root).
+  examples/0/title:
+    src: c37fa166a008
+    text: Öz parolu
+  examples/0/explanation:
+    src: 8ee95d11bff4
+    text: Parolun interaktiv dəyişdirilməsi.
+  examples/1/title:
+    src: 726ab87adeef
+    text: Vəziyyət
+  examples/1/explanation:
+    src: 83991fd5f5b5
+    text: alice-in parol vəziyyəti (root tələb oluna bilər).
+  examples/2/title:
+    src: 10c0aa6e176f
+    text: Başqa istifadəçi
+  examples/2/explanation:
+    src: 0dbf8c37e3ff
+    text: Root alice-in parolunu təyin edir.

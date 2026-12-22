@@ -12,3 +12,42 @@ strings:
     src: 83778fe490a1
     text: chmod ning egasi/guruh/boshqalar modeli yetarli boʻlmaganda, muayyan foydalanuvchi yoki guruhga
       ruxsat beradi.
+  flags/0/meaning:
+    src: ec9263d012b1
+    text: ACL yozuvini qoʻshish yoki oʻzgartirish.
+  flags/1/meaning:
+    src: 017ff39b7613
+    text: ACL yozuvini oʻchirish.
+  flags/2/meaning:
+    src: b6b8fe94e04c
+    text: Barcha kengaytirilgan ACL yozuvlarini oʻchirish.
+  flags/3/meaning:
+    src: 198dbaaadc81
+    text: Rekursiv qoʻllash.
+  flags/4/meaning:
+    src: df319c596e6e
+    text: Standart ACL (yangi fayllar meros qilib oladi).
+  examples/0/title:
+    src: c01ec26fa85f
+    text: Bitta foydalanuvchiga oʻqish huquqini berish
+  examples/0/explanation:
+    src: 5811e6504e6b
+    text: Egalikni oʻzgartirmasdan ayse ga oʻqish huquqini beradi.
+  examples/1/title:
+    src: 40aa257c34d5
+    text: Katalog va yangi fayllar
+  examples/1/explanation:
+    src: 61be1be5f9f6
+    text: proje ostida ekip guruhiga oʻqish/yozish huquqini beradi; yangi fayllar uni meros qilib oladi.
+  examples/2/title:
+    src: 24c016db8dc2
+    text: Yozuvni bekor qilish
+  examples/2/explanation:
+    src: a37a7910fa57
+    text: ayse uchun qoʻshilgan yozuvni oʻchiradi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/3/explanation:
+    src: 227e45dcb6d0
+    text: ayse foydalanuvchisi uchun oʻqish huquqini qoʻshadi.

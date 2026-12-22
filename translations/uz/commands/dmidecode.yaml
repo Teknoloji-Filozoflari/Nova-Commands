@@ -12,3 +12,33 @@ strings:
     src: fe625a4b8bc2
     text: BIOS jadvallaridan ona plata modeli, BIOS versiyasi, seriya raqami va oʻrnatilgan RAM modullarini
       oʻqiydi.
+  flags/0/meaning:
+    src: 27ed26c9a498
+    text: Faqat shu turni koʻrsatish (memory, bios, system…).
+  flags/1/meaning:
+    src: 812ff01a347e
+    text: Bitta qiymatni chiqarish.
+  examples/0/title:
+    src: 64a4183c7b91
+    text: RAM modullari
+  examples/0/explanation:
+    src: 7e02ea923b7a
+    text: Oʻrnatilgan xotira modullarini hajmi va tezligi bilan roʻyxatlaydi.
+  examples/1/title:
+    src: e4682b97b4c6
+    text: BIOS versiyasi
+  examples/1/explanation:
+    src: 5a9a5632ec7c
+    text: BIOS versiyasini chiqaradi.
+  examples/2/title:
+    src: c61e9ba16183
+    text: Kompyuter modeli
+  examples/2/explanation:
+    src: a03faad19ac5
+    text: Kompyuter modelini chiqaradi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/3/explanation:
+    src: 548848630e7f
+    text: Windows da BIOS maʼlumotini koʻrsatadi.

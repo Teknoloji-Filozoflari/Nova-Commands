@@ -12,3 +12,27 @@ strings:
     src: d41c7a913a28
     text: pacman bajaradigan ishlarni qiladi, shuningdek AUR paketlarini ham yigʻadi. Uchinchi tomon vositasi;
       AUR paketlarini koʻrib chiqmasdan oʻrnatmang.
+  flags/0/meaning:
+    src: 767a128ad1ed
+    text: Repozitoriylar yoki AURʼdan oʻrnatish.
+  flags/1/meaning:
+    src: e8dd761f0683
+    text: Tizim va AUR paketlarini yangilash.
+  flags/2/meaning:
+    src: 7d08aa130b0a
+    text: Repozitoriylar + AURʼda qidirish.
+  flags/3/meaning:
+    src: 8ac10116437e
+    text: Keraksiz bogʻliqliklarni tozalash.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Qidirish
+  examples/0/explanation:
+    src: 8c7118016e2f
+    text: Rasmiy repozitoriylar va AURʼda qidiradi.
+  examples/1/title:
+    src: 3efe41c98da0
+    text: Toʻliq yangilash
+  examples/1/explanation:
+    src: e422a86d63d5
+    text: pacman yangilanishi va AUR paketlari; sudoʼni oʻzi soʻraydi.

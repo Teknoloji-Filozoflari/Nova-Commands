@@ -12,3 +12,9 @@ strings:
     src: eb6ad29c30ab
     text: bcdedit ýüklenme ýazgylaryny görkezýär/üýtgedýär. Nädogry üýtgetmeler ulgamy ýüklenmez ýagdaýa
       getirip biler. Administrator hukugy gerek; bu ýazgy diňe görkeziş mysalyny berýär.
+  examples/0/title:
+    src: 2574ee18a1df
+    text: BCD gysgaça maglumaty
+  examples/0/explanation:
+    src: 16d50e87bfdd
+    text: Ýükleme ýazgylaryny sanawlaýar (ýazmaýar).

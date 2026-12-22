@@ -12,3 +12,30 @@ strings:
     src: 80f071151e6b
     text: Yeni faylların/qovluqların defolt rejimlərindən silinən bitləri təyin edir və ya göstərir. Shell-in
       daxili əmridir; PATH aşkarlamasında görünməyə bilər.
+  flags/0/meaning:
+    src: 4c24d53edb8d
+    text: Simvolik çıxış.
+  flags/1/meaning:
+    src: d882d950cca4
+    text: Təkrar istifadə edilə bilən çıxış forması.
+  examples/0/title:
+    src: 1f761ae40d03
+    text: Göstər
+  examples/0/explanation:
+    src: f9bfb493e93f
+    text: Səkkizlik maskanı çap edir.
+  examples/1/title:
+    src: 3296a4353c13
+    text: Simvolik
+  examples/1/explanation:
+    src: be4e348bfd70
+    text: u=rwx,g=rx,o=rx kimi simvolik formanı çap edir.
+  examples/2/title:
+    src: 3be99b6260ba
+    text: Sərt maska
+  examples/2/explanation:
+    src: 47ec5409db8e
+    text: Yeni fayllar qrupa/digərlərinə qadağandır (sessiya).
+  examples/2/warnings/0:
+    src: dc028223877f
+    text: Yalnız bu shell sessiyasına təsir edir; daimi etmək üçün shell profilindən istifadə edin.

@@ -12,3 +12,27 @@ strings:
     src: 4632def9d648
     text: xbps-install Void Linux-тың XBPS жүйесінде пакеттерді орнатады және жаңартады. Сұраулар үшін
       xbps-query, жою үшін xbps-remove қолданыңыз.
+  flags/0/meaning:
+    src: 52488462374d
+    text: Репозиторий индексін синхрондау.
+  flags/1/meaning:
+    src: 3235e91fe29b
+    text: Пакеттерді жаңарту.
+  flags/2/meaning:
+    src: 85fe660103c2
+    text: Иә деп қабылдау.
+  flags/3/meaning:
+    src: 90fb05c63d15
+    text: Сынақ іске қосу (dry run).
+  examples/0/title:
+    src: 78cf5b8da6de
+    text: Синхрондау + жаңарту
+  examples/0/explanation:
+    src: ebafeb52d7ba
+    text: Индексті жаңартып, жүйені жаңартады.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: e171a24a734a
+    text: curl-ды орнатады.

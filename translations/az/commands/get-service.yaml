@@ -13,3 +13,21 @@ strings:
     text: Get-Service SCM vasitəsilə Windows xidmətinin vəziyyətini bildirir. systemctl ləqəbi deyil.
       Vəziyyəti dəyişmək üçün Start/Stop/Restart/Set-Service istifadə edin; yazma əməliyyatlarının çoxu
       Administrator (UAC) tələb edir.
+  flags/0/meaning:
+    src: b2024245c4fe
+    text: Xidmət adı / wildcard.
+  flags/1/meaning:
+    src: bd3d253a4ee9
+    text: Görünən ad.
+  examples/0/title:
+    src: 8bf4ea711f37
+    text: Bütün xidmətlər
+  examples/0/explanation:
+    src: a2a8844b7adf
+    text: Lokal xidmətləri siyahılayır.
+  examples/1/title:
+    src: d4e177d28945
+    text: Ada görə
+  examples/1/explanation:
+    src: 2cb39735a287
+    text: Windows Update xidmətinin vəziyyətini göstərir.

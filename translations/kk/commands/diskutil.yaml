@@ -13,3 +13,21 @@ strings:
     text: diskutil томдарды тізімдейді, монтаждайды/басқарады және APFS операцияларын орындайды. eraseDisk
       деструктивті — мысалдардан алынып тасталған. lsblk/fdisk бүркеншік аты емес. macOS дискілерін тізімдеу
       үшін diskutil list қолданыңыз.
+  flags/0/meaning:
+    src: f78ba5e4449c
+    text: Дискілерді тізімдеу.
+  flags/1/meaning:
+    src: 7f2f715e5fa1
+    text: Том ақпараты.
+  examples/0/title:
+    src: 23518fd9dce0
+    text: Дискілерді тізімдеу
+  examples/0/explanation:
+    src: 8257bbad0b7c
+    text: Қосылған дискілер мен бөлімдерді тізімдейді (жазбайды).
+  examples/1/title:
+    src: e637b52b1b65
+    text: Том ақпараты
+  examples/1/explanation:
+    src: a5bab3d58fdb
+    text: Түбір том туралы ақпаратты шығарады.

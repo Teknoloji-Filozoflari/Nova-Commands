@@ -12,3 +12,27 @@ strings:
     src: 6f486b3bfcd4
     text: Загружает и запускает пакет локально или из реестра без постоянной глобальной установки — обычно
       для каркасов create-* и CLI инструментов. Поставляется вместе с npm.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Справка
+  examples/0/explanation:
+    src: 5f948a95d131
+    text: Показывает краткую справку по использованию npx.
+  examples/1/title:
+    src: 6f1dc0f76e4c
+    text: Разовый запуск пакета
+  examples/1/explanation:
+    src: 0020952f7c93
+    text: Запускает пакет без подтверждения (--yes); загружает его по сети.
+  examples/2/title:
+    src: b15aecf8709e
+    text: Локальный бинарник
+  examples/2/explanation:
+    src: 667044670ba2
+    text: Запускает локальный для проекта eslint из node_modules, если он установлен.
+  examples/3/title:
+    src: 1b90534210ac
+    text: Закреплённая версия
+  examples/3/explanation:
+    src: d3b94a99778c
+    text: Запускает бинарник из пакета закреплённой версии.

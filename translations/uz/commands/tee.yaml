@@ -11,3 +11,27 @@ strings:
   description:
     src: c206f083bc06
     text: stdin ni oʻtkazib yuborgan holda uni fayllarga ham nusxalaydi.
+  flags/0/meaning:
+    src: 5af54037671f
+    text: Fayllarni qayta yozish oʻrniga ularga qoʻshish.
+  examples/0/title:
+    src: cea42049078f
+    text: Saqlash va koʻrsatish
+  examples/0/explanation:
+    src: 2b111176f568
+    text: Chiqishni koʻrsatib turgan holda saqlaydi.
+  examples/1/title:
+    src: 6293be341d2b
+    text: Ekran va fayl, qoʻshib yozish
+  examples/1/output_note:
+    src: 0d560a209b87
+    text: Buyruq chiqishini odatdagidek koʻrasiz; xuddi shu matn faylga qoʻshiladi.
+  examples/1/explanation:
+    src: 5a467f5777c7
+    text: Build chiqishini koʻrsatadi va uni build.logʼga ham qoʻshadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: 4f39200820e9
+    text: Chiqishni ham ekranga, ham faylga yozadi.

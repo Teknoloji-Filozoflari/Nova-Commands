@@ -12,3 +12,27 @@ strings:
     src: 8f587ab0b43b
     text: nix-env istifadəçi profillərinə paket əlavə edir/silir. Müasir Nix-də `nix profile`-a üstünlük
       verin; cari sənədlərdə əsas yol deyil. Köhnə təlimatları müasir CLI ilə qarışdırmayın.
+  flags/0/meaning:
+    src: 083a8ef75f61
+    text: Atributa görə quraşdırır (köhnə üsul).
+  flags/1/meaning:
+    src: 2939ab8fc664
+    text: Paketi silir.
+  flags/2/meaning:
+    src: b1c24311e730
+    text: Quraşdırılmış paketləri sorğulayır.
+  flags/3/meaning:
+    src: 54639b3d6556
+    text: Yeniləyir.
+  examples/0/title:
+    src: 6456d296cdc2
+    text: Atributa görə quraşdırmaq (köhnə üsul)
+  examples/0/explanation:
+    src: 850a0ddea776
+    text: Köhnə profil yolu — mümkün olduqda `nix profile install` üstündür.
+  examples/1/title:
+    src: 4ffa5cfb6a6d
+    text: Quraşdırılmış paketləri siyahılamaq
+  examples/1/explanation:
+    src: fdd414e2a05b
+    text: İstifadəçi profilinizdəki nix paketlərini siyahılayır.

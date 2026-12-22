@@ -11,3 +11,18 @@ strings:
   description:
     src: df254f5e4e78
     text: Symlink-de saklanýan maksady görkezýär; -f zynjyrdaky her baglanyşyga eýerýär we doly ýoly berýär.
+  flags/0/meaning:
+    src: 1cf61fa1d6c1
+    text: Ähli baglanyşyklary yzarla we doly ýoly ber.
+  examples/0/title:
+    src: 2a85bdc4a411
+    text: Maksady görkez
+  examples/0/explanation:
+    src: 47aeb62b57f0
+    text: Baglanyşygyň gönüden-göni maksadyny görkezýär.
+  examples/1/title:
+    src: 3cf63901674d
+    text: Doly çöz
+  examples/1/explanation:
+    src: 951a0169a212
+    text: Zynjyrdaky iň soňky hakyky faýly berýär.

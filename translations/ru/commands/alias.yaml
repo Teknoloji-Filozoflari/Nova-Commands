@@ -12,3 +12,27 @@ strings:
     src: 14fb58e2bfae
     text: Задаёт сокращения для длинных команд. Чтобы сохранить определение, добавьте его в ~/.bashrc
       или ~/.zshrc.
+  examples/0/title:
+    src: fd64f01ae9d2
+    text: Задать сокращение
+  examples/0/explanation:
+    src: bffa5f0e2157
+    text: Ввод ll запускает ls -lah.
+  examples/1/title:
+    src: a5c4caf89458
+    text: Список алиасов
+  examples/1/explanation:
+    src: f386f1376b55
+    text: Показывает все заданные алиасы.
+  examples/2/title:
+    src: 19ee2ed932c9
+    text: Сделать постоянным
+  examples/2/explanation:
+    src: 48d676d29719
+    text: Сохраняет алиас для следующих сеансов.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 4b38d7edf7de
+    text: Задаёт короткое имя в PowerShell.

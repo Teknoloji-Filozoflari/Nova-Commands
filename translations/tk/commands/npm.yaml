@@ -12,3 +12,51 @@ strings:
     src: fc12508e7624
     text: package.json garaşlylyklaryny gurnaýar, skriptleri işledýär we registr bilen aragatnaşyk saklaýar.
       npx aýry ýazgy. Ulgam PM-i (pacman/apt) däl — dil/taslama derejesinde.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 943b09990cf4
+    text: npm CLI wersiýasyny çap edýär.
+  examples/1/title:
+    src: 5e5403916dd9
+    text: Baglylyklary gurna
+  examples/1/explanation:
+    src: cb7c19c3dea3
+    text: package.json-dan baglylyklary gurnaýar (tor + diske ýazmak).
+  examples/2/title:
+    src: 6d324923a6bb
+    text: Paket goş
+  examples/2/explanation:
+    src: e8d9d7c25164
+    text: Paketi production baglylygy hökmünde goşýar we package.json-y täzeleýär.
+  examples/3/title:
+    src: 2c3d88920f6a
+    text: Dev baglylygy
+  examples/3/explanation:
+    src: c85378f97a1e
+    text: devDependencies-e goşýar.
+  examples/4/title:
+    src: 89cd756ba02d
+    text: Skripti işlet
+  examples/4/explanation:
+    src: 6868f4e2d8bd
+    text: package.json-daky scripts.build maksadyny işledýär.
+  examples/5/title:
+    src: 2df1a0ae2230
+    text: Skriptleri sanawla
+  examples/5/explanation:
+    src: b698cad9df08
+    text: Argumentsiz işledilende kesgitlenen skriptleri sanawlaýar.
+  examples/6/title:
+    src: 96a7f93d702a
+    text: Könelen paketler
+  examples/6/explanation:
+    src: bda8308f5e2f
+    text: Täzelenip bilinjek baglylyklary görkezýär (gurnamaýar).
+  examples/7/title:
+    src: 89c241bae664
+    text: Global paketleri sanawla
+  examples/7/explanation:
+    src: f73e358a9ef6
+    text: Global gurnalan paketleri ýüzleý sanawlaýar.

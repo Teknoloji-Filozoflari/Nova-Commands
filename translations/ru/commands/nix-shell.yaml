@@ -12,3 +12,27 @@ strings:
     src: e9b0a2bac10e
     text: nix-shell открывает временные окружения Nix. Для новых сценариев лучше `nix shell` / `nix develop`;
       эта запись выделяет классическую команду отдельно.
+  flags/0/meaning:
+    src: 70608902669b
+    text: Открыть оболочку с пакетами.
+  flags/1/meaning:
+    src: 40d048bc2bb0
+    text: Более чистое (pure) окружение.
+  flags/2/meaning:
+    src: 97926b0e2a02
+    text: Выполнить команду внутри оболочки.
+  examples/0/title:
+    src: 608f18d95952
+    text: Оболочка с пакетами
+  examples/0/output_note:
+    src: d13ceb10a659
+    text: Пакеты загружаются, затем открывается новая оболочка с python3; exit выходит из неё.
+  examples/0/explanation:
+    src: 2f3ec2ac77b3
+    text: Временная оболочка с python3 (классический способ).
+  examples/1/title:
+    src: 27b446f42002
+    text: Выполнить одну команду и выйти
+  examples/1/explanation:
+    src: 1e002f3d6735
+    text: Временно загружает пакет, выполняет команду и завершается, не открывая оболочку.

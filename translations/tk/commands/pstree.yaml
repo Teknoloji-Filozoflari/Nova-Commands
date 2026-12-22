@@ -12,3 +12,27 @@ strings:
     src: d9a23e62235b
     text: Haýsy prosesiň haýsysyny başladandygyny agaç görnüşinde görkezýär; hyzmatyň çagalyk proseslerine
       düşünmek üçin amatly.
+  flags/0/meaning:
+    src: 5e49359481fa
+    text: PID-leri görkez.
+  flags/1/meaning:
+    src: bf4b93d8600a
+    text: Ulanyjy üýtgeşmelerini görkez.
+  examples/0/title:
+    src: a496b89ebeb8
+    text: Bütin agaç
+  examples/0/explanation:
+    src: d30fe3979fb1
+    text: Bütin proses agajyny çyzýar.
+  examples/1/title:
+    src: c1a1b0aa1657
+    text: PID-ler bilen
+  examples/1/explanation:
+    src: 8711e8cde439
+    text: sshd-ni we onuň çaga proseslerini PID-ler bilen görkezýär.
+  examples/2/title:
+    src: 217fb2269210
+    text: Bir ulanyjynyň prosesleri
+  examples/2/explanation:
+    src: ad64b26f25f2
+    text: Diňe siziň prosesleriňizi görkezýär.

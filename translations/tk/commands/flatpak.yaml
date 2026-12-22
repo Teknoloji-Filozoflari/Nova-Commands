@@ -11,3 +11,33 @@ strings:
   description:
     src: 4af6990c56a3
     text: Flathub ýaly uzakdaky çeşmelerden izolirlenen (sandbox) iş stoly programmalaryny gurnaýar/täzeleýär.
+  flags/0/meaning:
+    src: a4fc9789938c
+    text: Programma gurna (subbuýruk).
+  flags/1/meaning:
+    src: 737eb7459d5c
+    text: Täzele (subbuýruk).
+  flags/2/meaning:
+    src: a0c125ccd846
+    text: Gurnalan programmalary sanawla.
+  flags/3/meaning:
+    src: 641a32e59674
+    text: Gözle.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Sanaw
+  examples/0/explanation:
+    src: 937673ff8a38
+    text: Gurnalan flatpak-lar.
+  examples/1/title:
+    src: c7f3499a06ac
+    text: Gözleg
+  examples/1/explanation:
+    src: 923229b3f418
+    text: Remote-larda GIMP gözleýär.
+  examples/2/title:
+    src: 2ca2b1544145
+    text: Gurnamak
+  examples/2/explanation:
+    src: 3df37fc99297
+    text: Flathub-dan gurnaýar (tassyklamak soraýar).

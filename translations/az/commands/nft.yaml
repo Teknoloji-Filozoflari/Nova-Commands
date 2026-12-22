@@ -12,3 +12,24 @@ strings:
     src: 52245f20aece
     text: Müasir Linux paket filtri. Səhv flush/add uzaqdan girişi kəsə bilər; əvvəlcə siyahılayın və
       ehtiyat nüsxə çıxarın.
+  flags/0/meaning:
+    src: 0b06a931faa6
+    text: Qaydaları siyahılayır (alt əmr).
+  flags/1/meaning:
+    src: f243b14b3464
+    text: Qayda dəstəklərini (handle) göstərir.
+  flags/2/meaning:
+    src: ad6c28c852ac
+    text: JSON çıxışı.
+  examples/0/title:
+    src: ba5203e5ac5c
+    text: Qaydalar dəstini siyahılamaq
+  examples/0/explanation:
+    src: c9c147886769
+    text: Cari qaydalar dəstini çap edir (yalnız oxuma).
+  examples/1/title:
+    src: 36643e07551f
+    text: Cədvəllər
+  examples/1/explanation:
+    src: 56f00ab0aedd
+    text: Cədvəl adlarını siyahılayır.

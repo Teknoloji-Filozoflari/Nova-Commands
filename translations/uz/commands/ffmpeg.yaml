@@ -12,3 +12,27 @@ strings:
     src: ffd48e7b31c6
     text: Audio/videoni konvertatsiya qiladi va tekshiradi. Oʻyin/media pipeline’larida keng tarqalgan;
       pygame kabi kutubxonalar CLI emas — runtime/pip orqali oʻrnating.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 94aaae123543
+    text: Versiya/build konfiguratsiyasi.
+  examples/1/title:
+    src: ee5753729173
+    text: Yordam
+  examples/1/explanation:
+    src: 487b731d5d19
+    text: Qisqa yordam.
+  examples/2/title:
+    src: 7c615327ac23
+    text: Konvertatsiya
+  examples/2/explanation:
+    src: e2b9d1675492
+    text: Qayta kodlaydi.
+  examples/3/title:
+    src: e47c3f1adbb6
+    text: Audioni ajratib olish
+  examples/3/explanation:
+    src: 9575b79cd897
+    text: Audioni demux qiladi.

@@ -12,3 +12,36 @@ strings:
     src: ed2005882422
     text: 'Үш баған шығарады: тек 1-файлдағы жолдар, тек 2-файлдағы жолдар және екеуінде де бар жолдар.
       Кірістер алдымен сұрыпталуы керек.'
+  flags/0/meaning:
+    src: 9a929a492a91
+    text: Тек 1-файлдағы жолдарды жасыру.
+  flags/1/meaning:
+    src: 2427b808a77f
+    text: Тек 2-файлдағы жолдарды жасыру.
+  flags/2/meaning:
+    src: a4a189602a5e
+    text: Екеуіне ортақ жолдарды жасыру.
+  examples/0/title:
+    src: 88bcb5f7b465
+    text: Ортақ жолдар
+  examples/0/explanation:
+    src: bf2fb8d4f502
+    text: Тек екі файлда да бар жолдарды шығарады.
+  examples/1/title:
+    src: b2b54f354623
+    text: Тек бірінші файлда
+  examples/1/explanation:
+    src: 9d3eaa49cb10
+    text: a.txt-те бар, бірақ b.txt-те жоқ жолдар.
+  examples/2/title:
+    src: a4fef124cd21
+    text: Сұрыптай отырып салыстыру
+  examples/2/explanation:
+    src: 42bd96f97cc2
+    text: Сұрыпталмаған файлдарды бірден сұрыптап, содан кейін салыстырады (bash/zsh).
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/3/explanation:
+    src: 9f657d9866a1
+    text: Екі тізімнің айырмашылықтары мен ортақ жолдарын көрсетеді.

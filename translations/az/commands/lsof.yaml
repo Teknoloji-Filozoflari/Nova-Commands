@@ -12,3 +12,27 @@ strings:
     src: 4a2edf796a33
     text: Hansı prosesin faylları/portları tutduğunu göstərir; məşğul mount-lar və port münaqişələri üçün
       vacibdir.
+  flags/0/meaning:
+    src: c70a9b281e7d
+    text: İnternet faylları/soketləri.
+  flags/1/meaning:
+    src: b63e5844ea13
+    text: PID-ə görə süz.
+  flags/2/meaning:
+    src: dda666525a95
+    text: Host adlarını həll etmə.
+  flags/3/meaning:
+    src: af39b41635e3
+    text: Port adlarını həll etmə.
+  examples/0/title:
+    src: 1ce9b7c3422f
+    text: Port 22
+  examples/0/explanation:
+    src: bb98a3edf8f3
+    text: 22-ni dinləyən proses.
+  examples/1/title:
+    src: 3f41aca3434c
+    text: Qovluğu kim istifadə edir
+  examples/1/explanation:
+    src: 24e9c2f80491
+    text: Məşğul montaj nöqtəsinin diaqnostikası (yavaş ola bilər).

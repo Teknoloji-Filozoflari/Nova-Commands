@@ -12,3 +12,18 @@ strings:
     src: 5eeb57d367cc
     text: newsyslog FreeBSD/OpenBSD/NetBSD-de žurnal faýllaryny rotasiýa edýär. Linux logrotate aýry gural.
       -n/-v synag işledişlerini ileri tutuň; hakyky rotasiýa ýazýar.
+  flags/0/meaning:
+    src: e618cdd23b9f
+    text: Dry-run (rotasiýa ýok).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Jikme-jik çykyş.
+  flags/2/meaning:
+    src: 0b80fc5f6ecd
+    text: Root bolmadyk işledilişi barada bellik.
+  examples/0/title:
+    src: f2c96f6185c1
+    text: Dry-run rotasiýa
+  examples/0/explanation:
+    src: 90fa4d60e481
+    text: Faýllary ýazmazdan nämäniň rotasiýa ediljekdigini görkezýär.

@@ -11,3 +11,21 @@ strings:
   description:
     src: 6cce50dbced0
     text: Кілт арқылы кіруді қосу үшін ашық кілтіңізді қашықтағы тіркелгіге көшіреді.
+  flags/0/meaning:
+    src: 0e55970b7aaf
+    text: Ашық кілт файлы.
+  flags/1/meaning:
+    src: 32770cdef9e7
+    text: Қашықтағы порт.
+  examples/0/title:
+    src: ff9563372550
+    text: Әдепкі кілт
+  examples/0/explanation:
+    src: a9a5a01d7a09
+    text: Әдепкі сәйкестендіруді қашықтағы authorized_keys-ке қосады.
+  examples/1/title:
+    src: 6306900eb50b
+    text: Нақты кілт
+  examples/1/explanation:
+    src: f0c5e343d1c2
+    text: Ed25519 ашық кілтін орнатады.

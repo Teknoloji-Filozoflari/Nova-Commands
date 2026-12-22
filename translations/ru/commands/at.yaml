@@ -12,3 +12,27 @@ strings:
     src: 9cfc1c013721
     text: Cron предназначен для повторяющихся заданий; at запускает задание один раз в указанное время.
       Служба atd должна быть запущена.
+  flags/0/meaning:
+    src: 6f8fdbbc69bf
+    text: Список ожидающих заданий (atq).
+  flags/1/meaning:
+    src: 979a21567290
+    text: Удалить задание (atrm).
+  examples/0/title:
+    src: 9a4d137e76f7
+    text: Запуск в заданное время
+  examples/0/explanation:
+    src: 08c6b0011f84
+    text: Запускает скрипт один раз сегодня в 23:00.
+  examples/1/title:
+    src: 9074adf94fd9
+    text: Через час
+  examples/1/explanation:
+    src: 144eee17f72e
+    text: Показывает уведомление через час.
+  examples/2/title:
+    src: cf8c3bf3f1bc
+    text: Ожидающие задания
+  examples/2/explanation:
+    src: 087346402f49
+    text: Выводит задания в очереди.

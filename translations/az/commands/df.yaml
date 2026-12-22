@@ -11,3 +11,24 @@ strings:
   description:
     src: e6eed67aac1c
     text: Qoşulmuş fayl sistemlərində sahə istifadəsini göstərir.
+  flags/0/meaning:
+    src: ff25edb46861
+    text: İnsan üçün oxunaqlı ölçülər.
+  examples/0/title:
+    src: 41b6e7e9599a
+    text: Xülasə
+  examples/0/explanation:
+    src: ac0e77727b29
+    text: Disk istifadəsinin xülasəsi.
+  examples/1/title:
+    src: 92ca0bd35fce
+    text: Bir qovluğun diskini yoxla
+  examples/1/explanation:
+    src: 1bfa5071daf7
+    text: Yalnız ev qovluğunuzu saxlayan fayl sistemini göstərir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 5b0505c3b45d
+    text: Hər disk üzrə istifadə olunan və boş yer.

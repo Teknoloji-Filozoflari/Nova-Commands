@@ -11,3 +11,28 @@ strings:
   description:
     src: 1882878ef950
     text: Непрерывно обновляет потери/задержки вдоль маршрута. Объединяет traceroute и ping.
+  flags/0/meaning:
+    src: 6d5574e44445
+    text: Режим отчёта (однократно).
+  flags/1/meaning:
+    src: 11c23ff59c95
+    text: Число циклов.
+  flags/2/meaning:
+    src: a87fa372114e
+    text: Без разрешения DNS.
+  examples/0/title:
+    src: 16610066d011
+    text: Отчёт
+  examples/0/explanation:
+    src: c7390a1038d3
+    text: Текстовый отчёт за 5 циклов (без DNS).
+  examples/1/title:
+    src: 19d7da224ab9
+    text: Непрерывное наблюдение
+  examples/1/output_note:
+    src: 0481e0a7d5dc
+    text: Открывает полноэкранную таблицу в реальном времени; q — выход.
+  examples/1/explanation:
+    src: f22305108ae7
+    text: Показывает потери и задержку по каждому узлу в реальном времени на интерактивном экране; q —
+      выход.

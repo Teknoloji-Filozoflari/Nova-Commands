@@ -12,3 +12,27 @@ strings:
     src: 1ff1cb58999e
     text: Обновляет оболочку, группы, домашний каталог, состояние блокировки и связанные поля учётной
       записи.
+  flags/0/meaning:
+    src: 738b3a10def4
+    text: Добавить в группы.
+  flags/1/meaning:
+    src: 0b4399d7cea7
+    text: Сменить shell.
+  flags/2/meaning:
+    src: c7c0bf1da080
+    text: Заблокировать учётную запись.
+  flags/3/meaning:
+    src: 7e2f584f5a1f
+    text: Разблокировать учётную запись.
+  examples/0/title:
+    src: 3c79f444178c
+    text: Группа docker
+  examples/0/explanation:
+    src: 3a124c227b1f
+    text: Обычно нужен повторный вход, чтобы группа применилась.
+  examples/1/title:
+    src: 5ea7fa07b1e5
+    text: Оболочка
+  examples/1/explanation:
+    src: fe542f77b56e
+    text: Меняет оболочку входа.

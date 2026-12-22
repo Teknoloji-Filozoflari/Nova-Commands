@@ -12,3 +12,21 @@ strings:
     src: 8f13977765e9
     text: Buyruq yoki ishlayotgan jarayon qaysi yadrolarda ishlashi mumkinligini (CPU affinity) koʻrsatadi
       yoki oʻrnatadi.
+  flags/0/meaning:
+    src: 10ed07d02f69
+    text: Yadrolarni roʻyxat sifatida berish (masalan, 0,2-3).
+  flags/1/meaning:
+    src: 2f74bf49f6e4
+    text: Ishlayotgan PID ustida amal bajarish.
+  examples/0/title:
+    src: f293ff18be1e
+    text: Ikki yadroda ishga tushirish
+  examples/0/explanation:
+    src: 402fa29b1b2f
+    text: app faqat 0 va 1-yadrolardan foydalanadi.
+  examples/1/title:
+    src: 4fbd02a12509
+    text: Joriy affinityʼni koʻrsatish
+  examples/1/explanation:
+    src: e042a402dd83
+    text: PID 1234 uchun ruxsat etilgan yadrolarni koʻrsatadi.

@@ -11,3 +11,33 @@ strings:
   description:
     src: a9382d47a647
     text: Tizimga yangi guruh qoʻshadi. Foydalanuvchini unga qoʻshish uchun usermod -aG’dan foydalaning.
+  flags/0/meaning:
+    src: ef9c5ea39dfa
+    text: Guruh ID sini belgilash.
+  flags/1/meaning:
+    src: d750a9809b83
+    text: Tizim guruhini yaratish.
+  examples/0/title:
+    src: 1e1cfbef9922
+    text: Guruh yaratish
+  examples/0/explanation:
+    src: 447efcd600ee
+    text: gelistiriciler guruhini yaratadi.
+  examples/1/title:
+    src: 9ed3836a4abe
+    text: Foydalanuvchi qoʻshish
+  examples/1/explanation:
+    src: dbc5547d260a
+    text: ayse ni guruhga qoʻshadi (keyingi kirishdan soʻng kuchga kiradi).
+  examples/2/title:
+    src: 078c74618b08
+    text: Tizim guruhi
+  examples/2/explanation:
+    src: ef19015d0f6b
+    text: Xizmatlar uchun tizim guruhini yaratadi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/3/explanation:
+    src: 3caf69f84976
+    text: Windowsda mahalliy guruh yaratadi (administrator huquqi kerak).

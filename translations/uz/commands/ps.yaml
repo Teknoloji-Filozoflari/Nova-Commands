@@ -11,3 +11,27 @@ strings:
   description:
     src: a7ce0fe8dd90
     text: Ishlayotgan jarayonlarni tanlangan formatda roʻyxatlaydi.
+  flags/0/meaning:
+    src: 00ae4dcf1c58
+    text: BSD uslubidagi keng roʻyxat (keng tarqalgan).
+  flags/1/meaning:
+    src: fd8fdb5a8109
+    text: Toʻliq roʻyxat (System V uslubi).
+  examples/0/title:
+    src: 283707dcdf08
+    text: Barcha jarayonlar
+  examples/0/explanation:
+    src: 7f93d56fffdd
+    text: Keng jarayonlar jadvali.
+  examples/1/title:
+    src: 586d3e4488a8
+    text: Nom boʻyicha filtrlash
+  examples/1/explanation:
+    src: ec0dbd268275
+    text: nginx bor qatorlarni koʻrsatadi (grep ning oʻzi ham mos kelishi mumkin).
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: b4596b5fa0e4
+    text: CPU boʻyicha eng yuqori 10 ta jarayon.

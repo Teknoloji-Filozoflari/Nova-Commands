@@ -12,3 +12,30 @@ strings:
     src: e05caacfaa51
     text: '''device is busy'' yoki ''address already in use'' xatosiga duch kelganda faylni, ulanish nuqtasini
       yoki portni qaysi jarayon band qilib turganini koʻrsatadi.'
+  flags/0/meaning:
+    src: 7f6a625dd9c6
+    text: Batafsil jadval.
+  flags/1/meaning:
+    src: 54fe9c247fa4
+    text: Montaj nuqtasidagi barcha fayllar.
+  flags/2/meaning:
+    src: f98279038714
+    text: Topilgan jarayonlarni tugatish (kill).
+  examples/0/title:
+    src: 216a63c0d50e
+    text: Portni kim ishlatyapti
+  examples/0/explanation:
+    src: 5a5ce19e017b
+    text: TCP 8080 portini egallab turgan jarayonni koʻrsatadi.
+  examples/1/title:
+    src: 2bf0c645ff6a
+    text: Disk nega band
+  examples/1/explanation:
+    src: ec70a80d8bc4
+    text: Montaj nuqtasidan foydalanayotgan jarayonlarni roʻyxatlaydi.
+  examples/2/title:
+    src: c83552ed8697
+    text: Portni boʻshatish
+  examples/2/explanation:
+    src: 9c7ea357da50
+    text: Portni egallab turgan jarayonni tugatadi (kill).

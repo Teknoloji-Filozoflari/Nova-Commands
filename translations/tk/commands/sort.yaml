@@ -12,3 +12,30 @@ strings:
     src: 9d548e0e860a
     text: Tekst faýllarynyň ýa-da stdin-iň setirlerini tertipleýär; gaýtalanmaýan, san we açar boýunça
       tertiplemegi goldaýar.
+  flags/0/meaning:
+    src: 35d8b4d885bb
+    text: Setiriň san bahasy boýunça deňeşdir.
+  flags/1/meaning:
+    src: de758bb3cee7
+    text: Netijäni tersine öwür.
+  flags/2/meaning:
+    src: 155866db892f
+    text: Gaýtalanmaýan setirler.
+  examples/0/title:
+    src: b34fd1e97bfc
+    text: San boýunça tertiplemek
+  examples/0/explanation:
+    src: 357b062be2d1
+    text: San bahasy boýunça tertipleýär.
+  examples/1/title:
+    src: 0a24ea1af634
+    text: Iň uly faýllar birinji
+  examples/1/explanation:
+    src: 9494d1e9077c
+    text: Adam okap biljek ölçegleri (-h) iň ulysyndan iň kiçisine (-r) tertipleýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: b5728e2dfa3b
+    text: Setirleri elipbiý tertibinde tertipleýär.

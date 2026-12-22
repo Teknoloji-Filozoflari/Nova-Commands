@@ -13,3 +13,21 @@ strings:
     text: Инфрақұрылымды декларативті код ретінде басқарады. `apply`/`destroy` деструктивті болуы мүмкін;
       OpenTofu — бөлек құрал (әзірге бөлек жазбасы жоқ). Провайдер тіркелгі деректерінің мысалдарында
       ешқашан нақты құпиялар болмайды.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: b913d6c380e4
+    text: Terraform нұсқасы.
+  examples/1/title:
+    src: d8170ef4cf79
+    text: Тексеру
+  examples/1/explanation:
+    src: 0ea45b4ecb04
+    text: Жұмыс қалтасындағы конфигурацияны тексереді (қолданбайды).
+  examples/2/title:
+    src: 30ada0d017f7
+    text: Жоспар
+  examples/2/explanation:
+    src: 061176e5e005
+    text: Өзгерістер жоспары (қолданбайды). Провайдердің тіркелгі деректері қажет.

@@ -12,3 +12,15 @@ strings:
     src: 213683e78280
     text: Bölüm ýa-da LVM tomy ulaldylandan soň faýl ulgamyny ony doldurar ýaly giňeldýär. Kiçeltmek üçin
       mount edilmedik faýl ulgamy we ätiýaçlyk nusga gerek.
+  examples/0/title:
+    src: 75fcf9fbdb06
+    text: Doldurar ýaly ulalt
+  examples/0/explanation:
+    src: 46633d246b0d
+    text: Faýl ulgamyny bütin bölüme çenli ulaldýar (mount edilen ýagdaýda hem işleýär).
+  examples/1/title:
+    src: cca86fd9ae70
+    text: Ilki barla
+  examples/1/explanation:
+    src: e951fd9bf2fe
+    text: Kiçeltmezden öň faýl ulgamyny barlaýar (mount edilmedik bolmaly).

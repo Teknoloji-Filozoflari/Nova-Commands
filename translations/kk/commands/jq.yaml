@@ -12,3 +12,33 @@ strings:
     src: 6f9d8b1c8239
     text: JSON-ды сүзеді, пішімдейді және түрлендіреді. Конвейерлердегі құрылымды деректер үшін негізгі
       құрал.
+  flags/0/meaning:
+    src: ceac5bfdefea
+    text: Жолдарды JSON тырнақшаларынсыз шығару.
+  flags/1/meaning:
+    src: 6f5f65c2acd3
+    text: Ықшам бір жолдық JSON.
+  flags/2/meaning:
+    src: 3bd813031d59
+    text: Кіріс жоқ; сүзгіні жеке орындау.
+  flags/3/meaning:
+    src: b51faf61b8fd
+    text: Барлық кірістерді бір массивке жинау.
+  examples/0/title:
+    src: 70f8d375b6d1
+    text: Әдемі пішімдеу
+  examples/0/explanation:
+    src: 3d6a3b357df1
+    text: Кіріс JSON-ды оқуға ыңғайлы пішімдеп шығарады.
+  examples/1/title:
+    src: b45279b2fc52
+    text: Өрісті таңдау
+  examples/1/explanation:
+    src: 35b42a071008
+    text: name өрісін таза мәтін ретінде шығарады.
+  examples/2/title:
+    src: b52534cef9ec
+    text: Массив ұзындығы
+  examples/2/explanation:
+    src: a9d1d8566b30
+    text: Жоғарғы деңгейдегі массивтің/объектінің ұзындығы.

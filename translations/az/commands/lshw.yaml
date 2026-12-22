@@ -12,3 +12,27 @@ strings:
     src: 82c6fd74cb72
     text: Bütün aparatı (CPU, yaddaş, disklər, şəbəkə, qrafika) ətraflı siyahılayır; tam məlumat üçün
       sudo ilə işə salın.
+  flags/0/meaning:
+    src: cb320845a810
+    text: Qısa cədvəl.
+  flags/1/meaning:
+    src: 68b0f7318812
+    text: Yalnız bu sinif (network, disk, display…).
+  examples/0/title:
+    src: 4291d62ef907
+    text: Qısa xülasə
+  examples/0/explanation:
+    src: 8e73288e731f
+    text: Aparatı hər element üçün bir sətir olan cədvəl kimi siyahılayır.
+  examples/1/title:
+    src: 5dc7f18ea678
+    text: Şəbəkə kartları
+  examples/1/explanation:
+    src: 074fe30cdbe1
+    text: Şəbəkə kartlarını və onların drayverlərini göstərir.
+  examples/2/title:
+    src: 1fee78ae19df
+    text: HTML hesabatı
+  examples/2/explanation:
+    src: cd32da7c03d5
+    text: Paylaşıla bilən HTML hesabatı yaradır.

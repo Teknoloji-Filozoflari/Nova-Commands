@@ -12,3 +12,27 @@ strings:
     src: 82c6fd74cb72
     text: Подробно перечисляет всё оборудование (CPU, память, диски, сеть, графика); для полных сведений
       запускайте через sudo.
+  flags/0/meaning:
+    src: cb320845a810
+    text: Краткая таблица.
+  flags/1/meaning:
+    src: 68b0f7318812
+    text: Только этот класс (network, disk, display…).
+  examples/0/title:
+    src: 4291d62ef907
+    text: Краткая сводка
+  examples/0/explanation:
+    src: 8e73288e731f
+    text: Выводит оборудование таблицей, по одной строке на устройство.
+  examples/1/title:
+    src: 5dc7f18ea678
+    text: Сетевые карты
+  examples/1/explanation:
+    src: 074fe30cdbe1
+    text: Показывает сетевые карты и их драйверы.
+  examples/2/title:
+    src: 1fee78ae19df
+    text: HTML-отчёт
+  examples/2/explanation:
+    src: cd32da7c03d5
+    text: Создаёт HTML-отчёт, которым можно поделиться.

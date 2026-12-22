@@ -12,3 +12,51 @@ strings:
     src: 65fcd1028ddd
     text: Sertifikatlarni tekshirish, dayjestlar, kalit yaratish va TLS mijoz testlari. enc notoʻgʻri
       ishlatilsa, maʼlumotlarga kira olmay qolishingiz mumkin.
+  flags/0/meaning:
+    src: 5a7854ad440b
+    text: OpenSSL versiyasi (quyi buyruq).
+  flags/1/meaning:
+    src: c1b4a04744d7
+    text: Sertifikat amallari (quyi buyruq).
+  flags/2/meaning:
+    src: b3cf59adb4c2
+    text: Digest / HMAC (quyi buyruq).
+  flags/3/meaning:
+    src: efdbe537c1cd
+    text: TLS klient testi (quyi buyruq).
+  flags/4/meaning:
+    src: 491d5532b0c5
+    text: 'x509: sertifikat kodlanishini chiqarmaslik.'
+  flags/5/meaning:
+    src: ffb1f789cc2e
+    text: 'x509: notBefore/notAfter ni chiqarish.'
+  flags/6/meaning:
+    src: 5b79dbdc39f3
+    text: 's_client: host:port manzili.'
+  flags/7/meaning:
+    src: 6c4e206e95d2
+    text: 's_client: SNI nomi.'
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: d95cdf2a57a4
+    text: Oʻrnatilgan OpenSSL versiyasi.
+  examples/1/title:
+    src: d48b98460b53
+    text: Sertifikatni koʻrsatish
+  examples/1/explanation:
+    src: dc8c56e81ee0
+    text: PEM sertifikatdagi subject va sanalar.
+  examples/2/title:
+    src: 079bbb9c6d90
+    text: SHA-256 xeshi
+  examples/2/explanation:
+    src: 45feb3659c84
+    text: Fayl xeshi (digest).
+  examples/3/title:
+    src: 3a1377b097e9
+    text: TLS ulanishini oʻrnatish (handshake)
+  examples/3/explanation:
+    src: fcddd804092b
+    text: Masofaviy TLS zanjirini koʻrsatadi (tarmoq). Sertifikat zanjiri + Verify return code kutiladi.

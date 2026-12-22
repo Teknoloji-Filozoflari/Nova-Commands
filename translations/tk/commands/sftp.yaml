@@ -11,3 +11,24 @@ strings:
   description:
     src: 2d79f9bca5e6
     text: SFTP arkaly interaktiw ýa-da toplumlaýyn faýl geçirişi. Nusgawy scp-den has çeýe katalog amallary.
+  flags/0/meaning:
+    src: f260f9d05ef3
+    text: Uzakdaky port (uly P).
+  flags/1/meaning:
+    src: 4379dadf645a
+    text: Şahsyýet (açar) faýly.
+  flags/2/meaning:
+    src: f09303907e92
+    text: Batch faýly.
+  examples/0/title:
+    src: 3b624f6e1c9f
+    text: Sessiýa
+  examples/0/explanation:
+    src: df104eada628
+    text: Interaktiw SFTP shell.
+  examples/1/title:
+    src: ef9b5821a7f9
+    text: Ýeke put
+  examples/1/explanation:
+    src: b8d55968ab5d
+    text: Batch put mysaly (bash process substitution).

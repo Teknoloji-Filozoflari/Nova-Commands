@@ -13,3 +13,27 @@ strings:
     text: rc-service OpenRC init skriptlerini status/start/stop/restart arkaly dolandyrýar. Alpine we
       Gentoo-da giňden ýaýran. Ol Linux systemctl, Void sv ýa-da BSD service/rcctl bilen **sinonim däl**.
       status diňe okaýar; start/stop ýokary hukuk talap edýär we hyzmatlary bökdäp biler.
+  flags/0/meaning:
+    src: 58df5cf11aa4
+    text: Hyzmatyň ýagdaýyny sora.
+  flags/1/meaning:
+    src: 43e90a28cdc8
+    text: Hyzmaty başlat.
+  flags/2/meaning:
+    src: dc92dcf7a200
+    text: Hyzmaty togtat.
+  flags/3/meaning:
+    src: 5da3e3b4331c
+    text: Hyzmaty täzeden başlat.
+  examples/0/title:
+    src: e66e32f25cb0
+    text: sshd ýagdaýy
+  examples/0/explanation:
+    src: 39262a06c079
+    text: OpenRC sshd init ýagdaýyny soraýar (systemctl status däl).
+  examples/1/title:
+    src: df29282e929b
+    text: Hyzmaty başlat
+  examples/1/explanation:
+    src: b51154e487af
+    text: sshd-ni OpenRC arkaly başladýar — hyzmata täsir edýär.

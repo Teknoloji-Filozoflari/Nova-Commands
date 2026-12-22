@@ -12,3 +12,27 @@ strings:
     src: 2724423f6747
     text: Тиімді UID/GID-ті өзгертеді. Заманауи жүйелерде интерактивті root үшін sudo-ны қолданған жөн;
       su - login ортасын құрады. root shell-дерін бейқам ашпаңыз.
+  flags/0/meaning:
+    src: de0688318f22
+    text: Shell-ді login shell ету.
+  flags/1/meaning:
+    src: 1ae0313c8058
+    text: Ортаны сақтау.
+  flags/2/meaning:
+    src: a939ea9ec11a
+    text: Негізгі топты көрсету.
+  examples/0/title:
+    src: 22df2f04ef1c
+    text: Root ретінде кіру
+  examples/0/explanation:
+    src: a82abb22fee5
+    text: Root login shell (құпиясөз сұрайды).
+  examples/0/warnings/0:
+    src: c6844ba921a8
+    text: Root сеансы бүкіл жүйеге әсер етуі мүмкін; аяқтағанда шығыңыз.
+  examples/1/title:
+    src: 44248b3c8c17
+    text: Пайдаланушы
+  examples/1/explanation:
+    src: f6668242a730
+    text: alice-тің login ортасы.

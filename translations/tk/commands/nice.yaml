@@ -11,3 +11,18 @@ strings:
   description:
     src: 7fd2e83720a3
     text: Prosesi sazlanan CPU niceness bahasy bilen başladýar. Otrisatel nice adatça root talap edýär.
+  flags/0/meaning:
+    src: 1366ccaf24c3
+    text: Niceness bahasynyň üýtgedilmegi.
+  examples/0/title:
+    src: f1028414fc05
+    text: Pes prioritet
+  examples/0/explanation:
+    src: 1af898ffd218
+    text: Toplumlaýyn (batch) işler üçin ýumşak prioritet.
+  examples/1/title:
+    src: dac410b8f298
+    text: Ýokary prioritet
+  examples/1/explanation:
+    src: cf6eaf31762f
+    text: Ýokary prioritet (root).

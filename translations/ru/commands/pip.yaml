@@ -11,3 +11,33 @@ strings:
   description:
     src: fe4426288dd5
     text: Устанавливает пакеты из PyPI. Используйте внутри venv; избегайте sudo pip в системный Python.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 496194c9a241
+    text: Версия pip.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: 6e8def7be686
+    text: Устанавливает пакет в venv.
+  examples/2/title:
+    src: 9bf8d0b9eab3
+    text: Зависимости из файла
+  examples/2/explanation:
+    src: cc712bb49ab5
+    text: Массовая установка из файла.
+  examples/3/title:
+    src: 73e757115fd2
+    text: Список
+  examples/3/explanation:
+    src: 6c7331d998d3
+    text: Выводит установленные пакеты.
+  examples/4/title:
+    src: e65d55a6d6ad
+    text: Freeze
+  examples/4/explanation:
+    src: 2cc2e8cb8e7d
+    text: Создаёт список с закреплёнными версиями.

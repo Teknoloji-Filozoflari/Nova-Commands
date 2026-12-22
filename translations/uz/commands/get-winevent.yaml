@@ -13,3 +13,18 @@ strings:
     text: Get-WinEvent PowerShell’dan Event Viewer / Windows Event Log kanallarini oʻqiydi. journalctl
       alias’i emas. Unumdorlik uchun FilterHashtable’ni afzal koʻring. Baʼzi kanallar Administrator huquqini
       talab qiladi.
+  flags/0/meaning:
+    src: ab5b3a5fae18
+    text: Jurnal kanali nomi.
+  flags/1/meaning:
+    src: 22375d82fe5a
+    text: Maksimal hodisalar soni.
+  flags/2/meaning:
+    src: a990b157f71f
+    text: Filtr hashtable.
+  examples/0/title:
+    src: 7b77bc4cb663
+    text: Soʻnggi System hodisalari
+  examples/0/explanation:
+    src: 7992582ccdcf
+    text: System kanalining soʻnggi 20 ta hodisasini oladi.

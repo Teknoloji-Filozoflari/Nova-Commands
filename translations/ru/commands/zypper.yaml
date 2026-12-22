@@ -13,3 +13,51 @@ strings:
     text: Zypper — высокоуровневый пакетный менеджер RPM в openSUSE Leap/Tumbleweed и SLES. Используйте
       его для повседневной установки/обновления; rpm остаётся полезным для низкоуровневых запросов. В
       Tumbleweed обновление дистрибутива выполняется через `dup` — не путайте с путём `update` в Leap.
+  flags/0/meaning:
+    src: ce67d7c08525
+    text: Обновить индексы репозиториев.
+  flags/1/meaning:
+    src: 18bc5d8bc239
+    text: Установить пакеты (подкоманда).
+  flags/2/meaning:
+    src: 80f578f4cc1a
+    text: Применить патчи/обновить пакеты (Leap).
+  flags/3/meaning:
+    src: 6a1bc4ad25a6
+    text: Обновление дистрибутива (Tumbleweed).
+  flags/4/meaning:
+    src: e075628a0891
+    text: Поиск в репозиториях.
+  flags/5/meaning:
+    src: e532aec02c2f
+    text: Удалить пакеты.
+  examples/0/title:
+    src: 20bfc60484e1
+    text: Обновить репозитории
+  examples/0/explanation:
+    src: 2fa380e91b56
+    text: Обновляет метаданные репозиториев.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: bc62113ab4e4
+    text: Устанавливает пакет curl.
+  examples/2/title:
+    src: 0fc6f492b365
+    text: Обновление Leap
+  examples/2/explanation:
+    src: 9f92590ae5cd
+    text: Обновления пакетов в Leap (не dup).
+  examples/3/title:
+    src: 3a59f2a8db62
+    text: dup в Tumbleweed
+  examples/3/explanation:
+    src: 7836a21ae1c5
+    text: Обновление дистрибутива Tumbleweed — используйте осторожно.
+  examples/4/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/4/explanation:
+    src: 1e164117cc8e
+    text: Ищет ripgrep в репозиториях.

@@ -11,3 +11,15 @@ strings:
   description:
     src: 10d9b336062c
     text: removepkg gurnalan Slackware paketini aýyrýar. Baglylyklary seljermeýär; seresaplyk bilen ulanyň.
+  flags/0/meaning:
+    src: 0f73d69ea3df
+    text: Duýduryş tertibi.
+  flags/1/meaning:
+    src: 3b8069bac677
+    text: Goralan faýllary sakla.
+  examples/0/title:
+    src: 5eb67a87e881
+    text: Aýyr
+  examples/0/explanation:
+    src: 614f33c628bc
+    text: Gurnalan paketi aýyrýar.

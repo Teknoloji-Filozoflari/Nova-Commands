@@ -12,3 +12,51 @@ strings:
     src: a9aeb179b2f4
     text: Faylları ad, tip, vaxt və s. üzrə tapır; əməliyyatlar icra edə bilər. macOS/BSD find GNU findutils-dən
       fərqlənir (məs. -printf yoxdur; -exec sonluğunu yoxlayın).
+  flags/0/meaning:
+    src: 397366476ca9
+    text: Əsas ad (basename) nümunəsinə uyğunlaşdır.
+  flags/1/meaning:
+    src: afa7a8d6d002
+    text: 'Tip: f fayl, d qovluq.'
+  flags/2/meaning:
+    src: 4f89e6730753
+    text: Uyğun gələn faylları sil (ehtiyatlı olun).
+  examples/0/title:
+    src: 95fa5a22a1a7
+    text: Ada görə axtar
+  examples/0/explanation:
+    src: ca015b0e686f
+    text: Ev qovluğunda PDF-ləri tapır.
+  examples/1/title:
+    src: '492660942634'
+    text: Boş qovluqlar
+  examples/1/explanation:
+    src: 5d735d50776c
+    text: Boş qovluqları siyahılayır.
+  examples/2/title:
+    src: 46ec668a56d1
+    text: Hər uyğunluq üçün əmr işlət
+  examples/2/output_note:
+    src: fa95ffa6218c
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Skriptlər icra olunan olur; ls -l x bitini göstərir.'
+  examples/2/explanation:
+    src: fd7b94b3ed0f
+    text: Bütün .sh fayllarını bir dəfəyə chmod-a ötürür ({} + onları qruplaşdırır).
+  examples/3/title:
+    src: 7fcb3420f8bc
+    text: Böyük, köhnə fayllar
+  examples/3/explanation:
+    src: 4571db75f3a7
+    text: 90 gündən köhnə, 500 MB-dan böyük faylları ölçüləri ilə siyahılayır.
+  examples/4/title:
+    src: 3af58bc3175b
+    text: Silməzdən əvvəl say
+  examples/4/explanation:
+    src: a7f2b4f8edf7
+    text: -delete əlavə etməzdən əvvəl neçə faylın təsirlənəcəyinə baxın.
+  examples/5/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/5/explanation:
+    src: 30f9b93711e7
+    text: Alt qovluqlar daxil bütün .txt fayllarını tapır.

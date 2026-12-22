@@ -13,3 +13,9 @@ strings:
     text: Get-Disk Windows Storage moduly arkaly fiziki diskleri sanaýar. lsblk aliasy däl. Köplenç disk
       belgisi boýunça Get-Partition/Get-Volume bilen bilelikde ulanylýar. Ýazmak amallary administrator
       hukugyny talap edýär; bu ýazgy diňe okamak soraglaryna gönükdirilen.
+  examples/0/title:
+    src: 23518fd9dce0
+    text: Diskleri sanawla
+  examples/0/explanation:
+    src: 0a2988e605e9
+    text: Fiziki diskiň belgisini, ölçegini we ýagdaýyny görkezýär.

@@ -12,3 +12,27 @@ strings:
     src: 1bcd68843074
     text: Tez ESM dev server va production uchun yigʻish (bundling). Koʻpincha npx vite / npm create vite
       orqali.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: ff9e2727f833
+    text: Vite versiyasi.
+  examples/1/title:
+    src: e9db1447d970
+    text: Dev rejimi
+  examples/1/explanation:
+    src: 3389343099c8
+    text: Dev serverni ishga tushiradi.
+  examples/2/title:
+    src: 180000da4298
+    text: Build qilish
+  examples/2/explanation:
+    src: 55a281eac310
+    text: Production uchun bundle.
+  examples/3/title:
+    src: 91e4c55f438d
+    text: Preview (oldindan koʻrish)
+  examples/3/explanation:
+    src: 96233eca389d
+    text: Build uchun preview server.

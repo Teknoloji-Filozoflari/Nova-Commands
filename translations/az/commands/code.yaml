@@ -13,3 +13,39 @@ strings:
     text: 'Redaktoru fayl/qovluqlarda açır, fərqləri göstərir, genişlənmələri siyahıya salır/quraşdırır.
       Shell əmri VS Code-un “Shell Command: Install ''code''” əmri ilə PATH-a əlavə olunur. Linux-da Code
       - OSS (`code`) Microsoft buildindən fərqlənə bilər.'
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 3dd9ad09830f
+    text: VS Code versiya məlumatını çap edir.
+  examples/1/title:
+    src: a02f84a1936a
+    text: Qovluğu aç
+  examples/1/explanation:
+    src: 6ac7410b6f6a
+    text: Cari qovluğu redaktorda açır.
+  examples/2/title:
+    src: 132d7bc05d3f
+    text: Faylı aç
+  examples/2/explanation:
+    src: fd6d0b3dc710
+    text: Verilən faylı açır.
+  examples/3/title:
+    src: b8a3637e1df4
+    text: Diff
+  examples/3/explanation:
+    src: ce65ef92f194
+    text: İki faylı yan-yana müqayisə edir.
+  examples/4/title:
+    src: b26f93722e34
+    text: Genişləndirmələri siyahıla
+  examples/4/explanation:
+    src: aefbc52be7b7
+    text: Quraşdırılmış genişləndirmə id-lərini siyahılayır.
+  examples/5/title:
+    src: a185a8b15a63
+    text: Genişləndirmə quraşdır
+  examples/5/explanation:
+    src: 8db4007769ee
+    text: Genişləndirməni marketplace-dən quraşdırır (şəbəkə).

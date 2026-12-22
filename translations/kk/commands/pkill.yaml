@@ -12,3 +12,33 @@ strings:
     src: 8216a80ae63d
     text: pgrep-пен бірдей селекторлар; сәйкес PID-терге сигнал жібереді. Қате үлгі көптеген процестерді
       жоюы мүмкін.
+  flags/0/meaning:
+    src: 1987f2a70abd
+    text: Сигнал атауларын тізімдеу.
+  flags/1/meaning:
+    src: d8612bca330c
+    text: Атаудың дәл сәйкестігі.
+  flags/2/meaning:
+    src: d7a29d4ede8e
+    text: Тек осы пайдаланушыға сәйкестендіру.
+  flags/3/meaning:
+    src: 0bb6a8055748
+    text: Тек ең жаңа сәйкес процесс.
+  examples/0/title:
+    src: 73a070b9b8e9
+    text: TERM жіберу
+  examples/0/explanation:
+    src: cb79458d0e8e
+    text: Дәл mydaemon атауына SIGTERM.
+  examples/1/title:
+    src: df3831e584f5
+    text: Сигналдарды тізімдеу
+  examples/1/explanation:
+    src: 9ddac62c4252
+    text: Белгілі сигнал атаулары.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 2aadc8af2d58
+    text: notepad атты барлық процестерді тоқтатады.

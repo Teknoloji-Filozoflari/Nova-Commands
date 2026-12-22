@@ -12,3 +12,9 @@ strings:
     src: a6ac8bd38609
     text: 'scutil просматривает динамическое хранилище и конфигурацию DNS. networksetup — более высокоуровневый
       CLI сетевых служб: они дополняют друг друга, но не идентичны.'
+  examples/0/title:
+    src: 67efda739b6c
+    text: Показать DNS
+  examples/0/explanation:
+    src: 32d2a6d92f5e
+    text: Выводит начало конфигурации резолвера.

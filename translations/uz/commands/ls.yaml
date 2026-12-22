@@ -12,3 +12,33 @@ strings:
     src: a524a70ba4ac
     text: Fayl va kataloglarni roʻyxatlaydi. GNU coreutils versiyasi uzun format, oʻqishga qulay oʻlchamlar
       va rangni qoʻllab-quvvatlaydi.
+  flags/0/meaning:
+    src: 5910f2875dc4
+    text: Barcha yozuvlarni, jumladan yashirinlarini koʻrsatish.
+  flags/1/meaning:
+    src: c35a06905d79
+    text: Uzun roʻyxat formati.
+  flags/2/meaning:
+    src: ebcce8185afc
+    text: -l bilan inson oʻqiy oladigan oʻlchamlar.
+  flags/3/meaning:
+    src: d4d8dab93fc6
+    text: Quyi kataloglarni rekursiv roʻyxatlash.
+  examples/0/title:
+    src: a7da09c40744
+    text: Batafsil roʻyxat
+  examples/0/explanation:
+    src: 85ead2816fcf
+    text: Yashirin fayllar, oʻqishga qulay oʻlchamlar, uzun format.
+  examples/1/title:
+    src: 6bea83310afa
+    text: Bitta katalog
+  examples/1/explanation:
+    src: 5d44a3a5b7d2
+    text: Berilgan yoʻlni roʻyxatlaydi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: 19932a907403
+    text: 'Jildni yashirin fayllar bilan birga roʻyxatlaydi. Qisqa nomlar: ls, dir.'

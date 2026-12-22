@@ -12,3 +12,27 @@ strings:
     src: 26ba912bfb36
     text: Выполняет файл без запуска новой оболочки, поэтому его переменные и псевдонимы остаются в этом
       терминале. В POSIX эта команда записывается точкой (.).
+  examples/0/title:
+    src: b37e87abddd3
+    text: Перечитать .bashrc
+  examples/0/explanation:
+    src: 55507a7ae535
+    text: Применяет изменения конфигурации без повторного открытия терминала.
+  examples/1/title:
+    src: d40f07dc9b76
+    text: Активировать virtualenv
+  examples/1/explanation:
+    src: 22e908e4dcb1
+    text: Активирует виртуальное окружение Python.
+  examples/2/title:
+    src: 0f2a55865709
+    text: Форма POSIX
+  examples/2/explanation:
+    src: a2f16d7d6008
+    text: Делает то же самое в sh-совместимых оболочках.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 6f61d4209701
+    text: Выполняет скрипт в текущем сеансе PowerShell (dot-sourcing).

@@ -11,3 +11,21 @@ strings:
   description:
     src: ed6fd83cb2f9
     text: Очищает текст на экране. Сочетание клавиш — Ctrl+L.
+  examples/0/title:
+    src: 3c3d09135b8b
+    text: Очистить экран
+  examples/0/explanation:
+    src: 5b8b1c1ea042
+    text: Очищает терминал.
+  examples/1/title:
+    src: 209a5e1240c5
+    text: Сохранить прокрутку
+  examples/1/explanation:
+    src: 57cad22c0f45
+    text: Сохраняет буфер прокрутки.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 5c37de9991eb
+    text: Очищает экран PowerShell (cls тоже работает).

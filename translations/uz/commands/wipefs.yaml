@@ -13,3 +13,31 @@ strings:
     text: util-linux `wipefs` diskdagi magic satrlarni koʻrsatadi; `-a` ularning barchasini oʻchiradi
       (EHTIYOT BOʻLING). `-n` / `--no-act` yozmasdan simulyatsiya qiladi. Imzolarni oʻchirish fayl tizimini
       koʻrinmas qilib, tiklashni qiyinlashtirishi mumkin. Koʻrib chiqilgan.
+  flags/0/meaning:
+    src: b5973751c9c2
+    text: Barcha magic satrlarni oʻchirish (EHTIYOT BOʻLING!).
+  flags/1/meaning:
+    src: 3bfd58b8c34b
+    text: Haqiqiy yozishdan tashqari hammasini bajarish (dry-run).
+  flags/2/meaning:
+    src: 4212ff02e1c1
+    text: Berilgan bayt offsetidagi signaturani oʻchirish.
+  examples/0/title:
+    src: befd2e82e389
+    text: Signaturalarni roʻyxatlash
+  examples/0/explanation:
+    src: 4b0e5376b395
+    text: Signaturalarni oʻchirmasdan chiqaradi (oʻchirish flaglari yoʻq). Baribir qurilmani lsblk bilan
+      tasdiqlang; placeholderʼni oʻz holicha ishlatmang.
+  examples/0/warnings/0:
+    src: 0fa67cd12a9f
+    text: Notoʻgʻri qurilma maʼlumotlarni butunlay yoʻq qiladi; avval lsblk/diskutil bilan tekshiring.
+  examples/1/title:
+    src: 0bedb669dacd
+    text: Oʻchirishni sinab koʻrish (dry-run)
+  examples/1/explanation:
+    src: e98fd79757bc
+    text: -a nimani oʻchirishini yozmasdan koʻrsatadi (-n).
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Notoʻgʻri qurilma maʼlumotlarni butunlay yoʻq qiladi; avval lsblk/diskutil bilan tekshiring.

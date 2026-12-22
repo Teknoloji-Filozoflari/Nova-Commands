@@ -12,3 +12,36 @@ strings:
     src: acbd99eab86b
     text: Gaýtalanmalary aýrylan, şifrlenen ätiýaçlyk nusgalar. Repo parolyny we backend hasaba alyş maglumatlaryny
       gizlin saklaň; mysallarda hakyky gizlin maglumatlar ýok.
+  flags/0/meaning:
+    src: 99e81aa10aaf
+    text: Repozitoriý ýoly/URL.
+  flags/1/meaning:
+    src: 1e7db3789b74
+    text: Snapshot-lary sanawla (kiçi buýruk).
+  flags/2/meaning:
+    src: f4f353487a5f
+    text: Ätiýaçlyk nusga döret (kiçi buýruk).
+  flags/3/meaning:
+    src: 152930697df5
+    text: Repozitoriýiň bitewiligini barla (kiçi buýruk).
+  flags/4/meaning:
+    src: 7dba0d8868bc
+    text: Dikelt (kiçi buýruk).
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 9426724acb82
+    text: restic wersiýasy.
+  examples/1/title:
+    src: 6dc22326ee98
+    text: Snapshot-lar
+  examples/1/explanation:
+    src: e1384c304f35
+    text: Repozitoriýiň snapshot-laryny sanawlaýar (RESTIC_PASSWORD gerek; ýol ornuny tutujy).
+  examples/2/title:
+    src: 07eafc69a982
+    text: Barlag
+  examples/2/explanation:
+    src: b70e07b05328
+    text: Repozitoriýiň bitewilik barlagy (ýazmaýar; wagt alyp biler).

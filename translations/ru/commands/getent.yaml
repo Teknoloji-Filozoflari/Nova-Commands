@@ -11,3 +11,21 @@ strings:
   description:
     src: cbcdd8eea621
     text: Получает записи NSS (passwd, group, hosts, …); работает также с LDAP/SSSD.
+  examples/0/title:
+    src: 44248b3c8c17
+    text: Пользователь
+  examples/0/explanation:
+    src: 256f8a084b63
+    text: Строка passwd для alice (локальный или удалённый NSS).
+  examples/1/title:
+    src: f4d04b270634
+    text: Группа
+  examples/1/explanation:
+    src: e2e56adfbdff
+    text: Члены группы wheel.
+  examples/2/title:
+    src: a8794e61abd0
+    text: Хосты
+  examples/2/explanation:
+    src: 004217b22a24
+    text: Разрешение имени в порядке NSS.

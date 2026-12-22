@@ -12,3 +12,27 @@ strings:
     src: 44bfccaf9a09
     text: rcctl OpenBSD rc.d hyzmatlaryny dolandyrýar. FreeBSD service/sysrc we Linux systemctl aýry modellerdir
       — **sinonim däl**. get/ls howpsuz soraglardyr; enable/start konfigurasiýany üýtgedýär.
+  flags/0/meaning:
+    src: 61f48f071a48
+    text: Hyzmat üýtgeýänini al.
+  flags/1/meaning:
+    src: 6454779d696f
+    text: Hyzmatlary sanawla.
+  flags/2/meaning:
+    src: d5988126f2c9
+    text: Işleýändigini barla.
+  flags/3/meaning:
+    src: 8840caf1d572
+    text: Ulgam ýüklenende işjeňleşdir.
+  examples/0/title:
+    src: cf04ea77249c
+    text: sshd sazlamasyny al
+  examples/0/explanation:
+    src: 459cbe33a136
+    text: sshd rc üýtgeýänlerini görkezýär.
+  examples/1/title:
+    src: 9e411d5b2c8c
+    text: Işleýän hyzmatlar
+  examples/1/explanation:
+    src: 3f536c5854bc
+    text: Başladylan hyzmatlary sanawlaýar.

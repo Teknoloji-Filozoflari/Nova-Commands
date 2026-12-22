@@ -11,3 +11,24 @@ strings:
   description:
     src: e00d81d83146
     text: Açyk/ýapyk açar jübütlerini döredýär ýa-da dolandyrýar.
+  flags/0/meaning:
+    src: fe136ece8f9d
+    text: Açar görnüşi (meselem, ed25519).
+  flags/1/meaning:
+    src: 4b624b9c3ff1
+    text: Teswir.
+  flags/2/meaning:
+    src: 6bfd63f2c7a5
+    text: Çykyş açar faýly.
+  examples/0/title:
+    src: 9ad466a461ba
+    text: ed25519 açary
+  examples/0/explanation:
+    src: e1658540554e
+    text: Maslahat berilýän häzirki zaman açar görnüşi.
+  examples/1/title:
+    src: 5aff27c411e9
+    text: Açaryň barmak yzyny görkez
+  examples/1/explanation:
+    src: c01c6a240fff
+    text: Açary serwerde tanap bilmegiňiz üçin barmak yzyny görkezýär.

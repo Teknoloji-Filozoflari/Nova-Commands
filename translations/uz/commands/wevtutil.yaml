@@ -12,3 +12,9 @@ strings:
     src: fe9bf09105b0
     text: wevtutil.exe hodisalar jurnallarini soʻraydi/eksport qiladi. PowerShell Get-WinEvent alohida.
       cl (tozalash) buzuvchi — misollarga kiritilmagan.
+  examples/0/title:
+    src: e71c75e48478
+    text: Kanallarni roʻyxatlash
+  examples/0/explanation:
+    src: 3009f0ee65dc
+    text: Hodisalar jurnali kanallari nomlarini roʻyxatlaydi.

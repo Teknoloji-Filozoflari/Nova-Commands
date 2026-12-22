@@ -12,3 +12,36 @@ strings:
     src: acbd99eab86b
     text: Takrorlanishlardan tozalangan (deduplicated) shifrlangan zaxira nusxalari. Repo paroli va backend
       hisob maʼlumotlarini sir saqlang; misollarda haqiqiy maxfiy maʼlumotlar yoʻq.
+  flags/0/meaning:
+    src: 99e81aa10aaf
+    text: Repozitoriy yoʻli/URL.
+  flags/1/meaning:
+    src: 1e7db3789b74
+    text: Snapshotlarni roʻyxatlash (quyi buyruq).
+  flags/2/meaning:
+    src: f4f353487a5f
+    text: Zaxira nusxa yaratish (quyi buyruq).
+  flags/3/meaning:
+    src: 152930697df5
+    text: Repozitoriy yaxlitligini tekshirish (quyi buyruq).
+  flags/4/meaning:
+    src: 7dba0d8868bc
+    text: Tiklash (quyi buyruq).
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 9426724acb82
+    text: restic versiyasi.
+  examples/1/title:
+    src: 6dc22326ee98
+    text: Snapshotlar
+  examples/1/explanation:
+    src: e1384c304f35
+    text: Repozitoriy snapshotlarini roʻyxatlaydi (RESTIC_PASSWORD kerak; yoʻl namunaviy).
+  examples/2/title:
+    src: 07eafc69a982
+    text: Tekshirish
+  examples/2/explanation:
+    src: b70e07b05328
+    text: Repozitoriy yaxlitligini tekshirish (yozmaydi; vaqt olishi mumkin).

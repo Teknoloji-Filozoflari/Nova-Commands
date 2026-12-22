@@ -12,3 +12,27 @@ strings:
     src: d41c7a913a28
     text: Делает то же, что pacman, и дополнительно собирает пакеты из AUR. Сторонний инструмент; не устанавливайте
       пакеты AUR, не проверив их.
+  flags/0/meaning:
+    src: 767a128ad1ed
+    text: Установить из репозиториев или AUR.
+  flags/1/meaning:
+    src: e8dd761f0683
+    text: Обновить систему и пакеты из AUR.
+  flags/2/meaning:
+    src: 7d08aa130b0a
+    text: Поиск в репозиториях + AUR.
+  flags/3/meaning:
+    src: 8ac10116437e
+    text: Удалить ненужные зависимости.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/0/explanation:
+    src: 8c7118016e2f
+    text: Ищет в официальных репозиториях и в AUR.
+  examples/1/title:
+    src: 3efe41c98da0
+    text: Полное обновление
+  examples/1/explanation:
+    src: e422a86d63d5
+    text: Обновление pacman плюс пакеты AUR; sudo запрашивает сам.

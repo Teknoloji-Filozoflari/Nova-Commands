@@ -12,3 +12,15 @@ strings:
     src: 9999da7c797e
     text: Caddy ACME arkaly HTTPS alyp bilýän web serwer/proksi. Önümçilikdäki Caddyfile üýtgetmeleri
       seresaplylyk talap edýär.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 6ae2e3a82ad4
+    text: Caddy wersiýasy.
+  examples/1/title:
+    src: 93c13b5a0819
+    text: Konfigurasiýany barlamak
+  examples/1/explanation:
+    src: f9e1bd3d637e
+    text: Caddyfile-y barlaýar (hyzmaty üýtgetmeýär).

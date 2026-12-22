@@ -12,3 +12,36 @@ strings:
     src: 6c0d000d5d94
     text: slackpkg resmi Slackware repolaryndan almak/gurnamak/täzelemek üçin ýokary derejeli guraldyr.
       Ol pes derejeli installpkg/removepkg/upgradepkg bilen bile işleýär.
+  flags/0/meaning:
+    src: 662fc34b51bc
+    text: Paket sanawlaryny täzele.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Paketleri gurna.
+  flags/2/meaning:
+    src: a0565f3e91e8
+    text: Ähli täzelenmeleri ulan.
+  flags/3/meaning:
+    src: bb5e5ee0b01e
+    text: Paketleri gözle.
+  flags/4/meaning:
+    src: 3bbe9d5e28dc
+    text: Paketleri aýyr.
+  examples/0/title:
+    src: cf310bced7d5
+    text: Sanawlary täzele
+  examples/0/explanation:
+    src: d98e2c3cafc4
+    text: Resmi paket sanawlaryny täzeleýär.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Gurnamak
+  examples/1/explanation:
+    src: e594e1f267d7
+    text: curl-y gurnaýar (at gabat gelşine üns beriň).
+  examples/2/title:
+    src: b1cbfe44461e
+    text: Hemmesini täzele
+  examples/2/explanation:
+    src: 3271f5f8c2bc
+    text: Garaşýan täzelenmeleri ulanýar — seresaplyk bilen tassyklaň.

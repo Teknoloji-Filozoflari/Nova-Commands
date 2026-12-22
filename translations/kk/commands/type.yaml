@@ -12,3 +12,24 @@ strings:
     src: e00399bcb1de
     text: Атаудың бүркеншік ат, кірістірілген команда, функция немесе файл екенін айтады. which-тен айырмашылығы
       — бүркеншік аттар мен кірістірілген командаларды да біледі.
+  flags/0/meaning:
+    src: 5386918b0863
+    text: Әр сәйкестікті көрсету.
+  examples/0/title:
+    src: 5ca0dabea4d6
+    text: Оның не екенін анықтау
+  examples/0/explanation:
+    src: 7c96e367573a
+    text: ll alias екенін және ненің орнына тұратынын көрсетеді.
+  examples/1/title:
+    src: 3c042b454e75
+    text: Барлық орындар
+  examples/1/explanation:
+    src: 9a880403f157
+    text: PATH ішіндегі әр python3-ті көрсетеді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: d52d2cc6da00
+    text: PowerShell-де атаудың неге сәйкес келетінін көрсетеді.

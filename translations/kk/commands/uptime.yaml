@@ -11,3 +11,15 @@ strings:
   description:
     src: 7755068352e6
     text: Жұмыс уақытын, пайдаланушылар санын және орташа жүктемені шығарады.
+  examples/0/title:
+    src: 9b94bcc286f5
+    text: Жұмыс уақыты
+  examples/0/explanation:
+    src: 788dce50c000
+    text: Жүйенің қанша уақыттан бері жұмыс істеп тұрғаны.
+  examples/1/title:
+    src: 5c82ec1ee5da
+    text: Адамға түсінікті (Linux)
+  examples/1/explanation:
+    src: a0d320dcb50f
+    text: Машинаның қанша уақыттан бері жұмыс істеп тұрғанын қарапайым сөздермен айтады.

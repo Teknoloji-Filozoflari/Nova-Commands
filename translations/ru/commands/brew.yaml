@@ -13,3 +13,39 @@ strings:
     text: Homebrew (brew) — менеджер пакетов пользовательского пространства для macOS (и Linuxbrew). MacPorts
       port — отдельная запись. Различайте formula и cask; не путайте с обновлениями ОС через softwareupdate.
       На хостах Arch в качестве системного менеджера пакетов предпочтителен pacman.
+  flags/0/meaning:
+    src: a3d92ce9976c
+    text: Установить formula/cask.
+  flags/1/meaning:
+    src: 7f250c0f3103
+    text: Удалить.
+  flags/2/meaning:
+    src: 91b4cf314557
+    text: Обновить brew и индексы формул.
+  flags/3/meaning:
+    src: 96694bfb3014
+    text: Обновить установленные формулы.
+  flags/4/meaning:
+    src: 641a32e59674
+    text: Поиск.
+  flags/5/meaning:
+    src: 4aeedf1e1234
+    text: Информация о пакете.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/0/explanation:
+    src: 812c80fdf958
+    text: Ищет ripgrep среди формул и cask.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Информация
+  examples/1/explanation:
+    src: 5fb5cfee6182
+    text: Показывает сведения о формуле git.
+  examples/2/title:
+    src: 953c3451768b
+    text: Обновить индексы
+  examples/2/explanation:
+    src: 810a4dff8a99
+    text: Обновляет Homebrew и определения формул (пакеты не обновляет).

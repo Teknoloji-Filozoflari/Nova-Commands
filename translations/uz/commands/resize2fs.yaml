@@ -12,3 +12,15 @@ strings:
     src: 213683e78280
     text: Boʻlim yoki LVM hajmi kattalashtirilgandan soʻng fayl tizimini uni toʻldiradigan qilib kengaytiradi.
       Kichraytirish uchun fayl tizimi uzib qoʻyilgan (unmount) boʻlishi va zaxira nusxasi kerak.
+  examples/0/title:
+    src: 75fcf9fbdb06
+    text: Toʻliq kengaytirish
+  examples/0/explanation:
+    src: 46633d246b0d
+    text: Fayl tizimini butun boʻlim hajmigacha kengaytiradi (ulangan holda ham ishlaydi).
+  examples/1/title:
+    src: cca86fd9ae70
+    text: Avval tekshirish
+  examples/1/explanation:
+    src: e951fd9bf2fe
+    text: Kichraytirishdan oldin fayl tizimini tekshiradi (ulanmagan boʻlishi shart).

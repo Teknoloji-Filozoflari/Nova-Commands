@@ -11,3 +11,15 @@ strings:
   description:
     src: 9b0a9dafb5dd
     text: Google Cloud SDK əmr sətri. Nümunələrdə API açarları və ya service-account JSON yoxdur.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 3b085c7a05c2
+    text: gcloud komponent versiyaları.
+  examples/1/title:
+    src: ddbca971a2d6
+    text: Konfiqurasiya siyahısı
+  examples/1/explanation:
+    src: 4aba79b22da4
+    text: Aktiv layihə/region parametrləri (sirlər deyil).

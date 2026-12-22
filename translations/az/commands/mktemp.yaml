@@ -12,3 +12,30 @@ strings:
     src: ad73779d26e1
     text: /tmp altında toqquşmayan müvəqqəti fayl yaradır və adını çap edir. Skriptlərdə /tmp adını əllə
       uydurmaqdan daha təhlükəsizdir.
+  flags/0/meaning:
+    src: f585b302cc3a
+    text: Fayl əvəzinə qovluq yaradır.
+  examples/0/title:
+    src: 980430b8b71d
+    text: Müvəqqəti fayl
+  examples/0/explanation:
+    src: 2ae965dddc6f
+    text: Müvəqqəti fayl yaradır və yolunu çap edir.
+  examples/1/title:
+    src: 04eaf27644f2
+    text: Müvəqqəti qovluq
+  examples/1/explanation:
+    src: 8f8f78c9dec2
+    text: Müvəqqəti qovluq yaradır.
+  examples/2/title:
+    src: 7aca6a596558
+    text: Skriptdə istifadə
+  examples/2/explanation:
+    src: 46fbdd5eeb73
+    text: Müvəqqəti fayl yaradır və skript bitəndə onu silir.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: c2cecc9dbe3b
+    text: Müvəqqəti fayl yaradır.

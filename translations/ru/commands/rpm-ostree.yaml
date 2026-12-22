@@ -13,3 +13,36 @@ strings:
     text: rpm-ostree управляет слоями пакетов и обновлениями в неизменяемых системах на основе ostree,
       таких как Fedora Silverblue/Kinoite/IoT. Это не та же модель, что классический `dnf install`; изменения
       часто требуют перезагрузки.
+  flags/0/meaning:
+    src: 10d46f8243eb
+    text: Показать состояние развёртываний/слоёв.
+  flags/1/meaning:
+    src: 3826d7fdbccf
+    text: Обновить образ системы.
+  flags/2/meaning:
+    src: d2e40f1400a7
+    text: Наложить пакеты слоем на образ.
+  flags/3/meaning:
+    src: 82714b1fa95b
+    text: Удалить пакет-слой.
+  flags/4/meaning:
+    src: 640d55fb4a23
+    text: Перейти (rebase) на другой образ/ref.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Состояние
+  examples/0/explanation:
+    src: 126d7cfddaa6
+    text: Показывает активные и ожидающие развёртывания.
+  examples/1/title:
+    src: c2e82b4a469a
+    text: Обновление
+  examples/1/explanation:
+    src: 569c771d1176
+    text: Загружает новый образ; обычно требуется перезагрузка.
+  examples/2/title:
+    src: 42529419cfda
+    text: Установка слоем
+  examples/2/explanation:
+    src: eb3a3f44d3f9
+    text: Накладывает пакет слоем на систему — запланируйте перезагрузку.

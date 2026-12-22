@@ -12,3 +12,15 @@ strings:
     src: 8cb94507d63c
     text: Клиент протокола MySQL (часто совместим с клиентом `mariadb` из MariaDB). Не передавайте пароли
       в argv — используйте интерактивный ввод или файлы конфигурации.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 533b3f5888f8
+    text: Версия клиента.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Справка
+  examples/1/explanation:
+    src: af94098f893f
+    text: Сводка флагов (соединение не открывается).

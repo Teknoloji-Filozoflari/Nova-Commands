@@ -13,3 +13,27 @@ strings:
     text: 'BSD netstat показывает статистику сокетов/маршрутизации. Запись для Windows netstat (id: netstat)
       отдельная — эта запись для семейства BSD. Современная альтернатива в Linux — ss. -an / -r только
       читают.'
+  flags/0/meaning:
+    src: '136827837596'
+    text: Все сокеты.
+  flags/1/meaning:
+    src: 02725afcc1ab
+    text: Числовые адреса/порты.
+  flags/2/meaning:
+    src: ca0d1df93e84
+    text: Таблица маршрутизации.
+  flags/3/meaning:
+    src: 71284bf368c2
+    text: Статистика.
+  examples/0/title:
+    src: 669b39cb718b
+    text: Прослушиваемые сокеты
+  examples/0/explanation:
+    src: c40502a70637
+    text: Выводит начало таблицы сокетов.
+  examples/1/title:
+    src: 068e80a07d88
+    text: Таблица маршрутизации
+  examples/1/explanation:
+    src: ea729163e21d
+    text: Показывает таблицу маршрутизации в числовом виде.

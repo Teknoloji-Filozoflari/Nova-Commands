@@ -13,3 +13,15 @@ strings:
     text: launchctl macOS launchd agentlərini yükləyir/başladır/dayandırır. systemctl-in ləqəbi deyil.
       Səhv istifadə edilən bootout/enable sessiya agentlərini poza bilər; sorğu nümunələrinə üstünlük
       verin.
+  examples/0/title:
+    src: 290af6c16b88
+    text: İstifadəçi domenini siyahıla
+  examples/0/explanation:
+    src: f93fb8f2605c
+    text: GUI domeninin xülasəsini çap etməyə çalışır (mühitdən asılı olaraq dəyişir).
+  examples/1/title:
+    src: 6be22f49b913
+    text: Kömək
+  examples/1/explanation:
+    src: 328a9056256f
+    text: Alt əmr köməyini göstərir.

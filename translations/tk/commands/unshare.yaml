@@ -12,3 +12,30 @@ strings:
     src: 8ff082c412f6
     text: 'Konteýnerleriň esasy gurluş bölegi: buýrugy öz tory, PID-i ýa-da mount görnüşi bilen işledýär.
       Konteýnerleriň nähili işleýändigini öwrenmek üçin ajaýyp.'
+  flags/0/meaning:
+    src: 583a3a831f4b
+    text: Häzirki ulanyjyny içinde root-a gabat getir.
+  flags/1/meaning:
+    src: 811201581e01
+    text: Täze tor namespace-i.
+  flags/2/meaning:
+    src: 29cca4a31448
+    text: Täze PID namespace-i.
+  flags/3/meaning:
+    src: f27255a10b0e
+    text: Programmany işletmezden öň fork et (-p bilen gerek).
+  flags/4/meaning:
+    src: 807faa32c075
+    text: Täze mount namespace-i.
+  examples/0/title:
+    src: 9a34cbf25b4b
+    text: Torsuz shell
+  examples/0/explanation:
+    src: 2a891ad5e19c
+    text: Bu shell-de diňe lo interfeýsi bar; internet ýok.
+  examples/1/title:
+    src: 9ab9d5b6b23b
+    text: Öz PID dünýäsi
+  examples/1/explanation:
+    src: cd4858599485
+    text: Içinde ps bash-y PID 1 hökmünde görkezýär.

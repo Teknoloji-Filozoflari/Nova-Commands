@@ -12,3 +12,27 @@ strings:
     src: df884b85be0b
     text: Har bir faylning mos qatorlarini tabulyatsiya belgisi bilan birlashtiradi; -s bilan bitta faylning
       barcha qatorlarini bitta qatorga birlashtiradi.
+  flags/0/meaning:
+    src: 0f3b8a7a385a
+    text: Tab oʻrniga berilgan ajratuvchidan foydalanish.
+  flags/1/meaning:
+    src: 0b2c2e42e64e
+    text: Bitta faylning qatorlarini bitta qatorga birlashtirish.
+  examples/0/title:
+    src: df0e4a1b3655
+    text: Ikki fayl yonma-yon
+  examples/0/explanation:
+    src: 254f95a3fe77
+    text: Mos qatorlarni tab bilan birlashtiradi.
+  examples/1/title:
+    src: f59b9442ebc7
+    text: Qatorlarni vergul bilan birlashtirish
+  examples/1/explanation:
+    src: 0185d128859d
+    text: Barcha qatorlarni vergul bilan ajratilgan bitta qatorga aylantiradi.
+  examples/2/title:
+    src: 0dcd577e51c6
+    text: CSV sifatida birlashtirish
+  examples/2/explanation:
+    src: f13af793b036
+    text: Ikki ustunni vergul bilan birlashtiradi.

@@ -12,3 +12,27 @@ strings:
     src: 060866b69b95
     text: PostgreSQL serveriga ulanadi; SQL va meta-buyruqlarni (.\dt) bajaradi. Mijoz paketi nomlari
       distributivga qarab farq qiladi.
+  flags/0/meaning:
+    src: 8deb89342c5f
+    text: Server xosti.
+  flags/1/meaning:
+    src: 13adef5065fc
+    text: Maʼlumotlar bazasi foydalanuvchisi.
+  flags/2/meaning:
+    src: c00c91c0e8e4
+    text: Maʼlumotlar bazasi nomi.
+  flags/3/meaning:
+    src: e63b5883a25b
+    text: Bitta buyruqni bajarib, chiqish.
+  examples/0/title:
+    src: f6ea9acc2d3f
+    text: Mahalliy ulanish
+  examples/0/explanation:
+    src: 952aa36be198
+    text: mydb ni mahalliy soket/peer orqali ochadi (sozlamaga bogʻliq).
+  examples/1/title:
+    src: 135c3badc48e
+    text: Bitta soʻrov
+  examples/1/explanation:
+    src: c439c1c0506a
+    text: Versiyani chiqaradi va tugaydi.

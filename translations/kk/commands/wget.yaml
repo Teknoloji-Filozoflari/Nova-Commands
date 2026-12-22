@@ -11,3 +11,24 @@ strings:
   description:
     src: b61410531a25
     text: Қайталау және айналау (mirroring) мүмкіндіктері бар HTTP/HTTPS/FTP жүктеулері.
+  flags/0/meaning:
+    src: 305f6807eb99
+    text: Жартылай жүктеуді жалғастыру.
+  examples/0/title:
+    src: d39d5c699f77
+    text: Жүктеп алу
+  examples/0/explanation:
+    src: 105ef9bdd21a
+    text: Жұмыс қалтасына жүктеп алады.
+  examples/1/title:
+    src: 4e0488ad43d9
+    text: Үзілген жүктеуді жалғастыру
+  examples/1/explanation:
+    src: 7539f4058f4c
+    text: Жартылай жүктеу тоқтаған жерінен жалғастырады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 044cdce9bb6b
+    text: Файлды жүктеп алып, сақтайды.

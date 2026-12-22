@@ -11,3 +11,42 @@ strings:
   description:
     src: 1d1267bfc8a8
     text: pacman ilə quraşdırın, yeniləyin, silin və sorğulayın. Arch Nova-nın üstünlük verdiyi host hədəfidir.
+  flags/0/meaning:
+    src: be189f35e7da
+    text: Repozitorilərdən sinxronlaşdırır/quraşdırır.
+  flags/1/meaning:
+    src: 00c8e2fab128
+    text: Bazanı yeniləyir və sistemi yeniləyir.
+  flags/2/meaning:
+    src: 06701ca6dc6f
+    text: Paketi asılılıqları/konfiqurasiyası ilə silir (geniş yayılmış kombinasiya).
+  flags/3/meaning:
+    src: dc1a38137295
+    text: Lokal paket bazasını sorğulayır.
+  flags/4/meaning:
+    src: 74f5a92932be
+    text: Sinxronizasiya bazasında axtarır.
+  examples/0/title:
+    src: afd136a199da
+    text: Sistemi yeniləmək
+  examples/0/explanation:
+    src: 321b292568b2
+    text: Bütün paketləri yeniləyir.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdırmaq
+  examples/1/explanation:
+    src: 3f7feddfbfe1
+    text: curl-u quraşdırır.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Axtarış
+  examples/2/explanation:
+    src: 1e164117cc8e
+    text: Repozitorilərdə ripgrep axtarır.
+  examples/3/title:
+    src: a9a392c328b2
+    text: Faylın sahibi
+  examples/3/explanation:
+    src: 9bc3db2f43c0
+    text: Faylın hansı paketə aid olduğu.

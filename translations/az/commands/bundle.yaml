@@ -11,3 +11,27 @@ strings:
   description:
     src: 7279f9c93257
     text: Gemfile vasitəsilə ardıcıl gem quraşdırmaları. Rails layihələrində standartdır.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: cda71be5beb3
+    text: Bundler versiyası.
+  examples/1/title:
+    src: c43b288401bc
+    text: Quraşdır
+  examples/1/explanation:
+    src: 36478a19ff5a
+    text: Gemfile-dan quraşdırır.
+  examples/2/title:
+    src: d05a1d94d972
+    text: Exec
+  examples/2/explanation:
+    src: 15d3d57eedfa
+    text: Gem dəsti ilə əmr.
+  examples/3/title:
+    src: 991cd7b7753b
+    text: Yenilə
+  examples/3/explanation:
+    src: 29c13be69a23
+    text: Gem-ləri yeniləyir.

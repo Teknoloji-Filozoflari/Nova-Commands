@@ -12,3 +12,30 @@ strings:
     src: ea4f9e377e4d
     text: compose.yaml-dan hyzmat toplumlaryny dolandyrýar. Aýratyn binar faýl ýa-da `docker compose`
       plugini bolup biler — distributiwe görä üýtgeýär.
+  flags/0/meaning:
+    src: e499fa044afa
+    text: Hyzmatlary döretmek/başlatmak.
+  flags/1/meaning:
+    src: 912a953d4766
+    text: Hyzmatlary togtatmak/aýyrmak.
+  flags/2/meaning:
+    src: 90851cdd0ccf
+    text: Konteýnerleri sanawlamak.
+  examples/0/title:
+    src: 9aaaed41d032
+    text: Işe girizmek
+  examples/0/explanation:
+    src: 2850cc91eb85
+    text: Plugin sintaksisi; cwd-de compose.yaml gerek.
+  examples/1/title:
+    src: 726ab87adeef
+    text: Ýagdaý
+  examples/1/explanation:
+    src: e8935669b7b9
+    text: Taslamanyň konteýnerleri.
+  examples/2/title:
+    src: 4a599dad4a06
+    text: Ýygyşdyrmak
+  examples/2/explanation:
+    src: 2ec0733bdaf1
+    text: Konteýnerleri togtadýar; tom syýasatyna üns beriň.

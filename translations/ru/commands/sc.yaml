@@ -13,3 +13,9 @@ strings:
     text: sc.exe запрашивает сведения о службах и управляет ими из cmd.exe. PowerShell Get-Service / Start-Service
       — отдельные записи. В PowerShell sc — псевдоним Set-Content, поэтому всегда вызывайте sc.exe. Операции
       записи требуют прав администратора (UAC).
+  examples/0/title:
+    src: d064bfbe23ca
+    text: Запрос службы
+  examples/0/explanation:
+    src: 0e759ea9f3c4
+    text: Запрашивает состояние службы Windows Update (только чтение).

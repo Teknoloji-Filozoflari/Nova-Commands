@@ -12,3 +12,24 @@ strings:
     src: c057debd708b
     text: macOS-da (Catalina+) standart interaktiv shell. Linux-da pacman/apt/dnf ilə quraşdırıla bilər.
       Sintaksisi Bash-a bənzəyir, lakin tamamlama/konfiqurasiya fərqlidir — skriptləri yoxlamadan qarışdırmayın.
+  flags/0/meaning:
+    src: 8295b934a6c8
+    text: Giriş shell-i.
+  flags/1/meaning:
+    src: 60cbf2a235bf
+    text: Sətirdən əmrləri işlət.
+  flags/2/meaning:
+    src: 69acbd1defd3
+    text: İnteraktiv shell-i məcbur et.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 29ccba160d2c
+    text: Quraşdırılmış zsh versiyası.
+  examples/1/title:
+    src: 204d36c35627
+    text: Əmr sətri
+  examples/1/explanation:
+    src: d902512ed391
+    text: Versiya dəyişənini çap edir.

@@ -11,3 +11,15 @@ strings:
   description:
     src: d9f40234fe1b
     text: Ядролар, ағындар және CPU жалаушаларының жиынтығын шығарады.
+  examples/0/title:
+    src: 31954f0bd240
+    text: CPU ақпараты
+  examples/0/explanation:
+    src: 3ac37a9affa9
+    text: CPU қорытындысы.
+  examples/1/title:
+    src: 5e7025ca8296
+    text: Тек модель мен ядролар саны
+  examples/1/explanation:
+    src: 3248433a3661
+    text: Ұзын тізімді CPU моделі мен ядролар санына дейін сүзеді.

@@ -12,3 +12,30 @@ strings:
     src: 2cd8bc759002
     text: Сжимает лучше, чем gzip, но медленнее. По умолчанию заменяет исходный файл файлом .bz2; -k сохраняет
       оригинал.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Распаковать.
+  flags/1/meaning:
+    src: 2758c7e583d0
+    text: Сохранить исходный файл.
+  flags/2/meaning:
+    src: 4b3cc9a16207
+    text: Максимальное сжатие.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Сжать
+  examples/0/explanation:
+    src: 566b6705ba67
+    text: Создаёт veriler.csv.bz2 и сохраняет оригинал.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Распаковать
+  examples/1/explanation:
+    src: 7f3c8448dd9a
+    text: Распаковывает файл .bz2.
+  examples/2/title:
+    src: bc9aee7f3c45
+    text: Вместе с tar
+  examples/2/explanation:
+    src: 729fffc3c5d0
+    text: Извлекает архив tar.bz2.

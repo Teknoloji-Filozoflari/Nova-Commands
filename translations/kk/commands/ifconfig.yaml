@@ -13,3 +13,21 @@ strings:
     text: ifconfig BSD userland-те интерфейс мекенжайларын көрсетеді/орнатады. Linux-та заманауи баламасы
       ip — жеке жазба; Windows ipconfig / PowerShell Get-NetIPConfiguration да жеке жазбалар. Жазу әрекеттері
       (up/down/мекенжай қосу) қауіпті болуы мүмкін — мысалдар тек оқуға арналған.
+  flags/0/meaning:
+    src: 32895ec2d02b
+    text: Барлық интерфейстер.
+  flags/1/meaning:
+    src: 94b6ec77dbe4
+    text: Тек атаулар тізімі.
+  examples/0/title:
+    src: 7e2dc7a0abd8
+    text: Барлық интерфейстер
+  examples/0/explanation:
+    src: dfebcde0161c
+    text: Барлық интерфейстердің конфигурациясын шығарады.
+  examples/1/title:
+    src: 1057918b3758
+    text: Атаулар тізімі
+  examples/1/explanation:
+    src: f09a5eeb2707
+    text: Интерфейс атауларын тізімдейді.

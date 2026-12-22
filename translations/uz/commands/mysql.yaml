@@ -12,3 +12,15 @@ strings:
     src: 8cb94507d63c
     text: MySQL protokoli mijozi (koʻpincha MariaDB `mariadb` mijozi bilan mos). Parollarni argv ga qoʻymang
       — interaktiv kiritish yoki konfiguratsiya fayllaridan foydalaning.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 533b3f5888f8
+    text: Klient versiyasi.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Yordam
+  examples/1/explanation:
+    src: af94098f893f
+    text: Flaglarning qisqacha tavsifi (ulanish ochmaydi).

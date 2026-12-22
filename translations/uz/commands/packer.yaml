@@ -12,3 +12,27 @@ strings:
     src: 2e90c60648e7
     text: Mashina obrazlarini (AMI/qcow2/…) yigʻadi. build tarmoq va bulut hisob maʼlumotlaridan foydalanishi
       mumkin.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Versiya.
+  examples/1/title:
+    src: 89bbff13bcb6
+    text: Ishga tayyorlash (init)
+  examples/1/explanation:
+    src: 60b9f58aacc6
+    text: Plaginlarni tayyorlash (init).
+  examples/2/title:
+    src: d8170ef4cf79
+    text: Tekshirish
+  examples/2/explanation:
+    src: 8577e37a3ba2
+    text: Shablonni tekshirish.
+  examples/3/title:
+    src: 180000da4298
+    text: Yigʻish
+  examples/3/explanation:
+    src: 27819cb5108e
+    text: Imij yigʻish (xarajat keltirishi mumkin).

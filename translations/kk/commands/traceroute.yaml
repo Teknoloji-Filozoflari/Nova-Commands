@@ -12,3 +12,30 @@ strings:
     src: 1f5fef7f352c
     text: TTL-ді арттыра отырып, жолдағы маршрутизаторларды тізімдейді. Кідірістер мен жолдағы үзілістерді
       анықтау үшін қолданылады.
+  flags/0/meaning:
+    src: 1b6f754bc7cd
+    text: Адрестерді шешпеу (resolve).
+  flags/1/meaning:
+    src: 7c9ca27e4bad
+    text: ICMP ECHO пайдалану.
+  flags/2/meaning:
+    src: 60bf8b3f968b
+    text: Ең үлкен hop TTL.
+  examples/0/title:
+    src: 9a363f40836d
+    text: Маршрутты қадағалау
+  examples/0/explanation:
+    src: fb37c0de528e
+    text: Hop-тарды көрсетеді; кейбір желілер зондтарды сүзеді.
+  examples/1/title:
+    src: bd86b7be25cd
+    text: Сандық
+  examples/1/explanation:
+    src: 652c3b0064c6
+    text: DNS-сіз IP hop-тары.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 3631b5292297
+    text: Пакеттер өтетін маршрутизаторларды тізімдейді.

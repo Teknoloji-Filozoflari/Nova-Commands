@@ -12,3 +12,45 @@ strings:
     src: f07cfe088524
     text: emerge Gentoo-nun Portage sisteminin əsas CLI-ıdır. Mənbədən qurma, USE bayraqları və `@world`
       yeniləmələri vacibdir. `ebuild` aşağı səviyyəli köməkçidir; gündəlik işdə emerge istifadə olunur.
+  flags/0/meaning:
+    src: e3663e500e11
+    text: ebuild ağacını sinxronlaşdır.
+  flags/1/meaning:
+    src: 97f8e9bcb461
+    text: Əməliyyatları yerinə yetirməzdən əvvəl soruş.
+  flags/2/meaning:
+    src: 5b69166e061f
+    text: Ətraflı çıxış.
+  flags/3/meaning:
+    src: 37761771b4dc
+    text: Paketlərdə axtar.
+  flags/4/meaning:
+    src: 47ac9ed9efa4
+    text: Unmerge/sil (ehtiyatlı olun).
+  flags/5/meaning:
+    src: b496bb211597
+    text: '@world-u yüksəlt (geniş yayılmış birləşmə).'
+  examples/0/title:
+    src: 81a52681db60
+    text: Ağacı sinxronlaşdır
+  examples/0/explanation:
+    src: 77fca2495455
+    text: Portage ağacını yeniləyir.
+  examples/1/title:
+    src: 6706fcec067b
+    text: Quraşdır (soruşaraq)
+  examples/1/explanation:
+    src: b9a7afea8231
+    text: curl-u kompilyasiya etməzdən/quraşdırmazdan əvvəl soruşur.
+  examples/2/title:
+    src: c4a45554fb10
+    text: world-u yüksəlt
+  examples/2/explanation:
+    src: 735ad0b95718
+    text: Quraşdırılmış @world dəstini yüksəldir — uzun çəkə bilər.
+  examples/3/title:
+    src: c7f3499a06ac
+    text: Axtar
+  examples/3/explanation:
+    src: b92fed9d717d
+    text: Paket adına görə axtarır.

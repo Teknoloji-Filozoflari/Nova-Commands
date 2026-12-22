@@ -12,3 +12,15 @@ strings:
     src: d044b6e6ed7f
     text: upgradepkg обновляет/заменяет установленный пакет из локального файла пакета. Для работы с официальными
       репозиториями предпочтительнее slackpkg.
+  flags/0/meaning:
+    src: e0f96ed17929
+    text: Установить, если не установлен.
+  flags/1/meaning:
+    src: 70b241d6a802
+    text: Переустановить ту же версию.
+  examples/0/title:
+    src: c2e82b4a469a
+    text: Обновить
+  examples/0/explanation:
+    src: b826c928a474
+    text: Обновляет из локального файла пакета.

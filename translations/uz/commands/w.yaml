@@ -12,3 +12,18 @@ strings:
     src: 36e0bafc55f1
     text: Tizimga kirgan foydalanuvchilar va ularning joriy buyrugʻini ishlash vaqti va yuklama bilan
       birga roʻyxatlaydi.
+  flags/0/meaning:
+    src: 8c690c51e2d1
+    text: Sarlavhani yashirish.
+  examples/0/title:
+    src: 141248eed7bd
+    text: Sessiyalarni koʻrsatish
+  examples/0/explanation:
+    src: e53dccaf22d4
+    text: Foydalanuvchilar, kirish vaqtlari va buyruqlarni koʻrsatadi.
+  examples/1/title:
+    src: e7a4bc0ba2bd
+    text: Bitta foydalanuvchi
+  examples/1/explanation:
+    src: 879b2a72cddf
+    text: Faqat ayse sessiyalarini koʻrsatadi.

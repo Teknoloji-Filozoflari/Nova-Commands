@@ -12,3 +12,27 @@ strings:
     src: 917a271f43dc
     text: Тек бос каталогтарды жояды, ішінде мазмұн болса сәтсіз аяқталады, сондықтан rm -r-ге қарағанда
       қауіпсізірек.
+  flags/0/meaning:
+    src: '191506065859'
+    text: Босап қалған ата-аналық каталогтарды да жою.
+  examples/0/title:
+    src: 603b85e099df
+    text: Бос каталогты жою
+  examples/0/output_note:
+    src: a963b341cdd2
+    text: 'Шығыс жоқ: сәтті болса, үнсіз қалады.'
+  examples/0/explanation:
+    src: 82c02202f1c7
+    text: Каталог бос болса жояды, әйтпесе 'Directory not empty' деп хабарлайды.
+  examples/1/title:
+    src: d73677d4add0
+    text: Кірістірілген бос каталогтар
+  examples/1/explanation:
+    src: 62cecc084a77
+    text: c, b және a каталогтарын әрқайсысы босаған сайын жояды.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: e9510ea4945a
+    text: Бос қалтаны жояды; ішінде мазмұн болса, алдымен сұрайды.

@@ -11,3 +11,36 @@ strings:
   description:
     src: aae54389083a
     text: eopkg — менеджер пакетов Solus. Выполняет установку, обновление, поиск и удаление.
+  flags/0/meaning:
+    src: 9896dbcb55bf
+    text: Обновить системные пакеты.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Установить пакеты.
+  flags/2/meaning:
+    src: e532aec02c2f
+    text: Удалить пакеты.
+  flags/3/meaning:
+    src: bb5e5ee0b01e
+    text: Искать пакеты.
+  flags/4/meaning:
+    src: eb12f3cc1635
+    text: Показать информацию о пакете.
+  examples/0/title:
+    src: c2e82b4a469a
+    text: Обновление
+  examples/0/explanation:
+    src: 75a3ed508f0e
+    text: Обновляет системные пакеты.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: e171a24a734a
+    text: Устанавливает curl.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/2/explanation:
+    src: 138c8d2cc643
+    text: Поиск по репозиториям.

@@ -13,3 +13,28 @@ strings:
     text: GPT/MBR bölmələri yaradır, silir və ölçüsünü dəyişir. `parted -l` oxuma yönümlüdür; `mklabel`
       / `mkpart` / `rm` məlumatları məhv edir. Skript rejimi (`-s`) təsdiq sorğularını ötürür — xüsusilə
       təhlükəlidir. Nəzərdən keçirilib, təsdiqlənməyib.
+  flags/0/meaning:
+    src: 9a07599d4bff
+    text: Bütün blok cihazlarında bölmə düzümünü siyahılayır (oxuma).
+  flags/1/meaning:
+    src: fef8403c8afa
+    text: Heç vaxt soruşmur; skript rejimi (təsdiq yoxdur — təhlükəli).
+  flags/2/meaning:
+    src: 0468c6731ac3
+    text: Yardımı göstərir.
+  examples/0/title:
+    src: ecacbf5935d2
+    text: Bölmələri siyahılamaq
+  examples/0/explanation:
+    src: 963789c91608
+    text: Oxumaya yönəlik xülasə; cədvəlləri dəyişmir.
+  examples/1/title:
+    src: 2362e5b5e2dc
+    text: İnteraktiv (TƏHLÜKƏ)
+  examples/1/explanation:
+    src: 6fbcc979ff74
+    text: Yer tutucu disk. Səhv cihaz bölmə cədvəlini korlayır. Əvvəlcə `parted -l` / `lsblk` ilə təsdiqləyin.
+      Bu nümunə skriptlə məhvedici əmrlər ötürmür.
+  examples/1/warnings/0:
+    src: dc0cc506ae98
+    text: Səhv cihaz bölmə cədvəlini korlayır; əvvəlcə `parted -l` / `lsblk` ilə təsdiqləyin.

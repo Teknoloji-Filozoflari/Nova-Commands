@@ -11,3 +11,30 @@ strings:
   description:
     src: 503d3c71203a
     text: Böyük çıxışı sürüşdürülə bilən görünüşdə oxuyur. Çıxmaq üçün q basın.
+  flags/0/meaning:
+    src: 4f447f5fe910
+    text: Sətir nömrələrini göstər.
+  examples/0/title:
+    src: b9d9dad2f64a
+    text: Log oxu
+  examples/0/output_note:
+    src: d7ad63d6f8ef
+    text: Tam ekran baxış pəncərəsi açır; növbəti səhifə üçün boşluq, çıxmaq üçün q.
+  examples/0/explanation:
+    src: ec49d8dc81b3
+    text: syslog-u səhifə-səhifə göstərir.
+  examples/1/title:
+    src: c165259f54cb
+    text: Sətir nömrələri ilə oxu
+  examples/1/output_note:
+    src: f10206bb1fc2
+    text: Tam ekran baxış pəncərəsi açır; çıxmaq üçün q basın.
+  examples/1/explanation:
+    src: bb32dc2ace57
+    text: Faylı sətir nömrələri ilə səhifə-səhifə açır; / axtarır, q çıxır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: fe8817a118c7
+    text: Uzun çıxışı səhifə-səhifə göstərir.

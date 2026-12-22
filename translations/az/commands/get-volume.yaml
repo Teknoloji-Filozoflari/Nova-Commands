@@ -12,3 +12,9 @@ strings:
     src: 83f66da33d7c
     text: Get-Volume Windows həcmlərini (NTFS/ReFS və s.) siyahıya salır. df ləqəbi deyil. Yaddaş inventarı
       üçün Get-Disk ilə birlikdə istifadə olunur.
+  examples/0/title:
+    src: 64bf95c66581
+    text: Həcmləri siyahıla
+  examples/0/explanation:
+    src: 40043df2c40c
+    text: Disk hərfini, fayl sistemini və boş yeri siyahılayır.

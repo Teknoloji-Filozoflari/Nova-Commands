@@ -12,3 +12,33 @@ strings:
     src: e63f1a195027
     text: Разбивает большой файл по числу строк или по размеру на части с именами xaa, xab… Собрать их
       обратно можно через cat.
+  flags/0/meaning:
+    src: 3710be14e756
+    text: Строк в каждой части.
+  flags/1/meaning:
+    src: 2311f035ee7a
+    text: Размер каждой части (например, 100M).
+  flags/2/meaning:
+    src: eacaa6c2237f
+    text: Разделить на N равных частей.
+  examples/0/title:
+    src: 8d340a40163d
+    text: Разделить по строкам
+  examples/0/output_note:
+    src: e8d9eb58acae
+    text: 'Вывода нет: при успехе команда ничего не выводит. Части можно посмотреть через ls.'
+  examples/0/explanation:
+    src: 3ef23fdb52dc
+    text: Создаёт parca_aa, parca_ab… по 1000 строк в каждом.
+  examples/1/title:
+    src: 6eb964a910a0
+    text: Разделить по размеру
+  examples/1/explanation:
+    src: 6696dc917197
+    text: Создаёт части по 100 МБ.
+  examples/2/title:
+    src: c93675b49b37
+    text: Объединить части
+  examples/2/explanation:
+    src: 3c13d610d68d
+    text: Снова объединяет части по порядку.

@@ -11,3 +11,30 @@ strings:
   description:
     src: 1b713c454d02
     text: Obraz yozish, nollash, xom nusxalash. Notoʻgʻri if/of maʼlumotlarni yoʻq qiladi — buzuvchi amal.
+  flags/0/meaning:
+    src: 47f6312b19aa
+    text: Kirish fayli/qurilmasi.
+  flags/1/meaning:
+    src: da3afc7669dc
+    text: Chiqish fayli/qurilmasi.
+  flags/2/meaning:
+    src: eb704bd7b98b
+    text: Blok hajmi.
+  flags/3/meaning:
+    src: 4aea2e2e322d
+    text: Jarayon koʻrsatkichi darajasi.
+  examples/0/title:
+    src: 46e3993a478b
+    text: Jarayon koʻrsatkichi bilan fayl
+  examples/0/explanation:
+    src: 0c10b1a3c078
+    text: 10 MiB nollardan iborat fayl; xavfsiz /tmp manzili.
+  examples/1/title:
+    src: 08d9465ba02c
+    text: ISO yozish (XAVFLI)
+  examples/1/explanation:
+    src: 1bf9ab64a357
+    text: Notoʻgʻri of= diskni butunlay oʻchirib yuboradi; lsblk bilan tekshiring.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Notoʻgʻri qurilma maʼlumotlarni butunlay yoʻq qiladi; avval lsblk/diskutil bilan tekshiring.

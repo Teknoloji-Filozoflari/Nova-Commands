@@ -12,3 +12,15 @@ strings:
     src: 916c5857dcf6
     text: Операции с Issue/PR/Actions. `gh auth` безопасно хранит токены; примеры никогда не содержат
       реальных токенов.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 57408680c7e6
+    text: Версия gh.
+  examples/1/title:
+    src: 7971466e7775
+    text: Статус авторизации
+  examples/1/explanation:
+    src: bf5ecfb0df75
+    text: Показывает статус входа (токен не выводится).

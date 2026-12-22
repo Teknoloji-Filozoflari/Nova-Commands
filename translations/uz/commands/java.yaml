@@ -12,3 +12,15 @@ strings:
     src: f77fbf9a822c
     text: JVM da klasslar/JARlarni ishga tushiradi. javac bilan kompilyatsiya qilinadi; yigʻish odatda
       mvn/gradle orqali.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 835f280a207b
+    text: JVM versiya maʼlumotini stderr ga chiqaradi.
+  examples/1/title:
+    src: 4fe92d7b2db7
+    text: JAR ni ishga tushirish
+  examples/1/explanation:
+    src: ea064ad53f4d
+    text: Bajariladigan JAR ni ishga tushiradi.

@@ -12,3 +12,30 @@ strings:
     src: 28f8f8937f1b
     text: 'CPU vaqti qayerga ketishini oʻlchaydi: hisoblagichlarni oʻqiydi (stat), namunalar oladi (record)
       va eng koʻp vaqt oladigan funksiyalarni jonli koʻrsatadi (top).'
+  flags/0/meaning:
+    src: f8f96650dad0
+    text: record bilan chaqiruv graflarini yigʻish.
+  flags/1/meaning:
+    src: 753509e69404
+    text: Ishlayotgan PID ni profillash.
+  flags/2/meaning:
+    src: 0f6559b8726c
+    text: 'record chiqish fayli (standart: perf.data).'
+  examples/0/title:
+    src: 1e8692164dd1
+    text: Hodisalarni sanash
+  examples/0/explanation:
+    src: 882ec5ba20fa
+    text: Buyruq tugagach, sikllar, instruksiyalar, kesh oʻtkazib yuborishlari va boshqalarni jamlaydi.
+  examples/1/title:
+    src: b9c9ca061958
+    text: Profilni yozish va oʻqish
+  examples/1/explanation:
+    src: 6dca8f92af81
+    text: Namunalarni perf.data ga yozadi; report eng koʻp vaqt olgan funksiyalarni roʻyxatlaydi.
+  examples/2/title:
+    src: 26ec59c7acb8
+    text: Jonli qizgʻin nuqtalar
+  examples/2/explanation:
+    src: aec16e08aa1e
+    text: Butun tizim boʻyicha eng koʻp CPU ishlatayotgan funksiyalarni jonli koʻrsatadi.

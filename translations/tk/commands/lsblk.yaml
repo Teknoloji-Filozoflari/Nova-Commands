@@ -12,3 +12,24 @@ strings:
     src: 7ceb99ac0a27
     text: Blok enjamlaryny agaç görnüşinde sanawlaýar, -f bilen birikdirme nokatlaryny we faýl ulgamynyň
       görnüşlerini hem görkezýär.
+  flags/0/meaning:
+    src: d0a1e5ffb747
+    text: Faýl ulgamy maglumatyny goş.
+  flags/1/meaning:
+    src: 861db9f357fd
+    text: Çykyş sütünleriniň sanawy (NAME,SIZE,TYPE,MOUNTPOINTS,…).
+  flags/2/meaning:
+    src: ad6c28c852ac
+    text: JSON çykyşy.
+  examples/0/title:
+    src: 08efd260092f
+    text: Agaç
+  examples/0/explanation:
+    src: 1ab287d15c31
+    text: Enjamlar + faýl ulgamlary; islendik format/mkfs-den öňki ilkinji ädim.
+  examples/1/title:
+    src: b6ce842fe33f
+    text: JSON
+  examples/1/explanation:
+    src: ce56514be8ac
+    text: Skript üçin amatly JSON gysgaça maglumaty.

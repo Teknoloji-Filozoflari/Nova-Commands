@@ -12,3 +12,15 @@ strings:
     src: 75f939e13817
     text: qcow2/raw disk şekillerini döredýär/öwürýär/barlaýar. Nädogry öwürmek maglumatlary ýitirip biler
       — mysallar info-a gönükdirilen.
+  examples/0/title:
+    src: de442ba7afac
+    text: Obraz maglumaty
+  examples/0/explanation:
+    src: 717c243a0727
+    text: Bar bolan obraz üçin format/ölçeg maglumatyny görkezýär.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Kömek
+  examples/1/explanation:
+    src: 6e3ad529a1ec
+    text: Kiçi buýruklaryň gysgaça beýany.

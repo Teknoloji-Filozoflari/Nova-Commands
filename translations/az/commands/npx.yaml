@@ -12,3 +12,27 @@ strings:
     src: 6f486b3bfcd4
     text: Daimi qlobal quraşdırma tələb etmədən paketi yerli olaraq və ya registry-dən yükləyir/işə salır
       — create-* skeletləri və alət CLI-ları üçün geniş yayılmışdır. npm ilə birlikdə gəlir.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Yardım
+  examples/0/explanation:
+    src: 5f948a95d131
+    text: npx istifadə xülasəsini göstərir.
+  examples/1/title:
+    src: 6f1dc0f76e4c
+    text: Birdəfəlik paket
+  examples/1/explanation:
+    src: 0020952f7c93
+    text: Paketi soruşmadan (--yes) işə salır; şəbəkə üzərindən endirir.
+  examples/2/title:
+    src: b15aecf8709e
+    text: Lokal binar fayl
+  examples/2/explanation:
+    src: 667044670ba2
+    text: Quraşdırılıbsa, layihədəki lokal eslint-i node_modules-dan işə salır.
+  examples/3/title:
+    src: 1b90534210ac
+    text: Versiyanı sabitləmək
+  examples/3/explanation:
+    src: d3b94a99778c
+    text: Sabitlənmiş paket versiyasından binar faylı işə salır.

@@ -13,3 +13,28 @@ strings:
     text: btrfs-progs `mkfs.btrfs` bir və ya bir neçə cihazda Btrfs yaradır. Üzərinə yazmaq üçün `-f`
       lazımdır. Çoxdiskli RAID profillərində (`-d`/`-m`) səhv etmək asandır — səhv cihaz siyahıları məlumatları
       məhv edir. Nəzərdən keçirilib, təsdiqlənməyib.
+  flags/0/meaning:
+    src: e638c820d8db
+    text: Fayl sistemi etiketini təyin edir.
+  flags/1/meaning:
+    src: fe8c4b21f440
+    text: Mövcud fayl sisteminin üzərinə məcburi yazır.
+  flags/2/meaning:
+    src: 9b780b76c3c0
+    text: Metaverilənlər profili (single, raid1, …).
+  examples/0/title:
+    src: c11eee1a2c19
+    text: Versiya / yardım
+  examples/0/explanation:
+    src: f34169654ea9
+    text: Seçimləri siyahılayır; cihaza yazmır.
+  examples/1/title:
+    src: 8a607abb2b65
+    text: Tək cihazlı Btrfs (TƏHLÜKƏ)
+  examples/1/explanation:
+    src: 79634b9ddfc2
+    text: Yer tutucu. Çox cihazlı reseptləri gözüyumulu köçürməyin; hər üzvü lsblk ilə yoxlayın. `-f`
+      üzərinə yazma riskini artırır.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Səhv cihaz verilənləri birdəfəlik məhv edir; əvvəlcə lsblk/diskutil ilə yoxlayın.

@@ -12,3 +12,33 @@ strings:
     src: a524a70ba4ac
     text: Файлдар мен каталогтарды тізімдейді. GNU coreutils нұсқасы ұзын пішімді, адамға оқылатын өлшемдерді
       және түсті қолдайды.
+  flags/0/meaning:
+    src: 5910f2875dc4
+    text: Барлық жазбаларды, соның ішінде жасырындарын көрсету.
+  flags/1/meaning:
+    src: c35a06905d79
+    text: Ұзын тізім пішімі.
+  flags/2/meaning:
+    src: ebcce8185afc
+    text: -l-мен бірге адам оқи алатын өлшемдер.
+  flags/3/meaning:
+    src: d4d8dab93fc6
+    text: Ішкі каталогтарды рекурсивті тізімдеу.
+  examples/0/title:
+    src: a7da09c40744
+    text: Толық тізім
+  examples/0/explanation:
+    src: 85ead2816fcf
+    text: Жасырын файлдар, адам оқи алатын өлшемдер, ұзын пішім.
+  examples/1/title:
+    src: 6bea83310afa
+    text: Бір каталог
+  examples/1/explanation:
+    src: 5d44a3a5b7d2
+    text: Берілген жолды тізімдейді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 19932a907403
+    text: 'Қалтаны жасырын файлдарымен қоса тізімдейді. Қысқа атаулары: ls, dir.'

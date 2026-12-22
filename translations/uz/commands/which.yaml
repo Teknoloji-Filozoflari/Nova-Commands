@@ -11,3 +11,21 @@ strings:
   description:
     src: ef5696552a7c
     text: Ishga tushiriladigan bajariluvchi faylning yoʻlini chiqaradi.
+  examples/0/title:
+    src: c117ee347173
+    text: Qayerda?
+  examples/0/explanation:
+    src: 6f91d0529f1d
+    text: python3 binar faylining yoʻlini chiqaradi.
+  examples/1/title:
+    src: 3b123f46028b
+    text: Har bir moslikni koʻrsatish
+  examples/1/explanation:
+    src: 343a93ffc255
+    text: PATHʼdagi shu nomli har bir dasturni roʻyxatlaydi; birinchisi ustun keladi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: a33278756125
+    text: git buyrugʻi qayerdan kelishini koʻrsatadi.

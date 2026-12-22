@@ -12,3 +12,34 @@ strings:
     src: f601c346f4f2
     text: Жүктелген файлды жариялаушының бақылау сомасымен салыстырып, оның бүтін және өзгермегенін растауға
       мүмкіндік береді.
+  flags/0/meaning:
+    src: b7e1ceb627b8
+    text: Файлда көрсетілген бақылау сомаларын тексеру.
+  examples/0/title:
+    src: 8f58ed2cdf2e
+    text: Бақылау сомасын есептеу
+  examples/0/output_note:
+    src: 1bb8862dc8ee
+    text: 64 таңбалы hex дайджестті және файл атауын шығарады. Ол жариялаушының бақылау сомасымен сәйкес
+      келуі керек.
+  examples/0/explanation:
+    src: 2f80d3133f9d
+    text: Файлдың SHA-256 бақылау сомасын шығарады.
+  examples/1/title:
+    src: b399ad2d772d
+    text: Тізімді тексеру
+  examples/1/explanation:
+    src: 85b1c5a01712
+    text: Тізімдегі әр файл үшін OK немесе FAILED шығарады.
+  examples/2/title:
+    src: eac0d7116642
+    text: Тізім жасау
+  examples/2/explanation:
+    src: d83dc42d372c
+    text: Бірнеше файлдың бақылау сомаларын сақтайды.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: c9421f6ab13f
+    text: Windows-та файл хешін есептейді.

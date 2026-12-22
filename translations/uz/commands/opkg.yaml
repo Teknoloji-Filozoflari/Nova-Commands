@@ -12,3 +12,36 @@ strings:
     src: 5e403e390c6e
     text: opkg OpenWrt router/proshivka muhitlarida ipk paketlarini boshqaradi. U desktop apt/pacman ekvivalenti
       emas; flash xotira hajmi va arxitektura cheklovlariga eʼtibor bering.
+  flags/0/meaning:
+    src: 662fc34b51bc
+    text: Paket roʻyxatlarini yangilash.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Paketlarni oʻrnatish.
+  flags/2/meaning:
+    src: e532aec02c2f
+    text: Paketlarni oʻchirish.
+  flags/3/meaning:
+    src: 01eb5afb6464
+    text: Paketlarni roʻyxatlash.
+  flags/4/meaning:
+    src: 290daecee166
+    text: Paketlarni topish/qidirish.
+  examples/0/title:
+    src: cf310bced7d5
+    text: Roʻyxatlarni yangilash
+  examples/0/explanation:
+    src: 351a03e2b65b
+    text: Repozitoriy indekslarini yangilaydi (qurilmada root talab qilinishi mumkin).
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: cf19406987b3
+    text: Namuna paketni oʻrnatadi — flash xotiradagi boʻsh joyni tekshiring.
+  examples/2/title:
+    src: 401d5164d803
+    text: Topish
+  examples/2/explanation:
+    src: 2a51fde79aef
+    text: Nom namunasi boʻyicha qidiradi.

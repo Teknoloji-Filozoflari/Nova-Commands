@@ -11,3 +11,27 @@ strings:
   description:
     src: a7ce0fe8dd90
     text: Işleýän prosesleri saýlanan formatda sanawlaýar.
+  flags/0/meaning:
+    src: 00ae4dcf1c58
+    text: BSD görnüşli giň sanaw (giňden ulanylýar).
+  flags/1/meaning:
+    src: fd8fdb5a8109
+    text: Doly sanaw (System V görnüşi).
+  examples/0/title:
+    src: 283707dcdf08
+    text: Ähli prosesler
+  examples/0/explanation:
+    src: 7f93d56fffdd
+    text: Giň proses tablisasy.
+  examples/1/title:
+    src: 586d3e4488a8
+    text: Ady boýunça süzgüçle
+  examples/1/explanation:
+    src: ec0dbd268275
+    text: nginx bar bolan setirleri görkezýär (grep-iň özüne hem gabat gelip biler).
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: b4596b5fa0e4
+    text: CPU ulanylyşy boýunça ilkinji 10 proses.

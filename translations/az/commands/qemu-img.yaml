@@ -12,3 +12,15 @@ strings:
     src: 75f939e13817
     text: qcow2/raw disk obrazlarını yaradır/çevirir/sorğulayır. Səhv convert məlumat itkisinə səbəb ola
       bilər — nümunələr info üzərində cəmlənib.
+  examples/0/title:
+    src: de442ba7afac
+    text: Image məlumatı
+  examples/0/explanation:
+    src: 717c243a0727
+    text: Mövcud image üçün format/ölçü məlumatını göstərir.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Kömək
+  examples/1/explanation:
+    src: 6e3ad529a1ec
+    text: Alt əmrlərin xülasəsi.

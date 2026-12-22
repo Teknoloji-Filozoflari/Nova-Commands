@@ -12,3 +12,33 @@ strings:
     src: '884347748456'
     text: DNS ýazgylaryny (A, AAAA, MX, TXT we ş.m.) soraýar. Tor näsazlyklaryny anyklamak üçin esasy
       gural.
+  flags/0/meaning:
+    src: ffa085eb1fd6
+    text: Gysga görnüşli jogaplar.
+  flags/1/meaning:
+    src: 021a981bbf19
+    text: Sorag görnüşi.
+  examples/0/title:
+    src: c541de2a910d
+    text: A ýazgysy
+  examples/0/explanation:
+    src: 319c0cee8534
+    text: A jogaplaryny gysgaça görkezýär.
+  examples/1/title:
+    src: dbdc6cc80240
+    text: MX
+  examples/1/explanation:
+    src: 93f60673e2b4
+    text: Poçta alyşýan serweriň (mail exchanger) ýazgylary.
+  examples/2/title:
+    src: a873a9ceb8f2
+    text: Başga resolwer
+  examples/2/explanation:
+    src: e64d37219f1e
+    text: Cloudflare DNS arkaly sorag.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: fe547abbd930
+    text: Domeniň DNS ýazgylaryny gözleýär.

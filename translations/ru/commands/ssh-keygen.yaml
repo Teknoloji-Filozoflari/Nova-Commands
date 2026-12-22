@@ -11,3 +11,24 @@ strings:
   description:
     src: e00d81d83146
     text: Создаёт пары открытых/закрытых ключей или управляет ими.
+  flags/0/meaning:
+    src: fe136ece8f9d
+    text: Тип ключа (например, ed25519).
+  flags/1/meaning:
+    src: 4b624b9c3ff1
+    text: Комментарий.
+  flags/2/meaning:
+    src: 6bfd63f2c7a5
+    text: Выходной файл ключа.
+  examples/0/title:
+    src: 9ad466a461ba
+    text: Ключ ed25519
+  examples/0/explanation:
+    src: e1658540554e
+    text: Современный рекомендуемый тип ключа.
+  examples/1/title:
+    src: 5aff27c411e9
+    text: Показать отпечаток ключа
+  examples/1/explanation:
+    src: c01c6a240fff
+    text: Показывает отпечаток, чтобы узнать ключ на сервере.

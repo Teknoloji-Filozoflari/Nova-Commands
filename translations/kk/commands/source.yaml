@@ -12,3 +12,27 @@ strings:
     src: 26ba912bfb36
     text: Файлды жаңа shell ашпай орындайды, сондықтан оның айнымалылары мен бүркеншік аттары осы терминалда
       қалады. POSIX түрі — нүкте (.) командасы.
+  examples/0/title:
+    src: b37e87abddd3
+    text: .bashrc-ті қайта жүктеу
+  examples/0/explanation:
+    src: 55507a7ae535
+    text: Терминалды қайта ашпай, конфигурация өзгерістерін қолданады.
+  examples/1/title:
+    src: d40f07dc9b76
+    text: Virtualenv-ті белсендіру
+  examples/1/explanation:
+    src: 22e908e4dcb1
+    text: Python виртуалды ортасын белсендіреді.
+  examples/2/title:
+    src: 0f2a55865709
+    text: POSIX түрі
+  examples/2/explanation:
+    src: a2f16d7d6008
+    text: sh-үйлесімді shell-дерде дәл соны істейді.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: 6f61d4209701
+    text: Скриптті ағымдағы PowerShell сеансында іске қосады (dot-sourcing).

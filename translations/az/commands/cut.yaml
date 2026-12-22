@@ -11,3 +11,21 @@ strings:
   description:
     src: d06d7ae75cf1
     text: Ayırıcı ilə bölünmüş sahələri və ya simvol diapazonlarını seçir.
+  flags/0/meaning:
+    src: 9f2621c5e842
+    text: Sahə ayırıcısını təyin et.
+  flags/1/meaning:
+    src: 98d66adee7b0
+    text: Yalnız bu sahələri seç.
+  examples/0/title:
+    src: fa1629448e84
+    text: Birinci CSV sütunu
+  examples/0/explanation:
+    src: 77f5e59274d6
+    text: Vergüllə ayrılmış birinci sahəni götürür.
+  examples/1/title:
+    src: c82f16bcdec0
+    text: Simvol aralığı götür
+  examples/1/explanation:
+    src: f42f1ecbaa5e
+    text: Hər sətrin ilk 10 simvolunu saxlayır (burada tarix).

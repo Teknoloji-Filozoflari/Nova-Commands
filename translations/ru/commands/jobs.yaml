@@ -12,3 +12,18 @@ strings:
     src: 8da415da2f8b
     text: Показывает задания, запущенные в этом терминале через & или приостановленные через Ctrl+Z, с
       номерами для fg и bg.
+  flags/0/meaning:
+    src: e4ad6466b3b8
+    text: Также показывать PID.
+  examples/0/title:
+    src: 2a0bb29ac6b8
+    text: Список заданий
+  examples/0/explanation:
+    src: d56499a30ee2
+    text: Показывает фоновые и остановленные задания.
+  examples/1/title:
+    src: c1a1b0aa1657
+    text: С PID
+  examples/1/explanation:
+    src: 664ec020957d
+    text: Выводит задания с их PID.

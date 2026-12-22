@@ -11,3 +11,27 @@ strings:
   description:
     src: 923f5ee996d7
     text: Tashqi binar fayl emas; shell’ning ichki buyrugʻi. PATH discovery’da koʻrinmasligi mumkin.
+  examples/0/title:
+    src: 5721f70c71e8
+    text: Uy papkasiga oʻtish
+  examples/0/output_note:
+    src: 3dce2fc5b900
+    text: 'Natija chiqmaydi: muvaffaqiyatli boʻlsa, jim turadi. Uy papkangizga oʻtadi; pwd bilan tekshiring.'
+  examples/0/explanation:
+    src: 4132d8813545
+    text: Uy katalogiga oʻtadi.
+  examples/1/title:
+    src: ab8ed51ddc82
+    text: Yuqori papka
+  examples/1/output_note:
+    src: c0c2c523ff8e
+    text: 'Natija chiqmaydi: muvaffaqiyatli boʻlsa, jim turadi. Bir papka yuqoriga chiqadi.'
+  examples/1/explanation:
+    src: c7b6e5001b08
+    text: Bir daraja yuqoriga chiqadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/2/explanation:
+    src: 9c6b1041afbb
+    text: Papkani almashtiradi; cd PowerShell da ham ishlaydi.

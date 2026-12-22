@@ -11,3 +11,24 @@ strings:
   description:
     src: 11bafce4749a
     text: Ýadronyň adyny, neşirini, maşyn arhitekturasyny we başgalary görkezýär.
+  flags/0/meaning:
+    src: f3533f2de50b
+    text: Ähli maglumatlary çykar.
+  examples/0/title:
+    src: 1b889dcac37c
+    text: Hemmesi
+  examples/0/explanation:
+    src: 68a13639c3cd
+    text: Ulgamy kesgitleýän gysgaça maglumat.
+  examples/1/title:
+    src: 752143ef5f8a
+    text: Diňe ýadro wersiýasy
+  examples/1/explanation:
+    src: c21c7a9e4194
+    text: Işleýän ýadronyň wersiýasyny çykarýar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 3a968a693470
+    text: Windows wersiýasy.

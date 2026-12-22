@@ -12,3 +12,24 @@ strings:
     src: d5e3ddde60be
     text: 'nice — CPU үшін, ionice — диск үшін: сақтық көшірме сияқты ауыр тапсырмалардың дискіні жаулап
       алуына жол бермейді.'
+  flags/0/meaning:
+    src: 77149bd69108
+    text: 'Класс: 1 realtime, 2 best-effort, 3 idle.'
+  flags/1/meaning:
+    src: 8d57ce9f167b
+    text: Класс ішіндегі басымдық, 0 (жоғары) мен 7 (төмен) аралығында.
+  flags/2/meaning:
+    src: db00bd523cb0
+    text: Жұмыс істеп тұрған PID-лерге қолдану.
+  examples/0/title:
+    src: 10f0137efdc7
+    text: Бос кезде іске қосу
+  examples/0/explanation:
+    src: 42dff9e487e6
+    text: rsync дискіні басқа ешнәрсе қажет етпегенде ғана пайдаланады.
+  examples/1/title:
+    src: 98c4fd3205c0
+    text: Басымдықты көрсету
+  examples/1/explanation:
+    src: 4b772e4d6bd8
+    text: PID 1234-тің I/O басымдығын шығарады.

@@ -46,7 +46,7 @@ PowerShell cmdlets are not Linux aliases.
 | Profiles | **14** | includes `server-security-checklist` |
 | Concepts | **31** | `software` topic guide expanded (16 domain subtopics) |
 | Search entries | **503** | `metadata/search-index.json` `entry_count` |
-| `content_sha256` | `92c032febdb4c970e6f4191241a4ac30cc619f37fc50c853e711ab37fb086348` | must match catalog/manifest/search-index |
+| `content_sha256` | `48e7f1aeab2b729f2749fff6dcb7cf447278d471baf8a5e1b83232ead3f02ee8` | must match catalog/manifest/search-index |
 
 ### Historical (NV-103 teachable bank, before that merge)
 

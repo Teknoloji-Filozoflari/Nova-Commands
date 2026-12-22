@@ -12,3 +12,24 @@ strings:
     src: a5c602e9d3a5
     text: Koʻp tizimlarda hali ham mavjud; yangi oʻrnatmalarda nft/firewalld afzal. Zanjirlarni tozalash
       (flush) SSH ulanishini uzib qoʻyishi mumkin.
+  flags/0/meaning:
+    src: 3a13e68d0465
+    text: Qoidalarni roʻyxatlash.
+  flags/1/meaning:
+    src: 02725afcc1ab
+    text: Raqamli manzillar/portlar.
+  flags/2/meaning:
+    src: 1ab19a809179
+    text: Batafsil roʻyxat.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Roʻyxat
+  examples/0/explanation:
+    src: fbfcd038f96d
+    text: filter jadvalini raqamli/batafsil roʻyxatlaydi.
+  examples/1/title:
+    src: 974c60275e9a
+    text: Siyosatlar
+  examples/1/explanation:
+    src: b145c1e58504
+    text: Qoidalarni buyruq koʻrinishida chiqaradi.

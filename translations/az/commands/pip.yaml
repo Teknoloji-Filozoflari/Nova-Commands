@@ -12,3 +12,33 @@ strings:
     src: fe4426288dd5
     text: PyPI-dan paketlər quraşdırır. venv daxilində istifadə edin; sistem Python-una sudo pip ilə quraşdırmaqdan
       çəkinin.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 496194c9a241
+    text: pip versiyası.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdırmaq
+  examples/1/explanation:
+    src: 6e8def7be686
+    text: Paketi venv-ə quraşdırır.
+  examples/2/title:
+    src: 9bf8d0b9eab3
+    text: Tələblər
+  examples/2/explanation:
+    src: cc712bb49ab5
+    text: Fayldan toplu quraşdırma.
+  examples/3/title:
+    src: 73e757115fd2
+    text: Siyahı
+  examples/3/explanation:
+    src: 6c7331d998d3
+    text: Quraşdırılmış paketləri siyahılayır.
+  examples/4/title:
+    src: e65d55a6d6ad
+    text: Freeze (versiyaları sabitləmək)
+  examples/4/explanation:
+    src: 2cc2e8cb8e7d
+    text: Versiyaları sabitlənmiş siyahı yaradır.

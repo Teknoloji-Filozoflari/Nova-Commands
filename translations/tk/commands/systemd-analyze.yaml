@@ -11,3 +11,30 @@ strings:
   description:
     src: 98d2aa6c819c
     text: Ýüklenişiň wagtyny, kritiki zynjyry we birlik faýlynyň meselelerini derňeýär.
+  flags/0/meaning:
+    src: 353407006cbe
+    text: Her unit üçin ýüklenme wagty.
+  flags/1/meaning:
+    src: 81156a1ac6d3
+    text: Kritiki zynjyr.
+  flags/2/meaning:
+    src: 37b7f9bd3974
+    text: Unit faýlyny barla.
+  examples/0/title:
+    src: b4fdbcdbf0f9
+    text: Ýüklenme wagty
+  examples/0/explanation:
+    src: ca68e7bf86da
+    text: Firmware/ýadro/ulanyjy giňişligi boýunça umumy wagtlar.
+  examples/1/title:
+    src: 215e68e9ae7f
+    text: Blame (haýal unit-ler)
+  examples/1/explanation:
+    src: 413cefb812df
+    text: Ýüklenende iň haýal unit-ler.
+  examples/2/title:
+    src: 80ff4533d75b
+    text: Kritiki zynjyr
+  examples/2/explanation:
+    src: b50bdf8fb12a
+    text: Ýüklenmäni gijikdirýän baglylyk zynjyry.

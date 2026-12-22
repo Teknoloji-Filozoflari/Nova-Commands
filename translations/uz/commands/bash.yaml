@@ -12,3 +12,33 @@ strings:
     src: bf7fe925d88c
     text: Interaktiv shell va skript interpretatori. Ichki buyruqlar (cd, umask, …) bash ichida ishlaydi;
       PATH discovery bash binar faylini topishi, lekin ichki buyruqlarni roʻyxatga kiritmasligi mumkin.
+  flags/0/meaning:
+    src: 97c2768729ab
+    text: Login shell sifatida ishga tushirish.
+  flags/1/meaning:
+    src: 60cbf2a235bf
+    text: Buyruqlarni satrdan bajarish.
+  flags/2/meaning:
+    src: 0f2a9a4b1e3c
+    text: Interaktiv shell rejimida ~/.bashrc ni oʻqimaslik.
+  flags/3/meaning:
+    src: 815ba137656e
+    text: POSIX rejimiga moslashish.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 0defe26cf70a
+    text: Oʻrnatilgan bash versiyasi.
+  examples/1/title:
+    src: 204d36c35627
+    text: Buyruq satri
+  examples/1/explanation:
+    src: 5e2bfd419d15
+    text: Bir martalik bash da ramziy umask ni chiqaradi.
+  examples/2/title:
+    src: 08ef5ecebc70
+    text: Login shell rejimi
+  examples/2/explanation:
+    src: eb27fffc9254
+    text: Login shell sifatida profil fayllarini oʻqiydi.

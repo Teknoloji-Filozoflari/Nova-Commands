@@ -12,3 +12,24 @@ strings:
     src: fa61dff26599
     text: 'Файлдың MD5 бақылау сомасын шығарады. Бүлінуді анықтау үшін әлі қолданылады, бірақ қауіпсіздік
       үшін әлсіз: әдейі өзгертуден қорғау үшін sha256sum қолданған жөн.'
+  flags/0/meaning:
+    src: b7e1ceb627b8
+    text: Файлда тізімделген бақылау сомаларын тексеру.
+  examples/0/title:
+    src: 8f58ed2cdf2e
+    text: Бақылау сомасын есептеу
+  examples/0/explanation:
+    src: 65a61fe6333e
+    text: Файлдың MD5 бақылау сомасын шығарады.
+  examples/1/title:
+    src: b399ad2d772d
+    text: Тізімді тексеру
+  examples/1/explanation:
+    src: 403ef62b0834
+    text: Тізімдегі файлдарды тексереді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: 43ca76f45e51
+    text: Windows жүйесінде MD5 хешін есептейді.

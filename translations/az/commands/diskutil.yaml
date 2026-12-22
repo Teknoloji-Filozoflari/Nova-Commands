@@ -13,3 +13,21 @@ strings:
     text: diskutil həcmləri siyahıya salır, qoşur/idarə edir və APFS əməliyyatları aparır. eraseDisk dağıdıcıdır
       — nümunələrə daxil edilməyib. lsblk/fdisk-in ləqəbi deyil. macOS disklərini siyahıya salmaq üçün
       diskutil list istifadə edin.
+  flags/0/meaning:
+    src: f78ba5e4449c
+    text: Diskləri siyahıla.
+  flags/1/meaning:
+    src: 7f2f715e5fa1
+    text: Volume məlumatı.
+  examples/0/title:
+    src: 23518fd9dce0
+    text: Diskləri siyahıla
+  examples/0/explanation:
+    src: 8257bbad0b7c
+    text: Qoşulmuş diskləri və bölmələri siyahılayır (yazmır).
+  examples/1/title:
+    src: e637b52b1b65
+    text: Volume məlumatı
+  examples/1/explanation:
+    src: a5bab3d58fdb
+    text: Kök volume haqqında məlumat çap edir.

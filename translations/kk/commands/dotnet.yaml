@@ -12,3 +12,51 @@ strings:
     src: 38e592171803
     text: .NET жобаларын жасайды, құрастырады, іске қосады және тестілейді. `dotnet tool` ғаламдық/жергілікті
       құралдарды орнатады. Тек runtime орнатылған жағдайда SDK ішкі командалары болмауы мүмкін.
+  examples/0/title:
+    src: 7026bb4e6e4a
+    text: Орта ақпараты
+  examples/0/explanation:
+    src: 021238d58ea0
+    text: SDK/runtime және ОЖ қысқаша мәліметін шығарады (диагностика).
+  examples/1/title:
+    src: b32728f2a6bf
+    text: SDK тізімі
+  examples/1/explanation:
+    src: 9b1641dd6e00
+    text: Орнатылған SDK нұсқаларын тізімдейді.
+  examples/2/title:
+    src: 0726e521b6e6
+    text: Жаңа консоль жобасы
+  examples/2/explanation:
+    src: 7537f4f22719
+    text: HelloCli атты консоль жобасын жасайды.
+  examples/3/title:
+    src: 035abc7d536f
+    text: Құрастыру
+  examples/3/explanation:
+    src: 9c5e7d21601b
+    text: Ағымдағы жобаны/шешімді құрастырады.
+  examples/4/title:
+    src: 31e412aa3427
+    text: Іске қосу
+  examples/4/explanation:
+    src: 3cdca80e55e7
+    text: Жобаны құрастырып (қажет болса), іске қосады.
+  examples/5/title:
+    src: f908f9583012
+    text: Тест
+  examples/5/explanation:
+    src: dda4abda6c17
+    text: Тест жобасын іске қосады.
+  examples/6/title:
+    src: 6d324923a6bb
+    text: Пакет қосу
+  examples/6/explanation:
+    src: 8c6857ef8758
+    text: NuGet пакетіне сілтеме қосады.
+  examples/7/title:
+    src: 53bbb2bd8832
+    text: Құралдар тізімі
+  examples/7/explanation:
+    src: 7ed0de7e339a
+    text: Глобалды dotnet құралдарын тізімдейді.

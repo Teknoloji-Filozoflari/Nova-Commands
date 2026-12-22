@@ -12,3 +12,27 @@ strings:
     src: 13e0533fa673
     text: /var/cache/pacman/pkg dan eski paket versiyalarini oʻchiradi; standart holatda har birining
       oxirgi 3 versiyasini saqlaydi.
+  flags/0/meaning:
+    src: dd52395e30bd
+    text: 'Sinov rejimi: nima oʻchirilishini koʻrsatish.'
+  flags/1/meaning:
+    src: bdae5647d5a3
+    text: Oʻchirish.
+  flags/2/meaning:
+    src: b7bb648d0828
+    text: Har bir paketning N ta versiyasini saqlash.
+  flags/3/meaning:
+    src: 745b4c70d9b1
+    text: Faqat endi oʻrnatilmagan paketlar.
+  examples/0/title:
+    src: 8b5ab57aba47
+    text: Sinov rejimi (dry run)
+  examples/0/explanation:
+    src: deb7b0467ec4
+    text: Oʻchiriladigan fayllar va boʻshaydigan joyni koʻrsatadi.
+  examples/1/title:
+    src: 885eb6ca1648
+    text: Tozalash
+  examples/1/explanation:
+    src: 2074b01eaec8
+    text: Har bir paketning faqat eng soʻnggi versiyasini saqlaydi.

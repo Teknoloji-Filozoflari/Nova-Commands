@@ -12,3 +12,27 @@ strings:
     src: 44bfccaf9a09
     text: rcctl управляет сервисами rc.d в OpenBSD. FreeBSD service/sysrc и Linux systemctl — отдельные
       модели, **не синонимы**. get/ls — безопасные запросы; enable/start меняют конфигурацию.
+  flags/0/meaning:
+    src: 61f48f071a48
+    text: Получить переменную службы.
+  flags/1/meaning:
+    src: 6454779d696f
+    text: Список служб.
+  flags/2/meaning:
+    src: d5988126f2c9
+    text: Проверить, запущена ли.
+  flags/3/meaning:
+    src: 8840caf1d572
+    text: Включить при загрузке.
+  examples/0/title:
+    src: cf04ea77249c
+    text: Получить настройку sshd
+  examples/0/explanation:
+    src: 459cbe33a136
+    text: Выводит rc-переменные sshd.
+  examples/1/title:
+    src: 9e411d5b2c8c
+    text: Запущенные службы
+  examples/1/explanation:
+    src: 3f536c5854bc
+    text: Выводит список запущенных служб.

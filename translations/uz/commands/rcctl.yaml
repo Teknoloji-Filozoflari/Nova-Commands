@@ -12,3 +12,27 @@ strings:
     src: 44bfccaf9a09
     text: rcctl OpenBSD rc.d xizmatlarini boshqaradi. FreeBSD service/sysrc va Linux systemctl alohida
       modellar — **sinonim emas**. get/ls xavfsiz soʻrovlar; enable/start konfiguratsiyani oʻzgartiradi.
+  flags/0/meaning:
+    src: 61f48f071a48
+    text: Xizmat oʻzgaruvchisini olish.
+  flags/1/meaning:
+    src: 6454779d696f
+    text: Xizmatlarni roʻyxatlash.
+  flags/2/meaning:
+    src: d5988126f2c9
+    text: Ishlayotganini tekshirish.
+  flags/3/meaning:
+    src: 8840caf1d572
+    text: Yuklanishda yoqish.
+  examples/0/title:
+    src: cf04ea77249c
+    text: sshd sozlamasini olish
+  examples/0/explanation:
+    src: 459cbe33a136
+    text: sshd rc oʻzgaruvchilarini chiqaradi.
+  examples/1/title:
+    src: 9e411d5b2c8c
+    text: Ishlayotgan xizmatlar
+  examples/1/explanation:
+    src: 3f536c5854bc
+    text: Ishga tushirilgan xizmatlarni roʻyxatlaydi.

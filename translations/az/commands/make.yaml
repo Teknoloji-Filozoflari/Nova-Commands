@@ -11,3 +11,18 @@ strings:
   description:
     src: 8763d99df11f
     text: Hədəfləri asılılıq qraflarına uyğun olaraq build edir.
+  examples/0/title:
+    src: c337f8134f39
+    text: Standart hədəf
+  examples/0/output_note:
+    src: b4019e99a5fc
+    text: Makefile-dakı ilk hədəfi işlədir və hər əmri çıxışı ilə birlikdə çap edir.
+  examples/0/explanation:
+    src: bda0e37a9049
+    text: Standart hədəfi yığır.
+  examples/1/title:
+    src: 13a2ce921fce
+    text: Müəyyən hədəfi işlət
+  examples/1/explanation:
+    src: 7b60bd280dc3
+    text: Makefile-dan test hədəfini işlədir və işlətdiyi hər əmri çap edir.

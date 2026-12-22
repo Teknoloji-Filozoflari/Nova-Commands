@@ -12,3 +12,33 @@ strings:
     src: 0d2775986f42
     text: Команданың ресми құжаттамасын ашады. Ішінен / арқылы іздеңіз, келесі сәйкестікке n арқылы өтіңіз,
       q арқылы шығыңыз.
+  flags/0/meaning:
+    src: 191c2942df88
+    text: Сипаттамалардан іздеу (apropos сияқты).
+  flags/1/meaning:
+    src: 3f60a14fbc93
+    text: Қысқа сипаттаманы шығару (whatis сияқты).
+  examples/0/title:
+    src: 4d1f02dfce34
+    text: Нұсқаулықты ашу
+  examples/0/explanation:
+    src: 99b32a5ffc4b
+    text: ls үшін нұсқаулықты ашады.
+  examples/1/title:
+    src: a9f057921a9f
+    text: Бөлімді таңдау
+  examples/1/explanation:
+    src: 917c05f27449
+    text: Команданы емес, /etc/passwd файл пішімі туралы бетті ашады.
+  examples/2/title:
+    src: f8da0201dbc7
+    text: Тақырып бойынша іздеу
+  examples/2/explanation:
+    src: 9204b3e16a2c
+    text: Сипаттамасында осы сөз бар беттерді тізімдейді.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/3/explanation:
+    src: 7a4effe66d9c
+    text: PowerShell командалары бойынша анықтаманы ашады.

@@ -12,3 +12,15 @@ strings:
     src: c8b818bb7316
     text: installpkg ýerli .tgz/.txz paket faýlyny gurnaýar. Garaşlylyklary çözmeýär; gündelik iş üçin
       slackpkg-y ileri tutuň.
+  flags/0/meaning:
+    src: 6f040cb092f0
+    text: Gapma-garşylyklarda duýdur; ýazma.
+  flags/1/meaning:
+    src: 193907b9b211
+    text: Başga kök bukja.
+  examples/0/title:
+    src: 6c21b9c7b250
+    text: Ýerli paketi gurna
+  examples/0/explanation:
+    src: 88bdf04d8ee3
+    text: Ýerli Slackware paketini gurnaýar.

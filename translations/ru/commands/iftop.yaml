@@ -12,3 +12,24 @@ strings:
     src: b24f311bd3cf
     text: Показывает активные соединения на интерфейсе и полосу пропускания, которую использует каждое.
       Для выхода нажмите q.
+  flags/0/meaning:
+    src: 9a4473ef5fef
+    text: Отслеживаемый интерфейс.
+  flags/1/meaning:
+    src: f0eccfd3723d
+    text: Не разрешать имена.
+  flags/2/meaning:
+    src: e62474439dab
+    text: Показывать порты.
+  examples/0/title:
+    src: ee85d5079249
+    text: Наблюдение за трафиком
+  examples/0/explanation:
+    src: 12479618d2d5
+    text: Показывает соединения на интерфейсе по умолчанию.
+  examples/1/title:
+    src: c77c818f5be2
+    text: Выбрать интерфейс
+  examples/1/explanation:
+    src: b62ce066327a
+    text: Показывает трафик eth0 с IP-адресами и портами.

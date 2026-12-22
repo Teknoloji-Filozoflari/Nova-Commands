@@ -12,3 +12,24 @@ strings:
     src: e0c34524948a
     text: Ýokary öndürijilikli web serwer we ters proksi. Konfigurasiýa barlagy (-t) howpsuz; gaýtadan
       ýüklemek hyzmat dolandyryjysy arkaly.
+  flags/0/meaning:
+    src: a9a58b397585
+    text: Konfigurasiýany barla.
+  flags/1/meaning:
+    src: 8f62ec7a841d
+    text: Konfigurasiýany barla we doly çap et.
+  flags/2/meaning:
+    src: 755d6580c59c
+    text: Signal (reload/stop).
+  examples/0/title:
+    src: 2dd7848a4163
+    text: Konfigurasiýa barlagy
+  examples/0/explanation:
+    src: c3a7218ba1f7
+    text: Konfigurasiýa sintaksisini barlaýar (ýazmaýar).
+  examples/1/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/1/explanation:
+    src: 09e0b1df7f3f
+    text: nginx wersiýasy.

@@ -14,3 +14,32 @@ strings:
       yoʻq qiladi. Notoʻgʻri `/dev/...` maʼlumotlarning butunlay yoʻqolishini anglatadi. Yorliq uchun
       `-L` dan foydalaning. Yozuv koʻrib chiqilgan, tasdiqlanmagan; misollar oʻrinbosar va ogohlantirishlarga
       yoʻnaltirilgan.'
+  flags/0/meaning:
+    src: 7da0385230f2
+    text: Fayl tizimi tomining yorligʻini belgilash.
+  flags/1/meaning:
+    src: a9f162fb4fe8
+    text: Yozmasdan nima qilinishini koʻrsatish (dry-run).
+  flags/2/meaning:
+    src: 9fa835caf625
+    text: Versiyani / batafsil chiqishni koʻrsatish.
+  examples/0/title:
+    src: f97bac8e5e77
+    text: Dry-run (deyarli xavfsiz)
+  examples/0/explanation:
+    src: 468e982d87df
+    text: '`-n` yozmasdan rejani chiqaradi. Baribir qurilmani `lsblk -f` bilan tasdiqlang; namunani oʻzgartirmasdan
+      ishga tushirmang.'
+  examples/0/warnings/0:
+    src: 0fa67cd12a9f
+    text: Notoʻgʻri qurilma maʼlumotlarni butunlay yoʻq qiladi; avval lsblk/diskutil bilan tekshiring.
+  examples/1/title:
+    src: d70a14d49401
+    text: Yorliq bilan yaratish (XAVFLI)
+  examples/1/explanation:
+    src: 6a31ea21c745
+    text: Boʻlim yoʻli namuna. Notoʻgʻri qurilma maʼlumotlarni oʻchirib yuboradi; lsblk/blkid bilan tasdiqlang,
+      zaxira nusxa oling, soʻng ongli ravishda davom eting.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Notoʻgʻri qurilma maʼlumotlarni butunlay yoʻq qiladi; avval lsblk/diskutil bilan tekshiring.

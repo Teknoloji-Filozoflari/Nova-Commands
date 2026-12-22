@@ -12,3 +12,51 @@ strings:
     src: a9aeb179b2f4
     text: Файлдарды атауы, түрі, уақыты және т.б. бойынша табады; әрекеттер орындай алады. macOS/BSD find
       GNU findutils-тен өзгеше (мысалы, -printf жоқ; -exec аяқталуын тексеріңіз).
+  flags/0/meaning:
+    src: 397366476ca9
+    text: Базалық атау үлгісі бойынша сәйкестендіру.
+  flags/1/meaning:
+    src: afa7a8d6d002
+    text: 'Түрі: f файл, d каталог.'
+  flags/2/meaning:
+    src: 4f89e6730753
+    text: Сәйкес файлдарды жою (абай болыңыз).
+  examples/0/title:
+    src: 95fa5a22a1a7
+    text: Атау бойынша іздеу
+  examples/0/explanation:
+    src: ca015b0e686f
+    text: Үй каталогындағы PDF файлдарын табады.
+  examples/1/title:
+    src: '492660942634'
+    text: Бос каталогтар
+  examples/1/explanation:
+    src: 5d735d50776c
+    text: Бос каталогтарды тізімдейді.
+  examples/2/title:
+    src: 46ec668a56d1
+    text: Әр сәйкестікке команда орындау
+  examples/2/output_note:
+    src: fa95ffa6218c
+    text: 'Шығыс жоқ: сәтті болғанда үнсіз қалады. Скрипттер орындалатын болады; ls -l x битін көрсетеді.'
+  examples/2/explanation:
+    src: fd7b94b3ed0f
+    text: Барлық .sh файлдарын chmod-қа бір рет береді ({} + оларды топтайды).
+  examples/3/title:
+    src: 7fcb3420f8bc
+    text: Үлкен, ескі файлдар
+  examples/3/explanation:
+    src: 4571db75f3a7
+    text: 90 күннен ескі, 500 MB-тан асатын файлдарды өлшемдерімен тізімдейді.
+  examples/4/title:
+    src: 3af58bc3175b
+    text: Жоймас бұрын санау
+  examples/4/explanation:
+    src: a7f2b4f8edf7
+    text: -delete қоспас бұрын қанша файлға әсер ететінін көріңіз.
+  examples/5/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/5/explanation:
+    src: 30f9b93711e7
+    text: Ішкі қалталарды қоса, барлық .txt файлдарын табады.

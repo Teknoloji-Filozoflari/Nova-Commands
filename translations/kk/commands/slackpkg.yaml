@@ -12,3 +12,36 @@ strings:
     src: 6c0d000d5d94
     text: slackpkg — ресми Slackware репозиторийлерінен алу/орнату/жаңартуға арналған жоғары деңгейлі
       құрал. Ол төмен деңгейлі installpkg/removepkg/upgradepkg құралдарымен бірге жұмыс істейді.
+  flags/0/meaning:
+    src: 662fc34b51bc
+    text: Пакет тізімдерін жаңарту.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Пакеттерді орнату.
+  flags/2/meaning:
+    src: a0565f3e91e8
+    text: Барлық жаңартуларды қолдану.
+  flags/3/meaning:
+    src: bb5e5ee0b01e
+    text: Пакеттерді іздеу.
+  flags/4/meaning:
+    src: 3bbe9d5e28dc
+    text: Пакеттерді жою.
+  examples/0/title:
+    src: cf310bced7d5
+    text: Тізімдерді жаңарту
+  examples/0/explanation:
+    src: d98e2c3cafc4
+    text: Ресми пакет тізімдерін жаңартады.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: e594e1f267d7
+    text: curl-ды орнатады (атау сәйкестігіне назар аударыңыз).
+  examples/2/title:
+    src: b1cbfe44461e
+    text: Барлығын жаңарту
+  examples/2/explanation:
+    src: 3271f5f8c2bc
+    text: Күтудегі жаңартуларды қолданады — мұқият растаңыз.

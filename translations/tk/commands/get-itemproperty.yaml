@@ -12,3 +12,9 @@ strings:
     src: bfeba8cd826a
     text: Get-ItemProperty prowaýder häsiýetlerini okaýar; Windows-da köplenç reýestr bahalary üçin ulanylýar.
       Ýazmak Set-ItemProperty bilen edilýär — nädogry açarlar ulgamy bozup biler.
+  examples/0/title:
+    src: 482855421e1a
+    text: Registr bahasyny oka
+  examples/0/explanation:
+    src: e2404b2e35b7
+    text: Önüm adyny registrden okaýar (diňe okamak).

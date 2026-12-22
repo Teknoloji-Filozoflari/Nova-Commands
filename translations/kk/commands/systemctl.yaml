@@ -12,3 +12,85 @@ strings:
     src: f42279d17f91
     text: systemd бірліктерін іске қосады/тоқтатады/сұрайды. Ол Alpine/Gentoo OpenRC (rc-service/rc-status)
       немесе Void runit (sv) баламасы **емес** — тек systemd хосттарында негізгі құрал.
+  flags/0/meaning:
+    src: a432236612a2
+    text: Unit күйін көрсету.
+  flags/1/meaning:
+    src: e3b0b9957936
+    text: Unit-ті іске қосу.
+  flags/2/meaning:
+    src: 2838819a4a6a
+    text: Unit-ті тоқтату.
+  flags/3/meaning:
+    src: 56d161d76d08
+    text: Unit-ті қайта іске қосу.
+  flags/4/meaning:
+    src: 4546a216aad8
+    text: Белсенді екенін тексеру.
+  flags/5/meaning:
+    src: e2dfa842b2fb
+    text: Жүктелгенде қосулы екенін тексеру.
+  flags/6/meaning:
+    src: ca41c087411d
+    text: Жадтағы unit-терді тізімдеу.
+  flags/7/meaning:
+    src: 756dc66b0eb9
+    text: Пайдаланушы сервис менеджерімен жұмыс істеу.
+  flags/8/meaning:
+    src: bb6f129eed05
+    text: 'list-units: сәтсіз unit-тер.'
+  examples/0/title:
+    src: 726ab87adeef
+    text: Күйі
+  examples/0/explanation:
+    src: 88a281e7351f
+    text: sshd unit күйі (атауы ssh/sshd болуы мүмкін).
+  examples/1/title:
+    src: 14705db47d55
+    text: Сәтсіздер
+  examples/1/explanation:
+    src: 0a294c9d8db8
+    text: Сәтсіз unit-тер.
+  examples/2/title:
+    src: 718b6a17ff20
+    text: Қосулы ма?
+  examples/2/explanation:
+    src: 29aa6b5c72f3
+    text: 'Күйлер: enabled/disabled/static…'
+  examples/3/title:
+    src: 84631ecebe4b
+    text: Қайта іске қосу
+  examples/3/output_note:
+    src: a2e80e29756c
+    text: 'Шығыс жоқ: сәтті болғанда ештеңе шығармайды. Сервис қайта іске қосылады; оны systemctl status
+      арқылы тексеріңіз.'
+  examples/3/explanation:
+    src: 593d918ce613
+    text: nginx-ті қайта іске қосады (қысқа үзіліс).
+  examples/4/title:
+    src: 6d541c765066
+    text: Сервисті қосып, дереу іске қосу
+  examples/4/explanation:
+    src: 2157c6d8d34d
+    text: Сервисті жүктелгенде қосады және бірден іске қосады.
+  examples/5/title:
+    src: 5090f01b4953
+    text: Unit файлын қайта анықтау (override)
+  examples/5/output_note:
+    src: ee2aea7065f9
+    text: Редактор ашылады; сақтағанда drop-in қолданылады (қайта іске қосу қажет болуы мүмкін).
+  examples/5/explanation:
+    src: ae5c0033542e
+    text: Түпнұсқаға тимей override.conf ашады; сақтағанда systemd қайта жүктеледі.
+  examples/6/title:
+    src: ba8ea96ce9bf
+    text: Таймерлерді тізімдеу
+  examples/6/explanation:
+    src: 3a0fc43fdc35
+    text: cron орнына systemd жоспарлаған тапсырмаларды және олардың келесі іске қосылу уақытын көрсетеді.
+  examples/7/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/7/explanation:
+    src: f70bd81a0d78
+    text: Жұмыс істеп тұрған Windows сервистері.

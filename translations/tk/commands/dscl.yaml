@@ -12,3 +12,9 @@ strings:
     src: e6ecb54b9066
     text: dscl Open Directory / ýerli katalog düwünlerini okaýar/ýazýar. Ulanyjylary döretmek/pozmak weýran
       ediji bolup biler. Linux getent/useradd modeli däl.
+  examples/0/title:
+    src: c9557c42b050
+    text: Ýerli ulanyjylaryň sanawy
+  examples/0/explanation:
+    src: 4ca39a360ec1
+    text: Ýerli katalogdaky ulanyjy atlaryny sanawlaýar (diňe okamak).

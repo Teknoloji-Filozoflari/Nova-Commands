@@ -12,3 +12,33 @@ strings:
     src: 0d2775986f42
     text: Buyruqning rasmiy hujjatlarini ochadi. Ichida / bilan qidiring, keyingi moslikka n bilan oʻting,
       q bilan chiqing.
+  flags/0/meaning:
+    src: 191c2942df88
+    text: Tavsiflar boʻyicha qidirish (apropos bilan bir xil).
+  flags/1/meaning:
+    src: 3f60a14fbc93
+    text: Qisqa tavsifni chiqarish (whatis bilan bir xil).
+  examples/0/title:
+    src: 4d1f02dfce34
+    text: Qoʻllanmani ochish
+  examples/0/explanation:
+    src: 99b32a5ffc4b
+    text: ls uchun qoʻllanmani ochadi.
+  examples/1/title:
+    src: a9f057921a9f
+    text: Boʻlimni tanlash
+  examples/1/explanation:
+    src: 917c05f27449
+    text: Buyruq haqidagi emas, /etc/passwd fayl formati haqidagi sahifani ochadi.
+  examples/2/title:
+    src: f8da0201dbc7
+    text: Mavzu boʻyicha qidirish
+  examples/2/explanation:
+    src: 9204b3e16a2c
+    text: Tavsifida shu soʻz bor sahifalarni roʻyxatlaydi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/3/explanation:
+    src: 7a4effe66d9c
+    text: PowerShell buyruqlari uchun yordamni ochadi.

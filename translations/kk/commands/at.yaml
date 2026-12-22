@@ -12,3 +12,27 @@ strings:
     src: 9cfc1c013721
     text: Cron қайталанатын тапсырмаларға арналған; at тапсырманы берілген уақытта бір рет іске қосады.
       atd қызметі жұмыс істеп тұруы керек.
+  flags/0/meaning:
+    src: 6f8fdbbc69bf
+    text: Күтудегі тапсырмаларды тізімдеу (atq).
+  flags/1/meaning:
+    src: 979a21567290
+    text: Тапсырманы жою (atrm).
+  examples/0/title:
+    src: 9a4d137e76f7
+    text: Белгілі уақытта іске қосу
+  examples/0/explanation:
+    src: 08c6b0011f84
+    text: Скриптті бүгін түнде 23:00-де бір рет іске қосады.
+  examples/1/title:
+    src: 9074adf94fd9
+    text: Бір сағаттан кейін
+  examples/1/explanation:
+    src: 144eee17f72e
+    text: Бір сағаттан кейін хабарландыру көрсетеді.
+  examples/2/title:
+    src: cf8c3bf3f1bc
+    text: Күтудегі тапсырмалар
+  examples/2/explanation:
+    src: 087346402f49
+    text: Кезектегі тапсырмаларды тізімдейді.

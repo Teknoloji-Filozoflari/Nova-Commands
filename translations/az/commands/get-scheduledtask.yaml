@@ -13,3 +13,9 @@ strings:
     text: Get-ScheduledTask Windows Task Scheduler tapşırıqlarını siyahıya salır. schtasks.exe ayrıca
       icra olunan fayl qeydidir. Tapşırıq yaratmaq/silmək administrator tələb edə bilər; bu qeyd sorğuya
       yönəlib.
+  examples/0/title:
+    src: afaf40b4abbf
+    text: Tapşırıqları siyahıla
+  examples/0/explanation:
+    src: 1b31acfcded7
+    text: Tapşırıq adını və vəziyyətini siyahılayır.

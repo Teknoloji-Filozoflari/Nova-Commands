@@ -11,3 +11,27 @@ strings:
   description:
     src: eb37297ed5bd
     text: Локальные кластеры Kubernetes в Docker. Используется вместе с kubectl.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Версия.
+  examples/1/title:
+    src: 786dd1838f9e
+    text: Создание
+  examples/1/explanation:
+    src: c14e23a6ea7e
+    text: Создаёт кластер.
+  examples/2/title:
+    src: fa497a0bf7ad
+    text: Список кластеров
+  examples/2/explanation:
+    src: 81ceaf1c6ebb
+    text: Выводит список кластеров.
+  examples/3/title:
+    src: b62ee110c0ca
+    text: Удаление
+  examples/3/explanation:
+    src: dfbe9bfb314f
+    text: Удаляет кластер.

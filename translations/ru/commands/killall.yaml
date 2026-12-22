@@ -12,3 +12,36 @@ strings:
     src: 2923c6013e05
     text: Отправляет сигнал всем процессам с указанным именем. Искать PID не нужно, но затрагивается всё
       с этим именем.
+  flags/0/meaning:
+    src: 8476796482ea
+    text: Спрашивать перед каждым процессом.
+  flags/1/meaning:
+    src: 2235b0461a58
+    text: Отправляемый сигнал.
+  flags/2/meaning:
+    src: 4b81753c0acb
+    text: Только процессы этого пользователя.
+  examples/0/title:
+    src: 5eb661f9a062
+    text: Закрыть по имени
+  examples/0/explanation:
+    src: 3a77e7c83f77
+    text: Отправляет сигнал завершения всем процессам firefox.
+  examples/1/title:
+    src: 9e06811f683d
+    text: Сначала спросить
+  examples/1/explanation:
+    src: f8b2ecafcf70
+    text: Спрашивает перед каждым процессом python3.
+  examples/2/title:
+    src: 4514469086cc
+    text: Принудительное завершение
+  examples/2/explanation:
+    src: e7486ed55031
+    text: Принудительно завершает зависший процесс; несохранённые данные теряются.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 7f27c2ab68cc
+    text: Останавливает процессы по имени.

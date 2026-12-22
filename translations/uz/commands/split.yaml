@@ -12,3 +12,33 @@ strings:
     src: e63f1a195027
     text: Katta faylni satrlar soni yoki hajm boʻyicha xaa, xab… nomli boʻlaklarga ajratadi. Ularni cat
       bilan qayta birlashtiring.
+  flags/0/meaning:
+    src: 3710be14e756
+    text: Har bir boʻlakdagi qatorlar soni.
+  flags/1/meaning:
+    src: 2311f035ee7a
+    text: Har bir boʻlak hajmi (masalan, 100M).
+  flags/2/meaning:
+    src: eacaa6c2237f
+    text: N ta teng boʻlakka boʻlish.
+  examples/0/title:
+    src: 8d340a40163d
+    text: Qatorlar boʻyicha boʻlish
+  examples/0/output_note:
+    src: e8d9eb58acae
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. Boʻlaklarni ls bilan roʻyxatlang.'
+  examples/0/explanation:
+    src: 3ef23fdb52dc
+    text: Har biri 1000 qatordan iborat parca_aa, parca_ab… yaratadi.
+  examples/1/title:
+    src: 6eb964a910a0
+    text: Hajm boʻyicha boʻlish
+  examples/1/explanation:
+    src: 6696dc917197
+    text: 100 MB lik boʻlaklar yaratadi.
+  examples/2/title:
+    src: c93675b49b37
+    text: Boʻlaklarni birlashtirish
+  examples/2/explanation:
+    src: 3c13d610d68d
+    text: Boʻlaklarni tartib bilan qayta birlashtiradi.

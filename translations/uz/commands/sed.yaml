@@ -13,3 +13,63 @@ strings:
     text: 'Matnni satrma-satr filtrlaydi/oʻzgartiradi; joyida (-i) tahrirlash ehtiyotkorlik talab qiladi.
       macOS/BSD sed GNU sed dan farq qiladi (masalan, joyida tahrirlash: BSD `sed -i ''''` va GNU `sed
       -i`). Platformaga xos parametrlarni alohida tekshiring.'
+  flags/0/meaning:
+    src: dc19d53ba9dc
+    text: Avtomatik chiqarishni oʻchirish.
+  flags/1/meaning:
+    src: e352713062f6
+    text: Fayllarni joyida tahrirlash.
+  flags/2/meaning:
+    src: bf7ced039e6e
+    text: Kengaytirilgan regex.
+  examples/0/title:
+    src: c0c506e66919
+    text: Almashtirib chiqarish
+  examples/0/explanation:
+    src: 23fff00517cc
+    text: Birinchi foo→bar; faqat stdout ga.
+  examples/1/title:
+    src: fe8c421e3381
+    text: Joyida
+  examples/1/output_note:
+    src: 90def4b01bc9
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. Fayl joyida oʻzgaradi; bekor qilish uchun zaxira
+      nusxa yoʻq.'
+  examples/1/explanation:
+    src: 4fd56b72fe31
+    text: Faylni oʻzgartiradi — zaxira nusxasini saqlang.
+  examples/2/title:
+    src: dc4438a0d69c
+    text: Zaxiralab, soʻng joyida tahrirlash
+  examples/2/output_note:
+    src: cf7e646794ea
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. sshd_config.bak zaxira nusxasi paydo boʻladi;
+      diff bilan solishtiring.'
+  examples/2/explanation:
+    src: 55a41bac4e3b
+    text: Faylni joyida tahrirlaydi va eski versiyasini sshd_config.bak sifatida saqlaydi.
+  examples/3/title:
+    src: 297feb299919
+    text: Qatorlar oraligʻini chiqarish
+  examples/3/explanation:
+    src: ff122a648747
+    text: Faqat 10 dan 15 gacha qatorlarni chiqaradi (-n qolganini jim qiladi).
+  examples/4/title:
+    src: ba93612350fe
+    text: Izohlar va boʻsh qatorlarni olib tashlash
+  examples/4/explanation:
+    src: 78b72d401823
+    text: 'Faqat faol sozlamalarni koʻrsatish uchun # bilan boshlanuvchi qatorlarni va boʻsh qatorlarni
+      tashlab yuboradi. Faylga tegilmaydi.'
+  examples/5/title:
+    src: a779b159bf57
+    text: Ushlash guruhlari bilan oʻrin almashtirish
+  examples/5/explanation:
+    src: 61f45b70678b
+    text: 'Ushlangan qismlarni \1 \2 \3 bilan qayta tartiblaydi: 2026-12-05 → 05.12.2026.'
+  examples/6/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/6/explanation:
+    src: dbfce241db7a
+    text: Fayldagi 'eski' ni 'yeni' bilan almashtiradi.

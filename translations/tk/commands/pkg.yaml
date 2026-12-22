@@ -14,3 +14,39 @@ strings:
       ýazgysy) çeşme agajydyr — şol bir zat däl. OpenBSD pkg_add, NetBSD pkgin/pkgsrc we DragonFly pkg
       aýry ekoulgamlar; meňzeş atlar birmeňzeşligi aňlatmaýar. Arch hostlarynda ulgam PM-i hökmünde pacman-y
       ileri tutuň.
+  flags/0/meaning:
+    src: 461cd6ea4d00
+    text: Paket gurna.
+  flags/1/meaning:
+    src: fa506bda9b8e
+    text: Paketi poz.
+  flags/2/meaning:
+    src: d5a5d403b5ad
+    text: Gurnalan paketleri kämilleşdir.
+  flags/3/meaning:
+    src: 3edc09a4ec0a
+    text: Repozitoriýada gözle.
+  flags/4/meaning:
+    src: b86af378f02f
+    text: Gurnalan/uzakdaky paket maglumaty.
+  flags/5/meaning:
+    src: 616e9946cc92
+    text: Repozitoriý katalogyny täzele.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Gözle
+  examples/0/explanation:
+    src: 893791fe67ab
+    text: Repoda nginx-e gabat gelýän paketleri sanawlaýar.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Maglumat
+  examples/1/explanation:
+    src: 819bb6a10e4e
+    text: nginx-e gabat gelýän gurnalan paketleri görkezýär (diňe okamak).
+  examples/2/title:
+    src: 045f3514c333
+    text: Katalogy täzele
+  examples/2/explanation:
+    src: 6f877fb9c800
+    text: Uzakdaky paket indeksini täzeleýär (paketleri kämilleşdirmeýär).

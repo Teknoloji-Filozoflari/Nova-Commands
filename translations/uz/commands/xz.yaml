@@ -11,3 +11,24 @@ strings:
   description:
     src: c631cb1ce21f
     text: Yuqori darajali LZMA2 siqish; .tar.xz uchun koʻpincha tar bilan birga ishlatiladi.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Siqilgan faylni ochish.
+  flags/1/meaning:
+    src: 791de3c30cf5
+    text: Kirish faylini saqlab qolish.
+  flags/2/meaning:
+    src: 9d623290097f
+    text: Butunlikni tekshirish.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Siqish
+  examples/0/explanation:
+    src: 19bf51d3b41d
+    text: file.tar.xz yaratadi; -k manbani saqlab qoladi.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Siqilgan faylni ochish
+  examples/1/explanation:
+    src: 94ee1ea142f4
+    text: Siqilgan faylni ochadi va .xzʼni saqlab qoladi.

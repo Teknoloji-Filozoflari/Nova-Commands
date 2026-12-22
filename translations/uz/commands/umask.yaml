@@ -12,3 +12,30 @@ strings:
     src: 80f071151e6b
     text: Yangi fayl/kataloglarning standart rejimlaridan tozalanadigan bitlarni oʻrnatadi yoki koʻrsatadi.
       Shell ichki buyrugʻi; PATH aniqlashda koʻrinmasligi mumkin.
+  flags/0/meaning:
+    src: 4c24d53edb8d
+    text: Ramziy (symbolic) chiqish.
+  flags/1/meaning:
+    src: d882d950cca4
+    text: Qayta ishlatiladigan chiqish shakli.
+  examples/0/title:
+    src: 1f761ae40d03
+    text: Koʻrsatish
+  examples/0/explanation:
+    src: f9bfb493e93f
+    text: Sakkizlik niqobni chiqaradi.
+  examples/1/title:
+    src: 3296a4353c13
+    text: Ramziy
+  examples/1/explanation:
+    src: be4e348bfd70
+    text: u=rwx,g=rx,o=rx kabi ramziy shaklni chiqaradi.
+  examples/2/title:
+    src: 3be99b6260ba
+    text: Qatʼiy niqob
+  examples/2/explanation:
+    src: 47ec5409db8e
+    text: Yangi fayllar guruh/boshqalarga yopiq boʻladi (sessiya davomida).
+  examples/2/warnings/0:
+    src: dc028223877f
+    text: Faqat shu shell sessiyasiga taʼsir qiladi; doimiy qilish uchun shell profiliga yozing.

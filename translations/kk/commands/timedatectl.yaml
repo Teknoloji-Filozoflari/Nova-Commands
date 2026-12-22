@@ -11,3 +11,30 @@ strings:
   description:
     src: 59f2671df8d1
     text: 'systemd уақыт баптаулары: уақыт белдеуі, NTP синхрондау және RTC.'
+  flags/0/meaning:
+    src: 003e1f37956a
+    text: Күйді көрсету.
+  flags/1/meaning:
+    src: b2a0b4590a29
+    text: Уақыт белдеуін орнату.
+  flags/2/meaning:
+    src: b25d7f193aed
+    text: NTP-ді қосу/өшіру.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Күйі
+  examples/0/explanation:
+    src: 024d0748135e
+    text: Сағат, уақыт белдеуі, NTP күйі.
+  examples/1/title:
+    src: 25821813d625
+    text: Уақыт белдеуі
+  examples/1/explanation:
+    src: fa1e443b6ee9
+    text: Уақыт белдеуін орнатады.
+  examples/2/title:
+    src: 5939610ca95e
+    text: NTP синхрондауы
+  examples/2/explanation:
+    src: 481638f3d5f7
+    text: Желілік уақыт синхрондауын қосады.

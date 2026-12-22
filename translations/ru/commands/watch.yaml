@@ -12,3 +12,21 @@ strings:
     src: d84d58043470
     text: Перезапускает команду с заданным интервалом для наблюдения. Осторожно с командами, имеющими
       побочные эффекты.
+  flags/0/meaning:
+    src: cc9edc6f3e11
+    text: Интервал в секундах.
+  flags/1/meaning:
+    src: b869a4bb3efa
+    text: Подсвечивать различия.
+  examples/0/title:
+    src: bfa6fb881430
+    text: Диск
+  examples/0/explanation:
+    src: 177166a2a03a
+    text: Обновляет df каждые 2 с.
+  examples/1/title:
+    src: 066ee36f95cc
+    text: Поды
+  examples/1/explanation:
+    src: 623c8b74202a
+    text: Снимок прослушиваемых портов.

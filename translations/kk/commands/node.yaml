@@ -13,3 +13,33 @@ strings:
     text: JavaScript/TypeScript құралдар тізбегіне арналған орындау ортасы. Скрипттерді іске қосады, REPL
       ашады және нұсқа/жалаушалар туралы хабарлайды. Жоба пакеттері npm/yarn/pnpm/bun арқылы келеді; жүйелік
       пакет жиі nodejs деп аталады.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 78847d531600
+    text: Орнатылған Node нұсқасын шығарады.
+  examples/1/title:
+    src: 676fd882b602
+    text: Бір жолды өрнекті орындау
+  examples/1/explanation:
+    src: 3507b8893c07
+    text: Қысқа JS өрнегін орындайды.
+  examples/2/title:
+    src: 13fd3a590444
+    text: Скриптті іске қосу
+  examples/2/explanation:
+    src: 8cc4bee09a3b
+    text: Жергілікті app.js файлын іске қосады.
+  examples/3/title:
+    src: af262ce63793
+    text: Синтаксисті тексеру
+  examples/3/explanation:
+    src: 8229122b62b4
+    text: Скрипт синтаксисін орындамай тексереді.
+  examples/4/title:
+    src: 25f0e837af9a
+    text: REPL
+  examples/4/explanation:
+    src: 96d07d620d7d
+    text: Интерактивті Node shell-ін ашады (.exit немесе Ctrl-D арқылы шығу).

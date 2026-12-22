@@ -12,3 +12,15 @@ strings:
     src: d010a888725c
     text: Get-NetTCPConnection mahalliy TCP tinglovchilari va ulanishlarini koʻrsatadi. Linux ss/netstat
       yoki CMD netstat bilan bir xil buyruq emas. Windows NetTCPIP moduli talab qilinadi.
+  flags/0/meaning:
+    src: f5c92eb5b03e
+    text: Mahalliy port boʻyicha filtrlash.
+  flags/1/meaning:
+    src: 37df311c034d
+    text: Holat boʻyicha filtrlash.
+  examples/0/title:
+    src: 8083fcea0f31
+    text: Tinglayotgan portlar
+  examples/0/explanation:
+    src: dee53a8cffdf
+    text: Listen holatidagi TCP soketlarni roʻyxatlaydi.

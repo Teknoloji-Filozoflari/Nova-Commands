@@ -13,3 +13,27 @@ strings:
     text: doas выполняет команды согласно политике doas.conf в OpenBSD. sudo в Linux/macOS — отдельная
       запись, а не синоним. Может быть доступен как порт FreeBSD, но этот банк ориентирован прежде всего
       на OpenBSD. Ошибочные правила могут лишить вас доступа.
+  flags/0/meaning:
+    src: f47e2814b3b1
+    text: Запустить оболочку.
+  flags/1/meaning:
+    src: 16e7a8804d71
+    text: Целевой пользователь.
+  flags/2/meaning:
+    src: 672cbf1c3298
+    text: Неинтерактивно (может завершиться ошибкой).
+  examples/0/title:
+    src: 654bf45d2de2
+    text: Идентичность
+  examples/0/explanation:
+    src: 9617570c28a1
+    text: Запускает id, если политика разрешает (неинтерактивно).
+  examples/1/title:
+    src: 868cf83f9aed
+    text: Выполнить команду от root
+  examples/1/output_note:
+    src: ca95e0a69bad
+    text: Запрашивает ваш пароль, затем показывает вывод самой команды.
+  examples/1/explanation:
+    src: 71d63b74d726
+    text: Выполняет с правами администратора; альтернатива sudo в OpenBSD (и некоторых Linux).

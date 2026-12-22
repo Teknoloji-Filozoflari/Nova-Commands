@@ -12,3 +12,24 @@ strings:
     src: d5e3ddde60be
     text: 'nice — для CPU, ionice — для диска: не даёт тяжёлым задачам вроде резервного копирования монополизировать
       диск.'
+  flags/0/meaning:
+    src: 77149bd69108
+    text: 'Класс: 1 realtime, 2 best-effort, 3 idle.'
+  flags/1/meaning:
+    src: 8d57ce9f167b
+    text: Приоритет внутри класса, от 0 (высокий) до 7 (низкий).
+  flags/2/meaning:
+    src: db00bd523cb0
+    text: Применить к запущенным PID.
+  examples/0/title:
+    src: 10f0137efdc7
+    text: Запуск в простое
+  examples/0/explanation:
+    src: 42dff9e487e6
+    text: rsync использует диск, только когда он больше никому не нужен.
+  examples/1/title:
+    src: 98c4fd3205c0
+    text: Показать приоритет
+  examples/1/explanation:
+    src: 4b772e4d6bd8
+    text: Выводит приоритет ввода-вывода для PID 1234.

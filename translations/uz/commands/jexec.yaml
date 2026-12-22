@@ -12,3 +12,9 @@ strings:
     src: 9cf8126dfd9c
     text: jexec tanlangan jail ichida buyruq/shell ishga tushiradi. Bu docker exec emas. Notoʻgʻri jail
       id zarar keltirishi mumkin; avval jls bilan tasdiqlang. Misollar yordam/identifikatsiyaga yoʻnaltirilgan.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Yordam
+  examples/0/explanation:
+    src: c2bc41467fb9
+    text: Foydalanish xulosasini chiqarishga urinadi (jail tanlamasdan).

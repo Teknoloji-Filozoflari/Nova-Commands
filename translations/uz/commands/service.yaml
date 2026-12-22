@@ -13,3 +13,24 @@ strings:
     text: service BSD rc.d skriptlarini ishga tushiradi/toʻxtatadi/soʻraydi. U Linux systemctl yoki OpenBSD
       rcctl ga ekvivalent **emas**. service -e yoqilgan xizmatlarni roʻyxatlaydi; start/stop yuqori huquqlarni
       talab qiladi va ishni buzishi mumkin.
+  flags/0/meaning:
+    src: 01ecdcb67122
+    text: Yoqilgan xizmatlarni roʻyxatlash.
+  flags/1/meaning:
+    src: 0de80e937f1d
+    text: Barcha rc.d skriptlarini roʻyxatlash.
+  flags/2/meaning:
+    src: 60a737bab6ea
+    text: Xizmat holati (argument).
+  examples/0/title:
+    src: c1484b7895d1
+    text: Yoqilgan xizmatlar
+  examples/0/explanation:
+    src: 5d3481bddb06
+    text: rc.conf orqali yoqilgan xizmatlarni roʻyxatlaydi.
+  examples/1/title:
+    src: e66e32f25cb0
+    text: sshd holati
+  examples/1/explanation:
+    src: f83c60ccc942
+    text: sshd ning rc.d holatini soʻraydi (systemd holati emas).

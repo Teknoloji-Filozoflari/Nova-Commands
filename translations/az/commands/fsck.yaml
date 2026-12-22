@@ -13,3 +13,28 @@ strings:
     text: util-linux `fsck` işi `fsck.<type>`-a (məs. e2fsck) ötürür. Qoşulmuş fayl sistemini təmir etmək
       təhlükəlidir; `-N` yalnız planı göstərir, `-M` qoşulmuşları ötürür. Səhv təmir məlumat itkisinə
       səbəb ola bilər — təhlükəlidir. Nəzərdən keçirilib, təsdiqlənməyib.
+  flags/0/meaning:
+    src: ce84a5bbfc63
+    text: İcra etmə; nə ediləcəyini göstər.
+  flags/1/meaning:
+    src: b26ae4b35618
+    text: Qoşulmuş fayl sistemlərini yoxlama.
+  flags/2/meaning:
+    src: 89cba00f11ef
+    text: Yoxlanacaq fayl sistemi tiplərini göstər.
+  flags/3/meaning:
+    src: c9f86cde66d6
+    text: fstab-da sadalanan bütün fayl sistemlərini yoxla.
+  examples/0/title:
+    src: 1d8e33f1963f
+    text: Planı göstər
+  examples/0/explanation:
+    src: 28959aee4a78
+    text: Yoxlama/təmir işlətmədən planı çap edir; cihaz nümunə (placeholder) kimidir.
+  examples/1/title:
+    src: 4a0c57a482d7
+    text: Ayrılmış halda yoxla (DİQQƏT)
+  examples/1/explanation:
+    src: dcab5335aeae
+    text: Cihazın ayrıldığından (unmount) əmin olun. Avtomatik təmir flaqları (`-y` və s.) burada buraxılıb
+      — onlar şüurlu istifadə tələb edir.

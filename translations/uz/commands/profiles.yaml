@@ -12,3 +12,9 @@ strings:
     src: 619f0a2ca2a4
     text: profiles qurilma/foydalanuvchi konfiguratsiya profillarini roʻyxatlaydi/oʻrnatadi. Korporativ
       MDM muhitida muhim; olib tashlash siyosatga bogʻliq.
+  examples/0/title:
+    src: 3934c3d98b2b
+    text: Profillar roʻyxati
+  examples/0/explanation:
+    src: 554f263b65a9
+    text: Oʻrnatilgan konfiguratsiya profillarini roʻyxatlaydi.

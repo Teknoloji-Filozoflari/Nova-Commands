@@ -12,3 +12,30 @@ strings:
     src: 1c5340c9f7ef
     text: Представляет образ диска как блочное устройство вида /dev/loopN, чтобы можно было смонтировать
       разделы внутри него.
+  flags/0/meaning:
+    src: 7bcdaffb76de
+    text: Найти свободное loop-устройство.
+  flags/1/meaning:
+    src: 4550f61903ef
+    text: Сканировать разделы.
+  flags/2/meaning:
+    src: e6193d0ee10a
+    text: Отключить устройство.
+  examples/0/title:
+    src: 2d9bfd362412
+    text: Список loop-устройств
+  examples/0/explanation:
+    src: 79f0a956fc1d
+    text: Показывает подключённые образы.
+  examples/1/title:
+    src: ba4893e191b3
+    text: Подключить образ
+  examples/1/explanation:
+    src: 640cad64769b
+    text: Подключает образ к свободному loop-устройству и сканирует разделы.
+  examples/2/title:
+    src: 93e6b119e7ef
+    text: Отключение
+  examples/2/explanation:
+    src: dd4a5ed10461
+    text: Освобождает loop-устройство.

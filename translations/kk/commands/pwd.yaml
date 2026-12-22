@@ -11,3 +11,21 @@ strings:
   description:
     src: eff91ac602c6
     text: Ағымдағы жұмыс каталогының абсолютті жолын шығарады.
+  examples/0/title:
+    src: de9c25513060
+    text: Мен қайдамын?
+  examples/0/explanation:
+    src: 0ef5e7b6f8c5
+    text: Ағымдағы каталогыңызды шығарады.
+  examples/1/title:
+    src: 978bef8c9eba
+    text: Нақты жолды көрсету
+  examples/1/explanation:
+    src: 94e0237d9768
+    text: Символдық сілтемелер шешілген физикалық жолды шығарады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: e8245505a015
+    text: Ағымдағы қалтаның жолын шығарады.

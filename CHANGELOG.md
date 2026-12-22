@@ -6,10 +6,18 @@ Dates are UTC merge days when known. Digests are `metadata/manifest.json`
 
 ## Unreleased
 
+- Bank translations, third batch: command flag meanings and examples
+  (`flags[].meaning`, `examples[].title`, `explanation`, `output_note`,
+  `warnings`) in **ru, az, uz, kk and tk** (3129 strings each), all
+  `status: machine`. Every language now covers 72.2% of the bank's
+  strings (commands 87.1%); concept and task bodies still fall back to `en`.
+  Digest
+  `48e7f1aeab2b729f2749fff6dcb7cf447278d471baf8a5e1b83232ead3f02ee8`.
+
 - Bank translations, second batch: the same headline fields (`name`,
   `title`, `summary`, `intro`, `description`) in **ru and tk** (1055 strings
   each), all `status: machine`. All five Nova UI languages now have every
-  headline string. Digest
+  headline string (#55). Digest
   `92c032febdb4c970e6f4191241a4ac30cc619f37fc50c853e711ab37fb086348`.
 
 - Bank translations for Nova's other UI languages. Localized text can now

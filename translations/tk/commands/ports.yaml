@@ -13,3 +13,21 @@ strings:
     text: FreeBSD Ports /usr/ports astyndaky çeşmeden gurnama agajydyr. Ikilik pkg bilen bulaşdyrmaň.
       Bu ýazgy Ports iş tertibini beýan edýär; umumy make aýry ýazgydyr. Weýran ediji make install/deinstall
       mysallary ýok — diňe gözleg/düşündiriş. OpenBSD ports we NetBSD pkgsrc aýrydyr.
+  flags/0/meaning:
+    src: aa5ce359be0d
+    text: make search / port gözlegi.
+  flags/1/meaning:
+    src: 90179f479b74
+    text: Portuň beýany.
+  examples/0/title:
+    src: 0231d71d5a88
+    text: Ady boýunça gözle
+  examples/0/explanation:
+    src: 63d13af3474b
+    text: Ports agajynda ady boýunça gözleýär (agaç bar bolmaly).
+  examples/1/title:
+    src: 5b530e68b8c2
+    text: Porty beýan et
+  examples/1/explanation:
+    src: 12ddcf7c93d5
+    text: Portuň gysgaça beýanyny görkezýär; gurnamaýar.

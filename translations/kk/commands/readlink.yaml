@@ -12,3 +12,18 @@ strings:
     src: df254f5e4e78
     text: Symlink ішінде сақталған мақсатты көрсетеді; -f тізбектегі әр сілтемені қуалап, толық жолды
       береді.
+  flags/0/meaning:
+    src: 1cf61fa1d6c1
+    text: Барлық сілтемелерге еріп, толық жолды беру.
+  examples/0/title:
+    src: 2a85bdc4a411
+    text: Нысананы көрсету
+  examples/0/explanation:
+    src: 47aeb62b57f0
+    text: Сілтеменің тікелей нысанасын шығарады.
+  examples/1/title:
+    src: 3cf63901674d
+    text: Толық шешу
+  examples/1/explanation:
+    src: 951a0169a212
+    text: Тізбектегі соңғы нақты файлды береді.

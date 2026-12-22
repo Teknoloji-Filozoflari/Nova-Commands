@@ -12,3 +12,9 @@ strings:
     src: 9cf8126dfd9c
     text: jexec saýlanan jail içinde buýruk/shell işledýär. docker exec däl. Nädogry jail id zyýanly bolup
       biler; ilki jls bilen tassyklaň. Mysallar kömek/kimlik maglumatyna gönükdirilen.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Kömek
+  examples/0/explanation:
+    src: c2bc41467fb9
+    text: Ulanylyşyň gysgaça maglumatyny görkezmäge synanyşýar (jail saýlamazdan).

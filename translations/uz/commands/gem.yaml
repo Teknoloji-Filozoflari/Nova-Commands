@@ -11,3 +11,21 @@ strings:
   description:
     src: d21886b96df9
     text: Ruby gem’larini oʻrnatadi/roʻyxatlaydi. Loyiha bogʻliqliklari uchun bundle’ni afzal koʻring.
+  examples/0/title:
+    src: 73e757115fd2
+    text: Roʻyxat
+  examples/0/explanation:
+    src: 4cc995128254
+    text: Oʻrnatilgan gemlar.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: 81af878a03a1
+    text: Gem oʻrnatadi.
+  examples/2/title:
+    src: b7cb33243056
+    text: Muhit
+  examples/2/explanation:
+    src: dcc158451500
+    text: RubyGems muhiti.

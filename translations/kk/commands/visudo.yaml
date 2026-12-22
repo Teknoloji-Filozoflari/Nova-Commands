@@ -12,3 +12,28 @@ strings:
     src: 3f2a3cd1641a
     text: Қол жеткізусіз қалмау үшін sudoers-ті құлыптау және синтаксис тексеруімен өңдейді. Тек тексеру
       үшін -c қолданыңыз. NOPASSWD/ALL-ды бейқам қоспаңыз.
+  flags/0/meaning:
+    src: 1657a5292072
+    text: Тек тексеру режимі.
+  flags/1/meaning:
+    src: 3f5ba246df69
+    text: sudoers файлын көрсету.
+  flags/2/meaning:
+    src: abd0ed23a6ab
+    text: Қатаң синтаксис тексеруі.
+  examples/0/title:
+    src: 5e0cee8779c8
+    text: Тексеру
+  examples/0/explanation:
+    src: dcfd7cbb2b92
+    text: sudoers синтаксисін тексереді (жазбайды).
+  examples/1/title:
+    src: abab10a3949e
+    text: Өңдеу
+  examples/1/explanation:
+    src: 7ebd893007b6
+    text: sudoers-ті әдепкі редакторда ашады.
+  examples/1/warnings/0:
+    src: 1c895e280a36
+    text: Сақтық көшірмесіз/екінші сессиясыз өңдеуге тәуекел етпеңіз; синтаксис қателері кіруіңізді бұғаттауы
+      мүмкін.

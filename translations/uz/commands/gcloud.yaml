@@ -11,3 +11,15 @@ strings:
   description:
     src: 9b0a9dafb5dd
     text: Google Cloud SDK buyruq qatori. Misollarda API kalitlari yoki service-account JSON yoʻq.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 3b085c7a05c2
+    text: gcloud komponentlari versiyalari.
+  examples/1/title:
+    src: ddbca971a2d6
+    text: Konfiguratsiya roʻyxati
+  examples/1/explanation:
+    src: 4aba79b22da4
+    text: Faol loyiha/mintaqa sozlamalari (maxfiy maʼlumotlar emas).

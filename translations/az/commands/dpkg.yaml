@@ -11,3 +11,33 @@ strings:
   description:
     src: f491da3b6951
     text: Aşağı səviyyəli .deb quraşdırma/sorğu aləti. Gündəlik istifadə üçün apt-a üstünlük verin.
+  flags/0/meaning:
+    src: 9ab6c0f4dad1
+    text: Paketi quraşdır.
+  flags/1/meaning:
+    src: 01eb5afb6464
+    text: Paketləri siyahıla.
+  flags/2/meaning:
+    src: 4cdd02489be1
+    text: Paket fayllarını siyahıla.
+  flags/3/meaning:
+    src: 986207ad56ff
+    text: Faylın aid olduğu paketi axtar.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Siyahı
+  examples/0/explanation:
+    src: f8cfa0abb9dd
+    text: curl* ilə uyğun gələn quraşdırılmış paketlər.
+  examples/1/title:
+    src: a9a392c328b2
+    text: Faylın sahibi
+  examples/1/explanation:
+    src: 6598d7d9ade7
+    text: Faylın aid olduğu paket.
+  examples/2/title:
+    src: b49b930ed5a9
+    text: deb quraşdır
+  examples/2/explanation:
+    src: 78c8ab0711ff
+    text: Asılılıqlar üçün apt -f install lazım ola bilər.

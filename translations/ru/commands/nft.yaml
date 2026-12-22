@@ -12,3 +12,24 @@ strings:
     src: 52245f20aece
     text: Современный пакетный фильтр Linux. Ошибочный flush/add может оборвать удалённый доступ; сначала
       выведите список и сделайте резервную копию.
+  flags/0/meaning:
+    src: 0b06a931faa6
+    text: Вывести правила (подкоманда).
+  flags/1/meaning:
+    src: f243b14b3464
+    text: Показывать дескрипторы (handle) правил.
+  flags/2/meaning:
+    src: ad6c28c852ac
+    text: Вывод в JSON.
+  examples/0/title:
+    src: ba5203e5ac5c
+    text: Вывести набор правил
+  examples/0/explanation:
+    src: c9c147886769
+    text: Выводит текущий набор правил (только чтение).
+  examples/1/title:
+    src: 36643e07551f
+    text: Таблицы
+  examples/1/explanation:
+    src: 56f00ab0aedd
+    text: Выводит имена таблиц.

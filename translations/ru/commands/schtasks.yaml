@@ -12,3 +12,9 @@ strings:
     src: 1761d2d3fd3c
     text: schtasks.exe создаёт, запрашивает и удаляет задания. PowerShell Get-ScheduledTask — отдельная
       запись. Изменения обычно требуют прав администратора.
+  examples/0/title:
+    src: afaf40b4abbf
+    text: Список задач
+  examples/0/explanation:
+    src: 307aabf17563
+    text: Выводит запланированные задачи (только чтение).

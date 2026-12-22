@@ -13,3 +13,39 @@ strings:
     text: 'Redaktory faýllarda/bukjalarda açýar, tapawutlary görkezýär we giňeltmeleri sanaýar/gurnaýar.
       Shell buýrugy VS Code-yň “Shell Command: Install ''code''” buýrugy arkaly PATH-a goşulýar. Linux-da
       Code - OSS (`code`) Microsoft ýygnamasyndan tapawutlanyp biler.'
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 3dd9ad09830f
+    text: VS Code wersiýa maglumatyny çap edýär.
+  examples/1/title:
+    src: a02f84a1936a
+    text: Bukjany açmak
+  examples/1/explanation:
+    src: 6ac7410b6f6a
+    text: Häzirki bukjany redaktorda açýar.
+  examples/2/title:
+    src: 132d7bc05d3f
+    text: Faýly açmak
+  examples/2/explanation:
+    src: fd6d0b3dc710
+    text: Berlen faýly açýar.
+  examples/3/title:
+    src: b8a3637e1df4
+    text: Tapawut
+  examples/3/explanation:
+    src: ce65ef92f194
+    text: Iki faýly ýanaşyk deňeşdirýär.
+  examples/4/title:
+    src: b26f93722e34
+    text: Giňeltmeleriň sanawy
+  examples/4/explanation:
+    src: aefbc52be7b7
+    text: Gurnalan giňeltmeleriň id-lerini sanawlaýar.
+  examples/5/title:
+    src: a185a8b15a63
+    text: Giňeltme gurnamak
+  examples/5/explanation:
+    src: 8db4007769ee
+    text: Marketplace-den giňeltme gurnaýar (tor).

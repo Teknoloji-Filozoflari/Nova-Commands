@@ -13,3 +13,21 @@ strings:
     text: FreeBSD Ports — дерево сборки из исходников в /usr/ports. Не путайте с бинарным pkg. Эта запись
       описывает работу с Ports; обычный make — отдельная запись. Без разрушительных примеров make install/deinstall
       — только search/describe. OpenBSD ports и NetBSD pkgsrc — отдельные записи.
+  flags/0/meaning:
+    src: aa5ce359be0d
+    text: make search / поиск порта.
+  flags/1/meaning:
+    src: 90179f479b74
+    text: Описание порта.
+  examples/0/title:
+    src: 0231d71d5a88
+    text: Поиск по имени
+  examples/0/explanation:
+    src: 63d13af3474b
+    text: Ищет в дереве Ports по имени (дерево должно быть на месте).
+  examples/1/title:
+    src: 5b530e68b8c2
+    text: Описание порта
+  examples/1/explanation:
+    src: 12ddcf7c93d5
+    text: Выводит краткое описание порта; не устанавливает.

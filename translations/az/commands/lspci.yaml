@@ -11,3 +11,21 @@ strings:
   description:
     src: de21c8133b40
     text: GPU və NIC kimi PCI cihazlarını göstərir.
+  flags/0/meaning:
+    src: 37238887366e
+    text: Kernel drayverlərini göstər.
+  flags/1/meaning:
+    src: fb671e700028
+    text: Rəqəmsal ID-lər.
+  examples/0/title:
+    src: 1cae144e5a6c
+    text: PCI siyahısı
+  examples/0/explanation:
+    src: 8a203f1d42f3
+    text: Cihazlar + ID-lər.
+  examples/1/title:
+    src: 9906206118aa
+    text: Hansı drayver istifadə olunur
+  examples/1/explanation:
+    src: a7e69447108e
+    text: Qrafik kartı və onun istifadə etdiyi kernel drayverini göstərir.

@@ -12,3 +12,42 @@ strings:
     src: 83778fe490a1
     text: chmod-yň eýe/topar/beýlekiler modeli ýeterlik bolmasa, belli bir ulanyja ýa-da topara rugsat
       berýär.
+  flags/0/meaning:
+    src: ec9263d012b1
+    text: ACL ýazgysyny goş ýa-da üýtget.
+  flags/1/meaning:
+    src: 017ff39b7613
+    text: ACL ýazgysyny aýyr.
+  flags/2/meaning:
+    src: b6b8fe94e04c
+    text: Ähli giňeldilen ACL ýazgylaryny aýyr.
+  flags/3/meaning:
+    src: 198dbaaadc81
+    text: Rekursiw ulan.
+  flags/4/meaning:
+    src: df319c596e6e
+    text: Deslapky ACL (täze faýllar miras alýar).
+  examples/0/title:
+    src: c01ec26fa85f
+    text: Bir ulanyja okamak hukugyny ber
+  examples/0/explanation:
+    src: 5811e6504e6b
+    text: ayse ulanyjysyna eýeçiligi üýtgetmezden okamak hukugyny berýär.
+  examples/1/title:
+    src: 40aa257c34d5
+    text: Katalog we täze faýllar
+  examples/1/explanation:
+    src: 61be1be5f9f6
+    text: proje içinde ekip toparyna okamak/ýazmak hukugyny berýär; täze faýllar ony miras alýar.
+  examples/2/title:
+    src: 24c016db8dc2
+    text: Ýazgyny yzyna al
+  examples/2/explanation:
+    src: a37a7910fa57
+    text: ayse üçin goşulan ýazgyny aýyrýar.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 227e45dcb6d0
+    text: ayse ulanyjysy üçin okamak hukugyny goşýar.

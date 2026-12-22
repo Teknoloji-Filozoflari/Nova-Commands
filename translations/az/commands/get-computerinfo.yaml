@@ -12,3 +12,9 @@ strings:
     src: adc3b673b159
     text: Get-ComputerInfo OS, BIOS və aparat icmalını bir obyektdə toplayır. Windows Server və klientdə
       inventar üçün faydalıdır. uname/hostnamectl ləqəbi deyil.
+  examples/0/title:
+    src: 41b6e7e9599a
+    text: Xülasə
+  examples/0/explanation:
+    src: aabf8d6dade7
+    text: Məhsul adını, OS versiyasını və CPU xülasəsini seçir.

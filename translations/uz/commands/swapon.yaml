@@ -12,3 +12,27 @@ strings:
     src: 145389e319ec
     text: Swap fayli yoki boʻlimini faollashtiradi; --show faol swap ni roʻyxatlaydi. Oʻchirish uchun
       swapoff dan foydalaning.
+  flags/0/meaning:
+    src: 0af44017fce0
+    text: Faol swap maydonlarini koʻrsatish.
+  flags/1/meaning:
+    src: 5fc0840db395
+    text: /etc/fstabʼdagi barcha swapʼni yoqish.
+  examples/0/title:
+    src: 159213a74fa2
+    text: Swapʼni koʻrsatish
+  examples/0/explanation:
+    src: d08554c3d650
+    text: Faol swapʼni va uning bandligini roʻyxatlaydi.
+  examples/1/title:
+    src: a84dd7dc5093
+    text: Swapʼni yoqish
+  examples/1/explanation:
+    src: dd17d05fe9dd
+    text: Swap faylini yoqadi.
+  examples/2/title:
+    src: 0b9d650ac0b6
+    text: Swapʼni oʻchirish
+  examples/2/explanation:
+    src: f8b2da78479a
+    text: Swap faylini oʻchiradi.

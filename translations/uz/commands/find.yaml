@@ -12,3 +12,52 @@ strings:
     src: a9aeb179b2f4
     text: Fayllarni nomi, turi, vaqti va boshqa mezonlar boʻyicha topadi; amallar bajarishi mumkin. macOS/BSD
       find GNU findutils’dan farq qiladi (masalan, -printf yoʻq; -exec yakunlanishini tekshiring).
+  flags/0/meaning:
+    src: 397366476ca9
+    text: Asosiy nom (basename) shabloniga moslash.
+  flags/1/meaning:
+    src: afa7a8d6d002
+    text: 'Tur: f fayl, d katalog.'
+  flags/2/meaning:
+    src: 4f89e6730753
+    text: Mos kelgan fayllarni oʻchirish (ehtiyot boʻling).
+  examples/0/title:
+    src: 95fa5a22a1a7
+    text: Nom boʻyicha qidirish
+  examples/0/explanation:
+    src: ca015b0e686f
+    text: Uy katalogidagi PDF fayllarni topadi.
+  examples/1/title:
+    src: '492660942634'
+    text: Boʻsh kataloglar
+  examples/1/explanation:
+    src: 5d735d50776c
+    text: Boʻsh kataloglarni roʻyxatlaydi.
+  examples/2/title:
+    src: 46ec668a56d1
+    text: Har bir moslikda buyruq bajarish
+  examples/2/output_note:
+    src: fa95ffa6218c
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. Skriptlar bajariladigan boʻladi; ls -l x bitini
+      koʻrsatadi.'
+  examples/2/explanation:
+    src: fd7b94b3ed0f
+    text: Har bir .sh faylni chmod ga bir yoʻla uzatadi ({} + ularni guruhlaydi).
+  examples/3/title:
+    src: 7fcb3420f8bc
+    text: Katta, eski fayllar
+  examples/3/explanation:
+    src: 4571db75f3a7
+    text: 500 MB dan katta va 90 kundan eski fayllarni oʻlchamlari bilan roʻyxatlaydi.
+  examples/4/title:
+    src: 3af58bc3175b
+    text: Oʻchirishdan oldin sanash
+  examples/4/explanation:
+    src: a7f2b4f8edf7
+    text: -delete qoʻshishdan oldin qancha fayl taʼsirlanishini koʻring.
+  examples/5/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/5/explanation:
+    src: 30f9b93711e7
+    text: Quyi jildlar bilan birga barcha .txt fayllarni topadi.

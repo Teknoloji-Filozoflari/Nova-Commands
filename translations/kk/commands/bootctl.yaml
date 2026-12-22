@@ -12,3 +12,21 @@ strings:
     src: 76ec7fd23319
     text: ESP-ді, жүктеуші күйін және systemd-boot жазбаларын басқарады. GRUB-қа негізделген жүйелерде
       мүмкіндігі шектеулі.
+  flags/0/meaning:
+    src: 839febe175df
+    text: Жүктеуші күйі.
+  flags/1/meaning:
+    src: 84935e07e0cd
+    text: Жүктеу жазбаларын тізімдеу.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Күй
+  examples/0/explanation:
+    src: 4ebe761117f9
+    text: ESP/жүктеуші қысқаша мәліметі (құқықтар қажет болуы мүмкін).
+  examples/1/title:
+    src: bd0fc9738d34
+    text: Жазбалар
+  examples/1/explanation:
+    src: 72e72b75a60d
+    text: Жүктеу мәзірінің жазбалары.

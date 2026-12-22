@@ -12,3 +12,24 @@ strings:
     src: af7d6a3fd0c1
     text: xbps-remove пакеттерді, қажет болса тәуелділіктер/жетім пакеттермен бірге жояды. Деструктивті
       болуы мүмкін; `-o` арқылы жетім пакеттерді тазалау абайлауды қажет етеді.
+  flags/0/meaning:
+    src: 6ea2d118ac6c
+    text: Тәуелділіктерді рекурсивті жою.
+  flags/1/meaning:
+    src: 0058b7af43e9
+    text: Жетім (orphan) пакеттерді жою.
+  flags/2/meaning:
+    src: 2eec68f1246e
+    text: Иә деп қабылдау.
+  examples/0/title:
+    src: 5eb67a87e881
+    text: Жою
+  examples/0/explanation:
+    src: 29b7e912b1ac
+    text: curl пакетін жояды.
+  examples/1/title:
+    src: b30f6173967f
+    text: Жетім пакеттерді жою
+  examples/1/explanation:
+    src: 552e2ea266df
+    text: Пайдаланылмайтын тәуелділіктерді жояды — тізімді қарап шығыңыз.

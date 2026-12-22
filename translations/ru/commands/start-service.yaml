@@ -12,3 +12,9 @@ strings:
     src: af05fa486056
     text: Start-Service меняет состояние/свойства службы через SCM. Не псевдоним systemctl. Требуются
       права администратора (UAC). Проверяйте состояние через Get-Service.
+  examples/0/title:
+    src: '216874580964'
+    text: Безопасный пример (смените имя)
+  examples/0/explanation:
+    src: fc7ad7051760
+    text: Имитирует результат с -WhatIf; реальных изменений не вносит.

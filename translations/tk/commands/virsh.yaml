@@ -12,3 +12,15 @@ strings:
     src: 3dd3aef95af8
     text: KVM/QEMU we beýleki libvirt gipervizorlaryny dolandyrýar. Create/destroy weýran ediji bolup
       biler; mysallar list/status-a gönükdirilen.
+  examples/0/title:
+    src: 862967ae0cc9
+    text: Domenleri sanawla
+  examples/0/explanation:
+    src: 0c54d359cc19
+    text: Ähli VM-leri sanawlaýar (libvirt elýeterliligi gerek).
+  examples/1/title:
+    src: c237cf5a1f4a
+    text: Düwün maglumaty
+  examples/1/explanation:
+    src: 8c178f5a73a3
+    text: Gipervizor düwüniniň gysgaça maglumaty.

@@ -12,3 +12,27 @@ strings:
     src: 52c053d85139
     text: Borg создаёт сжатые архивы с дедупликацией. `borg create` записывает данные; примеры ограничены
       info/list.
+  flags/0/meaning:
+    src: bb78b52c003d
+    text: Список архивов/репозитория (подкоманда).
+  flags/1/meaning:
+    src: a11025473c3f
+    text: Информация о репозитории/архиве (подкоманда).
+  flags/2/meaning:
+    src: 6875c7376543
+    text: Проверка целостности (подкоманда).
+  flags/3/meaning:
+    src: ec36f9e116b0
+    text: Создать архив (подкоманда).
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 0d9a42846e23
+    text: Версия Borg.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Справка
+  examples/1/explanation:
+    src: 6915b8368897
+    text: Справка по подкомандам.

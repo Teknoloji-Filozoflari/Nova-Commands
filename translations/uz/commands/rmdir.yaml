@@ -12,3 +12,27 @@ strings:
     src: 917a271f43dc
     text: Faqat boʻsh kataloglarni oʻchiradi va katalogda tarkib boʻlsa, xato beradi; shu sababli rm -r
       dan xavfsizroq.
+  flags/0/meaning:
+    src: '191506065859'
+    text: Boʻshab qolgan ota kataloglarni ham oʻchirish.
+  examples/0/title:
+    src: 603b85e099df
+    text: Boʻsh katalogni oʻchirish
+  examples/0/output_note:
+    src: a963b341cdd2
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi.'
+  examples/0/explanation:
+    src: 82c02202f1c7
+    text: Katalog boʻsh boʻlsa uni oʻchiradi, aks holda 'Directory not empty' deydi.
+  examples/1/title:
+    src: d73677d4add0
+    text: Ichma-ich boʻsh kataloglar
+  examples/1/explanation:
+    src: 62cecc084a77
+    text: c, b va a ni har biri boʻshagani sari oʻchiradi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: e9510ea4945a
+    text: Boʻsh jildni oʻchiradi; ichida narsa boʻlsa, avval soʻraydi.

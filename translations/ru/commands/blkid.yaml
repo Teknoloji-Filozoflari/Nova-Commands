@@ -11,3 +11,21 @@ strings:
   description:
     src: ce43a7750c92
     text: Показывает UUID, LABEL, TYPE; важен для fstab и настройки зашифрованных дисков.
+  flags/0/meaning:
+    src: 66b0e68b448e
+    text: Формат вывода.
+  flags/1/meaning:
+    src: 6b0c7efb2484
+    text: Показать указанный тег.
+  examples/0/title:
+    src: 1b889dcac37c
+    text: Все
+  examples/0/explanation:
+    src: cefb3b214371
+    text: Известные теги блочных устройств (могут понадобиться права).
+  examples/1/title:
+    src: ca7037bdf784
+    text: UUID устройства
+  examples/1/explanation:
+    src: 3f634eb4228a
+    text: Значение UUID для одного устройства.

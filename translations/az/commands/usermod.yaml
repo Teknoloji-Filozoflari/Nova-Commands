@@ -11,3 +11,27 @@ strings:
   description:
     src: 1ff1cb58999e
     text: Shell, qruplar, ev qovluğu, kilid vəziyyəti və əlaqəli hesab sahələrini yeniləyir.
+  flags/0/meaning:
+    src: 738b3a10def4
+    text: Qruplara əlavə et.
+  flags/1/meaning:
+    src: 0b4399d7cea7
+    text: Shell-i dəyiş.
+  flags/2/meaning:
+    src: c7c0bf1da080
+    text: Hesabı kilidlə.
+  flags/3/meaning:
+    src: 7e2f584f5a1f
+    text: Hesabın kilidini aç.
+  examples/0/title:
+    src: 3c79f444178c
+    text: Docker qrupu
+  examples/0/explanation:
+    src: 3a124c227b1f
+    text: Qrupun tətbiq olunması üçün adətən yenidən giriş lazımdır.
+  examples/1/title:
+    src: 5ea7fa07b1e5
+    text: Giriş shell-i
+  examples/1/explanation:
+    src: fe542f77b56e
+    text: Giriş shell-ini dəyişir.

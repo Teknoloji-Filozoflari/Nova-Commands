@@ -12,3 +12,27 @@ strings:
     src: 037416c81b08
     text: rustc/cargo kanallarını quraşdırır və idarə edir. Rəsmi yol distributivin rust paketlərindən
       ayrıdır.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 39cbd66777db
+    text: rustup versiyası.
+  examples/1/title:
+    src: 1351d2b1c7ad
+    text: Göstər
+  examples/1/explanation:
+    src: 0d762ffe0843
+    text: Aktiv toolchain xülasəsi.
+  examples/2/title:
+    src: 991cd7b7753b
+    text: Yenilə
+  examples/2/explanation:
+    src: 262cfb54f5b3
+    text: Quraşdırılmış toolchain-ləri yeniləyir.
+  examples/3/title:
+    src: 8efda82fa855
+    text: Standart
+  examples/3/explanation:
+    src: 73dc92a572a1
+    text: Standart kanalı stable olaraq təyin edir.

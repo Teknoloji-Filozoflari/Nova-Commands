@@ -12,3 +12,33 @@ strings:
     src: 6d6224760a8a
     text: 'Köp platformaly UI karkasynyň CLI-y: create, run, build, doctor. Dart SDK-ny öz içine alýar/talap
       edýär.'
+  examples/0/title:
+    src: 9a0eeddb7312
+    text: Doctor
+  examples/0/explanation:
+    src: 8d81e03237e8
+    text: Gurşaw diagnostikasy.
+  examples/1/title:
+    src: 8141441d03ec
+    text: Enjamlar
+  examples/1/explanation:
+    src: 016500e700a0
+    text: Birikdirilen enjamlar.
+  examples/2/title:
+    src: 786dd1838f9e
+    text: Döret
+  examples/2/explanation:
+    src: e5bb6bc3f5c9
+    text: Täze taslama.
+  examples/3/title:
+    src: 3f34ef8e01c0
+    text: Işlet
+  examples/3/explanation:
+    src: 07e84f347feb
+    text: Debug işledilişi.
+  examples/4/title:
+    src: e8a367b3fb50
+    text: apk gur
+  examples/4/explanation:
+    src: fbd9a5820367
+    text: Android APK gurýar.

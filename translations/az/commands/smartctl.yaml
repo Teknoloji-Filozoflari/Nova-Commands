@@ -12,3 +12,30 @@ strings:
     src: 5a50d6307a40
     text: Diskin öz sağlamlıq qeydlərini oxuyur; yenidən təyin edilmiş sektorlar və ya xətalar diskin
       sıradan çıxmağa başladığını göstərə bilər.
+  flags/0/meaning:
+    src: c173181e3756
+    text: Ümumi sağlamlıq nəticəsi.
+  flags/1/meaning:
+    src: 1595cd35717e
+    text: Bütün məlumatlar.
+  flags/2/meaning:
+    src: 0a357aef505f
+    text: Test başlat (short/long).
+  examples/0/title:
+    src: 6360f1655ada
+    text: Sağlamlıq statusu
+  examples/0/explanation:
+    src: 9fa986c5ed72
+    text: Diskin ümumi sağlamlıq nəticəsini çap edir.
+  examples/1/title:
+    src: 9c82d0b12ee3
+    text: Bütün təfərrüatlar
+  examples/1/explanation:
+    src: ba02fde1442c
+    text: Modeli, temperaturu, xəta saylarını və aşınmanı göstərir.
+  examples/2/title:
+    src: b265d9032747
+    text: Qısa test
+  examples/2/explanation:
+    src: 7e1516183b40
+    text: Arxa planda bir neçə dəqiqəlik test başladır.

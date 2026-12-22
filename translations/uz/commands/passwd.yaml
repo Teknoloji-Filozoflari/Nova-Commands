@@ -12,3 +12,30 @@ strings:
     src: b9112c11e990
     text: Oʻz parolingizni yoki (root sifatida) boshqa foydalanuvchining parolini oʻrnatadi. Siyosat PAM
       dan keladi.
+  flags/0/meaning:
+    src: 23fb7cce35a6
+    text: Parol holati.
+  flags/1/meaning:
+    src: 4d6523f01421
+    text: Bloklash (root).
+  flags/2/meaning:
+    src: 1f7281172df2
+    text: Blokdan chiqarish (root).
+  examples/0/title:
+    src: c37fa166a008
+    text: Oʻz parolingiz
+  examples/0/explanation:
+    src: 8ee95d11bff4
+    text: Parolni interaktiv oʻzgartirish.
+  examples/1/title:
+    src: 726ab87adeef
+    text: Holat
+  examples/1/explanation:
+    src: 83991fd5f5b5
+    text: alice parol holati (root talab qilinishi mumkin).
+  examples/2/title:
+    src: 10c0aa6e176f
+    text: Boshqa foydalanuvchi
+  examples/2/explanation:
+    src: 0dbf8c37e3ff
+    text: Root alice ning parolini oʻrnatadi.

@@ -11,3 +11,21 @@ strings:
   description:
     src: ef5696552a7c
     text: İcra ediləcək icra faylının yolunu çap edir.
+  examples/0/title:
+    src: c117ee347173
+    text: Haradadır?
+  examples/0/explanation:
+    src: 6f91d0529f1d
+    text: python3 binar faylının yolunu çap edir.
+  examples/1/title:
+    src: 3b123f46028b
+    text: Hər uyğunluğu göstər
+  examples/1/explanation:
+    src: 343a93ffc255
+    text: PATH-da bu adda olan hər proqramı sıralayır; birincisi qalib gəlir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: a33278756125
+    text: git əmrinin haradan gəldiyini göstərir.

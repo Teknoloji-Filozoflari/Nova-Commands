@@ -12,3 +12,39 @@ strings:
     src: 24086ed87df8
     text: Özbaşdak, awtomatik täzelenýän programma paketleri. Ubuntu-da öňünden gurnalan; beýleki distribusiýalarda
       snapd gerek.
+  flags/0/meaning:
+    src: 4742f4e70976
+    text: Dükanda gözle.
+  flags/1/meaning:
+    src: 3e681c694a9a
+    text: Gurnamak.
+  flags/2/meaning:
+    src: 102072beba41
+    text: Gurnalan snap-lar.
+  flags/3/meaning:
+    src: 345c1cfae80e
+    text: Täzelemek.
+  flags/4/meaning:
+    src: 4c8432b972e2
+    text: Aýyrmak.
+  flags/5/meaning:
+    src: f10315c98b3f
+    text: Classic (çäklendirilmedik) gurnama.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Gözleg
+  examples/0/explanation:
+    src: 38cb7e208fed
+    text: Snap dükanynda gözleýär.
+  examples/1/title:
+    src: e4d0216d4888
+    text: Gurnalanlar
+  examples/1/explanation:
+    src: 1ed4a7dac280
+    text: Gurnalan snap-lary wersiýasy we kanaly bilen sanawlaýar.
+  examples/2/title:
+    src: 8b3255e6cf1d
+    text: Classic gurnama
+  examples/2/explanation:
+    src: c8e5523f65f3
+    text: VS Code-y çäklendirmesiz gurnaýar (redaktorlara faýl elýeterliligi gerek).

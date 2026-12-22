@@ -11,3 +11,18 @@ strings:
   description:
     src: 36e0bafc55f1
     text: Перечисляет вошедших пользователей и их текущую команду, а также время работы и нагрузку.
+  flags/0/meaning:
+    src: 8c690c51e2d1
+    text: Скрыть заголовок.
+  examples/0/title:
+    src: 141248eed7bd
+    text: Показать сессии
+  examples/0/explanation:
+    src: e53dccaf22d4
+    text: Показывает пользователей, время входа и команды.
+  examples/1/title:
+    src: e7a4bc0ba2bd
+    text: Один пользователь
+  examples/1/explanation:
+    src: 879b2a72cddf
+    text: Показывает только сессии ayse.

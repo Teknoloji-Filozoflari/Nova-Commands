@@ -12,3 +12,21 @@ strings:
     src: 035011894f2c
     text: chattr ilə təyin edilmiş flag-ları (i, a, e…) göstərir. Faylı niyə hətta root-un belə silə bilmədiyini
       tapmaq üçün istifadə olunur.
+  flags/0/meaning:
+    src: 581e45c72931
+    text: Qovluğun məzmununu deyil, özünü göstər.
+  flags/1/meaning:
+    src: 881cd6302d8a
+    text: Gizli faylları daxil et.
+  examples/0/title:
+    src: 2d64b8fe0d31
+    text: Atributları göstər
+  examples/0/explanation:
+    src: 531b42331f1f
+    text: Faylın flaqlarını çap edir.
+  examples/1/title:
+    src: 3c7199766e1f
+    text: Qovluqdakı fayllar
+  examples/1/explanation:
+    src: 694ac55b0e41
+    text: Gizli fayllar daxil atributları siyahılayır.

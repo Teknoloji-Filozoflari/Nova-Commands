@@ -12,3 +12,21 @@ strings:
     src: 9938b1ee726f
     text: Современная интерактивная оболочка MongoDB. Устаревшая оболочка mongo — отдельная и выведена
       из употребления. Не передавайте пароли в argv.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Версия.
+  examples/1/title:
+    src: ee5753729173
+    text: Справка
+  examples/1/explanation:
+    src: ca4d6e77e18d
+    text: Справка.
+  examples/2/title:
+    src: 9a898ebc820b
+    text: Eval
+  examples/2/explanation:
+    src: 557458fa0557
+    text: Команда ping (нужен URI).

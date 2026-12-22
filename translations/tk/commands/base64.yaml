@@ -12,3 +12,33 @@ strings:
     src: 297cd178a405
     text: 'Ikilik maglumatlary tekst hökmünde geçirip bolar ýaly Base64 tekstine kodlaýar; -d dekodlaýar.
       Bu şifrleme däl: islendik adam ony dekodlap biler.'
+  flags/0/meaning:
+    src: 26d41493051e
+    text: Dekodlamak.
+  flags/1/meaning:
+    src: 6c75189c1359
+    text: 'Setirleri N simwolda bölmek (0: bölmezlik).'
+  examples/0/title:
+    src: d0cca1bab702
+    text: Teksti kodlamak
+  examples/0/explanation:
+    src: c6721f52f4d6
+    text: Teksti Base64-e öwürýär.
+  examples/1/title:
+    src: cc2f0c3aa451
+    text: Dekodlamak
+  examples/1/explanation:
+    src: c6bb13f51674
+    text: Base64-i yzyna dekodlaýar.
+  examples/2/title:
+    src: 6a89ae223706
+    text: Faýly bir setirde kodlamak
+  examples/2/explanation:
+    src: adc2cb511b10
+    text: Faýly setirlere bölmezden kodlaýar.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 4736c691ea5b
+    text: .NET usullary bilen Base64 kodlaýar.

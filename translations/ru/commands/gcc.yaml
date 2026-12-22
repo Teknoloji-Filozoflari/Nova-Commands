@@ -12,3 +12,27 @@ strings:
     src: 1c1a8044d58c
     text: Компилирует исходники C/C++ в объектные файлы или исполняемые файлы. Флаги влияют на ABI и уровни
       предупреждений.
+  flags/0/meaning:
+    src: 38446eeffa29
+    text: Имя выходного файла.
+  flags/1/meaning:
+    src: 0dd0e8457b8f
+    text: Включить основные предупреждения.
+  flags/2/meaning:
+    src: 59f64b104d4d
+    text: Уровень оптимизации 2.
+  flags/3/meaning:
+    src: 34feb012b074
+    text: Только компиляция, без линковки.
+  examples/0/title:
+    src: 454ee29d8c05
+    text: Простая компиляция
+  examples/0/explanation:
+    src: d569b2cede6d
+    text: hello.c → исполняемый файл hello.
+  examples/1/title:
+    src: b7d25b19243b
+    text: Объектный файл
+  examples/1/explanation:
+    src: 7da0dc609a42
+    text: Создаёт объектный файл без линковки.

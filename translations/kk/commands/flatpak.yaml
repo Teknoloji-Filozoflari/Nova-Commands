@@ -11,3 +11,33 @@ strings:
   description:
     src: 4af6990c56a3
     text: Flathub сияқты қашықтағы көздерден оқшауланған (sandbox) жұмыс үстелі қолданбаларын орнатады/жаңартады.
+  flags/0/meaning:
+    src: a4fc9789938c
+    text: Қолданба орнату (ішкі команда).
+  flags/1/meaning:
+    src: 737eb7459d5c
+    text: Жаңарту (ішкі команда).
+  flags/2/meaning:
+    src: a0c125ccd846
+    text: Орнатылған қолданбаларды тізімдеу.
+  flags/3/meaning:
+    src: 641a32e59674
+    text: Іздеу.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Тізім
+  examples/0/explanation:
+    src: 937673ff8a38
+    text: Орнатылған flatpak-тар.
+  examples/1/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/1/explanation:
+    src: 923229b3f418
+    text: Қашықтағы репозиторийлерден GIMP іздейді.
+  examples/2/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/2/explanation:
+    src: 3df37fc99297
+    text: Flathub-тан орнатады (растау сұрайды).

@@ -11,3 +11,21 @@ strings:
   description:
     src: cbcdd8eea621
     text: NSS yozuvlarini (passwd, group, hosts, …) oladi; LDAP/SSSD bilan ham ishlaydi.
+  examples/0/title:
+    src: 44248b3c8c17
+    text: Foydalanuvchi
+  examples/0/explanation:
+    src: 256f8a084b63
+    text: alice ning passwd qatori (mahalliy yoki masofaviy NSS).
+  examples/1/title:
+    src: f4d04b270634
+    text: Guruh
+  examples/1/explanation:
+    src: e2e56adfbdff
+    text: wheel guruhi aʼzolari.
+  examples/2/title:
+    src: a8794e61abd0
+    text: Xostlar
+  examples/2/explanation:
+    src: 004217b22a24
+    text: NSS tartibi orqali nomni aniqlash.

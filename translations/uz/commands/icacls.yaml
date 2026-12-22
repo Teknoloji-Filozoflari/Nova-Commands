@@ -13,3 +13,9 @@ strings:
     text: icacls Windows NTFS ruxsatlarini koʻrsatadi/oʻzgartiradi. Bu Linux chmod/chown modeli emas.
       Notoʻgʻri /grant yoki /reset sizni kirish huquqidan mahrum qilishi mumkin; administrator huquqi
       kerak boʻlishi mumkin.
+  examples/0/title:
+    src: b626b4ce49d6
+    text: ACL ni koʻrsatish
+  examples/0/explanation:
+    src: efa1bcfca0fd
+    text: Katalog ACL ini faqat oʻqish rejimida roʻyxatlaydi.

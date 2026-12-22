@@ -12,3 +12,24 @@ strings:
     src: e00399bcb1de
     text: Adyň lakam, içki buýruk, funksiýa ýa-da faýl bolandygyny aýdýar. which-den tapawutlylykda lakamlary
       we içki buýruklary hem bilýär.
+  flags/0/meaning:
+    src: 5386918b0863
+    text: Ähli gabat gelmeleri görkez.
+  examples/0/title:
+    src: 5ca0dabea4d6
+    text: Onuň näme bolandygyny bil
+  examples/0/explanation:
+    src: 7c96e367573a
+    text: ll-iň alias bolandygyny we nämä degişlidigini görkezýär.
+  examples/1/title:
+    src: 3c042b454e75
+    text: Ähli ýerleşýän ýerleri
+  examples/1/explanation:
+    src: 9a880403f157
+    text: PATH-daky ähli python3-leri görkezýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: d52d2cc6da00
+    text: PowerShell-de bir adyň nämä degişlidigini görkezýär.

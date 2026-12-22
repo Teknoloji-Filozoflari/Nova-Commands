@@ -11,3 +11,24 @@ strings:
   description:
     src: 11bafce4749a
     text: Yadro nomi, relizi, mashina arxitekturasi va boshqalarni koʻrsatadi.
+  flags/0/meaning:
+    src: f3533f2de50b
+    text: Barcha maʼlumotlarni chiqarish.
+  examples/0/title:
+    src: 1b889dcac37c
+    text: Hammasi
+  examples/0/explanation:
+    src: 68a13639c3cd
+    text: Tizim identifikatsiyasi qisqacha.
+  examples/1/title:
+    src: 752143ef5f8a
+    text: Faqat kernel versiyasi
+  examples/1/explanation:
+    src: c21c7a9e4194
+    text: Ishlayotgan kernel versiyasini chiqaradi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: 3a968a693470
+    text: Windows versiyasi.

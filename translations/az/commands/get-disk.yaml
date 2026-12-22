@@ -13,3 +13,9 @@ strings:
     text: Get-Disk Windows Storage modulu vasitəsilə fiziki diskləri siyahıya salır. lsblk ləqəbi deyil.
       Çox vaxt disk nömrəsinə görə Get-Partition/Get-Volume ilə birlikdə istifadə olunur. Yazma əməliyyatları
       administrator tələb edir; bu qeyd yalnız oxuma sorğularına yönəlib.
+  examples/0/title:
+    src: 23518fd9dce0
+    text: Diskləri siyahıla
+  examples/0/explanation:
+    src: 0a2988e605e9
+    text: Fiziki disk nömrəsini, ölçüsünü və sağlamlığını göstərir.

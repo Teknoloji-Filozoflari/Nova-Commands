@@ -11,3 +11,24 @@ strings:
   description:
     src: e00d81d83146
     text: Ochiq/shaxsiy kalit juftlarini yaratadi yoki boshqaradi.
+  flags/0/meaning:
+    src: fe136ece8f9d
+    text: Kalit turi (masalan, ed25519).
+  flags/1/meaning:
+    src: 4b624b9c3ff1
+    text: Izoh.
+  flags/2/meaning:
+    src: 6bfd63f2c7a5
+    text: Chiqish kalit fayli.
+  examples/0/title:
+    src: 9ad466a461ba
+    text: ed25519 kaliti
+  examples/0/explanation:
+    src: e1658540554e
+    text: Zamonaviy tavsiya etilgan kalit turi.
+  examples/1/title:
+    src: 5aff27c411e9
+    text: Kalitning barmoq izini koʻrsatish
+  examples/1/explanation:
+    src: c01c6a240fff
+    text: Serverda kalitni tanib olishingiz uchun barmoq izini koʻrsatadi.

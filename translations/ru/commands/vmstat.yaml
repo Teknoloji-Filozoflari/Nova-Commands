@@ -11,3 +11,15 @@ strings:
   description:
     src: f771386da8a6
     text: Сводка состояния системы по столбцам procs, memory, swap, io и cpu.
+  examples/0/title:
+    src: 57ee38bdf450
+    text: Снимок
+  examples/0/explanation:
+    src: 4e5aa6c47869
+    text: Сводка в одну строку (первая строка — средние значения).
+  examples/1/title:
+    src: c85c8aa7c672
+    text: Интервал 2 с
+  examples/1/explanation:
+    src: 38300cfbc9fb
+    text: 5 замеров каждые 2 с.

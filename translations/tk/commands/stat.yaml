@@ -12,3 +12,21 @@ strings:
     src: 9e58efbc972c
     text: Ölçeg, rugsatlar, wagt bellikleri we faýl görnüşi ýaly meta-maglumatlary çap edýär. macOS/BSD
       stat format setirleri GNU `stat -c` bilen gabat gelmeýär (`-f` we `-c`).
+  flags/0/meaning:
+    src: fd73856c0ec1
+    text: Ýörite format setirini ulan (GNU).
+  flags/1/meaning:
+    src: 9e2c388355fb
+    text: Baglanyşyklary yzarla.
+  examples/0/title:
+    src: dfa46ad14c48
+    text: Faýl maglumaty
+  examples/0/explanation:
+    src: f07fad20f1d5
+    text: /etc/passwd üçin metamaglumatlary görkezýär.
+  examples/1/title:
+    src: 819f8c4cc3d4
+    text: Diňe ölçeg we sene
+  examples/1/explanation:
+    src: 5fb0575c0133
+    text: Format setiri bilen diňe soraýan meýdanlaryňyzy görkezýär (GNU).

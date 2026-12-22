@@ -13,3 +13,25 @@ strings:
     text: util-linux `mkfs` işi `mkfs.<type>` kömekçilerine geçirýär. Deslapky görnüş köplenç ext2; `mkfs.ext4`
       / `mkfs.xfs` / `mkfs.btrfs`-i göni çagyrmagy ileri tutuň. Nädogry enjam ähli maglumatlary pozýar.
       Gözden geçirilen (tassyklanmadyk) ýagdaýda diňe güýçli duýduryşlar bilen saklanýar.
+  flags/0/meaning:
+    src: c3e9fdc00a38
+    text: Faýl ulgamynyň görnüşi (meselem, ext4, xfs, btrfs, vfat).
+  flags/1/meaning:
+    src: 0d627faee53f
+    text: Jikme-jik çykyş; birnäçe -V ýazmazdan synag işledişini (dry-run) edip biler.
+  examples/0/title:
+    src: b16f78f34f3c
+    text: Kömek (howpsuz)
+  examples/0/explanation:
+    src: ffb45f265835
+    text: Opsiýalary görkezýär; diske ýazmaýar.
+  examples/1/title:
+    src: 98fea0b8c310
+    text: Görnüşe görä döret (HOWP)
+  examples/1/explanation:
+    src: 3445fb107788
+    text: Ýer tutujy enjam — hiç haçan hakyky ýolda şol durşuna işletmäň. Ilki bölümi `lsblk -f` / `blkid`
+      bilen tassyklaň. Göni `mkfs.ext4` ulanmak has gowy.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Nädogry enjam maglumatlary hemişelik ýok edýär; ilki lsblk/diskutil bilen barlaň.

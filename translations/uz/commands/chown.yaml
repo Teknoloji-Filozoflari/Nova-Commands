@@ -11,3 +11,21 @@ strings:
   description:
     src: 335bec8b7373
     text: Egasi va/yoki guruhini oʻrnatadi; odatda root huquqi kerak.
+  flags/0/meaning:
+    src: 8a39f1227071
+    text: Rekursiv ishlash.
+  examples/0/title:
+    src: a9b5de302d18
+    text: Egasini oʻzgartirish
+  examples/0/explanation:
+    src: 8d5d6df45eb7
+    text: Daraxtni user ga beradi.
+  examples/1/title:
+    src: b800eddfcd09
+    text: Bitta fayl egasini oʻzgartirish
+  examples/1/output_note:
+    src: ecbf1a2fcd89
+    text: 'Natija chiqmaydi: muvaffaqiyatli boʻlsa, jim turadi. Yangi egasini ls -l bilan tekshiring.'
+  examples/1/explanation:
+    src: 659b161d3a64
+    text: Faqat shu fayl egasini oʻzgartiradi; -R siz rekursiv ishlamaydi.

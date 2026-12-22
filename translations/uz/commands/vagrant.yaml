@@ -11,3 +11,33 @@ strings:
   description:
     src: 1ce3feece1d4
     text: Vagrantfile orqali mahalliy VM/muhit. Provayder (VirtualBox/libvirt) alohida talab qilinadi.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Versiya.
+  examples/1/title:
+    src: 8a09015f3a49
+    text: Holat
+  examples/1/explanation:
+    src: d4093e8f0528
+    text: VM holati.
+  examples/2/title:
+    src: 4a251ddc1b88
+    text: Up (ishga tushirish)
+  examples/2/explanation:
+    src: 6efc6952bbb4
+    text: VMʼni ishga tushiradi.
+  examples/3/title:
+    src: e1ff22c371ef
+    text: SSH orqali kirish
+  examples/3/explanation:
+    src: 86b0302e1fcf
+    text: VMʼga SSH orqali kirish.
+  examples/4/title:
+    src: 72e7b923c6db
+    text: Halt (toʻxtatish)
+  examples/4/explanation:
+    src: 5d13cda5a7fc
+    text: VMʼni toʻxtatadi.

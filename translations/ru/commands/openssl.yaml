@@ -12,3 +12,52 @@ strings:
     src: 65fcd1028ddd
     text: Просмотр сертификатов, хеши, генерация ключей и тесты TLS-клиента. Неправильное использование
       enc может лишить доступа к данным.
+  flags/0/meaning:
+    src: 5a7854ad440b
+    text: Версия OpenSSL (подкоманда).
+  flags/1/meaning:
+    src: c1b4a04744d7
+    text: Операции с сертификатами (подкоманда).
+  flags/2/meaning:
+    src: b3cf59adb4c2
+    text: Дайджест / HMAC (подкоманда).
+  flags/3/meaning:
+    src: efdbe537c1cd
+    text: Проверка TLS-клиента (подкоманда).
+  flags/4/meaning:
+    src: 491d5532b0c5
+    text: 'x509: не выводить закодированный сертификат.'
+  flags/5/meaning:
+    src: ffb1f789cc2e
+    text: 'x509: вывести notBefore/notAfter.'
+  flags/6/meaning:
+    src: 5b79dbdc39f3
+    text: 's_client: host:port.'
+  flags/7/meaning:
+    src: 6c4e206e95d2
+    text: 's_client: имя SNI.'
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: d95cdf2a57a4
+    text: Установленная версия OpenSSL.
+  examples/1/title:
+    src: d48b98460b53
+    text: Показать сертификат
+  examples/1/explanation:
+    src: dc8c56e81ee0
+    text: Субъект и даты из PEM-сертификата.
+  examples/2/title:
+    src: 079bbb9c6d90
+    text: SHA-256
+  examples/2/explanation:
+    src: 45feb3659c84
+    text: Дайджест файла.
+  examples/3/title:
+    src: 3a1377b097e9
+    text: TLS-рукопожатие
+  examples/3/explanation:
+    src: fcddd804092b
+    text: Показывает цепочку TLS удалённого узла (сеть). Ожидайте цепочку сертификатов и Verify return
+      code.

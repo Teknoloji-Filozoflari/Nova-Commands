@@ -12,3 +12,45 @@ strings:
     src: 9257db7655c0
     text: iproute2 maşgalasy. Okaýan kiçi buýruklar (addr/link/route) adatça root talap etmeýär; addr
       add/del we link set howply, hemişelik saklamak bolsa distributiwe bagly (netplan/NetworkManager).
+  flags/0/meaning:
+    src: 77dba202375e
+    text: Salgy obýektleri (subbuýruk).
+  flags/1/meaning:
+    src: 7c65fd61fd41
+    text: Tor enjamlary (subbuýruk).
+  flags/2/meaning:
+    src: e5e6e1816ca8
+    text: Marşrutlaşdyryş tablisasy (subbuýruk).
+  flags/3/meaning:
+    src: 8331e488452d
+    text: Gysga çykyş.
+  flags/4/meaning:
+    src: c0f9c1b57095
+    text: Diňe IPv4.
+  flags/5/meaning:
+    src: 412898b4bba1
+    text: Diňe IPv6.
+  examples/0/title:
+    src: b2c1fe2a977b
+    text: Salgylar
+  examples/0/explanation:
+    src: adf48c0d6b5c
+    text: Interfeýs/salgy gysga maglumaty.
+  examples/1/title:
+    src: f59d5272963c
+    text: Marşrut
+  examples/1/explanation:
+    src: ca0d1df93e84
+    text: Marşrutlaşdyryş tablisasy.
+  examples/2/title:
+    src: f1e7450c092e
+    text: Link
+  examples/2/explanation:
+    src: afa254b90cff
+    text: Tor interfeýsleri.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 4d4223cb69ff
+    text: Tor interfeýsleriniň IPv4 salgylary.

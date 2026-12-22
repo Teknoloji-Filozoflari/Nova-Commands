@@ -12,3 +12,39 @@ strings:
     src: c6f73a95540b
     text: go командасы құрастырады, тестілейді, модульдерді басқарады және құралдарды іске қосады. Пішімдеу
       go fmt (ішкі команда) арқылы жасалады, мұнда бөлек банк id емес.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: f1303c5a1d53
+    text: Орнатылған Go нұсқасы.
+  examples/1/title:
+    src: b7cb33243056
+    text: Орта
+  examples/1/explanation:
+    src: 1b5abc26eda1
+    text: GOPATH шығарады.
+  examples/2/title:
+    src: ca02f933ff76
+    text: Модульді инициализациялау
+  examples/2/explanation:
+    src: e72380a0d2ee
+    text: Жаңа модуль жасайды.
+  examples/3/title:
+    src: 035abc7d536f
+    text: Құрастыру
+  examples/3/explanation:
+    src: 4b6cf1007fa9
+    text: Пакетті құрастырады.
+  examples/4/title:
+    src: f908f9583012
+    text: Тест
+  examples/4/explanation:
+    src: e275885d50fe
+    text: Пакет тесттерін орындайды.
+  examples/5/title:
+    src: 9e47cbe8414d
+    text: Пішімдеу
+  examples/5/explanation:
+    src: 4f450c6ba93f
+    text: Бастапқы кодты пішімдейді.

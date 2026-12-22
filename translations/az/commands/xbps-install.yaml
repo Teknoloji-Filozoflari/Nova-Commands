@@ -12,3 +12,27 @@ strings:
     src: 4632def9d648
     text: xbps-install Void Linux-un XBPS sistemində paketləri quraşdırır və yeniləyir. Sorğular üçün
       xbps-query, silmək üçün xbps-remove istifadə edin.
+  flags/0/meaning:
+    src: 52488462374d
+    text: Repozitoriya indeksini sinxronlaşdır.
+  flags/1/meaning:
+    src: 3235e91fe29b
+    text: Paketləri yenilə/təkmilləşdir.
+  flags/2/meaning:
+    src: 85fe660103c2
+    text: Hə cavabını qəbul et.
+  flags/3/meaning:
+    src: 90fb05c63d15
+    text: Dry-run.
+  examples/0/title:
+    src: 78cf5b8da6de
+    text: Sinxronlaşdır + yenilə
+  examples/0/explanation:
+    src: ebafeb52d7ba
+    text: İndeksi yeniləyir və sistemi təkmilləşdirir.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdır
+  examples/1/explanation:
+    src: e171a24a734a
+    text: curl-u quraşdırır.

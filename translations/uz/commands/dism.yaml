@@ -14,3 +14,9 @@ strings:
     text: DISM Windows obrazlari va onlayn komponentlar omboriga xizmat koʻrsatadi. /Cleanup-Image /RestoreHealth
       keng tarqalgan tiklash yoʻli; administrator huquqi kerak. Notoʻgʻri obraz yoʻllari tizimga zarar
       yetkazishi mumkin.
+  examples/0/title:
+    src: fea90cc230fc
+    text: Komponentlar ombori holati (maʼlumot)
+  examples/0/explanation:
+    src: 0bc0339e739e
+    text: Komponentlar omborida buzilish belgilarini tekshiradi (taʼsiri kam).

@@ -12,3 +12,27 @@ strings:
     src: d9a23e62235b
     text: Показывает в виде дерева, какой процесс какой запустил; удобно для понимания дочерних процессов
       сервиса.
+  flags/0/meaning:
+    src: 5e49359481fa
+    text: Показать PID.
+  flags/1/meaning:
+    src: bf4b93d8600a
+    text: Показать смену пользователя.
+  examples/0/title:
+    src: a496b89ebeb8
+    text: Всё дерево
+  examples/0/explanation:
+    src: d30fe3979fb1
+    text: Рисует всё дерево процессов.
+  examples/1/title:
+    src: c1a1b0aa1657
+    text: С PID
+  examples/1/explanation:
+    src: 8711e8cde439
+    text: Показывает sshd и его дочерние процессы с PID.
+  examples/2/title:
+    src: 217fb2269210
+    text: Процессы пользователя
+  examples/2/explanation:
+    src: ad64b26f25f2
+    text: Показывает только ваши процессы.

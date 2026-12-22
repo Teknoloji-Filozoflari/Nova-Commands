@@ -12,3 +12,15 @@ strings:
     src: ca213907de95
     text: Файлды немесе бөлімді swap ретінде пішімдейді. Оны бөлімде қолдану ондағы деректерді өшіреді;
       әдетте swap файлы жеткілікті.
+  examples/0/title:
+    src: 2eed05a3bda6
+    text: Своп файлын жасау
+  examples/0/explanation:
+    src: c02a8d58324c
+    text: 2 ГБ своп файлын дайындайды.
+  examples/1/title:
+    src: 47b8660708d5
+    text: Оны қосу
+  examples/1/explanation:
+    src: 5a490fb7c26b
+    text: Дайындалған своп файлын пайдалана бастайды.

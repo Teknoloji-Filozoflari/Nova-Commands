@@ -12,3 +12,18 @@ strings:
     src: 2e6c0cac6d22
     text: Get-Content читает содержимое построчно или целиком (псевдонимы cat/type). cat из Linux и type
       из CMD — отдельные записи. Для больших файлов предпочтительны -TotalCount / -Tail.
+  flags/0/meaning:
+    src: 68d04dd6916e
+    text: Первые N строк.
+  flags/1/meaning:
+    src: 0c7e3f8f9e56
+    text: Последние N строк.
+  flags/2/meaning:
+    src: dded69ba4b7e
+    text: Читать как одну строку.
+  examples/0/title:
+    src: b0a2988052fe
+    text: Последние строки
+  examples/0/explanation:
+    src: 7c65adddac42
+    text: Выводит последние 50 строк файла.

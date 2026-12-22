@@ -12,3 +12,15 @@ strings:
     src: 916c5857dcf6
     text: Issue/PR/Actions операциялары. `gh auth` токендерді қауіпсіз сақтайды; мысалдарда ешқашан нақты
       токендер болмайды.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 57408680c7e6
+    text: gh нұсқасы.
+  examples/1/title:
+    src: 7971466e7775
+    text: Аутентификация күйі
+  examples/1/explanation:
+    src: bf5ecfb0df75
+    text: Кіру күйін көрсетеді (токенді шығармайды).

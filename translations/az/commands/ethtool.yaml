@@ -12,3 +12,15 @@ strings:
     src: 99b9f6de2644
     text: Linux şəbəkə kartının sürət/duplex/offload məlumatları. Yazma əməliyyatlarının çoxu yüksək imtiyaz
       tələb edir; nümunələr yalnız oxumaq üçündür.
+  examples/0/title:
+    src: 593f7ee0726e
+    text: Bağlantı vəziyyəti
+  examples/0/explanation:
+    src: f28712215003
+    text: eth0 üçün bağlantı sürəti/dupleks (interfeys adı fərqlənə bilər).
+  examples/1/title:
+    src: 03099cbc8d5b
+    text: Bağlantı sürətini yoxla
+  examples/1/explanation:
+    src: 428bb6e6d008
+    text: Kabelin aşkarlanıb-aşkarlanmadığını və razılaşdırılmış sürəti göstərir.

@@ -13,3 +13,36 @@ strings:
     text: rpm-ostree Fedora Silverblue/Kinoite/IoT kimi ostree əsaslı dəyişməz sistemlərdə paket qatlarını
       və yeniləmələri idarə edir. Klassik `dnf install` ilə eyni model deyil; dəyişikliklər çox vaxt yenidən
       başlatma tələb edir.
+  flags/0/meaning:
+    src: 10d46f8243eb
+    text: Deployment/qat statusunu göstər.
+  flags/1/meaning:
+    src: 3826d7fdbccf
+    text: Sistem image-ini yüksəlt.
+  flags/2/meaning:
+    src: d2e40f1400a7
+    text: Paketləri image üzərinə qat kimi əlavə et.
+  flags/3/meaning:
+    src: 82714b1fa95b
+    text: Qat kimi əlavə edilmiş paketi sil.
+  flags/4/meaning:
+    src: 640d55fb4a23
+    text: Başqa image/ref üzərinə rebase et.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Vəziyyət
+  examples/0/explanation:
+    src: 126d7cfddaa6
+    text: Aktiv/gözləyən deployment-ləri göstərir.
+  examples/1/title:
+    src: c2e82b4a469a
+    text: Yüksəlt
+  examples/1/explanation:
+    src: 569c771d1176
+    text: Yeni image yükləyir; adətən yenidən başlatma tələb olunur.
+  examples/2/title:
+    src: 42529419cfda
+    text: Qat kimi quraşdırma
+  examples/2/explanation:
+    src: eb3a3f44d3f9
+    text: Paketi sistemə qat kimi əlavə edir — yenidən başlatmanı planlayın.

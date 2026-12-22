@@ -13,3 +13,63 @@ strings:
     text: 'Фильтрует и преобразует текст построчно; правка на месте (-i) требует осторожности. sed в macOS/BSD
       отличается от GNU sed (например, правка на месте: BSD `sed -i ''''` против GNU `sed -i`). Проверяйте
       платформенные опции отдельно.'
+  flags/0/meaning:
+    src: dc19d53ba9dc
+    text: Отключить автоматический вывод.
+  flags/1/meaning:
+    src: e352713062f6
+    text: Редактировать файлы на месте.
+  flags/2/meaning:
+    src: bf7ced039e6e
+    text: Расширенные регулярные выражения.
+  examples/0/title:
+    src: c0c506e66919
+    text: Замена с выводом
+  examples/0/explanation:
+    src: 23fff00517cc
+    text: Первое foo→bar; только в stdout.
+  examples/1/title:
+    src: fe8c421e3381
+    text: На месте
+  examples/1/output_note:
+    src: 90def4b01bc9
+    text: 'Вывода нет: при успехе команда ничего не выводит. Файл изменяется на месте; резервной копии
+      для отмены нет.'
+  examples/1/explanation:
+    src: 4fd56b72fe31
+    text: Изменяет файл — сохраните резервную копию.
+  examples/2/title:
+    src: dc4438a0d69c
+    text: Резервная копия, затем правка на месте
+  examples/2/output_note:
+    src: cf7e646794ea
+    text: 'Вывода нет: при успехе команда ничего не выводит. Появляется резервная копия sshd_config.bak;
+      сравните с помощью diff.'
+  examples/2/explanation:
+    src: 55a41bac4e3b
+    text: Редактирует файл на месте и сохраняет старую версию как sshd_config.bak.
+  examples/3/title:
+    src: 297feb299919
+    text: Вывести диапазон строк
+  examples/3/explanation:
+    src: ff122a648747
+    text: Выводит только строки с 10 по 15 (-n подавляет остальное).
+  examples/4/title:
+    src: ba93612350fe
+    text: Убрать комментарии и пустые строки
+  examples/4/explanation:
+    src: 78b72d401823
+    text: 'Отбрасывает строки, начинающиеся с #, и пустые строки, чтобы показать только действующие настройки.
+      Файл не изменяется.'
+  examples/5/title:
+    src: a779b159bf57
+    text: Перестановка с группами захвата
+  examples/5/explanation:
+    src: 61f45b70678b
+    text: 'Переставляет захваченные части с помощью \1 \2 \3: 2026-12-05 → 05.12.2026.'
+  examples/6/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/6/explanation:
+    src: dbfce241db7a
+    text: Заменяет 'eski' на 'yeni' в файле.

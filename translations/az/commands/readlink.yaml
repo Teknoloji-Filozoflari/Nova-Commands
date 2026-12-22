@@ -12,3 +12,18 @@ strings:
     src: df254f5e4e78
     text: Simvolik keçiddə saxlanan hədəfi göstərir; -f zəncirdəki bütün keçidləri izləyir və tam yolu
       verir.
+  flags/0/meaning:
+    src: 1cf61fa1d6c1
+    text: Hər keçidi izlə və tam yolu ver.
+  examples/0/title:
+    src: 2a85bdc4a411
+    text: Hədəfi göstər
+  examples/0/explanation:
+    src: 47aeb62b57f0
+    text: Keçidin birbaşa hədəfini çap edir.
+  examples/1/title:
+    src: 3cf63901674d
+    text: Tam aç
+  examples/1/explanation:
+    src: 951a0169a212
+    text: Zəncirdəki son real faylı verir.

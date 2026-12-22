@@ -11,3 +11,24 @@ strings:
   description:
     src: 11bafce4749a
     text: Nüvə adını, buraxılışı, maşın arxitekturasını və s. göstərir.
+  flags/0/meaning:
+    src: f3533f2de50b
+    text: Bütün məlumatları çap et.
+  examples/0/title:
+    src: 1b889dcac37c
+    text: Hamısı
+  examples/0/explanation:
+    src: 68a13639c3cd
+    text: Sistem kimliyinin xülasəsi.
+  examples/1/title:
+    src: 752143ef5f8a
+    text: Yalnız kernel versiyası
+  examples/1/explanation:
+    src: c21c7a9e4194
+    text: İşləyən kernelin versiyasını çap edir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 3a968a693470
+    text: Windows versiyası.

@@ -12,3 +12,27 @@ strings:
     src: e9b0a2bac10e
     text: nix-shell уақытша Nix орталарын ашады. Жаңа жұмыс үрдістері үшін `nix shell` / `nix develop`
       қолданған жөн; бұл жазба классикалық команданы бөлек ұстайды.
+  flags/0/meaning:
+    src: 70608902669b
+    text: Пакеттері бар shell ашу.
+  flags/1/meaning:
+    src: 40d048bc2bb0
+    text: Тазарақ орта.
+  flags/2/meaning:
+    src: 97926b0e2a02
+    text: Команданы shell ішінде іске қосу.
+  examples/0/title:
+    src: 608f18d95952
+    text: Пакеттері бар shell
+  examples/0/output_note:
+    src: d13ceb10a659
+    text: Пакеттер жүктеледі, содан кейін python3 бар жаңа shell ашылады; exit одан шығарады.
+  examples/0/explanation:
+    src: 2f3ec2ac77b3
+    text: python3 бар уақытша shell (классикалық).
+  examples/1/title:
+    src: 27b446f42002
+    text: Бір команданы іске қосып, шығу
+  examples/1/explanation:
+    src: 1e002f3d6735
+    text: Пакетті уақытша алып, команданы іске қосады және shell ашпай шығады.

@@ -12,3 +12,33 @@ strings:
     src: 8216a80ae63d
     text: Те же селекторы, что у pgrep; отправляет сигнал совпавшим PID. Неудачный шаблон может завершить
       множество процессов.
+  flags/0/meaning:
+    src: 1987f2a70abd
+    text: Список имён сигналов.
+  flags/1/meaning:
+    src: d8612bca330c
+    text: Точное совпадение имени.
+  flags/2/meaning:
+    src: d7a29d4ede8e
+    text: Только процессы этого пользователя.
+  flags/3/meaning:
+    src: 0bb6a8055748
+    text: Только самый новый подходящий процесс.
+  examples/0/title:
+    src: 73a070b9b8e9
+    text: Отправить TERM
+  examples/0/explanation:
+    src: cb79458d0e8e
+    text: SIGTERM процессу с точным именем mydaemon.
+  examples/1/title:
+    src: df3831e584f5
+    text: Список сигналов
+  examples/1/explanation:
+    src: 9ddac62c4252
+    text: Известные имена сигналов.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 2aadc8af2d58
+    text: Останавливает все процессы с именем notepad.

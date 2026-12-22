@@ -12,3 +12,27 @@ strings:
     src: 498b23118a6b
     text: Standart girişdən gələn istənilən siyahını yazdıqca filtrləyir və seçilmiş sətri çap edir. Faylları,
       tarixçəni və ya prosesləri seçmək üçün digər əmrlərlə birləşdirilir.
+  flags/0/meaning:
+    src: 1c61484ecbbc
+    text: Tab ilə çoxlu seçimə icazə ver.
+  flags/1/meaning:
+    src: e9c99b93f5b2
+    text: Sorğu ilə başla.
+  examples/0/title:
+    src: e3bfec6e9d49
+    text: Fayl seç
+  examples/0/explanation:
+    src: af10e2de599e
+    text: Cari qovluqdakı faylları axtarıla bilən siyahı kimi açır.
+  examples/1/title:
+    src: 2b79f66fd37d
+    text: Seçilmişi redaktorda aç
+  examples/1/explanation:
+    src: cd52bb800401
+    text: Seçilmiş faylı nano-da açır.
+  examples/2/title:
+    src: 793b33b9c71b
+    text: Önizləmə ilə seç
+  examples/2/explanation:
+    src: 6e05cf4ff306
+    text: Seçilmiş faylın başlanğıcını yan paneldə göstərir.

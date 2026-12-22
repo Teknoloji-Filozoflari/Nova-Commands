@@ -12,3 +12,9 @@ strings:
     src: 1f0ceae3c6fa
     text: icacls Windows NTFS rugsatlaryny görkezýär/üýtgedýär. Linux chmod/chown modeli däl. Nädogry
       /grant ýa-da /reset girişiňizi ýapyp biler; administrator hukugy gerek bolup biler.
+  examples/0/title:
+    src: b626b4ce49d6
+    text: ACL görkez
+  examples/0/explanation:
+    src: efa1bcfca0fd
+    text: Bukjanyň ACL-ini diňe okamak üçin sanawlaýar.

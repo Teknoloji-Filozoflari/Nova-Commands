@@ -13,3 +13,24 @@ strings:
     text: service BSD rc.d skriptlerini başladýar/saklaýar/barlaýar. Ol Linux systemctl ýa-da OpenBSD
       rcctl bilen **deňgüýçli däl**. service -e işjeňleşdirilen hyzmatlary sanawlaýar; start/stop ýokary
       hukuk talap edýär we bökdeýji bolup biler.
+  flags/0/meaning:
+    src: 01ecdcb67122
+    text: Işjeňleşdirilen hyzmatlary sanawla.
+  flags/1/meaning:
+    src: 0de80e937f1d
+    text: Ähli rc.d skriptlerini sanawla.
+  flags/2/meaning:
+    src: 60a737bab6ea
+    text: Hyzmat ýagdaýy (argument).
+  examples/0/title:
+    src: c1484b7895d1
+    text: Işjeňleşdirilen hyzmatlar
+  examples/0/explanation:
+    src: 5d3481bddb06
+    text: rc.conf arkaly işjeňleşdirilen hyzmatlary sanawlaýar.
+  examples/1/title:
+    src: e66e32f25cb0
+    text: sshd ýagdaýy
+  examples/1/explanation:
+    src: f83c60ccc942
+    text: sshd rc.d ýagdaýyny soraýar (systemd status däl).

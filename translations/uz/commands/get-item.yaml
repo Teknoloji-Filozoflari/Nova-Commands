@@ -12,3 +12,9 @@ strings:
     src: 8a2047ea38d3
     text: Get-Item bitta elementni qaytaradi (fayl, katalog, reyestr kaliti va h.k.). Get-ChildItem ichki
       elementlarni roʻyxatlaydi — ularni adashtirmang.
+  examples/0/title:
+    src: 2a37c48adf66
+    text: Fayl obyekti
+  examples/0/explanation:
+    src: 26f4eb4fd767
+    text: Fayl metamaʼlumotlarini obyekt sifatida qaytaradi.

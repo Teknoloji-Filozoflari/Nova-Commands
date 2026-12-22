@@ -12,3 +12,30 @@ strings:
     src: a41e58f0f82b
     text: Store ýollarynyň garaşlylyklary, agaçlary we zibil ýygnamak üçin klassiki Nix guraly. Häzirki
       zaman CLI hem `nix store` kiçi buýruklaryny hödürleýär.
+  flags/0/meaning:
+    src: 0d72f6f1be59
+    text: Ulanylmaýan ýollary poz.
+  flags/1/meaning:
+    src: d523f06416cb
+    text: Baglylyk agajy.
+  flags/2/meaning:
+    src: ffa0a3ca637a
+    text: Göni salgylanmalar.
+  flags/3/meaning:
+    src: ffe96526f3a2
+    text: Meňzeş faýllary hard-link bilen birleşdir.
+  flags/4/meaning:
+    src: 8cb4e158c819
+    text: Store bitewiligini barla.
+  examples/0/title:
+    src: 08efd260092f
+    text: Agaç
+  examples/0/explanation:
+    src: 7e240082bd43
+    text: git-iň store-daky baglylyk agajy.
+  examples/1/title:
+    src: 0224cb8c6858
+    text: Ýer boşat
+  examples/1/explanation:
+    src: 0737a486b6f7
+    text: Hiç bir kökden ýetip bolmaýan ýollary pozýar.

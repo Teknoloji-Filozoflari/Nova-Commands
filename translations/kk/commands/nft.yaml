@@ -12,3 +12,24 @@ strings:
     src: 52245f20aece
     text: Заманауи Linux желі пакеттерінің сүзгісі. Қате flush/add қашықтан қолжетімділікті үзуі мүмкін;
       алдымен тізімдеп, сақтық көшірме жасаңыз.
+  flags/0/meaning:
+    src: 0b06a931faa6
+    text: Ережелерді тізімдеу (ішкі команда).
+  flags/1/meaning:
+    src: f243b14b3464
+    text: Ереже дескрипторларын көрсету.
+  flags/2/meaning:
+    src: ad6c28c852ac
+    text: JSON шығысы.
+  examples/0/title:
+    src: ba5203e5ac5c
+    text: Ережелер жиынын тізімдеу
+  examples/0/explanation:
+    src: c9c147886769
+    text: Ағымдағы ережелер жиынын шығарады (тек оқу).
+  examples/1/title:
+    src: 36643e07551f
+    text: Кестелер
+  examples/1/explanation:
+    src: 56f00ab0aedd
+    text: Кесте атауларын тізімдейді.

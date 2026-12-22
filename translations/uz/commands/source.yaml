@@ -12,3 +12,27 @@ strings:
     src: 26ba912bfb36
     text: Faylni yangi shell ochmasdan bajaradi, shuning uchun uning oʻzgaruvchilari va taxalluslari (alias)
       shu terminalda qoladi. POSIX shakli — nuqta (.) buyrugʻi.
+  examples/0/title:
+    src: b37e87abddd3
+    text: .bashrc ni qayta yuklash
+  examples/0/explanation:
+    src: 55507a7ae535
+    text: Terminalni qayta ochmasdan konfiguratsiya oʻzgarishlarini qoʻllaydi.
+  examples/1/title:
+    src: d40f07dc9b76
+    text: virtualenv ni faollashtirish
+  examples/1/explanation:
+    src: 22e908e4dcb1
+    text: Python virtual muhitini faollashtiradi.
+  examples/2/title:
+    src: 0f2a55865709
+    text: POSIX shakli
+  examples/2/explanation:
+    src: a2f16d7d6008
+    text: sh bilan mos shell larda xuddi shuni bajaradi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/3/explanation:
+    src: 6f61d4209701
+    text: Skriptni joriy PowerShell seansida ishga tushiradi (dot-sourcing).

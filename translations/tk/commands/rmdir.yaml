@@ -12,3 +12,27 @@ strings:
     src: 917a271f43dc
     text: Diňe boş kataloglary aýyrýar we katalogda mazmun bar bolsa şowsuz bolýar, bu bolsa ony rm -r-den
       has howpsuz edýär.
+  flags/0/meaning:
+    src: '191506065859'
+    text: Boşan ene kataloglary hem aýyr.
+  examples/0/title:
+    src: 603b85e099df
+    text: Boş katalogy aýyr
+  examples/0/output_note:
+    src: a963b341cdd2
+    text: 'Çykyş ýok: üstünlikli bolanda dymýar.'
+  examples/0/explanation:
+    src: 82c02202f1c7
+    text: Katalog boş bolsa ony aýyrýar, bolmasa 'Directory not empty' diýýär.
+  examples/1/title:
+    src: d73677d4add0
+    text: Içki-içine boş kataloglar
+  examples/1/explanation:
+    src: 62cecc084a77
+    text: c, b we a boşadygyça olary aýyrýar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: e9510ea4945a
+    text: Boş bukjany aýyrýar; içinde zat bar bolsa ilki soraýar.

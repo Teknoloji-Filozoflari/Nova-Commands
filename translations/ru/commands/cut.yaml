@@ -11,3 +11,21 @@ strings:
   description:
     src: d06d7ae75cf1
     text: Выбирает поля по разделителю или диапазоны символов.
+  flags/0/meaning:
+    src: 9f2621c5e842
+    text: Задать разделитель полей.
+  flags/1/meaning:
+    src: 98d66adee7b0
+    text: Выбрать только эти поля.
+  examples/0/title:
+    src: fa1629448e84
+    text: Первый столбец CSV
+  examples/0/explanation:
+    src: 77f5e59274d6
+    text: Берёт первое поле, разделённое запятыми.
+  examples/1/title:
+    src: c82f16bcdec0
+    text: Взять диапазон символов
+  examples/1/explanation:
+    src: f42f1ecbaa5e
+    text: Оставляет первые 10 символов каждой строки (здесь — дату).

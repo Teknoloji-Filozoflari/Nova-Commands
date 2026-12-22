@@ -12,3 +12,36 @@ strings:
     src: 381a04fb3a0d
     text: 'Читает стандартный ввод; заменяет один набор символов другим, удаляет символы или сжимает повторы.
       Имя файла не принимает: передавайте данные через конвейер или <.'
+  flags/0/meaning:
+    src: dc61f70293a5
+    text: Удалить символы из SET1.
+  flags/1/meaning:
+    src: ec4eb2c5527f
+    text: Сжать повторяющиеся символы в один.
+  flags/2/meaning:
+    src: f3890fc7716a
+    text: Использовать дополнение SET1.
+  examples/0/title:
+    src: fd1a740bc236
+    text: В верхний регистр
+  examples/0/explanation:
+    src: 4b134b0c4c36
+    text: Переводит строчные буквы в прописные.
+  examples/1/title:
+    src: b307d959fdc1
+    text: Удалить символы
+  examples/1/explanation:
+    src: 6ed176a7fd1c
+    text: Удаляет символы \r из окончаний строк Windows.
+  examples/2/title:
+    src: eee01f06418a
+    text: Сжать пробелы
+  examples/2/explanation:
+    src: 02bee5dc66e5
+    text: Сжимает последовательности пробелов в один.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 902aa6273649
+    text: PowerShell делает то же самое методами строк.

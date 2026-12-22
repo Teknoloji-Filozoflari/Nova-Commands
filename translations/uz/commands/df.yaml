@@ -11,3 +11,24 @@ strings:
   description:
     src: e6eed67aac1c
     text: Ulangan fayl tizimlarida joy bandligini koʻrsatadi.
+  flags/0/meaning:
+    src: ff25edb46861
+    text: Odam oʻqiy oladigan oʻlchamlar.
+  examples/0/title:
+    src: 41b6e7e9599a
+    text: Xulosa
+  examples/0/explanation:
+    src: ac0e77727b29
+    text: Disk foydalanish xulosasi.
+  examples/1/title:
+    src: 92ca0bd35fce
+    text: Bitta papka diskini tekshirish
+  examples/1/explanation:
+    src: 1bfa5071daf7
+    text: Faqat uy papkangiz joylashgan fayl tizimini koʻrsatadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/2/explanation:
+    src: 5b0505c3b45d
+    text: Har bir disk boʻyicha band va boʻsh joy.

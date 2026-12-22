@@ -12,3 +12,9 @@ strings:
     src: f62c1c593abf
     text: xcode-select kompilyator alətlərinin hansı Developer qovluğundan istifadə edəcəyini təyin edir.
       xcrun alətləri bu seçimə əsasən tapır. Yanlış yol build-ləri pozur.
+  examples/0/title:
+    src: eb9a4a895dcc
+    text: Yolu çap et
+  examples/0/explanation:
+    src: 8296afdcc8de
+    text: Aktiv developer qovluğunu çap edir.

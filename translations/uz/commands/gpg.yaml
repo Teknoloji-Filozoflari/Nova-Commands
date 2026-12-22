@@ -11,3 +11,15 @@ strings:
   description:
     src: 3325af68fa50
     text: Maʼlumotlar va kalitlarni shifrlash, imzolash va tekshirish uchun GNU Privacy Guard.
+  examples/0/title:
+    src: bfbcc71250ee
+    text: Kalitlar roʻyxati
+  examples/0/explanation:
+    src: f380678b87f5
+    text: Ochiq kalitlarni roʻyxatlaydi.
+  examples/1/title:
+    src: 552e1d4edbfb
+    text: Fayl imzosini tekshirish
+  examples/1/explanation:
+    src: 24bb3f2d26d6
+    text: Yuklab olingan fayl nashriyotchi kaliti bilan imzolanganini tekshiradi.

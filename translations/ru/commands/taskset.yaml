@@ -12,3 +12,21 @@ strings:
     src: 8f13977765e9
     text: Показывает или задаёт, на каких ядрах может выполняться команда или запущенный процесс (привязка
       к CPU).
+  flags/0/meaning:
+    src: 10ed07d02f69
+    text: Указать ядра списком (например, 0,2-3).
+  flags/1/meaning:
+    src: 2f74bf49f6e4
+    text: Работать с запущенным PID.
+  examples/0/title:
+    src: f293ff18be1e
+    text: Запуск на двух ядрах
+  examples/0/explanation:
+    src: 402fa29b1b2f
+    text: app использует только ядра 0 и 1.
+  examples/1/title:
+    src: 4fbd02a12509
+    text: Показать текущую привязку
+  examples/1/explanation:
+    src: e042a402dd83
+    text: Показывает разрешённые ядра для PID 1234.

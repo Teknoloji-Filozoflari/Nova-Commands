@@ -13,3 +13,45 @@ strings:
     text: emerge — основной CLI системы Portage в Gentoo. Важны сборка из исходников, USE-флаги и обновления
       `@world`. `ebuild` — вспомогательный инструмент более низкого уровня; в повседневной работе используется
       emerge.
+  flags/0/meaning:
+    src: e3663e500e11
+    text: Синхронизировать дерево ebuild.
+  flags/1/meaning:
+    src: 97f8e9bcb461
+    text: Спрашивать перед выполнением действий.
+  flags/2/meaning:
+    src: 5b69166e061f
+    text: Подробный вывод.
+  flags/3/meaning:
+    src: 37761771b4dc
+    text: Искать пакеты.
+  flags/4/meaning:
+    src: 47ac9ed9efa4
+    text: Удалить пакет (unmerge; осторожно).
+  flags/5/meaning:
+    src: b496bb211597
+    text: Обновить @world (частая комбинация).
+  examples/0/title:
+    src: 81a52681db60
+    text: Синхронизировать дерево
+  examples/0/explanation:
+    src: 77fca2495455
+    text: Обновляет дерево Portage.
+  examples/1/title:
+    src: 6706fcec067b
+    text: Установка (с вопросом)
+  examples/1/explanation:
+    src: b9a7afea8231
+    text: Спрашивает перед компиляцией/установкой curl.
+  examples/2/title:
+    src: c4a45554fb10
+    text: Обновить world
+  examples/2/explanation:
+    src: 735ad0b95718
+    text: Обновляет установленный набор @world — может занять много времени.
+  examples/3/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/3/explanation:
+    src: b92fed9d717d
+    text: Ищет по имени пакета.

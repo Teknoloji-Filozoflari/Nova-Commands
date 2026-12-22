@@ -12,3 +12,33 @@ strings:
     src: a524a70ba4ac
     text: Faylları və qovluqları siyahılayır. GNU coreutils versiyası uzun formatı, insan tərəfindən oxunaqlı
       ölçüləri və rəngi dəstəkləyir.
+  flags/0/meaning:
+    src: 5910f2875dc4
+    text: Gizlilər daxil bütün qeydləri göstər.
+  flags/1/meaning:
+    src: c35a06905d79
+    text: Uzun siyahı formatı.
+  flags/2/meaning:
+    src: ebcce8185afc
+    text: -l ilə insan üçün oxunaqlı ölçülər.
+  flags/3/meaning:
+    src: d4d8dab93fc6
+    text: Alt qovluqları rekursiv siyahıla.
+  examples/0/title:
+    src: a7da09c40744
+    text: Ətraflı siyahı
+  examples/0/explanation:
+    src: 85ead2816fcf
+    text: Gizli fayllar, oxunaqlı ölçülər, uzun format.
+  examples/1/title:
+    src: 6bea83310afa
+    text: Bir qovluq
+  examples/1/explanation:
+    src: 5d44a3a5b7d2
+    text: Verilmiş yolu siyahılayır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 19932a907403
+    text: 'Qovluğu gizli fayllar daxil siyahılayır. Qısa adlar: ls, dir.'

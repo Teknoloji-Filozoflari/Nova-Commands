@@ -12,3 +12,24 @@ strings:
     src: 322699e8a5d0
     text: Täze başlaýanlar üçin iň aňsat terminal redaktory; gysga düwmeler aşakda görkezilýär. Ctrl+O
       ýatda saklaýar, Ctrl+X çykýar.
+  flags/0/meaning:
+    src: 8f5abe655873
+    text: Setir nomerlerini görkez.
+  examples/0/title:
+    src: 2bedadd1173b
+    text: Faýl aç
+  examples/0/explanation:
+    src: 82e4cdf4c984
+    text: Faýly redaktirlemek üçin açýar; ýok bolsa döredýär.
+  examples/1/title:
+    src: c7b2f85b3ef8
+    text: Ulgam faýly
+  examples/1/explanation:
+    src: 2714e338e400
+    text: Ulgam faýlyny administrator hukuklary bilen redaktirleýär.
+  examples/2/title:
+    src: 8c5154653f90
+    text: Setire geç
+  examples/2/explanation:
+    src: 748478be9014
+    text: Faýly 25-nji setirde açýar.

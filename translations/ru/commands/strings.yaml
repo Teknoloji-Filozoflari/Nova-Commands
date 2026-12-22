@@ -12,3 +12,24 @@ strings:
     src: cfea9e41428e
     text: Извлекает читаемый текст из программ, библиотек или неизвестных файлов; используется для поиска
       сведений о версии или сообщений.
+  flags/0/meaning:
+    src: 71de2c747fe1
+    text: Минимальная длина строки (по умолчанию 4).
+  examples/0/title:
+    src: 7f8c9b0050cd
+    text: Вывести строки
+  examples/0/explanation:
+    src: 0ea8aee6b1ee
+    text: Показывает первые читаемые строки в бинарном файле.
+  examples/1/title:
+    src: 566eb6ab9359
+    text: Поиск версии
+  examples/1/explanation:
+    src: 8a052a2c78c3
+    text: Находит строки, упоминающие версию.
+  examples/2/title:
+    src: 5d880b735384
+    text: Более длинные строки
+  examples/2/explanation:
+    src: f29fdf6ce213
+    text: Пропускает фрагменты короче 10 символов.

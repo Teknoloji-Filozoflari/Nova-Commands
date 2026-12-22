@@ -12,3 +12,33 @@ strings:
     src: c34cba37438f
     text: Kontent-adreslangan store orqali tez va takrorlanuvchan oʻrnatishlar. Monorepolar uchun keng
       tarqalgan (pnpm-workspace). npm/Yarn ga muqobil; tizim paket menejeri emas.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: dc98fad804e3
+    text: pnpm versiyasini chiqaradi.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: 11dcc78103f6
+    text: Lock fayliga muvofiq oʻrnatadi.
+  examples/2/title:
+    src: 6d324923a6bb
+    text: Paket qoʻshish
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Bogʻliqlik qoʻshadi.
+  examples/3/title:
+    src: d05a1d94d972
+    text: Bajarish (exec)
+  examples/3/explanation:
+    src: e2e23a71839b
+    text: Loyihaga xos binar faylni ishga tushiradi (npx kabi).
+  examples/4/title:
+    src: d1dd82570a48
+    text: Skriptni ishga tushirish
+  examples/4/explanation:
+    src: 39966eb68b12
+    text: package.json dagi skriptni ishga tushiradi.

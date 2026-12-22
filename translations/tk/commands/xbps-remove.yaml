@@ -12,3 +12,24 @@ strings:
     src: af7d6a3fd0c1
     text: xbps-remove paketleri we islege görä baglylyklary/ýetim paketleri aýyrýar. Weýran ediji bolup
       biler; `-o` bilen ýetim paketleri arassalamak seresaplylyk talap edýär.
+  flags/0/meaning:
+    src: 6ea2d118ac6c
+    text: Baglylyklary rekursiw aýyr.
+  flags/1/meaning:
+    src: 0058b7af43e9
+    text: Ýetim paketleri aýyr.
+  flags/2/meaning:
+    src: 2eec68f1246e
+    text: Ähli soraglara hawa diý.
+  examples/0/title:
+    src: 5eb67a87e881
+    text: Aýyr
+  examples/0/explanation:
+    src: 29b7e912b1ac
+    text: curl paketini aýyrýar.
+  examples/1/title:
+    src: b30f6173967f
+    text: Ýetimleri aýyr
+  examples/1/explanation:
+    src: 552e2ea266df
+    text: Ulanylmaýan baglylyklary aýyrýar — sanawy gözden geçiriň.

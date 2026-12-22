@@ -12,3 +12,36 @@ strings:
     src: aae54389083a
     text: eopkg Solus-un paket meneceridir. Quraşdırma, yeniləmə, axtarış və silmə əməliyyatlarını yerinə
       yetirir.
+  flags/0/meaning:
+    src: 9896dbcb55bf
+    text: Sistem paketlərini yüksəlt.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Paketləri quraşdır.
+  flags/2/meaning:
+    src: e532aec02c2f
+    text: Paketləri sil.
+  flags/3/meaning:
+    src: bb5e5ee0b01e
+    text: Paketlərdə axtar.
+  flags/4/meaning:
+    src: eb12f3cc1635
+    text: Paket məlumatını göstər.
+  examples/0/title:
+    src: c2e82b4a469a
+    text: Yüksəlt
+  examples/0/explanation:
+    src: 75a3ed508f0e
+    text: Sistem paketlərini yüksəldir.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdır
+  examples/1/explanation:
+    src: e171a24a734a
+    text: curl-u quraşdırır.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Axtar
+  examples/2/explanation:
+    src: 138c8d2cc643
+    text: Repozitoriyalarda axtarır.

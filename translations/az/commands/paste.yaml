@@ -12,3 +12,27 @@ strings:
     src: df884b85be0b
     text: Hər faylın uyğun sətirlərini tab ilə birləşdirir; -s ilə bir faylın bütün sətirlərini tək sətirdə
       birləşdirir.
+  flags/0/meaning:
+    src: 0f3b8a7a385a
+    text: Tab əvəzinə verilmiş ayırıcıdan istifadə edir.
+  flags/1/meaning:
+    src: 0b2c2e42e64e
+    text: Bir faylın sətirlərini tək sətrə birləşdirir.
+  examples/0/title:
+    src: df0e4a1b3655
+    text: İki fayl yan-yana
+  examples/0/explanation:
+    src: 254f95a3fe77
+    text: Uyğun sətirləri tab ilə birləşdirir.
+  examples/1/title:
+    src: f59b9442ebc7
+    text: Sətirləri vergüllə birləşdirmək
+  examples/1/explanation:
+    src: 0185d128859d
+    text: Bütün sətirləri vergüllə ayrılmış bir sətrə çevirir.
+  examples/2/title:
+    src: 0dcd577e51c6
+    text: CSV kimi birləşdirmək
+  examples/2/explanation:
+    src: f13af793b036
+    text: İki sütunu vergüllə birləşdirir.

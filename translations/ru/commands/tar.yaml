@@ -12,3 +12,46 @@ strings:
     src: ad03c361d003
     text: Архивирует деревья файлов; часто используется вместе с gzip/xz. Опции tar в macOS/BSD не совпадают
       1:1 с GNU tar (например, нет --selinux; некоторые длинные опции отличаются).
+  flags/0/meaning:
+    src: 52be7a6ed1cf
+    text: Распаковать.
+  flags/1/meaning:
+    src: f9d72457711b
+    text: Создать.
+  flags/2/meaning:
+    src: 3708aa77a47b
+    text: Файл архива.
+  flags/3/meaning:
+    src: 4fb7495d793d
+    text: Сжатие через gzip.
+  flags/4/meaning:
+    src: e17f52f824df
+    text: Сжатие через xz.
+  flags/5/meaning:
+    src: 1ab19a809179
+    text: Подробный список.
+  examples/0/title:
+    src: 1ea3da7b3029
+    text: Распаковать gzip
+  examples/0/output_note:
+    src: 13870d03f1dc
+    text: 'Нет вывода: при успехе команда ничего не выводит. Появляется папка project/.'
+  examples/0/explanation:
+    src: 1d96d350ed1a
+    text: Распаковывает архив tar.gz.
+  examples/1/title:
+    src: 79316d4567ef
+    text: Создать
+  examples/1/output_note:
+    src: e0a5ac6bbc24
+    text: 'Нет вывода: при успехе команда ничего не выводит. Создаётся backup.tar.gz. Добавьте -v, чтобы
+      увидеть список файлов.'
+  examples/1/explanation:
+    src: ce547c2deed9
+    text: Создаёт сжатый архив из notes/.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: d3573e1828c2
+    text: В Windows 10+ есть tar.exe; те же флаги работают.

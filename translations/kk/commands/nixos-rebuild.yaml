@@ -12,3 +12,30 @@ strings:
     src: 610d63846fac
     text: nixos-rebuild декларативті NixOS жүйе конфигурациясын boot/switch/test арқылы құрастырады және
       қолданады. Бұл тек NixOS хосттарындағы негізгі жүйе құралы.
+  flags/0/meaning:
+    src: 3655ff0d9097
+    text: Қазір қолдану және жүктеу жазбаларын жаңарту.
+  flags/1/meaning:
+    src: a6b3f8ae16ae
+    text: Келесі жүктеуге дайындау.
+  flags/2/meaning:
+    src: d2d8bd1a694c
+    text: Уақытша қолдану (тұрақты жүктеу жазбасы жоқ).
+  flags/3/meaning:
+    src: 49e29462f996
+    text: Тек құрастыру.
+  flags/4/meaning:
+    src: 2d6cf34f53fd
+    text: Flake негізіндегі конфигурация.
+  examples/0/title:
+    src: f1fca831ff18
+    text: Ауыстыру
+  examples/0/explanation:
+    src: 4144f6000006
+    text: Конфигурацияны қолданады — жұмыс істеп тұрған жүйеге әсер етеді.
+  examples/1/title:
+    src: a4a8cb35354b
+    text: Flake арқылы ауыстыру
+  examples/1/explanation:
+    src: 06065b7bd821
+    text: Жүйені flake шығысынан қолданады.

@@ -11,3 +11,30 @@ strings:
   description:
     src: 182b9c129e91
     text: Жаңа жол, сөз және байт/таңба санын хабарлайды; shell конвейерлерінде кең таралған.
+  flags/0/meaning:
+    src: cd1e0d598f41
+    text: Жолдар саны.
+  flags/1/meaning:
+    src: cd5aca892737
+    text: Сөздер саны.
+  flags/2/meaning:
+    src: 1f0a2e06864c
+    text: Байттар саны.
+  examples/0/title:
+    src: 3d50c4432ab0
+    text: Жолдарды санау
+  examples/0/explanation:
+    src: 50afd71306c9
+    text: Жолдар санын шығарады.
+  examples/1/title:
+    src: f3df2f458fe4
+    text: Сөздерді санау
+  examples/1/explanation:
+    src: 4672e1f59b11
+    text: Файлдағы сөздер санын береді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 9f94bbc55897
+    text: Жол, сөз және таңба саны.

@@ -11,3 +11,33 @@ strings:
   description:
     src: 29361e167175
     text: Bir düwünli ýerli K8s. Draýwer (docker/kvm2/…) gerek.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Wersiýa.
+  examples/1/title:
+    src: 8a09015f3a49
+    text: Ýagdaý
+  examples/1/explanation:
+    src: 2a355c08f677
+    text: Klasteriň ýagdaýy.
+  examples/2/title:
+    src: 7dc402f26251
+    text: Başlat
+  examples/2/explanation:
+    src: 35e04fb80ee8
+    text: Klasteri başladýar.
+  examples/3/title:
+    src: 4eaa828fd4e6
+    text: Duruz
+  examples/3/explanation:
+    src: 25ac392e509f
+    text: Klasteri duruzýar.
+  examples/4/title:
+    src: 8b5bc81be01d
+    text: Dolandyryş paneli
+  examples/4/explanation:
+    src: 4021ea9026b3
+    text: Web interfeýsi (proxy).

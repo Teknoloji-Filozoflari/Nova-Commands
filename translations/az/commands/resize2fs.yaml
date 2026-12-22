@@ -12,3 +12,15 @@ strings:
     src: 213683e78280
     text: Bölmə və ya LVM həcmi böyüdüldükdən sonra fayl sistemini onu dolduracaq qədər genişləndirir.
       Kiçiltmək üçün fayl sistemi ayrılmış (unmount) olmalı və ehtiyat nüsxə olmalıdır.
+  examples/0/title:
+    src: 75fcf9fbdb06
+    text: Doldurmaq üçün böyüt
+  examples/0/explanation:
+    src: 46633d246b0d
+    text: Fayl sistemini bütün bölməyə qədər böyüdür (mount olunmuş halda işləyir).
+  examples/1/title:
+    src: cca86fd9ae70
+    text: Əvvəlcə yoxla
+  examples/1/explanation:
+    src: e951fd9bf2fe
+    text: Kiçiltməzdən əvvəl fayl sistemini yoxlayır (unmount olunmalıdır).

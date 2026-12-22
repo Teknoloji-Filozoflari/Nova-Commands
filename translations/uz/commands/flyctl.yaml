@@ -12,3 +12,21 @@ strings:
     src: d9ab61724ade
     text: Fly.io ilovalarini joylashtirish CLI’si. Binar fayl fly yoki flyctl boʻlishi mumkin. Sirlar
       bilan misollar yoʻq.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Versiya.
+  examples/1/title:
+    src: 8a09015f3a49
+    text: Holat
+  examples/1/explanation:
+    src: aa3b367e557e
+    text: Ilova holati (autentifikatsiya).
+  examples/2/title:
+    src: faf999ca1037
+    text: Ilovalar
+  examples/2/explanation:
+    src: bd1550a31a14
+    text: Ilovalarni roʻyxatlaydi.

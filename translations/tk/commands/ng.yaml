@@ -12,3 +12,39 @@ strings:
     src: 97b3074191ca
     text: Angular taslamalarynyň karkasyny döredýär, işläp düzüş serwerini işledýär, komponentler döredýär
       we ýygnaýar. Adatça `@angular/cli` npm paketi arkaly gurnalýar; ulgam paketleri seýrek duşýar.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 65f40f5e26c0
+    text: CLI we (workspace içinde) paket wersiýalaryny görkezýär.
+  examples/1/title:
+    src: 8bfc9bc76018
+    text: Täze programma
+  examples/1/explanation:
+    src: e6f25e802d28
+    text: Interaktiw wizard arkaly täze Angular workspace döredýär (diske ýazýar).
+  examples/2/title:
+    src: bfad468dd4db
+    text: Işläp düzüş serweri
+  examples/2/explanation:
+    src: eea4ce973d41
+    text: Ýerli işläp düzüş serwerini başladýar (tor portuny açýar).
+  examples/3/title:
+    src: 8c6b6dc6de53
+    text: Komponent döret
+  examples/3/explanation:
+    src: 9d5dcc9a4703
+    text: 'Komponent faýllaryny döredýär (gysga: ng g c hello).'
+  examples/4/title:
+    src: 6ad2c8f394d4
+    text: Production ýygnamasy
+  examples/4/explanation:
+    src: f122b53cc398
+    text: Production bundle döredýär (dist/ çykyşy).
+  examples/5/title:
+    src: f908f9583012
+    text: Test
+  examples/5/explanation:
+    src: 5872201f977b
+    text: Birlik testlerini işledýär (taslama konfigurasiýasyna bagly).

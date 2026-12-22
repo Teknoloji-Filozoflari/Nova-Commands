@@ -11,3 +11,24 @@ strings:
   description:
     src: fd85e69bcb4a
     text: Kimlikləri işləyən ssh-agent-ə yükləyir. Lazım olarsa, əvvəlcə agenti başladın.
+  flags/0/meaning:
+    src: b27afec2d035
+    text: Barmaq izlərini siyahıla.
+  flags/1/meaning:
+    src: 82c1258ea39f
+    text: Bütün identity-ləri sil.
+  flags/2/meaning:
+    src: 0abb3412cfae
+    text: Saniyələrlə ömür müddəti.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Siyahı
+  examples/0/explanation:
+    src: 1d500b0206bc
+    text: Agentdəki açarlar; heç biri yoxdursa xəta verir.
+  examples/1/title:
+    src: 148c145125c2
+    text: Əlavə et
+  examples/1/explanation:
+    src: d522b74a3406
+    text: Şəxsi açarı agentə yükləyir (soruşa bilər).

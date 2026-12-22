@@ -11,3 +11,36 @@ strings:
   description:
     src: c7f6930ed3a4
     text: Ýerli apt keşinde gözleýär we wersiýalary hem-de baglylyklary görkezýär. Hiç zady üýtgetmeýär.
+  flags/0/meaning:
+    src: bf34af732e2a
+    text: Atlarda we beýanlarda gözlemek.
+  flags/1/meaning:
+    src: 2bf19c15bfde
+    text: Paketiň jikme-jiklikleri.
+  flags/2/meaning:
+    src: d0aa30c2d122
+    text: Gurnalan we kandidat wersiýa hem-de çeşme repozitoriýasy.
+  flags/3/meaning:
+    src: d1697708bcc5
+    text: Baglylyklar.
+  flags/4/meaning:
+    src: cfe225c2714c
+    text: Ters baglylyklar.
+  examples/0/title:
+    src: 41f5a75226b4
+    text: Gözleg
+  examples/0/explanation:
+    src: 9c2e41be9df8
+    text: Adynda ýa-da beýanynda json bolan paketler.
+  examples/1/title:
+    src: 2932bcae8d41
+    text: Haýsy wersiýa?
+  examples/1/explanation:
+    src: f6e52eabcee1
+    text: Gurnalan wersiýa, kandidat wersiýa we repozitoriýanyň ileriligi.
+  examples/2/title:
+    src: f3d1bc38054d
+    text: Baglylyklar
+  examples/2/explanation:
+    src: e6da2112eefb
+    text: curl üçin gerek bolan paketler.

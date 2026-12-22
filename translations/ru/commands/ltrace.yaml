@@ -12,3 +12,27 @@ strings:
     src: e9c2c544b6a4
     text: 'Родственник strace: вместо системных вызовов показывает вызовы программы в разделяемые библиотеки,
       например libc (malloc, strlen…).'
+  flags/0/meaning:
+    src: fb319a71c485
+    text: Подсчитывать вызовы и выводить сводную таблицу.
+  flags/1/meaning:
+    src: 19ffe5827b5b
+    text: Подключиться к запущенному PID.
+  flags/2/meaning:
+    src: 8dc5bc5df107
+    text: Выбрать, какие вызовы трассировать.
+  flags/3/meaning:
+    src: add3b8f54bfd
+    text: Записывать вывод в файл.
+  examples/0/title:
+    src: 55030ba3dc87
+    text: Трассировка библиотечных вызовов
+  examples/0/explanation:
+    src: 5554374d56f5
+    text: Показывает каждый библиотечный вызов ls с его аргументами.
+  examples/1/title:
+    src: a3aa5dc7dbe8
+    text: Сводка
+  examples/1/explanation:
+    src: 26831be33166
+    text: 'Выводит таблицу: сколько раз вызывалась каждая функция и сколько времени это заняло.'

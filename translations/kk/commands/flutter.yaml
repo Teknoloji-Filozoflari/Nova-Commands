@@ -12,3 +12,33 @@ strings:
     src: 6d6224760a8a
     text: 'Кросс-платформалық UI фреймворкінің CLI-і: create, run, build, doctor. Dart SDK-ны қамтиды/талап
       етеді.'
+  examples/0/title:
+    src: 9a0eeddb7312
+    text: Диагностика
+  examples/0/explanation:
+    src: 8d81e03237e8
+    text: Орта диагностикасы.
+  examples/1/title:
+    src: 8141441d03ec
+    text: Құрылғылар
+  examples/1/explanation:
+    src: 016500e700a0
+    text: Қосылған құрылғылар.
+  examples/2/title:
+    src: 786dd1838f9e
+    text: Жасау
+  examples/2/explanation:
+    src: e5bb6bc3f5c9
+    text: Жаңа жоба.
+  examples/3/title:
+    src: 3f34ef8e01c0
+    text: Іске қосу
+  examples/3/explanation:
+    src: 07e84f347feb
+    text: Жөндеу (debug) режимінде іске қосу.
+  examples/4/title:
+    src: e8a367b3fb50
+    text: APK құрастыру
+  examples/4/explanation:
+    src: fbd9a5820367
+    text: Android APK құрастырады.

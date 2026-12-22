@@ -11,3 +11,24 @@ strings:
   description:
     src: 9354ae380ff5
     text: Определяет переменные окружения, видимые дочерним процессам.
+  examples/0/title:
+    src: 5863bfdbaabe
+    text: Расширить PATH
+  examples/0/output_note:
+    src: d52a7c25b8f9
+    text: 'Вывода нет: при успехе команда ничего не печатает. Действует только в этом сеансе терминала.'
+  examples/0/explanation:
+    src: 6b7cb73e93cb
+    text: Добавляет пользовательский bin в начало PATH.
+  examples/1/title:
+    src: 4585af7ef869
+    text: Список экспортированных переменных
+  examples/1/explanation:
+    src: 9a4caf43e6b8
+    text: Показывает переменные, передаваемые дочерним процессам, в синтаксисе bash.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 581bb84af0ff
+    text: Задаёт переменную окружения для этого сеанса.

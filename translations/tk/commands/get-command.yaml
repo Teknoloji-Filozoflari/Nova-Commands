@@ -13,3 +13,24 @@ strings:
     text: Get-Command PowerShell sessiýasynda haýsy buýruklaryň elýeterlidigini sanaýar. Ol Linux which/type
       aliasy däl — aýratyn ýazgy. PowerShell 7+ (pwsh) we Windows PowerShell 5.1-de işleýär; käbir modullar
       diňe Windows üçin.
+  flags/0/meaning:
+    src: 6b5ead37d745
+    text: Buýruk ady / wildcard.
+  flags/1/meaning:
+    src: 8a0611a83e8d
+    text: Modulden sanawla.
+  flags/2/meaning:
+    src: f02e21e04cef
+    text: CommandType boýunça süz.
+  examples/0/title:
+    src: 8a8ef314ecd6
+    text: Cmdlet tap
+  examples/0/explanation:
+    src: 67e38d441d6f
+    text: Get-Process üçin metamaglumatlary görkezýär.
+  examples/1/title:
+    src: ed48ef704321
+    text: Wildcard
+  examples/1/explanation:
+    src: c1dbde8357b0
+    text: Get-Net* bilen gabat gelýän buýruklary sanawlaýar.

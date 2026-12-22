@@ -13,3 +13,21 @@ strings:
     text: ipconfig.exe — cmd.exe va PowerShell orqali chaqiriladigan klassik Windows IP sozlash vositasi.
       PowerShell Get-NetIPConfiguration va Linux ip alohida yozuvlar — bayroqlar ekvivalent emas. /release
       va /renew DHCP ga taʼsir qiladi.
+  flags/0/meaning:
+    src: 52975896c55e
+    text: Batafsil konfiguratsiya.
+  flags/1/meaning:
+    src: 0cc65486b83c
+    text: DNS resolver keshini tozalash.
+  flags/2/meaning:
+    src: 06d658bc025a
+    text: DHCP manzilini boʻshatish (qoʻshimcha taʼsir).
+  flags/3/meaning:
+    src: 47c6b5a06772
+    text: DHCP ni yangilash (qoʻshimcha taʼsir).
+  examples/0/title:
+    src: 6ff4d9fde1e1
+    text: Batafsil maʼlumot
+  examples/0/explanation:
+    src: 97febfa97512
+    text: Barcha interfeyslar uchun batafsil IP/DNS maʼlumotini chiqaradi.

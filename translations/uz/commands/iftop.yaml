@@ -12,3 +12,24 @@ strings:
     src: b24f311bd3cf
     text: Interfeysdagi jonli ulanishlarni va har biri qancha trafik sarflayotganini koʻrsatadi. Chiqish
       uchun q ni bosing.
+  flags/0/meaning:
+    src: 9a4473ef5fef
+    text: Kuzatiladigan interfeys.
+  flags/1/meaning:
+    src: f0eccfd3723d
+    text: Nomlarni aniqlamaslik (resolve).
+  flags/2/meaning:
+    src: e62474439dab
+    text: Portlarni koʻrsatish.
+  examples/0/title:
+    src: ee85d5079249
+    text: Trafikni kuzatish
+  examples/0/explanation:
+    src: 12479618d2d5
+    text: Standart interfeysdagi ulanishlarni koʻrsatadi.
+  examples/1/title:
+    src: c77c818f5be2
+    text: Interfeys tanlash
+  examples/1/explanation:
+    src: b62ce066327a
+    text: eth0 trafigini IP va portlar bilan koʻrsatadi.

@@ -12,3 +12,24 @@ strings:
     src: e0c34524948a
     text: Yüksək performanslı veb server və reverse proxy. Konfiqurasiya testi (-t) təhlükəsizdir; yenidən
       yükləməni xidmət meneceri vasitəsilə edin.
+  flags/0/meaning:
+    src: a9a58b397585
+    text: Konfiqurasiyanı yoxlayır.
+  flags/1/meaning:
+    src: 8f62ec7a841d
+    text: Konfiqurasiyanı yoxlayır və çap edir.
+  flags/2/meaning:
+    src: 755d6580c59c
+    text: Siqnal (reload/stop).
+  examples/0/title:
+    src: 2dd7848a4163
+    text: Konfiqurasiya testi
+  examples/0/explanation:
+    src: c3a7218ba1f7
+    text: Konfiqurasiya sintaksisini yoxlayır (yazmır).
+  examples/1/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/1/explanation:
+    src: 09e0b1df7f3f
+    text: nginx versiyası.

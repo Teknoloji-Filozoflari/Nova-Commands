@@ -12,3 +12,24 @@ strings:
     src: af7d6a3fd0c1
     text: xbps-remove удаляет пакеты и, по желанию, зависимости/осиротевшие пакеты. Может быть деструктивным;
       очистка осиротевших пакетов с `-o` требует осторожности.
+  flags/0/meaning:
+    src: 6ea2d118ac6c
+    text: Рекурсивно удалить зависимости.
+  flags/1/meaning:
+    src: 0058b7af43e9
+    text: Удалить осиротевшие пакеты.
+  flags/2/meaning:
+    src: 2eec68f1246e
+    text: Отвечать «да» автоматически.
+  examples/0/title:
+    src: 5eb67a87e881
+    text: Удаление
+  examples/0/explanation:
+    src: 29b7e912b1ac
+    text: Удаляет пакет curl.
+  examples/1/title:
+    src: b30f6173967f
+    text: Удалить осиротевшие
+  examples/1/explanation:
+    src: 552e2ea266df
+    text: Удаляет неиспользуемые зависимости — проверьте список.

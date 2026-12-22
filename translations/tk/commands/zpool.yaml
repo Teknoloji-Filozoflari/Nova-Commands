@@ -12,3 +12,24 @@ strings:
     src: 49afb2716c6a
     text: zpool ZFS howuzlaryny döredýär/dolandyrýar. FreeBSD bazasynda giňden ýaýran; OpenBSD-de ýok.
       list/status diňe okamak üçin; destroy/replace weýran ediji we goşulmady. Linux OpenZFS aýratyn barlanmaly.
+  flags/0/meaning:
+    src: b631ab22f6c8
+    text: Pool-lary sanawla.
+  flags/1/meaning:
+    src: d1c1027ac28b
+    text: Pool ýagdaýy.
+  flags/2/meaning:
+    src: 28e3c8e6dfd9
+    text: Häsiýeti al.
+  examples/0/title:
+    src: 11a4067aa7c3
+    text: Pool-lary sanawla
+  examples/0/explanation:
+    src: 6c2c0740fe74
+    text: ZFS pool-laryny sanawlaýar (ýok bolsa boş/ýalňyşlyk).
+  examples/1/title:
+    src: 726ab87adeef
+    text: Ýagdaý
+  examples/1/explanation:
+    src: a42ccd69306d
+    text: Pool-yň saglygyny görkezýär.

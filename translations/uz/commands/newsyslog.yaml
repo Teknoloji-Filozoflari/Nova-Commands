@@ -12,3 +12,18 @@ strings:
     src: 5eeb57d367cc
     text: newsyslog FreeBSD/OpenBSD/NetBSD da log fayllarini rotatsiya qiladi. Linux logrotate alohida
       vosita. -n/-v sinov ishga tushirishlari afzal; haqiqiy rotatsiya yozuv amalga oshiradi.
+  flags/0/meaning:
+    src: e618cdd23b9f
+    text: Sinov rejimi (rotatsiyasiz).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Batafsil.
+  flags/2/meaning:
+    src: 0b80fc5f6ecd
+    text: Root boʻlmagan holda ishga tushirish eslatmasi.
+  examples/0/title:
+    src: f2c96f6185c1
+    text: Rotatsiyani sinash (dry-run)
+  examples/0/explanation:
+    src: 90fa4d60e481
+    text: Fayllarga yozmasdan nima rotatsiya qilinishini koʻrsatadi.

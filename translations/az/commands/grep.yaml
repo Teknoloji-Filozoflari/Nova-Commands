@@ -11,3 +11,33 @@ strings:
   description:
     src: 72063cad1e53
     text: Fayllarda və ya stdin-də regex və ya sabit sətirləri axtarır.
+  flags/0/meaning:
+    src: e0eecda8b8a3
+    text: Böyük/kiçik hərfə fərq qoyma.
+  flags/1/meaning:
+    src: d1cc8e7f90b5
+    text: Qovluqlar altındakı bütün faylları oxu.
+  flags/2/meaning:
+    src: aa67218467eb
+    text: Sətir nömrələrini çap et.
+  flags/3/meaning:
+    src: e8ea0c5266ac
+    text: Genişləndirilmiş müntəzəm ifadələr.
+  examples/0/title:
+    src: a7ecfcbaa87b
+    text: Faylda axtar
+  examples/0/explanation:
+    src: 5b2a61341104
+    text: TODO sətirlərini nömrələri ilə göstərir.
+  examples/1/title:
+    src: a86ff0d973f9
+    text: Ağacda axtar
+  examples/1/explanation:
+    src: 5cf3058cf1be
+    text: src/ altında rekursiv axtarır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 8b488f88ce18
+    text: Log fayllarında ERROR olan sətirləri tapır.

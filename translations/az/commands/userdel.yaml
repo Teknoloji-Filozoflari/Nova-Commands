@@ -11,3 +11,24 @@ strings:
   description:
     src: fae7941c5e13
     text: Hesabı istifadəçi bazasından silir; -r ev qovluğunu da silir — geri qaytarmaq çətindir.
+  flags/0/meaning:
+    src: c45e618ce544
+    text: Ev qovluğunu və mail spool-u sil.
+  flags/1/meaning:
+    src: 7982c0c57a77
+    text: Məcburi (təhlükəli).
+  examples/0/title:
+    src: ed3127740286
+    text: Hesabı sil
+  examples/0/explanation:
+    src: 12b792fa5ab3
+    text: Hesabı silir; ev qovluğu qala bilər.
+  examples/1/title:
+    src: 62376861f1df
+    text: Ev qovluğu ilə birlikdə sil
+  examples/1/explanation:
+    src: e1b240c5d227
+    text: Ev qovluğunu da silir — dağıdıcıdır.
+  examples/1/warnings/0:
+    src: 5d42eaf781f2
+    text: '''-r'' ev qovluğunu və mail spool-u da silir; ehtiyat nüsxə olmadan məlumat itkisi daimidir.'

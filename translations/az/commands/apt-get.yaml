@@ -12,3 +12,45 @@ strings:
     src: 1d1c07481cb6
     text: apt-get sabit çıxış formatı ilə apt ilə eyni işləri görür; skriptlərdə və Dockerfile-larda apt
       əvəzinə ondan istifadə edin.
+  flags/0/meaning:
+    src: 318c17454f1a
+    text: Paket siyahılarını yenilə.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Paketləri quraşdır.
+  flags/2/meaning:
+    src: db872e204fa8
+    text: Bütün suallara "bəli" de (skriptlər).
+  flags/3/meaning:
+    src: def8cbcb7135
+    text: Tövsiyə olunan paketləri ötür (daha kiçik image).
+  flags/4/meaning:
+    src: 68439171a4d0
+    text: Paketi sil, konfiqurasiyanı saxla.
+  flags/5/meaning:
+    src: a5404a2b68fb
+    text: Paketi konfiqurasiyası ilə birlikdə sil.
+  flags/6/meaning:
+    src: 93c41420d3f1
+    text: Artıq lazım olmayan asılılıqları sil.
+  flags/7/meaning:
+    src: e1b00ba3242f
+    text: Asılılıq dəyişikliklərinə icazə verən tam yüksəltmə.
+  examples/0/title:
+    src: 57efc6a4ff97
+    text: Siyahıları yenilə
+  examples/0/explanation:
+    src: ff00f4ad27a8
+    text: Repozitoriya indekslərini endirir; heç bir paketi dəyişmir.
+  examples/1/title:
+    src: 2320da9e7026
+    text: Skriptdə quraşdır
+  examples/1/explanation:
+    src: c4d87f8aaa42
+    text: curl-u sorğusuz və tövsiyə olunan əlavələr olmadan quraşdırır.
+  examples/2/title:
+    src: 8656d20d052e
+    text: Qalıqları təmizlə
+  examples/2/explanation:
+    src: be4bceb892eb
+    text: Lazımsız asılılıqları konfiqurasiyaları ilə birlikdə silir; təsdiqləməzdən əvvəl siyahını oxuyun.

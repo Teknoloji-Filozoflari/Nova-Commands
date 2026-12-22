@@ -12,3 +12,27 @@ strings:
     src: d41c7a913a28
     text: pacman-yň edýän işini edýär we AUR paketlerini hem ýygnaýar. Üçünji tarapyň guraly; AUR paketlerini
       gözden geçirmezden gurnamaň.
+  flags/0/meaning:
+    src: 767a128ad1ed
+    text: Repozitoriýlerden ýa-da AUR-dan gurna.
+  flags/1/meaning:
+    src: e8dd761f0683
+    text: Ulgamy we AUR paketlerini täzele.
+  flags/2/meaning:
+    src: 7d08aa130b0a
+    text: Repozitoriýlerde + AUR-da gözle.
+  flags/3/meaning:
+    src: 8ac10116437e
+    text: Gerek däl baglylyklary arassala.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Gözle
+  examples/0/explanation:
+    src: 8c7118016e2f
+    text: Resmi repozitoriýlerde we AUR-da gözleýär.
+  examples/1/title:
+    src: 3efe41c98da0
+    text: Doly täzelemek
+  examples/1/explanation:
+    src: e422a86d63d5
+    text: pacman täzelemesi we AUR paketleri; sudo-ny özi soraýar.

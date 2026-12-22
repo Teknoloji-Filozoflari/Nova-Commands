@@ -12,3 +12,9 @@ strings:
     src: 6bac8d2021a4
     text: takeown иелікті ағымдағы пайдаланушыға береді; icacls әлі де қажет болуы мүмкін. Жүйелік файлдарда
       қауіпті — Administrator (UAC) қажет.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Анықтама
+  examples/0/explanation:
+    src: d1df0cf79f6d
+    text: Синтаксисті көрсетеді; иелікті өзгертпейді.

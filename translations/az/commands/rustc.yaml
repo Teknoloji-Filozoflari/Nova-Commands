@@ -12,3 +12,15 @@ strings:
     src: 6dce68a22697
     text: Tək faylları/crate-ləri kompilyasiya edir. Gündəlik layihələr üçün cargo-ya üstünlük verin;
       rustc alətlər dəstinin komponentidir.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 78c0908789ae
+    text: rustc versiyası.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Kompilyasiya et
+  examples/1/explanation:
+    src: a729c4195d28
+    text: main.rs-i kompilyasiya edir.

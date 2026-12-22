@@ -12,3 +12,51 @@ strings:
     src: 40df72b6f0ff
     text: Распределённый контроль версий. У подкоманд (status, log, clone, diff, add, commit, push, pull)
       есть собственные руководства. force-push и reset --hard могут уничтожить проделанную работу.
+  flags/0/meaning:
+    src: 91dac857d857
+    text: Информация о версии.
+  flags/1/meaning:
+    src: 84d7b8da678e
+    text: Работать так, будто запущено в другом каталоге.
+  flags/2/meaning:
+    src: 9ee2763c66f7
+    text: Состояние рабочего дерева (подкоманда).
+  flags/3/meaning:
+    src: 5b75d0b51960
+    text: История коммитов (подкоманда).
+  flags/4/meaning:
+    src: b6becf9f65a1
+    text: Клонировать репозиторий (подкоманда).
+  flags/5/meaning:
+    src: 6ec07d7bba81
+    text: Показать изменения (подкоманда).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Статус
+  examples/0/explanation:
+    src: 75e8ce5d1634
+    text: Отслеживаемые/неотслеживаемые изменения.
+  examples/1/title:
+    src: ba0024a8ce79
+    text: Лог в одну строку
+  examples/1/explanation:
+    src: b7c312cb2519
+    text: Сводка последних 10 коммитов.
+  examples/2/title:
+    src: b8a3637e1df4
+    text: Различия
+  examples/2/explanation:
+    src: 10ea64341751
+    text: Неиндексированные различия.
+  examples/3/title:
+    src: 0c9d1310f12f
+    text: Клонирование
+  examples/3/explanation:
+    src: f50b57847ddf
+    text: Клонирует репозиторий в новый каталог (сеть).
+  examples/4/title:
+    src: 106f5920adb6
+    text: Список веток
+  examples/4/explanation:
+    src: 16561d04d920
+    text: Локальные ветки с информацией об отслеживании.

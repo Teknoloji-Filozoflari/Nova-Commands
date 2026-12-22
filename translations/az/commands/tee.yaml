@@ -11,3 +11,27 @@ strings:
   description:
     src: c206f083bc06
     text: stdin-i ötürməklə yanaşı fayllara da təkrarlayır.
+  flags/0/meaning:
+    src: 5af54037671f
+    text: Fayllara üzərinə yazmaq əvəzinə əlavə et.
+  examples/0/title:
+    src: cea42049078f
+    text: Saxla və göstər
+  examples/0/explanation:
+    src: 2b111176f568
+    text: Çıxışı göstərməyə davam edərkən onu saxlayır.
+  examples/1/title:
+    src: 6293be341d2b
+    text: Ekran və fayl, əlavə etməklə
+  examples/1/output_note:
+    src: 0d560a209b87
+    text: Əmrin çıxışını həmişəki kimi görürsünüz; eyni mətn fayla əlavə olunur.
+  examples/1/explanation:
+    src: 5a467f5777c7
+    text: Derləmə çıxışını göstərir və onu build.log-a da əlavə edir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 4f39200820e9
+    text: Çıxışı həm ekrana, həm də fayla yazır.

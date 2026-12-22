@@ -12,3 +12,9 @@ strings:
     src: bfeba8cd826a
     text: Get-ItemProperty провайдер қасиеттерін оқиды; Windows-та көбіне тізілім мәндері үшін қолданылады.
       Жазу Set-ItemProperty арқылы жасалады — қате кілттер жүйені бұзуы мүмкін.
+  examples/0/title:
+    src: 482855421e1a
+    text: Тізілім мәнін оқу
+  examples/0/explanation:
+    src: e2404b2e35b7
+    text: Өнім атауын тізілімнен оқиды (тек оқу).

@@ -12,3 +12,27 @@ strings:
     src: 037416c81b08
     text: rustc/cargo kanallaryny gurnaýar we dolandyrýar. Resmi ýol distribusiýanyň rust paketlerinden
       aýrydyr.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 39cbd66777db
+    text: rustup wersiýasy.
+  examples/1/title:
+    src: 1351d2b1c7ad
+    text: Görkez
+  examples/1/explanation:
+    src: 0d762ffe0843
+    text: Işjeň toolchain-iň gysgaça beýany.
+  examples/2/title:
+    src: 991cd7b7753b
+    text: Täzele
+  examples/2/explanation:
+    src: 262cfb54f5b3
+    text: Gurnalan toolchain-leri täzeleýär.
+  examples/3/title:
+    src: 8efda82fa855
+    text: Deslapky
+  examples/3/explanation:
+    src: 73dc92a572a1
+    text: Deslapky kanaly stable edip belleýär.

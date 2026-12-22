@@ -11,3 +11,15 @@ strings:
   description:
     src: d9f40234fe1b
     text: Выводит сводку по ядрам, потокам и флагам CPU.
+  examples/0/title:
+    src: 31954f0bd240
+    text: Сведения о CPU
+  examples/0/explanation:
+    src: 3ac37a9affa9
+    text: Сводка по CPU.
+  examples/1/title:
+    src: 5e7025ca8296
+    text: Только модель и число ядер
+  examples/1/explanation:
+    src: 3248433a3661
+    text: Сокращает длинный список до модели CPU и числа ядер.

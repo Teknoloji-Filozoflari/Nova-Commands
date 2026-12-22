@@ -12,3 +12,15 @@ strings:
     src: ee58c13c43ee
     text: MacPorts (port) — macOS uchun ports-tree asosidagi paket menejeri. U Homebrew brew bilan bir
       xil emas — alohida yozuv. Koʻpchilik amallar sudo talab qiladi.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Qidirish
+  examples/0/explanation:
+    src: 88930bb379bd
+    text: Ports daraxtidan qidiradi.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Maʼlumot
+  examples/1/explanation:
+    src: 2959e58e26f3
+    text: Port metamaʼlumotlarini koʻrsatadi.

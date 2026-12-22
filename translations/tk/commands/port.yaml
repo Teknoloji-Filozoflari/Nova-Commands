@@ -12,3 +12,15 @@ strings:
     src: ee58c13c43ee
     text: MacPorts (port) macOS üçin ports-tree esasly paket dolandyryjysydyr. Ol Homebrew brew däl —
       aýry ýazgy. Amallaryň köpüsi sudo talap edýär.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Gözleg
+  examples/0/explanation:
+    src: 88930bb379bd
+    text: Portlar agajynda gözleýär.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Maglumat
+  examples/1/explanation:
+    src: 2959e58e26f3
+    text: Portuň metamaglumatlaryny görkezýär.

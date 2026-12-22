@@ -12,3 +12,15 @@ strings:
     src: c8b818bb7316
     text: installpkg устанавливает локальный файл пакета .tgz/.txz. Он не разрешает зависимости; для повседневной
       работы лучше использовать slackpkg.
+  flags/0/meaning:
+    src: 6f040cb092f0
+    text: Предупреждать о конфликтах; ничего не записывать.
+  flags/1/meaning:
+    src: 193907b9b211
+    text: Альтернативный корневой каталог.
+  examples/0/title:
+    src: 6c21b9c7b250
+    text: Установить локальный пакет
+  examples/0/explanation:
+    src: 88bdf04d8ee3
+    text: Устанавливает локальный пакет Slackware.

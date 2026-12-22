@@ -11,3 +11,24 @@ strings:
   description:
     src: 2a37c9037749
     text: Əlçatanlığı və gediş-gəliş vaxtını yoxlayır.
+  flags/0/meaning:
+    src: 939e4b6143c1
+    text: count qədər cavabdan sonra dayanır.
+  examples/0/title:
+    src: 22c501a0e12e
+    text: Dörd paket
+  examples/0/explanation:
+    src: 8254f6cbef43
+    text: Cloudflare DNS-ə dörd ping.
+  examples/1/title:
+    src: 0439229fecdb
+    text: Ümumiyyətlə bağlantı varmı? (Linux)
+  examples/1/explanation:
+    src: 747fb9063a2a
+    text: Bir paket göndərir və 2 saniyədən sonra dayanır. Skriptlərdə əlverişlidir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: b9158cf48028
+    text: Hosta 4 ping göndərir.

@@ -12,3 +12,27 @@ strings:
     src: e15c058bf728
     text: npm ilə uyğun ekosistemdə asılılıq və skript idarəetməsi. Classic (v1) və Berry (v2+) əmrlər/quraşdırma
       modeli baxımından fərqlənir; nümunələr ortaq hissəni əhatə edir. Sistem paket meneceri deyil.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: c7c20ed13845
+    text: Yarn versiyasını çap edir.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdır
+  examples/1/explanation:
+    src: a1d973802d68
+    text: Asılılıqları lockfile-a uyğun quraşdırır.
+  examples/2/title:
+    src: 6d324923a6bb
+    text: Paket əlavə et
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Asılılıq əlavə edir.
+  examples/3/title:
+    src: d1dd82570a48
+    text: Skripti işlət
+  examples/3/explanation:
+    src: a522d857de08
+    text: 'package.json skriptini işlədir (qısa forma: yarn build).'

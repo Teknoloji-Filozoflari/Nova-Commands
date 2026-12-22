@@ -11,3 +11,33 @@ strings:
   description:
     src: dbad58fe4c0a
     text: pyproject.toml orqali bogʻliqliklar, venvlar va nashr qilish. Odatda pipx orqali oʻrnatiladi.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 4c340a8bf9a5
+    text: Poetry versiyasi.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: 1f33b9d221d4
+    text: Lock faylidan oʻrnatadi.
+  examples/2/title:
+    src: be66b9b6bf87
+    text: Qoʻshish
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Bogʻliqlik qoʻshadi.
+  examples/3/title:
+    src: 3f34ef8e01c0
+    text: Ishga tushirish
+  examples/3/explanation:
+    src: 5133c083fd0f
+    text: venv ichida ishga tushiradi.
+  examples/4/title:
+    src: 80b075330298
+    text: Shell seansi
+  examples/4/explanation:
+    src: 8d5d43e1b06b
+    text: Venv shell (plaginga/versiyaga bogʻliq).

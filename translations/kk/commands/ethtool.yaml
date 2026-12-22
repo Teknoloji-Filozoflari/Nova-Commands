@@ -12,3 +12,15 @@ strings:
     src: 99b9f6de2644
     text: Linux желі картасының жылдамдығы/duplex/offload ақпараты. Жазу операцияларының көбі жоғары құқықты
       қажет етеді; мысалдар тек оқуға арналған.
+  examples/0/title:
+    src: 593f7ee0726e
+    text: Байланыс күйі
+  examples/0/explanation:
+    src: f28712215003
+    text: eth0 үшін байланыс жылдамдығы/duplex (интерфейс атауы әртүрлі болады).
+  examples/1/title:
+    src: 03099cbc8d5b
+    text: Байланыс жылдамдығын тексеру
+  examples/1/explanation:
+    src: 428bb6e6d008
+    text: Кабель анықталғанын және келісілген жылдамдықты көрсетеді.

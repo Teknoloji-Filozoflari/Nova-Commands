@@ -12,3 +12,33 @@ strings:
     src: c34cba37438f
     text: Мазмұн бойынша адрестелетін қойма арқылы жылдам, қайталанатын орнатулар. Монорепозиторийлер
       үшін кең таралған (pnpm-workspace). npm/Yarn-ға балама; жүйелік пакет менеджері емес.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: dc98fad804e3
+    text: pnpm нұсқасын шығарады.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: 11dcc78103f6
+    text: lockfile бойынша орнатады.
+  examples/2/title:
+    src: 6d324923a6bb
+    text: Пакет қосу
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Тәуелділік қосады.
+  examples/3/title:
+    src: d05a1d94d972
+    text: Exec (орындау)
+  examples/3/explanation:
+    src: e2e23a71839b
+    text: Жобаның жергілікті бинарлық файлын іске қосады (npx сияқты).
+  examples/4/title:
+    src: d1dd82570a48
+    text: Скриптті іске қосу
+  examples/4/explanation:
+    src: 39966eb68b12
+    text: package.json скриптін іске қосады.

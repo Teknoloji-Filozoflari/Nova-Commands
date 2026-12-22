@@ -12,3 +12,24 @@ strings:
     src: d00d4295b6f4
     text: Добавляет репозиторий или PPA в источники apt и загружает его ключ. Сторонний репозиторий может
       устанавливать пакеты с правами root; добавляйте только те, которым доверяете.
+  flags/0/meaning:
+    src: 5e0289ca5366
+    text: Добавить PPA из Launchpad.
+  flags/1/meaning:
+    src: af9970f1b79d
+    text: Удалить репозиторий.
+  flags/2/meaning:
+    src: 17b912dbe8bd
+    text: Включить компонент Ubuntu universe.
+  examples/0/title:
+    src: e347c0277194
+    text: Включить universe
+  examples/0/explanation:
+    src: 89d435aa07f1
+    text: Включает компонент с пакетами сообщества.
+  examples/1/title:
+    src: 4fa8bbff3587
+    text: Удалить PPA
+  examples/1/explanation:
+    src: f188465175a6
+    text: Удаляет PPA из источников; установленные пакеты остаются.

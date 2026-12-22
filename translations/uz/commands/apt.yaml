@@ -11,3 +11,27 @@ strings:
   description:
     src: 00a55400f338
     text: Oʻrnatish va yangilash uchun foydalanuvchiga qulay apt interfeysi.
+  flags/0/meaning:
+    src: ce57655ea622
+    text: Paket roʻyxatlarini yangilash (quyi buyruq).
+  flags/1/meaning:
+    src: 149079164fa2
+    text: Paketlarni yangilash (quyi buyruq).
+  flags/2/meaning:
+    src: 18bc5d8bc239
+    text: Paketlarni oʻrnatish (quyi buyruq).
+  flags/3/meaning:
+    src: a41838cafb1f
+    text: Qidiruv (quyi buyruq).
+  examples/0/title:
+    src: ae62d963bb00
+    text: Indekslar va paketlarni yangilash
+  examples/0/explanation:
+    src: 0dbe8dd9e266
+    text: Indekslarni yangilaydi va paketlarni yangi versiyaga koʻtaradi.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: e171a24a734a
+    text: curl ni oʻrnatadi.

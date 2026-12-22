@@ -12,3 +12,27 @@ strings:
     src: 2724423f6747
     text: Samarali UID/GID ni oʻzgartiradi. Zamonaviy tizimlarda interaktiv root uchun sudo afzal; su
       - login muhitini yaratadi. Root shelllarini bekordan-bekorga ochmang.
+  flags/0/meaning:
+    src: de0688318f22
+    text: Shell ni login shell qilish.
+  flags/1/meaning:
+    src: 1ae0313c8058
+    text: Muhitni saqlab qolish.
+  flags/2/meaning:
+    src: a939ea9ec11a
+    text: Asosiy guruhni koʻrsatish.
+  examples/0/title:
+    src: 22df2f04ef1c
+    text: root sifatida kirish
+  examples/0/explanation:
+    src: a82abb22fee5
+    text: Root login shell (parol soʻraydi).
+  examples/0/warnings/0:
+    src: c6844ba921a8
+    text: Root seansi butun tizimga taʼsir qilishi mumkin; ishingiz tugagach chiqing.
+  examples/1/title:
+    src: 44248b3c8c17
+    text: Foydalanuvchi
+  examples/1/explanation:
+    src: f6668242a730
+    text: alice ning login muhiti.

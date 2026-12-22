@@ -12,3 +12,15 @@ strings:
     src: 75f939e13817
     text: qcow2/raw диск бейнелерін жасайды/түрлендіреді/сұрайды. Қате convert деректерді жоғалтуы мүмкін
       — мысалдар info-ға бағытталған.
+  examples/0/title:
+    src: de442ba7afac
+    text: Образ ақпараты
+  examples/0/explanation:
+    src: 717c243a0727
+    text: Бар образдың пішімі/өлшемі туралы ақпаратты көрсетеді.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Анықтама
+  examples/1/explanation:
+    src: 6e3ad529a1ec
+    text: Ішкі командалардың қысқаша тізімі.

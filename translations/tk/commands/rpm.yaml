@@ -11,3 +11,33 @@ strings:
   description:
     src: 556bcc5474b1
     text: Fedora/RHEL maşgalasynda .rpm-i barlamak/gurnamak. Gündelik iş üçin dnf-i saýlaň.
+  flags/0/meaning:
+    src: c17083dc4e7b
+    text: Sorag.
+  flags/1/meaning:
+    src: 0d1b32ce9805
+    text: Gurnamak / maglumat soramak (kontekste bagly).
+  flags/2/meaning:
+    src: 315c0e006f6b
+    text: Paketdäki faýllary sanawla.
+  flags/3/meaning:
+    src: 825fcf76428e
+    text: Faýlyň degişli bolan paketi.
+  examples/0/title:
+    src: 0104132c7e49
+    text: Gurnalanmy
+  examples/0/explanation:
+    src: 2b6cb741ae0d
+    text: Wersiýa ýa-da gurnalmadyk.
+  examples/1/title:
+    src: a9a392c328b2
+    text: Faýlyň eýesi
+  examples/1/explanation:
+    src: 62c37357e1f5
+    text: Faýla eýelik edýän RPM.
+  examples/2/title:
+    src: 57010676fd79
+    text: rpm gurna
+  examples/2/explanation:
+    src: 568e0a27b583
+    text: Garaşlylyklar üçin dnf-i ileri tutuň.

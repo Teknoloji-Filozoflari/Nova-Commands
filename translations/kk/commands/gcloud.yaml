@@ -11,3 +11,15 @@ strings:
   description:
     src: 9b0a9dafb5dd
     text: Google Cloud SDK командалық жолы. Мысалдарда API кілттері немесе service-account JSON жоқ.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 3b085c7a05c2
+    text: gcloud компоненттерінің нұсқалары.
+  examples/1/title:
+    src: ddbca971a2d6
+    text: Конфигурация тізімі
+  examples/1/explanation:
+    src: 4aba79b22da4
+    text: Белсенді жоба/аймақ баптаулары (құпиялар емес).

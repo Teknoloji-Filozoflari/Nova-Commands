@@ -12,3 +12,36 @@ strings:
     src: acbd99eab86b
     text: Зашифрованные резервные копии с дедупликацией. Храните пароль репозитория и учётные данные бэкенда
       в секрете; в примерах нет настоящих секретов.
+  flags/0/meaning:
+    src: 99e81aa10aaf
+    text: Путь/URL репозитория.
+  flags/1/meaning:
+    src: 1e7db3789b74
+    text: Список снимков (подкоманда).
+  flags/2/meaning:
+    src: f4f353487a5f
+    text: Создать резервную копию (подкоманда).
+  flags/3/meaning:
+    src: 152930697df5
+    text: Проверить целостность репозитория (подкоманда).
+  flags/4/meaning:
+    src: 7dba0d8868bc
+    text: Восстановить (подкоманда).
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 9426724acb82
+    text: Версия restic.
+  examples/1/title:
+    src: 6dc22326ee98
+    text: Снимки
+  examples/1/explanation:
+    src: e1384c304f35
+    text: Выводит снимки репозитория (нужен RESTIC_PASSWORD; путь — заполнитель).
+  examples/2/title:
+    src: 07eafc69a982
+    text: Проверка
+  examples/2/explanation:
+    src: b70e07b05328
+    text: Проверка целостности репозитория (без записи; может занять время).

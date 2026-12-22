@@ -12,3 +12,27 @@ strings:
     src: 1c1a8044d58c
     text: C/C++ mənbələrini obyekt fayllarına və ya binar fayllara kompilyasiya edir. Bayraqlar ABI-yə
       və xəbərdarlıq səviyyələrinə təsir edir.
+  flags/0/meaning:
+    src: 38446eeffa29
+    text: Çıxış faylının adı.
+  flags/1/meaning:
+    src: 0dd0e8457b8f
+    text: Ümumi xəbərdarlıqları aktiv et.
+  flags/2/meaning:
+    src: 59f64b104d4d
+    text: Optimallaşdırma səviyyəsi 2.
+  flags/3/meaning:
+    src: 34feb012b074
+    text: Yalnız kompilyasiya et; linkləmə.
+  examples/0/title:
+    src: 454ee29d8c05
+    text: Sadə kompilyasiya
+  examples/0/explanation:
+    src: d569b2cede6d
+    text: hello.c → hello binar faylı.
+  examples/1/title:
+    src: b7d25b19243b
+    text: Obyekt faylı
+  examples/1/explanation:
+    src: 7da0dc609a42
+    text: Linkləmədən obyekt faylı yaradır.

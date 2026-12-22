@@ -12,3 +12,21 @@ strings:
     src: 18e75f7f1f54
     text: Skriptlerde ädimleriň arasyna arakesme goşýar. Deslapky ölçeg sekunt; m, h we d goşulmalary
       işleýär.
+  examples/0/title:
+    src: 73e372f818f7
+    text: 5 sekunt garaş
+  examples/0/explanation:
+    src: 7b52be124817
+    text: 5 sekunt garaşýar.
+  examples/1/title:
+    src: dd7cd27c2d93
+    text: Garaş, soň işlet
+  examples/1/explanation:
+    src: bcc358e98ec7
+    text: 10 minutdan soň bildiriş görkezýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 7b52be124817
+    text: 5 sekunt garaşýar.

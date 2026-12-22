@@ -12,3 +12,24 @@ strings:
     src: a1cf89b2af1a
     text: Басымдықты реттейді; nice жоғары болса, CPU басымдығы төмен болады. Басқалардың процестерін
       өзгерту әдетте root талап етеді.
+  flags/0/meaning:
+    src: b33e71eb5d61
+    text: Nice өсімі / абсолюттік мән (нұсқаға тәуелді).
+  flags/1/meaning:
+    src: 4d088f461982
+    text: Нысана PID.
+  flags/2/meaning:
+    src: 3ca5d8e3e5b6
+    text: USER процестері.
+  examples/0/title:
+    src: bac4bf4a9887
+    text: Басымдықты төмендету
+  examples/0/explanation:
+    src: ff0919db30c8
+    text: PID 1234-тің nice мәні артады (басымдығы төмендейді).
+  examples/1/title:
+    src: 44fd10d6504c
+    text: Өз жұмысы
+  examples/1/explanation:
+    src: 4e0344c6eb38
+    text: Ағымдағы shell-дің nice мәнін арттырады.

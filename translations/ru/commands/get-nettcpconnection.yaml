@@ -12,3 +12,15 @@ strings:
     src: d010a888725c
     text: Get-NetTCPConnection показывает локальные TCP-прослушиватели и соединения. Это не та же команда,
       что ss/netstat в Linux или netstat в CMD. Требуется модуль Windows NetTCPIP.
+  flags/0/meaning:
+    src: f5c92eb5b03e
+    text: Фильтр по локальному порту.
+  flags/1/meaning:
+    src: 37df311c034d
+    text: Фильтр по состоянию.
+  examples/0/title:
+    src: 8083fcea0f31
+    text: Прослушиваемые порты
+  examples/0/explanation:
+    src: dee53a8cffdf
+    text: Выводит TCP-сокеты в состоянии Listen.

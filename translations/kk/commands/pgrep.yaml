@@ -11,3 +11,18 @@ strings:
   description:
     src: 7d3b55daec56
     text: Атауға немесе үлгіге сәйкес келетін процесс ID-лерін табады; procps-тегі pkill-дің серігі.
+  flags/0/meaning:
+    src: f741fd69b567
+    text: PID және толық команда жолын тізімдеу.
+  examples/0/title:
+    src: 8773afffe3e7
+    text: nginx PID-тері
+  examples/0/explanation:
+    src: 166bd6851f4c
+    text: nginx процестерін тізімдейді.
+  examples/1/title:
+    src: 902298b418e8
+    text: Пайдаланушы процестерін санау
+  examples/1/explanation:
+    src: 77cc757aac2e
+    text: Тек неше процесс сәйкес келетінін шығарады.

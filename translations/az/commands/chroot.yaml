@@ -12,3 +12,18 @@ strings:
     src: 4a04e28bee01
     text: Bir qovluğu / kimi görən shell işə salır. Xarab sistemi live USB-dən təmir etmək üçün istifadə
       olunur, məs. yükləyicini yenidən quraşdırmaq.
+  flags/0/meaning:
+    src: ca58d25a379c
+    text: Əmri USER:GROUP kimi işə sal.
+  examples/0/title:
+    src: f13e51c48663
+    text: Xilasetmə shell-i
+  examples/0/explanation:
+    src: 2875a0b5e7ab
+    text: /mnt-ə qoşulmuş sistemin içində shell açır; exit ilə çıxın.
+  examples/1/title:
+    src: 4d4952e2b5c0
+    text: Tək əmr
+  examples/1/explanation:
+    src: 85f11f7ad344
+    text: Qoşulmuş sistemin hansı distributiv olduğunu göstərir.

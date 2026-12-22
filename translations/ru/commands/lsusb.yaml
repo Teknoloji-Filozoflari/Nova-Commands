@@ -11,3 +11,15 @@ strings:
   description:
     src: 9709cea12866
     text: Выводит дерево USB-устройств; полезен для инвентаризации и отладки оборудования.
+  examples/0/title:
+    src: c862aa194bcd
+    text: Список USB
+  examples/0/explanation:
+    src: c37982c79cde
+    text: Подключённые USB-устройства.
+  examples/1/title:
+    src: 693d7771f60a
+    text: Показать в виде дерева
+  examples/1/explanation:
+    src: 5869a229f3d9
+    text: Показывает USB-устройства деревом портов, к которым они подключены.

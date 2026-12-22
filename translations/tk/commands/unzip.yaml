@@ -11,3 +11,21 @@ strings:
   description:
     src: f50a88935322
     text: ZIP arhiwlerini sanawlaýar ýa-da açýar; arhiw iş tertiplerinde köplenç zip bilen bile ulanylýar.
+  examples/0/title:
+    src: e6e198e0d392
+    text: Arhiwi aç
+  examples/0/explanation:
+    src: c31ae63cdbf6
+    text: Iş bukjasyna açýar.
+  examples/1/title:
+    src: 0732a5c5cda0
+    text: Açmazdan sanawla
+  examples/1/explanation:
+    src: 0be190b6facf
+    text: Hiç zat ýazmazdan arhiwdäki faýllary we olaryň ölçeglerini sanawlaýar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 78ef024d6894
+    text: zip-i bukja açýar.

@@ -11,3 +11,18 @@ strings:
   description:
     src: 7d90cff499c7
     text: Fayl/kataloglarning guruh maydonini oʻrnatadi. Muqobili — chown :group.
+  flags/0/meaning:
+    src: a474c1c4f44d
+    text: Rekursiv.
+  examples/0/title:
+    src: 8dc617128908
+    text: Guruhni oʻzgartirish
+  examples/0/explanation:
+    src: b935e3efb9d9
+    text: report.txt uchun staff guruhini belgilaydi.
+  examples/1/title:
+    src: 2f46ff054e37
+    text: Rekursiv
+  examples/1/explanation:
+    src: b66297cb633f
+    text: Veb ildiz katalogi guruhini belgilaydi.

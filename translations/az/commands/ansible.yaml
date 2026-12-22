@@ -13,3 +13,15 @@ strings:
     text: SSH/WinRM üzərindən konfiqurasiya avtomatlaşdırması. Playbook-ların işə salınması uzaq sistemləri
       dəyişir — nümunələr versiya/inventar üzərində cəmlənir. `ansible-playbook` ayrıca binar fayl ola
       bilər.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: a5f277148af1
+    text: Ansible versiyası və yolları.
+  examples/1/title:
+    src: 8dd93e2df429
+    text: İnventar siyahısı
+  examples/1/explanation:
+    src: ca3a836f5570
+    text: Konfiqurasiya olunmuş inventarı JSON kimi siyahılayır.

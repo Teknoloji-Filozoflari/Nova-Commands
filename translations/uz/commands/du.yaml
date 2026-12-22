@@ -11,3 +11,30 @@ strings:
   description:
     src: 13e8e237a696
     text: Fayl/kataloglar egallagan joyni umumlashtiradi.
+  flags/0/meaning:
+    src: 2a4ec18e889e
+    text: Odam oʻqiy oladigan.
+  flags/1/meaning:
+    src: 0f11255da52b
+    text: Faqat jami.
+  flags/2/meaning:
+    src: a32af1e46be2
+    text: Maksimal chuqurlik (GNU).
+  examples/0/title:
+    src: 7f6778a01f3a
+    text: Katalog jami
+  examples/0/explanation:
+    src: d6fc47f8eb2d
+    text: Downloads hajmini umumlashtiradi.
+  examples/1/title:
+    src: 5efe166d5b2c
+    text: Eng katta papkalarni topish
+  examples/1/explanation:
+    src: 3bb78d33a368
+    text: Uy papkangizdagi papkalarni hajmi boʻyicha saralaydi va eng katta 5 tasini koʻrsatadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/2/explanation:
+    src: c6cba7e7dd80
+    text: proje papkasining umumiy hajmi MB da.

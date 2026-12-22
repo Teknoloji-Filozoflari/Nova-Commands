@@ -12,3 +12,27 @@ strings:
     src: 05987cf45bc0
     text: bash/sh skriptlarini ishga tushirmasdan tahlil qiladi va qoʻshtirnoqsiz oʻzgaruvchilar yoki
       notoʻgʻri shartlar kabi keng tarqalgan xatolarni tushuntiradi.
+  flags/0/meaning:
+    src: 98c81333bc13
+    text: Shell dialekti (sh, bash, dash, ksh).
+  flags/1/meaning:
+    src: 5205a9332d4d
+    text: Ushbu ogohlantirish kodlarini oʻtkazib yuborish.
+  examples/0/title:
+    src: d67c9116e252
+    text: Skriptni tekshirish
+  examples/0/explanation:
+    src: 7889e68c598a
+    text: Muammolarni qator raqamlari va SC kodlari bilan roʻyxatlaydi.
+  examples/1/title:
+    src: 8a95fe9981fe
+    text: sh sifatida tekshirish
+  examples/1/explanation:
+    src: a7c3f809460d
+    text: POSIX sh mosligini tekshiradi.
+  examples/2/title:
+    src: 2beccaf9db83
+    text: Barcha skriptlar
+  examples/2/explanation:
+    src: b7cb66db553f
+    text: Jilddagi har bir skriptni tekshiradi.

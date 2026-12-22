@@ -13,3 +13,28 @@ strings:
     text: util-linux `fsck` buýrugy `fsck.<type>` buýrugyna ugradýar (meselem, e2fsck). Birikdirilen FS-i
       abatlamak howplydyr; `-N` diňe meýilnamany görkezýär, `-M` birikdirilenleri geçýär. Nädogry abatlamalar
       maglumat ýitgisine getirip biler — howply. Gözden geçirildi, tassyklanmady.
+  flags/0/meaning:
+    src: ce84a5bbfc63
+    text: Ýerine ýetirme; näme ediljekdigini görkez.
+  flags/1/meaning:
+    src: b26ae4b35618
+    text: Mount edilen faýl ulgamlaryny barlama.
+  flags/2/meaning:
+    src: 89cba00f11ef
+    text: Barlanjak faýl ulgamy görnüşlerini görkez.
+  flags/3/meaning:
+    src: c9f86cde66d6
+    text: fstab-da sanawlanan ähli faýl ulgamlaryny barla.
+  examples/0/title:
+    src: 1d8e33f1963f
+    text: Meýilnamany görkez
+  examples/0/explanation:
+    src: 28959aee4a78
+    text: Barlaglary/bejergileri işletmezden meýilnamany görkezýär; enjam şertli (placeholder).
+  examples/1/title:
+    src: 4a0c57a482d7
+    text: Mount edilmedik wagtynda barla (DIKKAT)
+  examples/1/explanation:
+    src: dcab5335aeae
+    text: Enjamyň unmount edilendigine göz ýetiriň. Awtomatik bejeriş baýdaklary (`-y` we ş.m.) bu ýerde
+      goýulmady — olary diňe aňly ulanmaly.

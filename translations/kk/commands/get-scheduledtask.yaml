@@ -13,3 +13,9 @@ strings:
     text: Get-ScheduledTask Windows Task Scheduler тапсырмаларын тізімдейді. schtasks.exe — орындалатын
       файлға арналған бөлек жазба. Тапсырмаларды жасау/жою әкімші құқығын қажет етуі мүмкін; бұл жазба
       сұрауларға бағытталған.
+  examples/0/title:
+    src: afaf40b4abbf
+    text: Тапсырмалар тізімі
+  examples/0/explanation:
+    src: 1b31acfcded7
+    text: Тапсырма атауы мен күйін тізімдейді.

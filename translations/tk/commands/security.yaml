@@ -12,3 +12,9 @@ strings:
     src: fb69a09487a6
     text: security keychain elementlerini sanawlaýar/dolandyrýar. Gizlin açar amallary seresaplyk talap
       edýär; mysallar diňe sanawlamaga gönükdirilen.
+  examples/0/title:
+    src: 621f1a0b8d3d
+    text: Keychain-leri sanawla
+  examples/0/explanation:
+    src: 03ba25cb5458
+    text: Gözleg sanawyndaky keychain-leri görkezýär.

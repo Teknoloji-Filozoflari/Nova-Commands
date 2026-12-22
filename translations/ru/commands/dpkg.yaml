@@ -12,3 +12,33 @@ strings:
     src: f491da3b6951
     text: Низкоуровневый инструмент установки и запросов пакетов .deb. Для повседневной работы предпочтителен
       apt.
+  flags/0/meaning:
+    src: 9ab6c0f4dad1
+    text: Установить пакет.
+  flags/1/meaning:
+    src: 01eb5afb6464
+    text: Список пакетов.
+  flags/2/meaning:
+    src: 4cdd02489be1
+    text: Список файлов пакета.
+  flags/3/meaning:
+    src: 986207ad56ff
+    text: Найти пакет-владелец.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Список
+  examples/0/explanation:
+    src: f8cfa0abb9dd
+    text: Установленные пакеты, подходящие под curl*.
+  examples/1/title:
+    src: a9a392c328b2
+    text: Владелец файла
+  examples/1/explanation:
+    src: 6598d7d9ade7
+    text: Пакет, которому принадлежит файл.
+  examples/2/title:
+    src: b49b930ed5a9
+    text: Установить deb
+  examples/2/explanation:
+    src: 78c8ab0711ff
+    text: Для зависимостей может понадобиться apt -f install.

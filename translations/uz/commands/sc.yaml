@@ -13,3 +13,9 @@ strings:
     text: sc.exe cmd.exe dan xizmatlarni soʻraydi/boshqaradi. PowerShell Get-Service / Start-Service alohida
       yozuvlar. PowerShell da sc — Set-Content taxallusi, shuning uchun har doim sc.exe ni chaqiring.
       Yozish amallari Administrator (UAC) talab qiladi.
+  examples/0/title:
+    src: d064bfbe23ca
+    text: Xizmatni soʻrash
+  examples/0/explanation:
+    src: 0e759ea9f3c4
+    text: Windows Update xizmati holatini soʻraydi (faqat oʻqish).

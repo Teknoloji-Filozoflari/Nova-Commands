@@ -11,3 +11,15 @@ strings:
   description:
     src: dd3e801c9888
     text: systemd-hostnamed арқылы тұрақты хост атауы және корпус (chassis) ақпараты.
+  examples/0/title:
+    src: 5b112848e263
+    text: Көрсету
+  examples/0/explanation:
+    src: 2dd7a10e1d59
+    text: Хост атауы мен ОЖ қорытындысы.
+  examples/1/title:
+    src: 7a274fdb57a9
+    text: Атау орнату
+  examples/1/explanation:
+    src: 95d5c27e4406
+    text: Тұрақты хост атауын орнатады.

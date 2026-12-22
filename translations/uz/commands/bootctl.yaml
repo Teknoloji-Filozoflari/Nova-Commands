@@ -12,3 +12,21 @@ strings:
     src: 76ec7fd23319
     text: ESP, yuklovchi holati va systemd-boot yozuvlarini boshqaradi. GRUB’ga asoslangan tizimlarda
       imkoniyatlari cheklangan.
+  flags/0/meaning:
+    src: 839febe175df
+    text: Bootloader holati.
+  flags/1/meaning:
+    src: 84935e07e0cd
+    text: Yuklash yozuvlari roʻyxati.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Holat
+  examples/0/explanation:
+    src: 4ebe761117f9
+    text: ESP/bootloader xulosasi (huquq talab qilishi mumkin).
+  examples/1/title:
+    src: bd0fc9738d34
+    text: Yozuvlar
+  examples/1/explanation:
+    src: 72e72b75a60d
+    text: Yuklash menyusi yozuvlari.

@@ -12,3 +12,21 @@ strings:
     src: 6a2e8329c311
     text: Доменнің тіркеушісін, мерзімінің аяқталу күнін және атау серверлерін немесе IP блогының иесін
       көрсетеді.
+  examples/0/title:
+    src: b7ff86b31011
+    text: Домен ақпараты
+  examples/0/explanation:
+    src: c6ad4b9df6b7
+    text: Тіркеу ақпаратын шығарады.
+  examples/1/title:
+    src: 27849bc4d1fc
+    text: Мерзімінің аяқталу күні
+  examples/1/explanation:
+    src: 81846f19309d
+    text: Доменнің мерзімі қашан аяқталатынын көрсетеді.
+  examples/2/title:
+    src: 818041528dc9
+    text: IP иесі
+  examples/2/explanation:
+    src: e8030c5e5157
+    text: IP блогы қай ұйымға тиесілі екенін көрсетеді.

@@ -12,3 +12,30 @@ strings:
     src: 8951bf2f27c5
     text: xbps-query просматривает локальные и удалённые базы пакетов XBPS. Пакеты не устанавливает; запросы
       только на чтение безопасны.
+  flags/0/meaning:
+    src: 721eb66b04e2
+    text: Список установленных пакетов.
+  flags/1/meaning:
+    src: 138c8d2cc643
+    text: Поиск в репозиториях.
+  flags/2/meaning:
+    src: e8329399d270
+    text: Список файлов в пакете.
+  flags/3/meaning:
+    src: 620740d4ca87
+    text: Найти пакет, которому принадлежит файл.
+  flags/4/meaning:
+    src: 85db4af2a4cd
+    text: Показать сводку о пакете.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/0/explanation:
+    src: 1e164117cc8e
+    text: Ищет ripgrep в репозиториях.
+  examples/1/title:
+    src: a9a392c328b2
+    text: Владелец файла
+  examples/1/explanation:
+    src: 60c1da23c84f
+    text: Находит пакет, которому принадлежит файл.

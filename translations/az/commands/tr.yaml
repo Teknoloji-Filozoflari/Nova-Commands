@@ -12,3 +12,36 @@ strings:
     src: 381a04fb3a0d
     text: 'Standart girişi oxuyur; bir simvol dəstini digərinə çevirir, simvolları silir və ya təkrarları
       sıxır. Fayl adı qəbul etmir: ona pipe və ya < ilə məlumat verin.'
+  flags/0/meaning:
+    src: dc61f70293a5
+    text: SET1-dəki simvolları sil.
+  flags/1/meaning:
+    src: ec4eb2c5527f
+    text: Təkrarlanan simvolları birə sıx.
+  flags/2/meaning:
+    src: f3890fc7716a
+    text: SET1-in tamamlayıcısını istifadə et.
+  examples/0/title:
+    src: fd1a740bc236
+    text: Böyük hərflərə
+  examples/0/explanation:
+    src: 4b134b0c4c36
+    text: Kiçik hərfləri böyük hərflərə çevirir.
+  examples/1/title:
+    src: b307d959fdc1
+    text: Simvolları sil
+  examples/1/explanation:
+    src: 6ed176a7fd1c
+    text: Windows sətir sonlarındakı \r simvollarını silir.
+  examples/2/title:
+    src: eee01f06418a
+    text: Boşluqları sıx
+  examples/2/explanation:
+    src: 02bee5dc66e5
+    text: Ardıcıl boşluqları birə sıxır.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 902aa6273649
+    text: PowerShell eyni işi sətir metodları ilə görür.

@@ -11,3 +11,33 @@ strings:
   description:
     src: 78ac11baa343
     text: Başlanğıcdan sona qədər ədədləri çap edir; dövrlərdə və fayl adları yaratmaq üçün istifadə olunur.
+  flags/0/meaning:
+    src: 4440fe5e3fd4
+    text: Bərabər en üçün sıfırlarla doldur.
+  flags/1/meaning:
+    src: 1eb85385a015
+    text: Ayırıcı.
+  examples/0/title:
+    src: 4a2041ae71c3
+    text: 1-dən 5-ə
+  examples/0/explanation:
+    src: 582148f89943
+    text: 1-dən 5-ə qədər, hər sətirdə bir ədəd çap edir.
+  examples/1/title:
+    src: f00c79e82ad3
+    text: Addımla
+  examples/1/explanation:
+    src: 63b29d0de656
+    text: 0-dan 100-ə qədər 10 addımla sayır.
+  examples/2/title:
+    src: d9de66f5d9bf
+    text: Sıfırla doldurulmuş
+  examples/2/explanation:
+    src: 21945ef21282
+    text: dosya_01.txt … dosya_10.txt yaradır.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 9b168ab9648d
+    text: PowerShell-də ədəd aralığı yaradır.

@@ -11,3 +11,21 @@ strings:
   description:
     src: 335bec8b7373
     text: Sahibi və/və ya qrupu təyin edir; adətən root tələb edir.
+  flags/0/meaning:
+    src: 8a39f1227071
+    text: Rekursiv işlə.
+  examples/0/title:
+    src: a9b5de302d18
+    text: Sahibi dəyiş
+  examples/0/explanation:
+    src: 8d5d6df45eb7
+    text: Ağacı istifadəçiyə verir.
+  examples/1/title:
+    src: b800eddfcd09
+    text: Bir faylın sahibini dəyiş
+  examples/1/output_note:
+    src: ecbf1a2fcd89
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Yeni sahibi ls -l ilə yoxlayın.'
+  examples/1/explanation:
+    src: 659b161d3a64
+    text: Yalnız bu faylın sahibini dəyişir; -R olmadan rekursiv işləmir.

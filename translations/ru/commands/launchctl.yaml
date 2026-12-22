@@ -12,3 +12,15 @@ strings:
     src: 93e5f60f847b
     text: launchctl загружает, запускает и останавливает агентов launchd в macOS. Это не псевдоним systemctl.
       Неправильное использование bootout/enable может сломать агентов сеанса; лучше примеры запросов.
+  examples/0/title:
+    src: 290af6c16b88
+    text: Список пользовательского домена
+  examples/0/explanation:
+    src: f93fb8f2605c
+    text: Пытается вывести сводку по GUI-домену (зависит от окружения).
+  examples/1/title:
+    src: 6be22f49b913
+    text: Справка
+  examples/1/explanation:
+    src: 328a9056256f
+    text: Показывает справку по подкомандам.

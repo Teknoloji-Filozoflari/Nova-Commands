@@ -11,3 +11,33 @@ strings:
   description:
     src: 5611d552bcfb
     text: Qovluqlar yaradır. -p lazım olduqda valideyn yolları da yaradır.
+  flags/0/meaning:
+    src: f7915cab6099
+    text: Valideyn qovluqları yaradır; mövcuddursa xəta vermir.
+  flags/1/meaning:
+    src: be6bf95e5acd
+    text: Fayl rejimini təyin edir (chmod-dakı kimi).
+  examples/0/title:
+    src: 6bea83310afa
+    text: Bir qovluq
+  examples/0/output_note:
+    src: 8bd80775ae7e
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. projects/ qovluğu yaradılır.'
+  examples/0/explanation:
+    src: 64f3cc4e2de5
+    text: projects/ yaradır.
+  examples/1/title:
+    src: 79bc82a65f8e
+    text: İç-içə yol
+  examples/1/output_note:
+    src: f1a7c133bc3b
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Çatışmayan valideyn qovluqlar da yaradılır.'
+  examples/1/explanation:
+    src: 64b985f9805e
+    text: Valideyn qovluqlar daxil olmaqla tam yolu yaradır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 2bb361d0940c
+    text: proje adlı yeni qovluq yaradır.

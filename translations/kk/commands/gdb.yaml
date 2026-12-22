@@ -12,3 +12,33 @@ strings:
     src: 129d2c51c0cb
     text: Бағдарламаны қадамдап іске қосады, тоқтау нүктелерін қояды және құлаған бағдарламаның қай жерде
       тоқтағанын көрсетеді (backtrace).
+  flags/0/meaning:
+    src: a8ba4ba73710
+    text: Бағдарламадан кейінгі аргументтерді соған беру.
+  flags/1/meaning:
+    src: 19ffe5827b5b
+    text: Жұмыс істеп тұрған PID-ке қосылу.
+  flags/2/meaning:
+    src: d0a3e15799f3
+    text: Іске қосылғанда осы gdb командасын орындау.
+  flags/3/meaning:
+    src: 3806c7c7f822
+    text: Командаларды орындап, шығу.
+  examples/0/title:
+    src: 76f1cfbc05d7
+    text: Бағдарламаны аргументтермен жөндеу
+  examples/0/explanation:
+    src: 846d1ed6c7f3
+    text: gdb ішінде `run` деп теру бағдарламаны осы аргументтермен іске қосады.
+  examples/1/title:
+    src: 0c9f0c0bf94d
+    text: Қай жерде құлағанын көрсету
+  examples/1/explanation:
+    src: 6f9733d87206
+    text: Бағдарламаны іске қосады, құласа шақырулар стегін (bt) шығарады, содан кейін шығады.
+  examples/2/title:
+    src: d4023b30147d
+    text: Жұмыс істеп тұрған процеске қосылу
+  examples/2/explanation:
+    src: dbe0a35284d4
+    text: PID 1234-ті тексеру үшін кідіртеді; шықпас бұрын оны `detach` арқылы босатыңыз.

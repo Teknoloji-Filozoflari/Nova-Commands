@@ -11,3 +11,24 @@ strings:
   description:
     src: 7936f12c97b8
     text: CPU/жад пайдаланылуын интерактивті түрде жаңартып отырады. Шығу үшін q пернесін басыңыз.
+  examples/0/title:
+    src: 580d3e86eb4c
+    text: Бақылау
+  examples/0/output_note:
+    src: 0481e0a7d5dc
+    text: Толық экранды тірі кесте ашылады; шығу үшін q басыңыз.
+  examples/0/explanation:
+    src: 415b4403a65e
+    text: Процестердің тірі көрінісін ашады.
+  examples/1/title:
+    src: 718cead5827f
+    text: Бір реттік сурет (snapshot)
+  examples/1/explanation:
+    src: 48b4b3afbc46
+    text: Тірі экран орнына бір рет шығарады, сондықтан оны сақтауға немесе pipe арқылы беруге болады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 4a2d2866c6ba
+    text: Бір реттік top көрінісі; тірі көрініс үшін Task Manager қолданыңыз.

@@ -11,3 +11,24 @@ strings:
   description:
     src: e00d81d83146
     text: Ашық/жеке кілт жұптарын жасайды немесе басқарады.
+  flags/0/meaning:
+    src: fe136ece8f9d
+    text: Кілт түрі (мысалы, ed25519).
+  flags/1/meaning:
+    src: 4b624b9c3ff1
+    text: Түсініктеме.
+  flags/2/meaning:
+    src: 6bfd63f2c7a5
+    text: Шығыс кілт файлы.
+  examples/0/title:
+    src: 9ad466a461ba
+    text: ed25519 кілті
+  examples/0/explanation:
+    src: e1658540554e
+    text: Ұсынылатын заманауи кілт түрі.
+  examples/1/title:
+    src: 5aff27c411e9
+    text: Кілттің саусақ ізін көрсету
+  examples/1/explanation:
+    src: c01c6a240fff
+    text: Кілтті серверде тани алуыңыз үшін саусақ ізін (fingerprint) көрсетеді.

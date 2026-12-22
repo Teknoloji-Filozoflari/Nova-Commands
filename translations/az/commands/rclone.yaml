@@ -12,3 +12,15 @@ strings:
     src: ad617d4212b4
     text: Uzaq yaddaşa (S3/Drive/SFTP/…) kopyalayır/sinxronlaşdırır. Kimlik məlumatları rclone.conf-da
       saxlanılır — nümunələrdə real açarlar yoxdur.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: bfa1b3c3b4ea
+    text: rclone versiyası.
+  examples/1/title:
+    src: df6670ce9880
+    text: Remote-ları siyahıla
+  examples/1/explanation:
+    src: 0271e3b39348
+    text: Konfiqurasiya edilmiş remote adları (sirləri göstərmir).

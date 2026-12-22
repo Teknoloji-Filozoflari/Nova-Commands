@@ -12,3 +12,21 @@ strings:
     src: d53362b3f3e8
     text: Köp dilli, öz düzgünlerini berk ulanýan formatlaýjy. Taslama içinde npx prettier ulanmak giňden
       ýaýran.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 2ed8db6ddf98
+    text: Prettier wersiýasy.
+  examples/1/title:
+    src: 07eafc69a982
+    text: Barla
+  examples/1/explanation:
+    src: e20eed262189
+    text: Formatlamany barlaýar.
+  examples/2/title:
+    src: 2f67dd949e3c
+    text: Ýaz
+  examples/2/explanation:
+    src: 45bc41a0d834
+    text: Faýllary formatlaýar.

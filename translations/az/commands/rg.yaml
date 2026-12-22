@@ -12,3 +12,36 @@ strings:
     src: 8e29c3c0a9a9
     text: gitignore-u nəzərə alan, çox sürətli məzmun axtarışı. Klassik grep+find birləşmələrinə müasir
       alternativ.
+  flags/0/meaning:
+    src: 7288e50583fd
+    text: Böyük-kiçik hərfə həssas deyil.
+  flags/1/meaning:
+    src: 4f447f5fe910
+    text: Sətir nömrələrini göstər.
+  flags/2/meaning:
+    src: b763808e2a4e
+    text: Yalnız uyğunluq olan yollar.
+  flags/3/meaning:
+    src: 64974afea9b7
+    text: Glob ilə daxil et/xaric et.
+  flags/4/meaning:
+    src: 9c083d9c14e7
+    text: Ağıllı hərf həssaslığı (smart-case).
+  examples/0/title:
+    src: 678179201b07
+    text: Nümunə axtar
+  examples/0/explanation:
+    src: 61fdbbf81d69
+    text: src/ altında TODO axtar.
+  examples/1/title:
+    src: 4f1cc1890eb9
+    text: YAML faylları
+  examples/1/explanation:
+    src: e53fe8e7ea59
+    text: Yalnız .yaml fayllarında axtar.
+  examples/2/title:
+    src: 4c7e7f50aa8b
+    text: Fayl siyahısı
+  examples/2/explanation:
+    src: 548a89e82f87
+    text: Uyğun gələn fayl yollarını siyahılayır.

@@ -13,3 +13,25 @@ strings:
     text: util-linux `mkfs` əmri `mkfs.<type>` köməkçilərinə yönləndirir. Standart tip çox vaxt ext2-dir;
       birbaşa `mkfs.ext4` / `mkfs.xfs` / `mkfs.btrfs` çağırmağa üstünlük verin. Səhv cihaz bütün məlumatları
       silir. Yalnız güclü xəbərdarlıqlarla nəzərdən keçirilmiş (təsdiqlənməmiş) saxlanılır.
+  flags/0/meaning:
+    src: c3e9fdc00a38
+    text: Fayl sistemi tipi (məs. ext4, xfs, btrfs, vfat).
+  flags/1/meaning:
+    src: 0d627faee53f
+    text: Ətraflı çıxış; bir neçə -V yazmadan sınaq rejimi ola bilər.
+  examples/0/title:
+    src: b16f78f34f3c
+    text: Yardım (təhlükəsiz)
+  examples/0/explanation:
+    src: ffb45f265835
+    text: Seçimləri göstərir; diskə yazmır.
+  examples/1/title:
+    src: 98fea0b8c310
+    text: Tipə görə yaratmaq (TƏHLÜKƏ)
+  examples/1/explanation:
+    src: 3445fb107788
+    text: Yer tutucu cihaz — real yolda olduğu kimi heç vaxt işə salmayın. Əvvəlcə bölməni `lsblk -f`
+      / `blkid` ilə təsdiqləyin. Birbaşa `mkfs.ext4` istifadə etmək üstündür.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Səhv cihaz verilənləri birdəfəlik məhv edir; əvvəlcə lsblk/diskutil ilə yoxlayın.

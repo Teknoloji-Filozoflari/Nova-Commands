@@ -13,3 +13,33 @@ strings:
     text: Среда выполнения для инструментов JavaScript/TypeScript. Запускает скрипты, открывает REPL и
       сообщает версию/флаги. Пакеты проекта приходят через npm/yarn/pnpm/bun; системный пакет часто называется
       nodejs.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 78847d531600
+    text: Выводит установленную версию Node.
+  examples/1/title:
+    src: 676fd882b602
+    text: Выполнить однострочник
+  examples/1/explanation:
+    src: 3507b8893c07
+    text: Выполняет короткое выражение JS.
+  examples/2/title:
+    src: 13fd3a590444
+    text: Запустить скрипт
+  examples/2/explanation:
+    src: 8cc4bee09a3b
+    text: Запускает локальный файл app.js.
+  examples/3/title:
+    src: af262ce63793
+    text: Проверка синтаксиса
+  examples/3/explanation:
+    src: 8229122b62b4
+    text: Проверяет синтаксис скрипта, не выполняя его.
+  examples/4/title:
+    src: 25f0e837af9a
+    text: REPL
+  examples/4/explanation:
+    src: 96d07d620d7d
+    text: Открывает интерактивную оболочку Node (выход — .exit или Ctrl-D).

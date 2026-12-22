@@ -13,3 +13,15 @@ strings:
     text: Amazon Web Services API müşderisi. Mysallar hiç haçan hakyky giriş açarlaryny, gizlin açarlary
       ýa-da sessiýa tokenlerini öz içine almaýar. Autentifikasiýa `aws configure` ýa-da gurşaw üýtgeýänleri
       arkaly.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: b50abda75eba
+    text: AWS CLI wersiýasy.
+  examples/1/title:
+    src: c9b9b6b8e29d
+    text: Çagyryjynyň şahsyýeti
+  examples/1/explanation:
+    src: cc9c01d33f06
+    text: Sazlanan şahsyýet üçin ARN/Account görkezýär (gizlin maglumatlary çap etmeýär).

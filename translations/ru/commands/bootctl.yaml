@@ -12,3 +12,21 @@ strings:
     src: 76ec7fd23319
     text: Управляет ESP, состоянием загрузчика и записями systemd-boot. Возможности ограничены в системах
       на GRUB.
+  flags/0/meaning:
+    src: 839febe175df
+    text: Состояние загрузчика.
+  flags/1/meaning:
+    src: 84935e07e0cd
+    text: Список записей загрузки.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Состояние
+  examples/0/explanation:
+    src: 4ebe761117f9
+    text: Сводка по ESP/загрузчику (могут понадобиться права).
+  examples/1/title:
+    src: bd0fc9738d34
+    text: Записи
+  examples/1/explanation:
+    src: 72e72b75a60d
+    text: Пункты меню загрузки.

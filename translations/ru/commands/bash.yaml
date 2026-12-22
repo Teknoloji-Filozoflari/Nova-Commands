@@ -12,3 +12,33 @@ strings:
     src: bf7fe925d88c
     text: Интерактивная оболочка и интерпретатор скриптов. Встроенные команды (cd, umask, …) выполняются
       внутри bash; поиск по PATH может найти бинарный файл bash, но не покажет встроенные команды.
+  flags/0/meaning:
+    src: 97c2768729ab
+    text: Запустить как login shell.
+  flags/1/meaning:
+    src: 60cbf2a235bf
+    text: Выполнить команды из строки.
+  flags/2/meaning:
+    src: 0f2a9a4b1e3c
+    text: Не читать ~/.bashrc в интерактивных оболочках.
+  flags/3/meaning:
+    src: 815ba137656e
+    text: Работать в режиме POSIX.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 0defe26cf70a
+    text: Установленная версия bash.
+  examples/1/title:
+    src: 204d36c35627
+    text: Строка команд
+  examples/1/explanation:
+    src: 5e2bfd419d15
+    text: Выводит umask в символьном виде в разовом запуске bash.
+  examples/2/title:
+    src: 08ef5ecebc70
+    text: Оболочка входа (login shell)
+  examples/2/explanation:
+    src: eb27fffc9254
+    text: Читает файлы profile как login shell.

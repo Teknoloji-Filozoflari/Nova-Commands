@@ -12,3 +12,27 @@ strings:
     src: ffd48e7b31c6
     text: Преобразование и анализ аудио и видео. Распространён в игровых и медиаконвейерах; библиотеки
       вроде pygame не являются CLI — устанавливайте их через среду выполнения/pip.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 94aaae123543
+    text: Версия и конфигурация сборки.
+  examples/1/title:
+    src: ee5753729173
+    text: Справка
+  examples/1/explanation:
+    src: 487b731d5d19
+    text: Краткая справка.
+  examples/2/title:
+    src: 7c615327ac23
+    text: Преобразовать
+  examples/2/explanation:
+    src: e2b9d1675492
+    text: Перекодирует.
+  examples/3/title:
+    src: e47c3f1adbb6
+    text: Извлечь звук
+  examples/3/explanation:
+    src: 9575b79cd897
+    text: Извлекает аудиодорожку (демультиплексирование).

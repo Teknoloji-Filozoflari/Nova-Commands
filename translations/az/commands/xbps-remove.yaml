@@ -12,3 +12,24 @@ strings:
     src: af7d6a3fd0c1
     text: xbps-remove paketləri və istəyə görə asılılıqları/yetim paketləri silir. Dağıdıcı ola bilər;
       `-o` ilə yetim paketlərin təmizlənməsi diqqət tələb edir.
+  flags/0/meaning:
+    src: 6ea2d118ac6c
+    text: Asılılıqları rekursiv sil.
+  flags/1/meaning:
+    src: 0058b7af43e9
+    text: Yetim paketləri sil.
+  flags/2/meaning:
+    src: 2eec68f1246e
+    text: Hə cavabını qəbul et.
+  examples/0/title:
+    src: 5eb67a87e881
+    text: Sil
+  examples/0/explanation:
+    src: 29b7e912b1ac
+    text: curl paketini silir.
+  examples/1/title:
+    src: b30f6173967f
+    text: Yetimləri sil
+  examples/1/explanation:
+    src: 552e2ea266df
+    text: İstifadə olunmayan asılılıqları silir — siyahını nəzərdən keçirin.

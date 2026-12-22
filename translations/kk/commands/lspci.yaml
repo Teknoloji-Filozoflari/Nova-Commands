@@ -11,3 +11,21 @@ strings:
   description:
     src: de21c8133b40
     text: GPU және NIC сияқты PCI құрылғыларын көрсетеді.
+  flags/0/meaning:
+    src: 37238887366e
+    text: Ядро драйверлерін көрсету.
+  flags/1/meaning:
+    src: fb671e700028
+    text: Сандық ID-лер.
+  examples/0/title:
+    src: 1cae144e5a6c
+    text: PCI тізімі
+  examples/0/explanation:
+    src: 8a203f1d42f3
+    text: Құрылғылар + ID-лер.
+  examples/1/title:
+    src: 9906206118aa
+    text: Қай драйвер қолданылуда
+  examples/1/explanation:
+    src: a7e69447108e
+    text: Графикалық картаны және ол қолданатын ядро драйверін көрсетеді.

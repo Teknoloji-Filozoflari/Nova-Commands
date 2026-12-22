@@ -12,3 +12,39 @@ strings:
     src: 24086ed87df8
     text: Mustaqil, avtomatik yangilanadigan ilova paketlari. Ubuntu tizimida oldindan oʻrnatilgan; boshqa
       distributivlarda snapd kerak.
+  flags/0/meaning:
+    src: 4742f4e70976
+    text: Doʻkondan qidirish.
+  flags/1/meaning:
+    src: 3e681c694a9a
+    text: Oʻrnatish.
+  flags/2/meaning:
+    src: 102072beba41
+    text: Oʻrnatilgan snap lar.
+  flags/3/meaning:
+    src: 345c1cfae80e
+    text: Yangilash.
+  flags/4/meaning:
+    src: 4c8432b972e2
+    text: Oʻchirish.
+  flags/5/meaning:
+    src: f10315c98b3f
+    text: Classic (cheklanmagan) oʻrnatish.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Qidirish
+  examples/0/explanation:
+    src: 38cb7e208fed
+    text: Snap doʻkonidan qidiradi.
+  examples/1/title:
+    src: e4d0216d4888
+    text: Oʻrnatilganlar
+  examples/1/explanation:
+    src: 1ed4a7dac280
+    text: Oʻrnatilgan snap larni versiyasi va kanali bilan roʻyxatlaydi.
+  examples/2/title:
+    src: 8b3255e6cf1d
+    text: Classic oʻrnatish
+  examples/2/explanation:
+    src: c8e5523f65f3
+    text: VS Code ni cheklovsiz oʻrnatadi (muharrirlarga fayllarga kirish kerak).

@@ -13,3 +13,27 @@ strings:
     text: sv управляет сервисами под надзором runit через status/up/down/restart. Это основной инструмент
       управления сервисами в Void Linux. Это **не** эквивалент systemctl, OpenRC rc-service/rc-status
       или BSD service/rcctl. status только читает; up/down меняют состояние сервиса.
+  flags/0/meaning:
+    src: 21e7ecd6f220
+    text: Показать статус сервиса.
+  flags/1/meaning:
+    src: 7e06959099b8
+    text: Запустить сервис / поддерживать его работу.
+  flags/2/meaning:
+    src: dc92dcf7a200
+    text: Остановить сервис.
+  flags/3/meaning:
+    src: 5da3e3b4331c
+    text: Перезапустить сервис.
+  examples/0/title:
+    src: 6bd8e5afc148
+    text: Статус сервиса
+  examples/0/explanation:
+    src: cee26e317333
+    text: Показывает статус сервиса sshd в runit (не systemctl).
+  examples/1/title:
+    src: 9984ccc7c1b8
+    text: Перезапуск сервиса
+  examples/1/explanation:
+    src: b5de44703107
+    text: Перезапускает sshd под управлением runit.

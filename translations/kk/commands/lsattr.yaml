@@ -12,3 +12,21 @@ strings:
     src: 035011894f2c
     text: chattr арқылы орнатылған жалаушаларды (i, a, e…) көрсетеді. Тіпті root файлды неге жоя алмайтынын
       анықтау үшін қолданылады.
+  flags/0/meaning:
+    src: 581e45c72931
+    text: Каталогтың мазмұнын емес, өзін көрсету.
+  flags/1/meaning:
+    src: 881cd6302d8a
+    text: Жасырын файлдарды қосу.
+  examples/0/title:
+    src: 2d64b8fe0d31
+    text: Атрибуттарды көрсету
+  examples/0/explanation:
+    src: 531b42331f1f
+    text: Файлдың жалаушаларын шығарады.
+  examples/1/title:
+    src: 3c7199766e1f
+    text: Қалтадағы файлдар
+  examples/1/explanation:
+    src: 694ac55b0e41
+    text: Атрибуттарды жасырын файлдарды қоса тізімдейді.

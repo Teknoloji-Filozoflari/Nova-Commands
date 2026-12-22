@@ -11,3 +11,21 @@ strings:
   description:
     src: 18e75f7f1f54
     text: Добавляет паузу между шагами в скриптах. По умолчанию в секундах; работают суффиксы m, h и d.
+  examples/0/title:
+    src: 73e372f818f7
+    text: Подождать 5 секунд
+  examples/0/explanation:
+    src: 7b52be124817
+    text: Ждёт 5 секунд.
+  examples/1/title:
+    src: dd7cd27c2d93
+    text: Подождать и запустить
+  examples/1/explanation:
+    src: bcc358e98ec7
+    text: Показывает уведомление через 10 минут.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 7b52be124817
+    text: Ждёт 5 секунд.

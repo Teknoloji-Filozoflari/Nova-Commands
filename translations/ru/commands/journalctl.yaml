@@ -13,3 +13,69 @@ strings:
     text: Читает журналы служб и ядра из журнала systemd. Это **не** эквивалент путей к файлам OpenRC/syslog
       (/var/log/messages) или log в macOS. -p err — распространённый фильтр по приоритету; слишком широкие
       запросы дают много шума.
+  flags/0/meaning:
+    src: 3a7b067b2181
+    text: Фильтр по юниту.
+  flags/1/meaning:
+    src: 72b4eeed7b2a
+    text: Следить за новыми записями.
+  flags/2/meaning:
+    src: 0c7e3f8f9e56
+    text: Последние N строк.
+  flags/3/meaning:
+    src: 29358ac58fe6
+    text: Логи текущей загрузки.
+  flags/4/meaning:
+    src: 340c49664cf9
+    text: Диапазон приоритетов.
+  flags/5/meaning:
+    src: 20102366e66c
+    text: Записи не старше даты.
+  flags/6/meaning:
+    src: 07d6eb8ae8ab
+    text: grep по MESSAGE.
+  examples/0/title:
+    src: e6b56b9ba876
+    text: Лог юнита
+  examples/0/explanation:
+    src: 6deb272fb9c3
+    text: Последние 50 строк sshd.
+  examples/1/title:
+    src: da53847b6841
+    text: Ошибки
+  examples/1/explanation:
+    src: 6b98b714d154
+    text: Ошибки и выше для текущей загрузки.
+  examples/2/title:
+    src: 708a473f034a
+    text: Слежение
+  examples/2/output_note:
+    src: e492d1bb3f57
+    text: Выводит последние строки и продолжает добавлять новые записи; Ctrl+C останавливает.
+  examples/2/explanation:
+    src: 0b9bf1ae5f11
+    text: Следит за новыми записями.
+  examples/3/title:
+    src: 954b1f7b7bbb
+    text: Поиск во временном окне
+  examples/3/explanation:
+    src: 45be3fbbd039
+    text: Извлекает строки с 'error' из логов nginx за последний час.
+  examples/4/title:
+    src: 63010ea2508b
+    text: Ошибки предыдущей загрузки
+  examples/4/explanation:
+    src: 4da06ab1349b
+    text: Показывает записи уровня error из предыдущей загрузки (-b -1); полезно после сбоя.
+  examples/5/title:
+    src: 902ce9b81846
+    text: Место, занятое логами
+  examples/5/explanation:
+    src: ea9e7ba0b0d9
+    text: Показывает, сколько места на диске занимает журнал. Очистка — с помощью --vacuum-time=2weeks.
+  examples/6/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/6/explanation:
+    src: 956b473e4aa4
+    text: Последние 20 записей журнала System.

@@ -11,3 +11,27 @@ strings:
   description:
     src: 3f641acac24f
     text: Drayverlar kabi yadro modullarini bogʻliqliklari bilan birga yuklaydi; -r ularni olib tashlaydi.
+  flags/0/meaning:
+    src: ece56757bac2
+    text: Modulni olib tashlash.
+  flags/1/meaning:
+    src: 38d79447a94d
+    text: Bajarmasdan koʻrsatish.
+  examples/0/title:
+    src: 51e2e23030bd
+    text: Modulni yuklash
+  examples/0/explanation:
+    src: b0b16d1ddf85
+    text: loop modulini yuklaydi.
+  examples/1/title:
+    src: 674ad63bf099
+    text: Modulni olib tashlash
+  examples/1/explanation:
+    src: 22b7bb80f4b1
+    text: PC speaker modulini olib tashlaydi.
+  examples/2/title:
+    src: 5848852eb31d
+    text: Sinov rejimi (dry run)
+  examples/2/explanation:
+    src: 241770b4c20f
+    text: Yuklamasdan nima yuklanishini koʻrsatadi.

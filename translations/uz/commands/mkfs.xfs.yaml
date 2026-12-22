@@ -13,3 +13,31 @@ strings:
     text: xfsprogs `mkfs.xfs` qurilmada XFS yaratadi. Mavjud imzoning ustidan yozish odatda `-f` ni talab
       qiladi — notoʻgʻri qurilmada halokatli. `-N` faqat maʼlumot chiqaradi (yozmaydi). XFS hajmini kichraytirib
       boʻlmaydi; koʻrib chiqilgan, tasdiqlanmagan.
+  flags/0/meaning:
+    src: 96ddbe67cc97
+    text: Fayl tizimi yorligʻi (koʻpi bilan 12 belgi).
+  flags/1/meaning:
+    src: 65af5e0a181e
+    text: Yozmasdan konfiguratsiya maʼlumotini chiqarish (no-op).
+  flags/2/meaning:
+    src: ec7f6733718b
+    text: Mavjud fayl tizimini majburan qayta yozish (juda xavfli).
+  examples/0/title:
+    src: 3a2356d9590b
+    text: Maʼlumot / no-op
+  examples/0/explanation:
+    src: 1efe1fc7e7c0
+    text: Yozmasdan XFS parametrlarini chiqaradi; baribir qurilmani tekshiring.
+  examples/0/warnings/0:
+    src: 0fa67cd12a9f
+    text: Notoʻgʻri qurilma maʼlumotlarni butunlay yoʻq qiladi; avval lsblk/diskutil bilan tekshiring.
+  examples/1/title:
+    src: 2a67b939a73e
+    text: Yorliqli XFS (XAVFLI)
+  examples/1/explanation:
+    src: bf8d73516ccc
+    text: Namuna. Mavjud FS rad etishga sabab boʻlishi mumkin; `-f` qoʻshish xavfni oshiradi — faqat ataylab
+      tanlangan, zaxiralangan maqsadlarda.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Notoʻgʻri qurilma maʼlumotlarni butunlay yoʻq qiladi; avval lsblk/diskutil bilan tekshiring.

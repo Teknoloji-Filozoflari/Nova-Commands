@@ -13,3 +13,24 @@ strings:
     text: Get-Command PowerShell sessiyasında hansı əmrlərin mövcud olduğunu siyahıya salır. Linux which/type
       ləqəbi deyil — ayrıca qeyddir. PowerShell 7+ (pwsh) və Windows PowerShell 5.1-də işləyir; bəzi modullar
       yalnız Windows üçündür.
+  flags/0/meaning:
+    src: 6b5ead37d745
+    text: Əmr adı / wildcard.
+  flags/1/meaning:
+    src: 8a0611a83e8d
+    text: Moduldan siyahıla.
+  flags/2/meaning:
+    src: f02e21e04cef
+    text: CommandType-a görə süz.
+  examples/0/title:
+    src: 8a8ef314ecd6
+    text: Cmdlet tap
+  examples/0/explanation:
+    src: 67e38d441d6f
+    text: Get-Process üçün metadata göstərir.
+  examples/1/title:
+    src: ed48ef704321
+    text: Wildcard
+  examples/1/explanation:
+    src: c1dbde8357b0
+    text: Get-Net* ilə uyğun gələn əmrləri siyahılayır.

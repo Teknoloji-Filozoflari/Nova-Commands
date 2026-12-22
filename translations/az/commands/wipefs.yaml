@@ -13,3 +13,31 @@ strings:
     text: util-linux `wipefs` diskdəki magic sətirləri göstərir; `-a` onların hamısını silir (EHTİYATLI
       OLUN). `-n` / `--no-act` yazmadan simulyasiya edir. İmzaların silinməsi fayl sistemini gizlədə və
       bərpanı çətinləşdirə bilər. Yoxlanılıb.
+  flags/0/meaning:
+    src: b5973751c9c2
+    text: Bütün magic sətirləri sil (ÇOX EHTİYATLI OLUN!).
+  flags/1/meaning:
+    src: 3bfd58b8c34b
+    text: Faktiki yazmadan başqa hər şeyi et (dry-run).
+  flags/2/meaning:
+    src: 4212ff02e1c1
+    text: Verilmiş bayt ofsetindəki imzanı sil.
+  examples/0/title:
+    src: befd2e82e389
+    text: İmzaları sırala
+  examples/0/explanation:
+    src: 4b0e5376b395
+    text: İmzaları silmədən çap edir (silmə flag-ləri yoxdur). Yenə də cihazı lsblk ilə təsdiqləyin; yer
+      tutucunu olduğu kimi istifadə etməyin.
+  examples/0/warnings/0:
+    src: 0fa67cd12a9f
+    text: Səhv cihaz məlumatları həmişəlik məhv edir; əvvəlcə lsblk/diskutil ilə yoxlayın.
+  examples/1/title:
+    src: 0bedb669dacd
+    text: Silmə dry-run
+  examples/1/explanation:
+    src: e98fd79757bc
+    text: -a-nın yazmadan nəyi siləcəyini göstərir (-n).
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Səhv cihaz məlumatları həmişəlik məhv edir; əvvəlcə lsblk/diskutil ilə yoxlayın.

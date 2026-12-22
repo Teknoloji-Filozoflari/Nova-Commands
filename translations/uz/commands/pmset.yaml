@@ -12,3 +12,9 @@ strings:
     src: 4749b9220e88
     text: pmset uyqu, gibernatsiya va quvvat profillarini boshqaradi. Yozish sudo talab qiladi; notoʻgʻri
       sozlamalar noutbuk batareyasiga va serverga ulanish imkoniyatiga taʼsir qiladi.
+  examples/0/title:
+    src: 7709983b8093
+    text: Quvvat sozlamalarini koʻrsatish
+  examples/0/explanation:
+    src: 183c4165fc47
+    text: Joriy quvvatni boshqarish sozlamalarini chiqaradi.

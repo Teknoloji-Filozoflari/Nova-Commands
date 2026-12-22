@@ -11,3 +11,33 @@ strings:
   description:
     src: 6f9d8b1c8239
     text: JSON-y süzýär, formatlaýar we öwürýär. Pipeline-larda gurluşly maglumatlar üçin esasy gural.
+  flags/0/meaning:
+    src: ceac5bfdefea
+    text: Setirleri JSON dyrnaklarsyz görkez.
+  flags/1/meaning:
+    src: 6f5f65c2acd3
+    text: Ykjam, bir setirli JSON.
+  flags/2/meaning:
+    src: 3bd813031d59
+    text: Giriş ýok; diňe süzgüji işlet.
+  flags/3/meaning:
+    src: b51faf61b8fd
+    text: Ähli girişleri bir massiwe ýygna.
+  examples/0/title:
+    src: 70f8d375b6d1
+    text: Owadan görkez
+  examples/0/explanation:
+    src: 3d6a3b357df1
+    text: Giriş JSON-y owadan formatda görkezýär.
+  examples/1/title:
+    src: b45279b2fc52
+    text: Meýdany saýla
+  examples/1/explanation:
+    src: 35b42a071008
+    text: name meýdanyny çig tekst hökmünde görkezýär.
+  examples/2/title:
+    src: b52534cef9ec
+    text: Massiwiň uzynlygy
+  examples/2/explanation:
+    src: a9d1d8566b30
+    text: Ýokary derejeli massiwiň/obýektiň uzynlygy.

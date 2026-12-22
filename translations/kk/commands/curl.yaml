@@ -11,3 +11,33 @@ strings:
   description:
     src: 5b3df78b5075
     text: Көптеген протоколдарға, әсіресе HTTP(S)-ке арналған клиент.
+  flags/0/meaning:
+    src: 8d82065827ef
+    text: Тек тақырыптарды алу.
+  flags/1/meaning:
+    src: d605b0175aef
+    text: Қайта бағыттауларға еру.
+  flags/2/meaning:
+    src: 9105620aeb13
+    text: Қашықтағы файл атауымен жазу.
+  flags/3/meaning:
+    src: 5e459a0c2275
+    text: HTTP қателерінде үнсіз сәтсіз аяқталу.
+  examples/0/title:
+    src: d1e538261953
+    text: GET денесі
+  examples/0/explanation:
+    src: f7987fe90c9f
+    text: HTTPS денесін алады (мысал домен).
+  examples/1/title:
+    src: 7df0657f94eb
+    text: Тақырыптар
+  examples/1/explanation:
+    src: c69fa84f0b48
+    text: Жауап тақырыптарын шығарады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: 94a94cadad81
+    text: Бетті жүктейді. Windows 10+ құрамындағы curl.exe әдеттегі жалаушаларды да қабылдайды.

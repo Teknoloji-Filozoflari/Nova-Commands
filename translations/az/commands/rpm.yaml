@@ -11,3 +11,33 @@ strings:
   description:
     src: 556bcc5474b1
     text: Fedora/RHEL ailəsində .rpm sorğulayır/quraşdırır. Gündəlik iş üçün dnf-ə üstünlük verin.
+  flags/0/meaning:
+    src: c17083dc4e7b
+    text: Sorğu.
+  flags/1/meaning:
+    src: 0d1b32ce9805
+    text: Quraşdır / məlumat sorğula (kontekstdən asılı).
+  flags/2/meaning:
+    src: 315c0e006f6b
+    text: Paketdəki faylları siyahıla.
+  flags/3/meaning:
+    src: 825fcf76428e
+    text: Fayla sahib olan paket.
+  examples/0/title:
+    src: 0104132c7e49
+    text: Quraşdırılıbmı
+  examples/0/explanation:
+    src: 2b6cb741ae0d
+    text: Versiya və ya quraşdırılmayıb.
+  examples/1/title:
+    src: a9a392c328b2
+    text: Faylın sahibi
+  examples/1/explanation:
+    src: 62c37357e1f5
+    text: Fayla sahib olan RPM.
+  examples/2/title:
+    src: 57010676fd79
+    text: rpm quraşdır
+  examples/2/explanation:
+    src: 568e0a27b583
+    text: Asılılıqlar üçün dnf-ə üstünlük verin.

@@ -12,3 +12,39 @@ strings:
     src: 24086ed87df8
     text: Özünə kifayət edən, avtomatik yenilənən tətbiq paketləri. Ubuntu-da əvvəlcədən quraşdırılıb;
       digər distributivlər snapd tələb edir.
+  flags/0/meaning:
+    src: 4742f4e70976
+    text: Store-da axtar.
+  flags/1/meaning:
+    src: 3e681c694a9a
+    text: Quraşdır.
+  flags/2/meaning:
+    src: 102072beba41
+    text: Quraşdırılmış snap-lar.
+  flags/3/meaning:
+    src: 345c1cfae80e
+    text: Yenilə.
+  flags/4/meaning:
+    src: 4c8432b972e2
+    text: Sil.
+  flags/5/meaning:
+    src: f10315c98b3f
+    text: Classic (məhdudiyyətsiz) quraşdırma.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Axtar
+  examples/0/explanation:
+    src: 38cb7e208fed
+    text: Snap store-da axtarır.
+  examples/1/title:
+    src: e4d0216d4888
+    text: Quraşdırılmışlar
+  examples/1/explanation:
+    src: 1ed4a7dac280
+    text: Quraşdırılmış snap-ları versiya və kanalla siyahılayır.
+  examples/2/title:
+    src: 8b3255e6cf1d
+    text: Classic quraşdırma
+  examples/2/explanation:
+    src: c8e5523f65f3
+    text: VS Code-u məhdudiyyətsiz quraşdırır (redaktorlara fayl girişi lazımdır).

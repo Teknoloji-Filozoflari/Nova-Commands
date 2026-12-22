@@ -11,3 +11,33 @@ strings:
   description:
     src: 29361e167175
     text: Tək node-lu yerli K8s. Driver (docker/kvm2/…) tələb olunur.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Versiya.
+  examples/1/title:
+    src: 8a09015f3a49
+    text: Vəziyyət
+  examples/1/explanation:
+    src: 2a355c08f677
+    text: Klasterin vəziyyəti.
+  examples/2/title:
+    src: 7dc402f26251
+    text: Başlatmaq
+  examples/2/explanation:
+    src: 35e04fb80ee8
+    text: Klasteri başladır.
+  examples/3/title:
+    src: 4eaa828fd4e6
+    text: Dayandırmaq
+  examples/3/explanation:
+    src: 25ac392e509f
+    text: Klasteri dayandırır.
+  examples/4/title:
+    src: 8b5bc81be01d
+    text: İdarə paneli
+  examples/4/explanation:
+    src: 4021ea9026b3
+    text: Veb interfeys (proxy).

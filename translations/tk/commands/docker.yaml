@@ -12,3 +12,54 @@ strings:
     src: 7242957c6134
     text: Docker Engine CLI. docker toparyna agzalyk root-a ýakyn güýç berýär. Paket atlary distributiwe
       görä üýtgeýär; Arch-da pacman -S docker ulanyň.
+  examples/0/title:
+    src: 3c58af8f8331
+    text: ps
+  examples/0/explanation:
+    src: 3b9ba00a482f
+    text: Işleýän konteýnerler.
+  examples/1/title:
+    src: e1979e5f5b8b
+    text: Ähli konteýnerler
+  examples/1/explanation:
+    src: f4da8fcd394c
+    text: Togtadylanlary hem goşup, konteýnerleri sanawlaýar.
+  examples/2/title:
+    src: ff300a035814
+    text: Obrazlar
+  examples/2/explanation:
+    src: ec4a9a9161cd
+    text: Ýerli obrazlaryň sanawy.
+  examples/3/title:
+    src: 662eba241849
+    text: Loglar
+  examples/3/explanation:
+    src: bd6ceaa3af4b
+    text: Konteýner loglaryny yzarlaýar.
+  examples/4/title:
+    src: 31e412aa3427
+    text: Işletmek
+  examples/4/explanation:
+    src: 134e8f7bafde
+    text: Wagtlaýyn Alpine shell; --rm çykanda konteýneri aýyrýar. Ýükläp alyp biler (tor).
+  examples/5/title:
+    src: 7d281fe77f6d
+    text: Togtatmak
+  examples/5/explanation:
+    src: b251cf16a538
+    text: Işleýän konteýneri togtadýar.
+  flags/0/meaning:
+    src: 9a2c523811c3
+    text: Konteýnerleri sanawlamak (kiçi buýruk).
+  flags/1/meaning:
+    src: cccdd277c3f6
+    text: Obrazlary sanawlamak (kiçi buýruk).
+  flags/2/meaning:
+    src: af48885e941f
+    text: Obýektiň JSON jikme-jiklikleri (kiçi buýruk).
+  flags/3/meaning:
+    src: fb62746b1b0a
+    text: Konteýner loglary (kiçi buýruk).
+  flags/4/meaning:
+    src: bb071e5e7812
+    text: 'ps: togtadylanlary hem goşmak.'

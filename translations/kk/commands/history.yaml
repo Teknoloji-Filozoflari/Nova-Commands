@@ -11,3 +11,21 @@ strings:
   description:
     src: d382773409f2
     text: Shell тарихын көрсетеді; әрекеті shell-ге байланысты.
+  examples/0/title:
+    src: d0778b37641b
+    text: Тарих
+  examples/0/explanation:
+    src: aea99582c611
+    text: Соңғы 20 команда.
+  examples/1/title:
+    src: 116b16091054
+    text: Тарихтан іздеу
+  examples/1/explanation:
+    src: bedfaef2f5b9
+    text: Бұрын терген ssh командаларыңызды табады; біреуін !нөмір арқылы қайта орындаңыз.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 57e84bb45c91
+    text: Осы сессияда терілген командалар.

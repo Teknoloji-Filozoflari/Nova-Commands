@@ -12,3 +12,30 @@ strings:
     src: 6c2c78a6a02c
     text: Tipi/MIME-ı uzantıdan deyil, məzmundan təxmin edir. Yoxlama zamanı səhv adlandırılmış faylları
       aşkar etməyə kömək edir.
+  flags/0/meaning:
+    src: bb0aa2fc56d0
+    text: Fayl adlarını önə əlavə etmə.
+  flags/1/meaning:
+    src: 183964cd39f3
+    text: MIME tip sətirlərini çıxar.
+  flags/2/meaning:
+    src: 23add87605de
+    text: Sıxılmış faylların içinə bax.
+  examples/0/title:
+    src: dcc45b185ca2
+    text: Tip
+  examples/0/explanation:
+    src: eacf7191e4f6
+    text: ELF/icra olunan fayl və s. tipini çap edir.
+  examples/1/title:
+    src: 3df396cebf0e
+    text: MIME
+  examples/1/explanation:
+    src: 06649d4c6c59
+    text: MIME tipini çap edir.
+  examples/2/title:
+    src: f3a82fe7e1db
+    text: Qısa
+  examples/2/explanation:
+    src: c75c6c67d5b2
+    text: Yalnız tip sətri.

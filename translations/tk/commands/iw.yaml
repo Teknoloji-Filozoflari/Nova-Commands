@@ -12,3 +12,21 @@ strings:
     src: 234053d41a2f
     text: Wi-Fi kartasynyň birikme ýagdaýyny, signal güýjüni we golaýdaky torlary görkezýär. Skanirlemek
       üçin root gerek; gündelik birikmek üçin nmcli has aňsat.
+  examples/0/title:
+    src: 93fda4a0355f
+    text: Simsiz enjamlar
+  examples/0/explanation:
+    src: 2523e238bab1
+    text: Wi-Fi interfeýslerini sanawlaýar.
+  examples/1/title:
+    src: 743a7b73b69a
+    text: Baglanyşyk ýagdaýy
+  examples/1/explanation:
+    src: 07eee24e90c5
+    text: Birikdirilen tory, signaly we bit tizligini görkezýär.
+  examples/2/title:
+    src: 461516627f0c
+    text: Torlary skanirle
+  examples/2/explanation:
+    src: 2e09c96161ea
+    text: Golaýdaky torlaryň atlaryny sanawlaýar.

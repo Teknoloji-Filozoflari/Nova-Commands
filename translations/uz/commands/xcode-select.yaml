@@ -12,3 +12,9 @@ strings:
     src: f62c1c593abf
     text: xcode-select kompilyator vositalari qaysi Developer katalogidan foydalanishini belgilaydi. xcrun
       vositalarni shu tanlov asosida topadi. Notoʻgʻri yoʻl build jarayonini buzadi.
+  examples/0/title:
+    src: eb9a4a895dcc
+    text: Yoʻlni chiqarish
+  examples/0/explanation:
+    src: 8296afdcc8de
+    text: Faol developer katalogini chiqaradi.

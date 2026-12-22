@@ -12,3 +12,27 @@ strings:
     src: 498b23118a6b
     text: Standart kirishdan kelgan istalgan roʻyxatni yozish jarayonida filtrlaydi va tanlangan qatorni
       chiqaradi. Fayllar, tarix yoki jarayonlarni tanlash uchun boshqa buyruqlar bilan birga ishlatiladi.
+  flags/0/meaning:
+    src: 1c61484ecbbc
+    text: Tab bilan bir nechta tanlashga ruxsat berish.
+  flags/1/meaning:
+    src: e9c99b93f5b2
+    text: Soʻrov bilan boshlash.
+  examples/0/title:
+    src: e3bfec6e9d49
+    text: Fayl tanlash
+  examples/0/explanation:
+    src: af10e2de599e
+    text: Joriy jilddagi fayllarni qidiriladigan roʻyxat sifatida ochadi.
+  examples/1/title:
+    src: 2b79f66fd37d
+    text: Tanlanganini muharrirda ochish
+  examples/1/explanation:
+    src: cd52bb800401
+    text: Tanlangan faylni nano da ochadi.
+  examples/2/title:
+    src: 793b33b9c71b
+    text: Oldindan koʻrish bilan tanlash
+  examples/2/explanation:
+    src: 6e05cf4ff306
+    text: Tanlangan fayl boshini yon panelda koʻrsatadi.

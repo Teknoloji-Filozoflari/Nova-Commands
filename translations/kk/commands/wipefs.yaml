@@ -13,3 +13,31 @@ strings:
     text: util-linux `wipefs` дискідегі magic жолдарын көрсетеді; `-a` олардың барлығын өшіреді (АБАЙ
       БОЛЫҢЫЗ). `-n` / `--no-act` жазбай-ақ симуляция жасайды. Қолтаңбаларды өшіру файлдық жүйені жасырып,
       деректерді қалпына келтіруді қиындатуы мүмкін. Тексерілген.
+  flags/0/meaning:
+    src: b5973751c9c2
+    text: Барлық magic жолдарын өшіру (АБАЙ БОЛЫҢЫЗ!).
+  flags/1/meaning:
+    src: 3bfd58b8c34b
+    text: Нақты жазудан басқаның бәрін орындау (dry-run).
+  flags/2/meaning:
+    src: 4212ff02e1c1
+    text: Берілген байт ығысуындағы қолтаңбаны өшіру.
+  examples/0/title:
+    src: befd2e82e389
+    text: Қолтаңбаларды тізімдеу
+  examples/0/explanation:
+    src: 4b0e5376b395
+    text: Қолтаңбаларды өшірмей шығарады (өшіру жалаушалары жоқ). Бәрібір құрылғыны lsblk арқылы растаңыз;
+      толтырғышты (placeholder) сол күйінде пайдаланбаңыз.
+  examples/0/warnings/0:
+    src: 0fa67cd12a9f
+    text: Қате құрылғы деректерді біржола жояды; алдымен lsblk/diskutil арқылы тексеріңіз.
+  examples/1/title:
+    src: 0bedb669dacd
+    text: Өшіруді сынау (dry-run)
+  examples/1/explanation:
+    src: e98fd79757bc
+    text: -a нені өшіретінін жазбай көрсетеді (-n).
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Қате құрылғы деректерді біржола жояды; алдымен lsblk/diskutil арқылы тексеріңіз.

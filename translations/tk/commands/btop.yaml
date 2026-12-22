@@ -12,3 +12,15 @@ strings:
     src: eac94a9e19d0
     text: CPU-ny, ýady, diskleri, tory we prosesleri bir ekranda grafikler bilen görkezýär; htop-a garanyňda
       has wizual alternatiwa. Syçan bilen işleýär.
+  examples/0/title:
+    src: 9369ca8ff9c3
+    text: Başlamak
+  examples/0/explanation:
+    src: 191503078a02
+    text: Monitory açýar; çykmak üçin q basyň.
+  examples/1/title:
+    src: 590f2576aac4
+    text: Az reňk
+  examples/1/explanation:
+    src: 2468972da826
+    text: Reňkleri çäkli terminallar üçin.

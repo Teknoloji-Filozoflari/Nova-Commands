@@ -12,3 +12,21 @@ strings:
     src: c8441bd9aea0
     text: nix-collect-garbage erishib boʻlmaydigan Nix store yoʻllarini oʻchiradi. `-d` eski avlodlarni
       (generations) ham oʻchiradi; joy boʻshatadi, lekin buni ortga qaytarish qiyin.
+  flags/0/meaning:
+    src: 35f82781ef2e
+    text: Eski avlodlarni ham oʻchirish.
+  flags/1/meaning:
+    src: 9626de73c449
+    text: Belgilangan muddatdan eskilarini oʻchirish.
+  examples/0/title:
+    src: 189a98f0daac
+    text: Axlatni yigʻish
+  examples/0/explanation:
+    src: 5f8aa69ff94c
+    text: Erishib boʻlmaydigan store yoʻllarini oʻchiradi.
+  examples/1/title:
+    src: 5de00544ed2d
+    text: Eski avlodlarni oʻchirish
+  examples/1/explanation:
+    src: 8c6aa04392e6
+    text: Eski avlodlarni ham oʻchiradi — orqaga qaytish imkoniyatlari kamayadi.

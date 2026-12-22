@@ -12,3 +12,15 @@ strings:
     src: ad617d4212b4
     text: Uzakdaky ammara (S3/Drive/SFTP/…) göçürýär/sinhronlaýar. Hasaba alyş maglumatlary rclone.conf-da
       saklanýar — mysallarda hakyky açarlar ýok.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: bfa1b3c3b4ea
+    text: rclone wersiýasy.
+  examples/1/title:
+    src: df6670ce9880
+    text: Remote-lary sanawla
+  examples/1/explanation:
+    src: 0271e3b39348
+    text: Sazlanan remote atlary (gizlin maglumatlary görkezmeýär).

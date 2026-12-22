@@ -12,3 +12,9 @@ strings:
     src: 1761d2d3fd3c
     text: schtasks.exe meseleleri döredýär/barlaýar/pozýar. PowerShell Get-ScheduledTask aýry ýazgydyr.
       Üýtgeşmeler adatça administrator talap edýär.
+  examples/0/title:
+    src: afaf40b4abbf
+    text: Ýumuşlary sanawla
+  examples/0/explanation:
+    src: 307aabf17563
+    text: Meýilleşdirilen ýumuşlary sanawlaýar (diňe okamak).

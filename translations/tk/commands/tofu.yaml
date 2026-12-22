@@ -11,3 +11,27 @@ strings:
   description:
     src: 21eda94aabad
     text: Terraform-yň forky. plan/apply infrastrukturany üýtgedýär. terraform ýazgysy bilen baglanyşykly.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Wersiýa.
+  examples/1/title:
+    src: 89bbff13bcb6
+    text: Başlangyç sazlama (init)
+  examples/1/explanation:
+    src: 0bc53d5a3145
+    text: Backend/provider başlangyç sazlamasy.
+  examples/2/title:
+    src: 30ada0d017f7
+    text: Meýilnama
+  examples/2/explanation:
+    src: 9b9ac0d1a8d0
+    text: Üýtgeşme meýilnamasy.
+  examples/3/title:
+    src: d8170ef4cf79
+    text: Barla
+  examples/3/explanation:
+    src: d661f2d74c49
+    text: Konfigurasiýany barlamak.

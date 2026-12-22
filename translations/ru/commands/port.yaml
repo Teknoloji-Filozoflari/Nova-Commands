@@ -12,3 +12,15 @@ strings:
     src: ee58c13c43ee
     text: MacPorts (port) — пакетный менеджер для macOS на основе дерева портов. Это не Homebrew brew
       — отдельная запись. Большинство операций требуют sudo.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/0/explanation:
+    src: 88930bb379bd
+    text: Ищет в дереве портов.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Сведения
+  examples/1/explanation:
+    src: 2959e58e26f3
+    text: Показывает метаданные порта.

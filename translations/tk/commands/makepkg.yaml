@@ -12,3 +12,27 @@ strings:
     src: 18c722c273cd
     text: PKGBUILD-i (AUR-dan ýa-da öz ýazanyňyzy) okaýar we .pkg.tar.zst ýygnaýar; -si garaşlylyklary
       we paketi gurnaýar.
+  flags/0/meaning:
+    src: bdc423572ba7
+    text: Ýetmeýän baglylyklary pacman bilen gurna.
+  flags/1/meaning:
+    src: 1da9f4888837
+    text: Ýygnandan soň gurna.
+  flags/2/meaning:
+    src: 80f53466a2df
+    text: Ýygnama galyndylaryny arassala.
+  flags/3/meaning:
+    src: 176a0479eba8
+    text: Diňe çeşmeleri ýükle/arhiwden çykar.
+  examples/0/title:
+    src: 101a2c4ec51c
+    text: AUR paketini ýygna we gurna
+  examples/0/explanation:
+    src: 3fd2886b2e52
+    text: Şu bukjadaky PKGBUILD-i ýygnaýar, baglylyklary we paketi gurnaýar (adaty ulanyjy hökmünde işlediň).
+  examples/1/title:
+    src: 44ad7d0dff89
+    text: Ilki okaň
+  examples/1/explanation:
+    src: ecf84203952a
+    text: Ýygnamazdan öň näme ýüklenip işlediljekdigini okaň.

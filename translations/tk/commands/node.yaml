@@ -13,3 +13,33 @@ strings:
     text: JavaScript/TypeScript gurallar toplumy üçin işleýiş gurşawy. Skriptleri işledýär, REPL açýar
       we wersiýany/flaglary habar berýär. Taslama paketleri npm/yarn/pnpm/bun arkaly gelýär; ulgam paketi
       köplenç nodejs diýlip atlandyrylýar.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 78847d531600
+    text: Gurnalan Node wersiýasyny çap edýär.
+  examples/1/title:
+    src: 676fd882b602
+    text: Bir setirlik kody işlet
+  examples/1/explanation:
+    src: 3507b8893c07
+    text: Gysga JS aňlatmasyny işledýär.
+  examples/2/title:
+    src: 13fd3a590444
+    text: Skripti işlet
+  examples/2/explanation:
+    src: 8cc4bee09a3b
+    text: Ýerli app.js faýlyny işledýär.
+  examples/3/title:
+    src: af262ce63793
+    text: Sintaksis barlagy
+  examples/3/explanation:
+    src: 8229122b62b4
+    text: Skriptiň sintaksisini işletmezden barlaýar.
+  examples/4/title:
+    src: 25f0e837af9a
+    text: REPL
+  examples/4/explanation:
+    src: 96d07d620d7d
+    text: Interaktiw Node shell-ini açýar (.exit ýa-da Ctrl-D bilen çykyň).

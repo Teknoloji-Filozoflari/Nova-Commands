@@ -12,3 +12,15 @@ strings:
     src: 10d9b336062c
     text: removepkg quraşdırılmış Slackware paketini silir. Asılılıqları təhlil etmir; ehtiyatla istifadə
       edin.
+  flags/0/meaning:
+    src: 0f73d69ea3df
+    text: Xəbərdarlıq rejimi.
+  flags/1/meaning:
+    src: 3b8069bac677
+    text: Qorunan faylları saxla.
+  examples/0/title:
+    src: 5eb67a87e881
+    text: Sil
+  examples/0/explanation:
+    src: 614f33c628bc
+    text: Quraşdırılmış paketi silir.

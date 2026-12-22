@@ -12,3 +12,18 @@ strings:
     src: 2e6c0cac6d22
     text: Get-Content sətir yönümlü və ya xam məzmunu oxuyur (cat/type ləqəbləri). Linux cat və CMD type
       ayrıca qeydlərdir. Böyük fayllar üçün -TotalCount / -Tail-ə üstünlük verin.
+  flags/0/meaning:
+    src: 68d04dd6916e
+    text: İlk N sətir.
+  flags/1/meaning:
+    src: 0c7e3f8f9e56
+    text: Son N sətir.
+  flags/2/meaning:
+    src: dded69ba4b7e
+    text: Tək sətir (string) kimi oxu.
+  examples/0/title:
+    src: b0a2988052fe
+    text: Son sətirlər
+  examples/0/explanation:
+    src: 7c65adddac42
+    text: Faylın son 50 sətrini çap edir.

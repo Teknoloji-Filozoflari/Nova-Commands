@@ -11,3 +11,36 @@ strings:
   description:
     src: c7f6930ed3a4
     text: Ищет в локальном кэше apt и показывает версии и зависимости. Ничего не изменяет.
+  flags/0/meaning:
+    src: bf34af732e2a
+    text: Искать по именам и описаниям.
+  flags/1/meaning:
+    src: 2bf19c15bfde
+    text: Сведения о пакете.
+  flags/2/meaning:
+    src: d0aa30c2d122
+    text: Установленная и кандидатная версии и исходный репозиторий.
+  flags/3/meaning:
+    src: d1697708bcc5
+    text: Зависимости.
+  flags/4/meaning:
+    src: cfe225c2714c
+    text: Обратные зависимости.
+  examples/0/title:
+    src: 41f5a75226b4
+    text: Поиск
+  examples/0/explanation:
+    src: 9c2e41be9df8
+    text: Пакеты, в имени или описании которых есть json.
+  examples/1/title:
+    src: 2932bcae8d41
+    text: Какая версия?
+  examples/1/explanation:
+    src: f6e52eabcee1
+    text: Установленная версия, версия-кандидат и приоритет репозитория.
+  examples/2/title:
+    src: f3d1bc38054d
+    text: Зависимости
+  examples/2/explanation:
+    src: e6da2112eefb
+    text: Пакеты, нужные curl.

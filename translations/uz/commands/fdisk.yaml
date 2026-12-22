@@ -12,3 +12,21 @@ strings:
     src: 4fc9a8f327ed
     text: GPT/MBR boʻlimlarini roʻyxatlaydi/tahrirlaydi. Notoʻgʻri qurilmani tanlash maʼlumotlarni yoʻq
       qiladi.
+  flags/0/meaning:
+    src: '207824128356'
+    text: Boʻlimlar roʻyxati.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Roʻyxat
+  examples/0/explanation:
+    src: 2794c0b31efe
+    text: Disk/boʻlim xulosasi (oʻqish).
+  examples/1/title:
+    src: 4cdc0bbff463
+    text: Interaktiv
+  examples/1/explanation:
+    src: 03c651c10f07
+    text: Notoʻgʻri qurilma = maʼlumot yoʻqotilishi; avval -l bilan tasdiqlang.
+  examples/1/warnings/0:
+    src: 5dd0b25cc61b
+    text: Notoʻgʻri qurilma maʼlumotlarni butunlay yoʻq qiladi; avval `fdisk -l` / `lsblk` bilan tasdiqlang.

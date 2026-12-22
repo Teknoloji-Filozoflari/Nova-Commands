@@ -12,3 +12,30 @@ strings:
     src: 8a934f280f86
     text: SSH үзілгенде де сақталатын тұрақты терминал сессиялары. Сервер жұмысында screen-нің кең таралған
       баламасы.
+  flags/0/meaning:
+    src: bfb028c5f226
+    text: Нұсқаны шығару.
+  flags/1/meaning:
+    src: 666b6e083af3
+    text: Сокет атауы.
+  flags/2/meaning:
+    src: a96c2acd4f85
+    text: Конфигурация файлы.
+  examples/0/title:
+    src: d3265eeb073b
+    text: Жаңа сессия
+  examples/0/explanation:
+    src: 9b2cae525e54
+    text: ops атты сессия жасайды.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Тізім
+  examples/1/explanation:
+    src: 5486061a91e4
+    text: Сессияларды тізімдейді.
+  examples/2/title:
+    src: 6b378cf02d34
+    text: Қосылу
+  examples/2/explanation:
+    src: 01319f506579
+    text: ops сессиясына қосылады.

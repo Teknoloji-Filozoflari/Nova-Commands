@@ -11,3 +11,33 @@ strings:
   description:
     src: '884347748456'
     text: DNS жазбаларын (A, AAAA, MX, TXT және т.б.) сұрайды. Желі ақауларын жоюдың негізгі құралы.
+  flags/0/meaning:
+    src: ffa085eb1fd6
+    text: Қысқа түрдегі жауаптар.
+  flags/1/meaning:
+    src: 021a981bbf19
+    text: Сұрау түрі.
+  examples/0/title:
+    src: c541de2a910d
+    text: A жазбасы
+  examples/0/explanation:
+    src: 319c0cee8534
+    text: A жауаптарын қысқаша көрсетеді.
+  examples/1/title:
+    src: dbdc6cc80240
+    text: MX
+  examples/1/explanation:
+    src: 93f60673e2b4
+    text: Пошта алмастырғыш (MX) жазбалары.
+  examples/2/title:
+    src: a873a9ceb8f2
+    text: Басқа резолвер
+  examples/2/explanation:
+    src: e64d37219f1e
+    text: Cloudflare DNS арқылы сұрау.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/3/explanation:
+    src: fe547abbd930
+    text: Доменнің DNS жазбаларын іздейді.

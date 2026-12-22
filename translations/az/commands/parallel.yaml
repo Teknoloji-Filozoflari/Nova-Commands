@@ -12,3 +12,33 @@ strings:
     src: 6685c145c465
     text: GNU parallel siyahının hər elementi üçün əmri eyni anda bir neçə nüvədə işə salır. Daha güclü
       xargs.
+  flags/0/meaning:
+    src: 801121f2dcc1
+    text: Eyni anda neçə işin icra olunacağı.
+  flags/1/meaning:
+    src: 2fa8a733b655
+    text: Əmrləri işə salmadan çap edir.
+  flags/2/meaning:
+    src: 935e8c514769
+    text: İrəliləyiş zolağını göstərir.
+  flags/3/meaning:
+    src: b4907789dcc2
+    text: Çıxışı giriş sırası ilə saxlayır.
+  examples/0/title:
+    src: 91aceff6dce1
+    text: Əvvəlcə sınaq rejimi
+  examples/0/explanation:
+    src: 8d8a3271afee
+    text: Heç nəyi dəyişmədən hər .log üçün gzip əmrini çap edir.
+  examples/1/title:
+    src: 7f1aa2d83322
+    text: 4 işlə sıxmaq
+  examples/1/explanation:
+    src: 8bb62bedd4be
+    text: Faylları dörd-dörd sıxır və irəliləyişi göstərir.
+  examples/2/title:
+    src: 760d27fad33e
+    text: Siyahıdan oxumaq
+  examples/2/explanation:
+    src: 7d0a60e05f84
+    text: Hər sətri {} yerinə qoyur və eyni anda 8 endirmə işə salır.

@@ -12,3 +12,9 @@ strings:
     src: 4749b9220e88
     text: pmset ukyny, gibernasiýany we energiýa profillerini dolandyrýar. Ýazmak sudo talap edýär; nädogry
       sazlamalar noutbuk batareýasyna we serweriň elýeterliligine täsir edýär.
+  examples/0/title:
+    src: 7709983b8093
+    text: Energiýa sazlamalaryny görkez
+  examples/0/explanation:
+    src: 183c4165fc47
+    text: Häzirki energiýa dolandyryş sazlamalaryny görkezýär.

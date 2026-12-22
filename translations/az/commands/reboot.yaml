@@ -12,3 +12,21 @@ strings:
     src: 51ba3024a7df
     text: Maşını dərhal yenidən başladır. Uzaq serverdə əvvəlcə işləyən tapşırıqları və SSH girişini nəzərə
       alın.
+  examples/0/title:
+    src: c0e25167ab34
+    text: Yenidən başlat
+  examples/0/explanation:
+    src: 81bee1afc586
+    text: Dərhal yenidən başladır.
+  examples/1/title:
+    src: 58e4ba80e587
+    text: systemd ilə
+  examples/1/explanation:
+    src: 07e6b543f86e
+    text: Eyni işi systemctl vasitəsilə görür.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: a7f9eff6bfb3
+    text: Windows-u yenidən başladır.

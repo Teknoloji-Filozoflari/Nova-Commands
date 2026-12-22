@@ -12,3 +12,18 @@ strings:
     src: 6ce9536e1296
     text: robocopy предназначен для больших копирований с учётом атрибутов. Не псевдоним rsync. Неверная
       цель /MIR может удалить файлы — будьте осторожны.
+  flags/0/meaning:
+    src: 995bf9ee9454
+    text: Подкаталоги, включая пустые.
+  flags/1/meaning:
+    src: 7ccd4dbd6e9e
+    text: Зеркалирование (удаляет лишнее — опасно).
+  flags/2/meaning:
+    src: ba1387c7d53f
+    text: Только список, без копирования (пробный запуск).
+  examples/0/title:
+    src: 9bfa8bd0cfb0
+    text: Пробный запуск
+  examples/0/explanation:
+    src: dcf0917ecb07
+    text: Выводит, что было бы скопировано; ничего не записывает.

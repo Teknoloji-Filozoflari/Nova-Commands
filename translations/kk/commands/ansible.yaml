@@ -12,3 +12,15 @@ strings:
     src: 1b764e670587
     text: SSH/WinRM арқылы конфигурацияны автоматтандыру. Playbook-тарды іске қосу қашықтағы жүйелерді
       өзгертеді — мысалдар нұсқа/inventory-ге арналған. `ansible-playbook` бөлек бинарлық файл болуы мүмкін.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: a5f277148af1
+    text: Ansible нұсқасы мен жолдары.
+  examples/1/title:
+    src: 8dd93e2df429
+    text: Inventory тізімі
+  examples/1/explanation:
+    src: ca3a836f5570
+    text: Бапталған inventory-ді JSON түрінде тізімдейді.

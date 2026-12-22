@@ -12,3 +12,27 @@ strings:
     src: 286d8072ecbf
     text: Ubuntu-da giňden ýaýran ýönekeý firewall interfeýsi. Nädogry sazlanan enable/default sizi daşarda
       galdyryp biler; ilki status-y barlaň.
+  flags/0/meaning:
+    src: ab20b3771fbf
+    text: Ýagdaý (subbuýruk).
+  flags/1/meaning:
+    src: 77be12214898
+    text: Firewall-y işjeňleşdir.
+  flags/2/meaning:
+    src: 290c1b2fc754
+    text: Gadagan etme düzgüni.
+  flags/3/meaning:
+    src: b4b9f08cc45f
+    text: Rugsat berme düzgüni.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Ýagdaý
+  examples/0/explanation:
+    src: 0499f495d4cc
+    text: Işjeň düzgünleri we deslapky sazlamalary görkezýär.
+  examples/1/title:
+    src: 9622fcf584ae
+    text: Programma profilleri
+  examples/1/explanation:
+    src: d1a717f1351d
+    text: Belli programma profilleri.

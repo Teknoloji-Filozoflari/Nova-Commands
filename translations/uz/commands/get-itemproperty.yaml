@@ -13,3 +13,9 @@ strings:
     text: Get-ItemProperty provayder xususiyatlarini oʻqiydi; Windows’da koʻpincha reyestr qiymatlari
       uchun ishlatiladi. Yozish Set-ItemProperty bilan amalga oshiriladi — notoʻgʻri kalitlar tizimni
       buzishi mumkin.
+  examples/0/title:
+    src: 482855421e1a
+    text: Reestr qiymatini oʻqish
+  examples/0/explanation:
+    src: e2404b2e35b7
+    text: Reestrdan mahsulot nomini oʻqiydi (faqat oʻqish).

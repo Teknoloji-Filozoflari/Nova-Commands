@@ -11,3 +11,42 @@ strings:
   description:
     src: 3df98153cb82
     text: Fayllarni oʻchiradi. Kataloglar uchun -r kerak. Savat (trash) yoʻq — ehtiyot boʻling.
+  flags/0/meaning:
+    src: 7faf536308c4
+    text: Kataloglarni ichidagilari bilan oʻchirish.
+  flags/1/meaning:
+    src: 21a657a8f46b
+    text: Hech qachon soʻramaslik; mavjud boʻlmagan fayllarni eʼtiborsiz qoldirish.
+  flags/2/meaning:
+    src: a3a106a3b146
+    text: Har bir oʻchirishdan oldin soʻrash.
+  flags/3/meaning:
+    src: 7d6f5b4f0f2a
+    text: Koʻp faylni oʻchirishdan oldin bir marta soʻrash.
+  examples/0/title:
+    src: 2d3d355b4aae
+    text: Faylni oʻchirish
+  examples/0/output_note:
+    src: 5db377871723
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. Fayl savatga tushmaydi va butunlay yoʻqoladi.'
+  examples/0/explanation:
+    src: 6369d1abcfe3
+    text: Bitta faylni oʻchiradi.
+  examples/0/warnings/0:
+    src: 6b272ff54c6f
+    text: Savat yoʻq; oʻchirilgan fayllarni odatda tiklab boʻlmaydi.
+  examples/1/title:
+    src: 03d5b2a04a98
+    text: Katalogni oʻchirish (ehtiyot boʻling)
+  examples/1/explanation:
+    src: a6926e03976b
+    text: Soʻrab turib rekursiv oʻchiradi. -rf dan oldin ikki marta oʻylang.
+  examples/1/warnings/0:
+    src: 5cff821a1658
+    text: Rekursiv oʻchirishni qaytarib boʻlmaydi; `-rf` ni ishlatishdan oldin yoʻlni qayta tekshiring.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: 0786817e9f02
+    text: -WhatIf nima oʻchirilishini koʻrsatadi; ishonch hosil qilganingizda uni olib tashlang.

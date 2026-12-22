@@ -13,3 +13,27 @@ strings:
     text: Игровой движок с открытым исходным кодом. CLI для экспорта и скриптов в headless-режиме; GUI
       редактора отдельно. Unity здесь не включён — официальный CLI Unity Editor зависит от окружения и
       лицензии.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 3c12119addb8
+    text: Версия Godot.
+  examples/1/title:
+    src: ee5753729173
+    text: Справка
+  examples/1/explanation:
+    src: db1e7406285e
+    text: Сводка по CLI.
+  examples/2/title:
+    src: cf4ccc7e99d9
+    text: Скрипт в headless-режиме
+  examples/2/explanation:
+    src: aa1700c600de
+    text: Запускает скрипт.
+  examples/3/title:
+    src: 04c1818a9c04
+    text: Экспорт
+  examples/3/explanation:
+    src: 442c6603c742
+    text: Релизный экспорт (нужен пресет).

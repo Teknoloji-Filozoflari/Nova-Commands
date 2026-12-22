@@ -11,3 +11,27 @@ strings:
   description:
     src: aa6797e4d0ab
     text: Pes derejeli hasap döretmek. Debian/Ubuntu-da köplenç adduser saýlanýar.
+  flags/0/meaning:
+    src: 010d1fdf9a8b
+    text: Öý bukjasyny döret.
+  flags/1/meaning:
+    src: 7898ad311d8e
+    text: Giriş shell-i.
+  flags/2/meaning:
+    src: af6f9cd7c886
+    text: Goşmaça toparlar.
+  flags/3/meaning:
+    src: ffc67ab3650b
+    text: Ulgam hasaby.
+  examples/0/title:
+    src: de5884122213
+    text: Öý bukjaly ulanyjy
+  examples/0/explanation:
+    src: 86deb16c6912
+    text: alice-i öý bukjasy bilen döredýär.
+  examples/1/title:
+    src: b7a41b8e37c7
+    text: Toparlar bilen
+  examples/1/explanation:
+    src: 94ab9464b69e
+    text: wheel/sudo üçin dalaşgär (distribusiýa bagly).

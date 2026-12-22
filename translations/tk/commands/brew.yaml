@@ -14,3 +14,39 @@ strings:
       MacPorts port aýratyn ýazgydyr. Formula bilen cask arasyndaky tapawuda üns beriň; softwareupdate
       arkaly OS täzelemeleri bilen garyşdyrmaň. Arch ulgamlarynda ulgam paket dolandyryjysy hökmünde pacman-y
       saýlaň.
+  flags/0/meaning:
+    src: a3d92ce9976c
+    text: formula/cask gurnamak.
+  flags/1/meaning:
+    src: 7f250c0f3103
+    text: Aýyrmak.
+  flags/2/meaning:
+    src: 91b4cf314557
+    text: brew-i we formula indekslerini täzelemek.
+  flags/3/meaning:
+    src: 96694bfb3014
+    text: Gurnalan formulalary täze wersiýa geçirmek.
+  flags/4/meaning:
+    src: 641a32e59674
+    text: Gözlemek.
+  flags/5/meaning:
+    src: 4aeedf1e1234
+    text: Paket maglumaty.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Gözleg
+  examples/0/explanation:
+    src: 812c80fdf958
+    text: ripgrep üçin formulalarda/cask-larda gözleýär.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Maglumat
+  examples/1/explanation:
+    src: 5fb5cfee6182
+    text: git formulasynyň jikme-jikliklerini görkezýär.
+  examples/2/title:
+    src: 953c3451768b
+    text: Indeksleri täzelemek
+  examples/2/explanation:
+    src: 810a4dff8a99
+    text: Homebrew-y we formula kesgitlemelerini täzeleýär (paketleri täze wersiýa geçirmeýär).

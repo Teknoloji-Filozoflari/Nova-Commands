@@ -12,3 +12,27 @@ strings:
     src: 286d8072ecbf
     text: Простой интерфейс файрвола, распространённый в Ubuntu. Неверные enable/default могут закрыть
       вам доступ; сначала проверьте status.
+  flags/0/meaning:
+    src: ab20b3771fbf
+    text: Статус (подкоманда).
+  flags/1/meaning:
+    src: 77be12214898
+    text: Включить файрвол.
+  flags/2/meaning:
+    src: 290c1b2fc754
+    text: Запрещающее правило.
+  flags/3/meaning:
+    src: b4b9f08cc45f
+    text: Разрешающее правило.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Статус
+  examples/0/explanation:
+    src: 0499f495d4cc
+    text: Показывает активные правила и политики по умолчанию.
+  examples/1/title:
+    src: 9622fcf584ae
+    text: Профили приложений
+  examples/1/explanation:
+    src: d1a717f1351d
+    text: Известные профили приложений.

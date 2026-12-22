@@ -11,3 +11,21 @@ strings:
   description:
     src: 4fc9a8f327ed
     text: GPT/MBR bölmələrini siyahıya salır/redaktə edir. Səhv cihazı seçmək məlumatları məhv edir.
+  flags/0/meaning:
+    src: '207824128356'
+    text: Bölmələri siyahıla.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Siyahı
+  examples/0/explanation:
+    src: 2794c0b31efe
+    text: Disk/bölmə xülasəsi (oxuma).
+  examples/1/title:
+    src: 4cdc0bbff463
+    text: İnteraktiv
+  examples/1/explanation:
+    src: 03c651c10f07
+    text: Səhv cihaz = məlumat itkisi; əvvəlcə -l ilə təsdiqləyin.
+  examples/1/warnings/0:
+    src: 5dd0b25cc61b
+    text: Səhv cihaz məlumatları həmişəlik məhv edir; əvvəlcə `fdisk -l` / `lsblk` ilə təsdiqləyin.

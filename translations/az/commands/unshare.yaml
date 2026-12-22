@@ -12,3 +12,30 @@ strings:
     src: 8ff082c412f6
     text: 'Konteynerlərin tikinti bloku: əmri öz şəbəkə, PID və ya mount görünüşü ilə icra edir. Konteynerlərin
       necə işlədiyini öyrənmək üçün əladır.'
+  flags/0/meaning:
+    src: 583a3a831f4b
+    text: Cari istifadəçini daxildə root-a uyğunlaşdır.
+  flags/1/meaning:
+    src: 811201581e01
+    text: Yeni şəbəkə namespace-i.
+  flags/2/meaning:
+    src: 29cca4a31448
+    text: Yeni PID namespace-i.
+  flags/3/meaning:
+    src: f27255a10b0e
+    text: Proqramı işlətməzdən əvvəl fork et (-p ilə lazımdır).
+  flags/4/meaning:
+    src: 807faa32c075
+    text: Yeni mount namespace-i.
+  examples/0/title:
+    src: 9a34cbf25b4b
+    text: Şəbəkəsiz shell
+  examples/0/explanation:
+    src: 2a891ad5e19c
+    text: Bu shell-də yalnız lo interfeysi var; internet yoxdur.
+  examples/1/title:
+    src: 9ab9d5b6b23b
+    text: Öz PID dünyası
+  examples/1/explanation:
+    src: cd4858599485
+    text: Daxildə ps bash-ı PID 1 kimi göstərir.

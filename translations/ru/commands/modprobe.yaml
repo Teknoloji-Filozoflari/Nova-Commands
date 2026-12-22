@@ -11,3 +11,27 @@ strings:
   description:
     src: 3f641acac24f
     text: Загружает модули ядра, например драйверы, вместе с их зависимостями; -r выгружает их.
+  flags/0/meaning:
+    src: ece56757bac2
+    text: Выгрузить модуль.
+  flags/1/meaning:
+    src: 38d79447a94d
+    text: Показать, ничего не выполняя.
+  examples/0/title:
+    src: 51e2e23030bd
+    text: Загрузить модуль
+  examples/0/explanation:
+    src: b0b16d1ddf85
+    text: Загружает модуль loop.
+  examples/1/title:
+    src: 674ad63bf099
+    text: Выгрузить модуль
+  examples/1/explanation:
+    src: 22b7bb80f4b1
+    text: Выгружает модуль системного динамика (PC speaker).
+  examples/2/title:
+    src: 5848852eb31d
+    text: Пробный запуск
+  examples/2/explanation:
+    src: 241770b4c20f
+    text: Показывает, что было бы загружено, ничего не загружая.

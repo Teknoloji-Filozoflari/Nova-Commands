@@ -12,3 +12,36 @@ strings:
     src: 2923c6013e05
     text: Берілген атаудағы барлық процестерге сигнал жібереді. PID іздеудің қажеті жоқ, бірақ сол атаудағының
       бәріне әсер етеді.
+  flags/0/meaning:
+    src: 8476796482ea
+    text: Әр процесс алдында сұрау.
+  flags/1/meaning:
+    src: 2235b0461a58
+    text: Жіберілетін сигнал.
+  flags/2/meaning:
+    src: 4b81753c0acb
+    text: Тек осы пайдаланушының процестері.
+  examples/0/title:
+    src: 5eb661f9a062
+    text: Атау бойынша жабу
+  examples/0/explanation:
+    src: 3a77e7c83f77
+    text: Барлық firefox процестеріне аяқтау сигналын жібереді.
+  examples/1/title:
+    src: 9e06811f683d
+    text: Алдымен сұрау
+  examples/1/explanation:
+    src: f8b2ecafcf70
+    text: Әр python3 процесі алдында сұрайды.
+  examples/2/title:
+    src: 4514469086cc
+    text: Мәжбүрлеп тоқтату
+  examples/2/explanation:
+    src: e7486ed55031
+    text: Жауап бермейтін процесті мәжбүрлеп тоқтатады; сақталмаған деректер жоғалады.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: 7f27c2ab68cc
+    text: Процестерді атауы бойынша тоқтатады.

@@ -11,3 +11,21 @@ strings:
   description:
     src: d21886b96df9
     text: Ruby gem-lərini quraşdırır/siyahıya salır. Layihə asılılıqları üçün bundle-a üstünlük verin.
+  examples/0/title:
+    src: 73e757115fd2
+    text: Siyahı
+  examples/0/explanation:
+    src: 4cc995128254
+    text: Quraşdırılmış gem-lər.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdır
+  examples/1/explanation:
+    src: 81af878a03a1
+    text: Gem quraşdırır.
+  examples/2/title:
+    src: b7cb33243056
+    text: Mühit
+  examples/2/explanation:
+    src: dcc158451500
+    text: RubyGems mühiti.

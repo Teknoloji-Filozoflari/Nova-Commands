@@ -11,3 +11,27 @@ strings:
   description:
     src: 9849b4bc5e18
     text: Mənbə ağacından native qurma faylları (Ninja/Make) yaradır. Konfiqurasiya və qurma ayrı mərhələlərdir.
+  flags/0/meaning:
+    src: 60260427ff81
+    text: Mənbə qovluğu.
+  flags/1/meaning:
+    src: b5d2c573f296
+    text: Yığım qovluğu.
+  flags/2/meaning:
+    src: ea292da40e9b
+    text: Konfiqurasiya olunmuş qovluğu yığ.
+  flags/3/meaning:
+    src: e8c6bb26cc6b
+    text: Generator (Ninja, Unix Makefiles…).
+  examples/0/title:
+    src: bb19b513bee4
+    text: Konfiqurasiya et
+  examples/0/explanation:
+    src: c7099e148f66
+    text: Mənbəni Ninja ilə build/ içinə konfiqurasiya edir.
+  examples/1/title:
+    src: 035abc7d536f
+    text: Yığ
+  examples/1/explanation:
+    src: 6ebe360f3040
+    text: Konfiqurasiya olunmuş ağacı paralel yığır.

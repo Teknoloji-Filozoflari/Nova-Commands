@@ -12,3 +12,30 @@ strings:
     src: 51a62cb8a99c
     text: Arch айналарының күйін алады, ел, протокол және жылдамдық бойынша сүзеді және нәтижені mirrorlist-ке
       жаза алады.
+  flags/0/meaning:
+    src: 6ecae609002d
+    text: Ел бойынша сүзу.
+  flags/1/meaning:
+    src: 0bd98a29078e
+    text: Ең соңғы синхрондалған N айна.
+  flags/2/meaning:
+    src: 04f6232cbc84
+    text: Тек HTTPS.
+  flags/3/meaning:
+    src: 0a6ade0803c1
+    text: Жүктеп алу жылдамдығы бойынша сұрыптау.
+  flags/4/meaning:
+    src: 1c143632e2fb
+    text: Нәтижені файлға жазу.
+  examples/0/title:
+    src: 149f3429e914
+    text: Алдын ала қарау
+  examples/0/explanation:
+    src: 4a6b5d278038
+    text: Таңдалған айналарды шығарады; ешбір файлды өзгертпейді.
+  examples/1/title:
+    src: 81447755474b
+    text: Сақтау
+  examples/1/explanation:
+    src: 32241e10573e
+    text: mirrorlist-ті қайта жазады; алдымен оның сақтық көшірмесін жасаңыз.

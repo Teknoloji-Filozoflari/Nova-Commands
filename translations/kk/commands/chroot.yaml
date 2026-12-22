@@ -12,3 +12,18 @@ strings:
     src: 4a04e28bee01
     text: Каталогты / ретінде көретін shell іске қосады. Бұзылған жүйені live USB-ден жөндеу үшін қолданылады,
       мысалы, жүктеушіні қайта орнату.
+  flags/0/meaning:
+    src: ca58d25a379c
+    text: Команданы USER:GROUP ретінде іске қосу.
+  examples/0/title:
+    src: f13e51c48663
+    text: Құтқару shell-і
+  examples/0/explanation:
+    src: 2875a0b5e7ab
+    text: /mnt-ке тіркелген жүйенің ішінде shell ашады; exit арқылы шығыңыз.
+  examples/1/title:
+    src: 4d4952e2b5c0
+    text: Жалғыз команда
+  examples/1/explanation:
+    src: 85f11f7ad344
+    text: Тіркелген жүйенің қай дистрибутив екенін көрсетеді.

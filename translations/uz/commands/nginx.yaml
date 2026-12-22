@@ -12,3 +12,24 @@ strings:
     src: e0c34524948a
     text: Yuqori unumdor veb-server va teskari proksi. Konfiguratsiyani tekshirish (-t) xavfsiz; qayta
       yuklash xizmatlar menejeri orqali amalga oshiriladi.
+  flags/0/meaning:
+    src: a9a58b397585
+    text: Konfiguratsiyani tekshirish.
+  flags/1/meaning:
+    src: 8f62ec7a841d
+    text: Konfiguratsiyani tekshirish va chiqarish.
+  flags/2/meaning:
+    src: 755d6580c59c
+    text: Signal yuborish (reload/stop).
+  examples/0/title:
+    src: 2dd7848a4163
+    text: Konfiguratsiya testi
+  examples/0/explanation:
+    src: c3a7218ba1f7
+    text: Konfiguratsiya sintaksisini tekshiradi (yozmaydi).
+  examples/1/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/1/explanation:
+    src: 09e0b1df7f3f
+    text: nginx versiyasi.

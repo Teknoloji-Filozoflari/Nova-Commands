@@ -12,3 +12,27 @@ strings:
     src: f3f15d1d6ad0
     text: Papkalarni hajmi boʻyicha saralaydi; strelka tugmalari bilan koʻrib chiqing va d bilan oʻchiring.
       Diskni nima toʻldirayotganini topishning eng tezkor yoʻli.
+  flags/0/meaning:
+    src: a7b40fb78924
+    text: Bitta fayl tizimida qolish.
+  flags/1/meaning:
+    src: edad0e9566d4
+    text: Faqat oʻqish (oʻchirish oʻchirib qoʻyiladi).
+  examples/0/title:
+    src: cf2a784b4781
+    text: Uy katalogini skanerlash
+  examples/0/explanation:
+    src: cace4bfd433a
+    text: Uy papkangizda nima joy egallayotganini koʻrsatadi.
+  examples/1/title:
+    src: 10cd31cffbde
+    text: Tizimni skanerlash
+  examples/1/explanation:
+    src: 5443c718733b
+    text: Ildiz fayl tizimini boshqa ulanish nuqtalariga oʻtmasdan skanerlaydi.
+  examples/2/title:
+    src: f3f17989bb05
+    text: Faqat oʻqish
+  examples/2/explanation:
+    src: 8084e23da866
+    text: Oʻchirish oʻchirib qoʻyilgan holda skanerlaydi.

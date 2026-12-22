@@ -12,3 +12,33 @@ strings:
     src: bf7fe925d88c
     text: Interaktiw shell we skript interpretatory. Içki buýruklar (cd, umask, …) bash-yň içinde işleýär;
       PATH gözlegi içki buýruklary sanamazdan bash binar faýlyny tapyp biler.
+  flags/0/meaning:
+    src: 97c2768729ab
+    text: Login shell hökmünde başlamak.
+  flags/1/meaning:
+    src: 60cbf2a235bf
+    text: Buýruklary setirden işletmek.
+  flags/2/meaning:
+    src: 0f2a9a4b1e3c
+    text: Interaktiw shell-lerde ~/.bashrc faýlyny okamazlyk.
+  flags/3/meaning:
+    src: 815ba137656e
+    text: POSIX režimine laýyk gelmek.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 0defe26cf70a
+    text: Gurnalan bash wersiýasy.
+  examples/1/title:
+    src: 204d36c35627
+    text: Buýruk setiri
+  examples/1/explanation:
+    src: 5e2bfd419d15
+    text: Bir gezeklik bash-da simwoliki umask-y çap edýär.
+  examples/2/title:
+    src: 08ef5ecebc70
+    text: Login shell
+  examples/2/explanation:
+    src: eb27fffc9254
+    text: Login shell hökmünde profil faýllaryny okaýar.

@@ -11,3 +11,15 @@ strings:
   description:
     src: 7755068352e6
     text: Выводит время работы, число пользователей и средние значения нагрузки.
+  examples/0/title:
+    src: 9b94bcc286f5
+    text: Время работы
+  examples/0/explanation:
+    src: 788dce50c000
+    text: Сколько времени работает система.
+  examples/1/title:
+    src: 5c82ec1ee5da
+    text: Понятным языком (Linux)
+  examples/1/explanation:
+    src: a0d320dcb50f
+    text: Сообщает простыми словами, сколько времени работает машина.

@@ -11,3 +11,42 @@ strings:
   description:
     src: c011d384b452
     text: Передаёт вывод find/grep другим командам пакетами. Предпочтительно -0 с разделителями NUL.
+  flags/0/meaning:
+    src: cc86d30c2c9d
+    text: Разделитель NUL.
+  flags/1/meaning:
+    src: 2fc587ee4e48
+    text: Макс. число аргументов на команду.
+  flags/2/meaning:
+    src: dc3fe9e714fb
+    text: Спрашивать перед выполнением.
+  examples/0/title:
+    src: 36190434828b
+    text: Найти + удалить (осторожно)
+  examples/0/output_note:
+    src: b4c38d34ba10
+    text: 'Нет вывода: при успехе команда ничего не выводит. Подходящие файлы .tmp удаляются.'
+  examples/0/explanation:
+    src: 118970e8a0c4
+    text: Удаление, безопасное к NUL; сначала проверьте с -print.
+  examples/1/title:
+    src: d18926448e96
+    text: Вывод строк через echo
+  examples/1/explanation:
+    src: ac193f31d92b
+    text: Один аргумент на вызов.
+  examples/2/title:
+    src: deabec0b2ae4
+    text: Параллельный запуск
+  examples/2/output_note:
+    src: a2d6497088a4
+    text: 'Нет вывода: при успехе команда ничего не выводит. Уменьшенные копии записываются в small/.'
+  examples/2/explanation:
+    src: f77eb3ee1309
+    text: Передаёт каждый файл отдельному convert, по 4 одновременно. {} — место для имени.
+  examples/3/title:
+    src: c4bfb758c374
+    text: Показать, что будет запущено
+  examples/3/explanation:
+    src: 52c716572071
+    text: -t сначала выводит каждую команду; echo делает это пробным запуском, ничего не удаляется.

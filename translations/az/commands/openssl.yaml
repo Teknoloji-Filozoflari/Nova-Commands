@@ -12,3 +12,51 @@ strings:
     src: 65fcd1028ddd
     text: Sertifikatların yoxlanılması, digest-lər, açar generasiyası və TLS klient testləri. Səhv istifadə
       edilən enc məlumatlara girişinizi itirməyinizə səbəb ola bilər.
+  flags/0/meaning:
+    src: 5a7854ad440b
+    text: OpenSSL versiyası (alt əmr).
+  flags/1/meaning:
+    src: c1b4a04744d7
+    text: Sertifikat əməliyyatları (alt əmr).
+  flags/2/meaning:
+    src: b3cf59adb4c2
+    text: Digest / HMAC (alt əmr).
+  flags/3/meaning:
+    src: efdbe537c1cd
+    text: TLS klient testi (alt əmr).
+  flags/4/meaning:
+    src: 491d5532b0c5
+    text: 'x509: sertifikatın kodlaşdırılmış formasını çıxarmır.'
+  flags/5/meaning:
+    src: ffb1f789cc2e
+    text: 'x509: notBefore/notAfter çap edir.'
+  flags/6/meaning:
+    src: 5b79dbdc39f3
+    text: 's_client: host:port ünvanı.'
+  flags/7/meaning:
+    src: 6c4e206e95d2
+    text: 's_client: SNI adı.'
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: d95cdf2a57a4
+    text: Quraşdırılmış OpenSSL versiyası.
+  examples/1/title:
+    src: d48b98460b53
+    text: Sertifikatı göstərmək
+  examples/1/explanation:
+    src: dc8c56e81ee0
+    text: PEM sertifikatından subyekt və tarixlər.
+  examples/2/title:
+    src: 079bbb9c6d90
+    text: SHA-256
+  examples/2/explanation:
+    src: 45feb3659c84
+    text: Faylın heşi (digest).
+  examples/3/title:
+    src: 3a1377b097e9
+    text: TLS əl sıxma (handshake)
+  examples/3/explanation:
+    src: fcddd804092b
+    text: Uzaq TLS zəncirini göstərir (şəbəkə). Sertifikat zənciri + Verify return code gözlənilir.

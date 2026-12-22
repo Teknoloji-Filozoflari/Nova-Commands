@@ -11,3 +11,21 @@ strings:
   description:
     src: d06d7ae75cf1
     text: Ajratilgan maydonlar yoki belgilar oraligʻini tanlaydi.
+  flags/0/meaning:
+    src: 9f2621c5e842
+    text: Maydon ajratuvchisini belgilash.
+  flags/1/meaning:
+    src: 98d66adee7b0
+    text: Faqat shu maydonlarni tanlash.
+  examples/0/title:
+    src: fa1629448e84
+    text: Birinchi CSV ustuni
+  examples/0/explanation:
+    src: 77f5e59274d6
+    text: Vergul bilan ajratilgan birinchi maydonni oladi.
+  examples/1/title:
+    src: c82f16bcdec0
+    text: Belgilar oraligʻini olish
+  examples/1/explanation:
+    src: f42f1ecbaa5e
+    text: Har bir qatorning dastlabki 10 ta belgisini qoldiradi (bu yerda sana).

@@ -12,3 +12,9 @@ strings:
     src: c23ad8146795
     text: xcrun таңдалған Developer каталогы ішіндегі құралдарды табады немесе іске қосады (мысалы, xcrun
       simctl). xcode-select-пен бірге қолданылады.
+  examples/0/title:
+    src: 640757fc5e81
+    text: clang жолын табу
+  examples/0/explanation:
+    src: 847b5a7f94bb
+    text: Белсенді toolchain-нен clang жолын шығарады.

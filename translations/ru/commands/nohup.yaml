@@ -12,3 +12,15 @@ strings:
     src: c26e4650e597
     text: Команда продолжает работать, даже если SSH-соединение оборвалось или терминал закрыт. По умолчанию
       вывод пишется в nohup.out.
+  examples/0/title:
+    src: 53ce4f3f11b5
+    text: Работа в фоне
+  examples/0/explanation:
+    src: 27f57544bcba
+    text: Команда выполняется в фоне и продолжает работать после выхода из системы.
+  examples/1/title:
+    src: fec3572d939a
+    text: Перенаправить вывод
+  examples/1/explanation:
+    src: 8a0335df9928
+    text: Записывает весь вывод в sunucu.log.

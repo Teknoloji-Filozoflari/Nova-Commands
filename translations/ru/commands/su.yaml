@@ -12,3 +12,27 @@ strings:
     src: 2724423f6747
     text: Меняет эффективные UID/GID. В современных системах для интерактивной работы от root предпочтительнее
       sudo; su - создаёт окружение входа. Не открывайте root-оболочки без необходимости.
+  flags/0/meaning:
+    src: de0688318f22
+    text: Сделать оболочку login-оболочкой.
+  flags/1/meaning:
+    src: 1ae0313c8058
+    text: Сохранить окружение.
+  flags/2/meaning:
+    src: a939ea9ec11a
+    text: Указать основную группу.
+  examples/0/title:
+    src: 22df2f04ef1c
+    text: Вход под root
+  examples/0/explanation:
+    src: a82abb22fee5
+    text: Login-оболочка root (запрашивает пароль).
+  examples/0/warnings/0:
+    src: c6844ba921a8
+    text: Сеанс root может повлиять на всю систему; выйдите, когда закончите.
+  examples/1/title:
+    src: 44248b3c8c17
+    text: Пользователь
+  examples/1/explanation:
+    src: f6668242a730
+    text: Окружение входа пользователя alice.

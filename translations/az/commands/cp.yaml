@@ -11,3 +11,39 @@ strings:
   description:
     src: dbaeb708da08
     text: Mənbələri hədəfə kopyalayır. Qovluqlar üçün adətən -r/-R lazımdır.
+  flags/0/meaning:
+    src: c791b96693e6
+    text: Qovluqları rekursiv kopyala.
+  flags/1/meaning:
+    src: 4b4ed95ee655
+    text: Üzərinə yazmazdan əvvəl soruş.
+  flags/2/meaning:
+    src: 6e6f9b856add
+    text: Arxiv rejimi (atributları qoru, rekursiv).
+  flags/3/meaning:
+    src: 37f65fb2ee0c
+    text: Nə edildiyini izah et.
+  examples/0/title:
+    src: 332c88c8e0be
+    text: Faylı kopyala
+  examples/0/output_note:
+    src: 3068fc33e2be
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. notes.bak yaradılır.'
+  examples/0/explanation:
+    src: 62800bf3dad4
+    text: notes.txt-ni notes.bak-a kopyalayır.
+  examples/1/title:
+    src: f61b02e3ac02
+    text: Qovluğu kopyala
+  examples/1/output_note:
+    src: ff2466869ec6
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. project-backup/ qovluğu yaradılır.'
+  examples/1/explanation:
+    src: 20fe1beb2c38
+    text: Qovluğu atributlarını qoruyaraq kopyalayır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: b60d34a5da3e
+    text: Faylı yedek içinə kopyalayır; qovluqlar üçün -Recurse əlavə edin.

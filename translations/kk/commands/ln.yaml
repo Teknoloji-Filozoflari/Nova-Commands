@@ -11,3 +11,33 @@ strings:
   description:
     src: 9301df7b002a
     text: Әдепкі бойынша қатты сілтеме жасалады; символдық сілтеме үшін -s қолданыңыз.
+  flags/0/meaning:
+    src: 26feeaf1af29
+    text: Қатты сілтемелердің орнына символдық сілтемелер жасау.
+  flags/1/meaning:
+    src: 7d7ac23b3a6a
+    text: Бар мақсатты файлдарды жою.
+  flags/2/meaning:
+    src: f469b25d7417
+    text: Әр байланыстырылған файлдың атауын шығару.
+  examples/0/title:
+    src: 92ea6ada39a5
+    text: Символдық сілтеме
+  examples/0/output_note:
+    src: ee6b79e88a58
+    text: 'Шығыс жоқ: сәтті болғанда үнсіз қалады. ~/bin/python сілтемесі жасалады; ls -l арқылы тексеріңіз.'
+  examples/0/explanation:
+    src: 1a3e92612955
+    text: python атты символдық сілтеме жасайды.
+  examples/1/title:
+    src: 322b3319eb6b
+    text: Сілтеме қайда көрсететінін көру
+  examples/1/explanation:
+    src: 6dfa32e29f9b
+    text: Символдық сілтеменің мақсатын көрсеткіден кейін көрсетеді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 9c9630d5f2e8
+    text: Символдық сілтеме жасайды (әкімші құқығы немесе Developer Mode қажет).

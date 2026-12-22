@@ -12,3 +12,21 @@ strings:
     src: 9938b1ee726f
     text: Заманауи MongoDB интерактивті shell-і. Ескі mongo shell бөлек/қолданыстан шыққан. Құпиясөздерді
       argv-ге жазбаңыз.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Нұсқа.
+  examples/1/title:
+    src: ee5753729173
+    text: Анықтама
+  examples/1/explanation:
+    src: ca4d6e77e18d
+    text: Анықтама.
+  examples/2/title:
+    src: 9a898ebc820b
+    text: Eval (өрнекті орындау)
+  examples/2/explanation:
+    src: 557458fa0557
+    text: Ping командасы (URI қажет).

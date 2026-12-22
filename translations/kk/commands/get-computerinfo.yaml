@@ -12,3 +12,9 @@ strings:
     src: adc3b673b159
     text: Get-ComputerInfo ОЖ, BIOS және жабдық туралы жиынтықты бір объектіге біріктіреді. Түгендеу үшін
       Windows Server мен клиентте пайдалы. uname/hostnamectl бүркеншік аты емес.
+  examples/0/title:
+    src: 41b6e7e9599a
+    text: Қорытынды
+  examples/0/explanation:
+    src: aabf8d6dade7
+    text: Өнім атауын, ОЖ нұсқасын және CPU қорытындысын таңдайды.

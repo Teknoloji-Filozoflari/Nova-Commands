@@ -12,3 +12,9 @@ strings:
     src: fb0630c71139
     text: defaults tətbiq domeni parametrlərini oxuyur/yazır. Səhv yazmalar tətbiq parametrlərini pozur.
       plist yoxlaması üçün plutil ayrıca qeyddir.
+  examples/0/title:
+    src: a23f12d5516c
+    text: Domeni oxu
+  examples/0/explanation:
+    src: 87f504e5ebcf
+    text: Dock ikon ölçüsünü (varsa) oxuyur.

@@ -11,3 +11,34 @@ strings:
   description:
     src: 9301df7b002a
     text: Deslapky ýagdaýda gaty baglanyşyk; simwoliki baglanyşyk üçin -s ulanyň.
+  flags/0/meaning:
+    src: 26feeaf1af29
+    text: Gaty baglanyşyklaryň (hard link) ýerine simwolik baglanyşyklar döret.
+  flags/1/meaning:
+    src: 7d7ac23b3a6a
+    text: Bar bolan maksat faýllaryny poz.
+  flags/2/meaning:
+    src: f469b25d7417
+    text: Baglanan her faýlyň adyny görkez.
+  examples/0/title:
+    src: 92ea6ada39a5
+    text: Simwolik baglanyşyk
+  examples/0/output_note:
+    src: ee6b79e88a58
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. ~/bin/python baglanyşygy döredilýär; ls -l
+      bilen barlaň.'
+  examples/0/explanation:
+    src: 1a3e92612955
+    text: python atly symlink döredýär.
+  examples/1/title:
+    src: 322b3319eb6b
+    text: Baglanyşygyň nirä görkezýändigini gör
+  examples/1/explanation:
+    src: 6dfa32e29f9b
+    text: Simwolik baglanyşygyň nyşanasyny peýkamdan soň görkezýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 9c9630d5f2e8
+    text: Simwolik baglanyşyk döredýär (admin ýa-da Developer Mode gerek).

@@ -13,3 +13,18 @@ strings:
     text: freebsd-update FreeBSD esasy ulgamynyň (kernel/userland) binar patçlaryny dolandyrýar. pkg upgrade
       paketleri täzeleýär — bu birmeňzeş däl. fetch/show diýen ýaly diňe okaýar; install täzelemeleri
       ulanýar. systemd/apt däl.
+  flags/0/meaning:
+    src: ed2ee64427d2
+    text: Täzelemeleri al.
+  flags/1/meaning:
+    src: 30cc23593e93
+    text: Garaşýan täzelemeleri görkez.
+  flags/2/meaning:
+    src: a449350d0ec6
+    text: Alnan täzelemeleri gurna.
+  examples/0/title:
+    src: 9ff7bd421853
+    text: Garaşýanlary görkez
+  examples/0/explanation:
+    src: f66f9a067b13
+    text: Täzelemeleri alýar we garaşýan üýtgeşmeleriň başyny görkezmäge synanyşýar.

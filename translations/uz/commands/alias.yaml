@@ -12,3 +12,27 @@ strings:
     src: 14fb58e2bfae
     text: Uzun buyruqlar uchun qisqartmalar belgilaydi. Saqlanib qolishi uchun taʼrifni ~/.bashrc yoki
       ~/.zshrc fayliga qoʻshing.
+  examples/0/title:
+    src: fd64f01ae9d2
+    text: Qisqartma yaratish
+  examples/0/explanation:
+    src: bffa5f0e2157
+    text: ll yozilsa, ls -lah ishga tushadi.
+  examples/1/title:
+    src: a5c4caf89458
+    text: Aliaslar roʻyxati
+  examples/1/explanation:
+    src: f386f1376b55
+    text: Aniqlangan barcha aliaslarni koʻrsatadi.
+  examples/2/title:
+    src: 19ee2ed932c9
+    text: Doimiy qilish
+  examples/2/explanation:
+    src: 48d676d29719
+    text: Aliasni keyingi seanslar uchun saqlaydi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/3/explanation:
+    src: 4b38d7edf7de
+    text: PowerShell ichida qisqa nom belgilaydi.

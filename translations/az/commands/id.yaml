@@ -11,3 +11,15 @@ strings:
   description:
     src: a88d80ff2388
     text: Real/effektiv istifadəçi və qrup ID-lərini və əlavə qrupları çap edir.
+  examples/0/title:
+    src: b6c7870b9245
+    text: Mənim id-lərim
+  examples/0/explanation:
+    src: 05b0ef524b40
+    text: UID/GID və qruplar.
+  examples/1/title:
+    src: f53c3e9b2f49
+    text: Başqa istifadəçi
+  examples/1/explanation:
+    src: 387f21f5bf42
+    text: Başqa istifadəçinin id-lərini və qruplarını göstərir.

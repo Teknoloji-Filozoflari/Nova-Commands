@@ -12,3 +12,21 @@ strings:
     src: b53ee19edbae
     text: Skriptlarni ishga tushiradi, ichki serverni ishga tushiradi, versiyani koʻrsatadi. Veb SAPI
       alohida.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: b77befa643bc
+    text: PHP versiyasi.
+  examples/1/title:
+    src: 22d09d9195e4
+    text: Skript
+  examples/1/explanation:
+    src: aa1700c600de
+    text: Skriptni ishga tushiradi.
+  examples/2/title:
+    src: bfad468dd4db
+    text: Ishlab chiqish serveri
+  examples/2/explanation:
+    src: 85fcb99d18a4
+    text: Ichki oʻrnatilgan HTTP server.

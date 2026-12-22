@@ -12,3 +12,33 @@ strings:
     src: 864d061b3d02
     text: firewalld zonalaryny, hyzmatlaryny we portlaryny dolandyrýar. Hemişelik üýtgetmeler üçin --permanent
       we täzeden ýüklemek gerek.
+  flags/0/meaning:
+    src: 44a43e648b1d
+    text: firewalld işleýärmi.
+  flags/1/meaning:
+    src: 7f2df2d54d9d
+    text: Işjeň zonanyň gysgaça maglumaty.
+  flags/2/meaning:
+    src: 13368e3e1599
+    text: Hemişelik konfigurasiýa.
+  flags/3/meaning:
+    src: 1e1887f3e12a
+    text: Firewall düzgünlerini täzeden ýükle.
+  examples/0/title:
+    src: 2f1356751d17
+    text: Ýagdaý
+  examples/0/explanation:
+    src: 350410948f23
+    text: Işjeň bolanda running görkezýär.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Sanaw
+  examples/1/explanation:
+    src: 13b1c2dbd841
+    text: Işjeň zonanyň düzgünleri.
+  examples/2/title:
+    src: 9c6249539b0a
+    text: Port aç (runtime)
+  examples/2/explanation:
+    src: ebc736594691
+    text: Diňe runtime; reload/reboot-dan soň ýitip biler.

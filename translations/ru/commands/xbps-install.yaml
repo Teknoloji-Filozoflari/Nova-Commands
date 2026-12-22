@@ -12,3 +12,27 @@ strings:
     src: 4632def9d648
     text: xbps-install устанавливает и обновляет пакеты в системе XBPS дистрибутива Void Linux. Для запросов
       используйте xbps-query, для удаления — xbps-remove.
+  flags/0/meaning:
+    src: 52488462374d
+    text: Синхронизировать индекс репозитория.
+  flags/1/meaning:
+    src: 3235e91fe29b
+    text: Обновить пакеты.
+  flags/2/meaning:
+    src: 85fe660103c2
+    text: Отвечать «да» автоматически.
+  flags/3/meaning:
+    src: 90fb05c63d15
+    text: Пробный запуск.
+  examples/0/title:
+    src: 78cf5b8da6de
+    text: Синхронизация + обновление
+  examples/0/explanation:
+    src: ebafeb52d7ba
+    text: Обновляет индекс и систему.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: e171a24a734a
+    text: Устанавливает curl.

@@ -12,3 +12,24 @@ strings:
     src: 50c38c2bdf21
     text: Uzakdan giriş serweri. Adatça systemctl arkaly dolandyrylýar; `sshd -t` / `sshd -T` diňe okaýan
       konfigurasiýa barlagy/çykarmasydyr (ýazgy ýok).
+  flags/0/meaning:
+    src: 548a99d96ba0
+    text: Konfigurasiýany barla we çyk.
+  flags/1/meaning:
+    src: 950d204c5988
+    text: Güýçdäki konfigurasiýany görkez.
+  flags/2/meaning:
+    src: 378e079e2887
+    text: Başga konfigurasiýa faýly.
+  examples/0/title:
+    src: 2dd7848a4163
+    text: Konfigurasiýa barlagy
+  examples/0/explanation:
+    src: 3cc86ba86b39
+    text: sshd_config sintaksisini barlaýar.
+  examples/1/title:
+    src: f759452d9afc
+    text: Güýçdäki sazlamalar
+  examples/1/explanation:
+    src: 1d0d5fb4c7f3
+    text: Tassyklama (auth) bilen bagly sazlamalary diňe okamak üçin çykarýar.

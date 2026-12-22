@@ -11,3 +11,36 @@ strings:
   description:
     src: c7f6930ed3a4
     text: Lokal apt keşində axtarış edir, versiyaları və asılılıqları göstərir. Heç nəyi dəyişmir.
+  flags/0/meaning:
+    src: bf34af732e2a
+    text: Adlarda və təsvirlərdə axtar.
+  flags/1/meaning:
+    src: 2bf19c15bfde
+    text: Paket təfərrüatları.
+  flags/2/meaning:
+    src: d0aa30c2d122
+    text: Quraşdırılmış və namizəd versiya, mənbə repozitoriya.
+  flags/3/meaning:
+    src: d1697708bcc5
+    text: Asılılıqlar.
+  flags/4/meaning:
+    src: cfe225c2714c
+    text: Əks asılılıqlar.
+  examples/0/title:
+    src: 41f5a75226b4
+    text: Axtar
+  examples/0/explanation:
+    src: 9c2e41be9df8
+    text: Adında və ya təsvirində json olan paketlər.
+  examples/1/title:
+    src: 2932bcae8d41
+    text: Hansı versiya?
+  examples/1/explanation:
+    src: f6e52eabcee1
+    text: Quraşdırılmış versiya, namizəd versiya və repozitoriya prioriteti.
+  examples/2/title:
+    src: f3d1bc38054d
+    text: Asılılıqlar
+  examples/2/explanation:
+    src: e6da2112eefb
+    text: curl-un ehtiyac duyduğu paketlər.

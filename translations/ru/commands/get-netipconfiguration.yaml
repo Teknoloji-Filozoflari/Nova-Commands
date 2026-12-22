@@ -13,3 +13,9 @@ strings:
     text: Cmdlet NetTCPIP для PowerShell; это не псевдоним ip/ifconfig из Linux или ipconfig из CMD —
       отдельные записи. Обычно используется с Windows PowerShell 5.1 и PowerShell 7+ в Windows (NetTCPIP
       есть только в Windows).
+  examples/0/title:
+    src: 3bd2989a2b50
+    text: Конфигурация IP
+  examples/0/explanation:
+    src: 7b47487523a3
+    text: Выводит сводку IP/DNS/шлюза локальных интерфейсов.

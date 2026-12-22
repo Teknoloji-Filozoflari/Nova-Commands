@@ -12,3 +12,30 @@ strings:
     src: 84738dad5a07
     text: Skriptleri işledýär, REPL açýar we modul gurallary üçin giriş nokadydyr. Arch-da paketiň ady
       köplenç python.
+  flags/0/meaning:
+    src: 67f789db82ff
+    text: Kitaphana modulyny skript hökmünde işlet.
+  flags/1/meaning:
+    src: ca6a95e5ca2c
+    text: Setir hökmünde berlen programmany ýerine ýetir.
+  flags/2/meaning:
+    src: 7f27994fb77d
+    text: Wersiýany görkez.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: b90f0b70b980
+    text: Gurnalan Python wersiýasy.
+  examples/1/title:
+    src: b37d5a82e1a5
+    text: Moduly işlet
+  examples/1/explanation:
+    src: 4046b3707a7f
+    text: Ýönekeý HTTP faýl serweri (tor portuny açýar).
+  examples/2/title:
+    src: dbc3ff955723
+    text: Bir setirlik
+  examples/2/explanation:
+    src: e2b7d9caf29f
+    text: Gysga aňlatmany işledýär.

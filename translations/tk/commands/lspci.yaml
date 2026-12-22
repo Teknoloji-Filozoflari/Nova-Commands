@@ -11,3 +11,21 @@ strings:
   description:
     src: de21c8133b40
     text: GPU we NIC ýaly PCI enjamlaryny görkezýär.
+  flags/0/meaning:
+    src: 37238887366e
+    text: Kernel draýwerlerini görkez.
+  flags/1/meaning:
+    src: fb671e700028
+    text: San görnüşli ID-ler.
+  examples/0/title:
+    src: 1cae144e5a6c
+    text: PCI sanawy
+  examples/0/explanation:
+    src: 8a203f1d42f3
+    text: Enjamlar + ID-ler.
+  examples/1/title:
+    src: 9906206118aa
+    text: Haýsy draýwer ulanylýar
+  examples/1/explanation:
+    src: a7e69447108e
+    text: Grafik kartyny we onuň ulanýan kernel draýwerini görkezýär.

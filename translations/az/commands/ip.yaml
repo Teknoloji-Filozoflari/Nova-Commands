@@ -12,3 +12,45 @@ strings:
     src: 9257db7655c0
     text: iproute2 ailəsi. Oxuma alt əmrləri (addr/link/route) adətən root tələb etmir; addr add/del və
       link set təhlükəlidir və daimilik distribusiyadan asılıdır (netplan/NetworkManager).
+  flags/0/meaning:
+    src: 77dba202375e
+    text: Ünvan obyektləri (alt əmr).
+  flags/1/meaning:
+    src: 7c65fd61fd41
+    text: Şəbəkə cihazları (alt əmr).
+  flags/2/meaning:
+    src: e5e6e1816ca8
+    text: Marşrutlaşdırma cədvəli (alt əmr).
+  flags/3/meaning:
+    src: 8331e488452d
+    text: Qısa çıxış.
+  flags/4/meaning:
+    src: c0f9c1b57095
+    text: Yalnız IPv4.
+  flags/5/meaning:
+    src: 412898b4bba1
+    text: Yalnız IPv6.
+  examples/0/title:
+    src: b2c1fe2a977b
+    text: Ünvanlar
+  examples/0/explanation:
+    src: adf48c0d6b5c
+    text: Qısa interfeys/ünvan xülasəsi.
+  examples/1/title:
+    src: f59d5272963c
+    text: Marşrut
+  examples/1/explanation:
+    src: ca0d1df93e84
+    text: Marşrutlaşdırma cədvəli.
+  examples/2/title:
+    src: f1e7450c092e
+    text: Link
+  examples/2/explanation:
+    src: afa254b90cff
+    text: Şəbəkə interfeysləri.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 4d4223cb69ff
+    text: Şəbəkə interfeyslərinin IPv4 ünvanları.

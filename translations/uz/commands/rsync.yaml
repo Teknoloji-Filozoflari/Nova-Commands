@@ -12,3 +12,36 @@ strings:
     src: 1ad50665c1ad
     text: Mahalliy yoki masofaviy (koʻpincha SSH orqali) daraxtlarni sinxronlaydi. Zaxiralash uchun keng
       tarqalgan; notoʻgʻri flaglar maʼlumotlarni oʻchirishi mumkin.
+  flags/0/meaning:
+    src: dd01e2bb3623
+    text: Arxiv rejimi (koʻpchilik atributlar).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Batafsil chiqish.
+  flags/2/meaning:
+    src: 7371b008a199
+    text: Uzatish vaqtida siqish.
+  flags/3/meaning:
+    src: 88b8afe48cf1
+    text: Sinov rejimi.
+  flags/4/meaning:
+    src: 7681bb730d3b
+    text: Manzildagi ortiqcha fayllarni oʻchirish.
+  examples/0/title:
+    src: 9bfa8bd0cfb0
+    text: Sinov rejimi
+  examples/0/explanation:
+    src: 39f30edf0535
+    text: Yozmasdan nima nusxalanishini koʻrsatadi.
+  examples/1/title:
+    src: fc70420c2ab6
+    text: Mahalliy nusxalash
+  examples/1/explanation:
+    src: 6399048e4bf1
+    text: Katalog tarkibini arxiv rejimida sinxronlaydi.
+  examples/2/title:
+    src: 926bfbdece14
+    text: SSH orqali
+  examples/2/explanation:
+    src: 40d25d6d173d
+    text: Masofaviy zaxira; --delete dan oldin sinov rejimida ishga tushiring.

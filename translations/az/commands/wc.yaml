@@ -11,3 +11,30 @@ strings:
   description:
     src: 182b9c129e91
     text: Yeni sətir, söz və bayt/simvol saylarını bildirir; shell pipeline-larında geniş yayılıb.
+  flags/0/meaning:
+    src: cd1e0d598f41
+    text: Sətir sayı.
+  flags/1/meaning:
+    src: cd5aca892737
+    text: Söz sayı.
+  flags/2/meaning:
+    src: 1f0a2e06864c
+    text: Bayt sayı.
+  examples/0/title:
+    src: 3d50c4432ab0
+    text: Sətirləri say
+  examples/0/explanation:
+    src: 50afd71306c9
+    text: Sətir sayını çap edir.
+  examples/1/title:
+    src: f3df2f458fe4
+    text: Sözləri say
+  examples/1/explanation:
+    src: 4672e1f59b11
+    text: Fayldakı sözlərin sayını verir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 9f94bbc55897
+    text: Sətir, söz və simvol sayı.

@@ -12,3 +12,27 @@ strings:
     src: e001caab5ec5
     text: unified/context diff-терді бастапқы код ағашына қолданады. Қате каталог немесе кері қолдану
       файлдарды бүлдіруі мүмкін.
+  flags/0/meaning:
+    src: 6a919ce2a6f5
+    text: Жолдың бірінші компонентін алып тастау.
+  flags/1/meaning:
+    src: 865a224f31fb
+    text: Патчты кері қолдану.
+  flags/2/meaning:
+    src: 13aeafb9c070
+    text: Патчты FILE файлынан оқу.
+  flags/3/meaning:
+    src: 1f6e0474b34e
+    text: Жазбай сынап көру.
+  examples/0/title:
+    src: 1ddb65e9573e
+    text: Сынақ режимі
+  examples/0/explanation:
+    src: 71be5c48b142
+    text: Файлдарды өзгертпей, қолдануға болатынын тексереді.
+  examples/1/title:
+    src: 385c094cf83f
+    text: Қолдану
+  examples/1/explanation:
+    src: 4c84e1142771
+    text: Патчты ағашқа жазады — алдымен commit/сақтық көшірме жасаңыз.

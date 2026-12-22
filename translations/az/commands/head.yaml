@@ -11,3 +11,24 @@ strings:
   description:
     src: 99a552c076ac
     text: Faylların və ya stdin-in ilk sətirlərini çap edir; bir çox implementasiyada defolt 10 sətirdir.
+  flags/0/meaning:
+    src: 68d04dd6916e
+    text: İlk N sətir.
+  examples/0/title:
+    src: 17176396cc54
+    text: İlk 20 sətir
+  examples/0/explanation:
+    src: 2f7bb7a26159
+    text: Logun başlanğıcını göstərir.
+  examples/1/title:
+    src: 601b2634a9f1
+    text: Son sətirləri at
+  examples/1/explanation:
+    src: 917fb55c89d3
+    text: Son 2 sətirdən başqa hər şeyi çap edir (GNU).
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 93f06d5a6394
+    text: Faylın ilk 10 sətri.

@@ -12,3 +12,9 @@ strings:
     src: 8a2047ea38d3
     text: Get-Item возвращает один элемент (файл, каталог, раздел реестра и т. д.). Get-ChildItem выводит
       дочерние элементы — не путайте их.
+  examples/0/title:
+    src: 2a37c48adf66
+    text: Объект файла
+  examples/0/explanation:
+    src: 26f4eb4fd767
+    text: Возвращает метаданные файла в виде объекта.

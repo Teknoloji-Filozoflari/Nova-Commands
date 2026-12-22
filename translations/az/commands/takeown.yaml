@@ -12,3 +12,9 @@ strings:
     src: 6bac8d2021a4
     text: takeown sahibliyi cari istifadəçiyə verir; icacls yenə də lazım ola bilər. Sistem fayllarında
       təhlükəlidir — Administrator (UAC) tələb edir.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Kömək
+  examples/0/explanation:
+    src: d1df0cf79f6d
+    text: Sintaksisi göstərir; sahibliyi dəyişmir.

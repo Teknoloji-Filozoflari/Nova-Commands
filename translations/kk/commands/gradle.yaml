@@ -11,3 +11,27 @@ strings:
   description:
     src: 67ced1965fde
     text: JVM (және Android) жобаларын Groovy/Kotlin DSL арқылы құрастырады. Wrapper (./gradlew) жиі қолданылады.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 696823c41d55
+    text: Gradle нұсқасы.
+  examples/1/title:
+    src: 71a935ea7544
+    text: Тапсырмалар
+  examples/1/explanation:
+    src: d9fb7ef142bb
+    text: Қолжетімді тапсырмаларды тізімдейді.
+  examples/2/title:
+    src: 180000da4298
+    text: Құрастыру
+  examples/2/explanation:
+    src: 6e42a5f762b8
+    text: Құрастыру+тест+пакеттеу.
+  examples/3/title:
+    src: a7eba93212c7
+    text: Wrapper арқылы құрастыру
+  examples/3/explanation:
+    src: 1d7e32474656
+    text: Жобаның wrapper-і арқылы құрастыру.

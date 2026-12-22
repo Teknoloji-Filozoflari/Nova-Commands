@@ -12,3 +12,45 @@ strings:
     src: e6ae17109ff0
     text: apk (Alpine Package Keeper) — Alpine Linux жүйелік пакет менеджері. Ол минималды контейнер бейнелерінде
       де жиі кездеседі. Оны Android APK қолданба пакеттерімен шатастырмаңыз.
+  flags/0/meaning:
+    src: 4f25c4d257d8
+    text: Пакет индекстерін жаңарту.
+  flags/1/meaning:
+    src: d5a5d403b5ad
+    text: Орнатылған пакеттерді жаңарту.
+  flags/2/meaning:
+    src: ca567813e898
+    text: Пакеттерді орнату.
+  flags/3/meaning:
+    src: e532aec02c2f
+    text: Пакеттерді жою.
+  flags/4/meaning:
+    src: bb5e5ee0b01e
+    text: Пакеттерді іздеу.
+  flags/5/meaning:
+    src: 8571d9a02f37
+    text: Пакет ақпаратын көрсету.
+  examples/0/title:
+    src: ae62d963bb00
+    text: Жаңарту + upgrade
+  examples/0/explanation:
+    src: 2e838d567d9f
+    text: Индекстерді жаңартып, пакеттерді жаңа нұсқаға көтереді.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: e171a24a734a
+    text: curl орнатады.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/2/explanation:
+    src: 138c8d2cc643
+    text: Репозиторийлерден іздеу.
+  examples/3/title:
+    src: 0f8f6679b5f5
+    text: Ақпарат
+  examples/3/explanation:
+    src: 26eb01a0ea7f
+    text: curl орнатылған-орнатылмағанын тексереді.

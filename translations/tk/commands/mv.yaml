@@ -11,3 +11,36 @@ strings:
   description:
     src: bb9c18ff3f24
     text: Çeşmäni barmaly ýere göçürýär; şol bir faýl ulgamynda bu adyny üýtgetmekdir.
+  flags/0/meaning:
+    src: 4b4ed95ee655
+    text: Üstünden ýazmazdan öň sora.
+  flags/1/meaning:
+    src: bd537692aef3
+    text: Näme edilýändigini düşündir.
+  flags/2/meaning:
+    src: f5d7fcc113a7
+    text: Bar bolan faýlyň üstünden ýazma.
+  examples/0/title:
+    src: 3aef29d4034c
+    text: Adyny üýtget
+  examples/0/output_note:
+    src: 92f3541b8052
+    text: 'Çykyş ýok: üstünlikli bolanda dymýar. Faýlyň ady indi new.txt.'
+  examples/0/explanation:
+    src: 61b0d0767572
+    text: old.txt faýlynyň adyny new.txt edip üýtgedýär.
+  examples/1/title:
+    src: 108308afe043
+    text: Bukja göçür
+  examples/1/output_note:
+    src: 82191e134d63
+    text: 'Çykyş ýok: üstünlikli bolanda dymýar. Faýl Documents bukjasyna göçýär.'
+  examples/1/explanation:
+    src: ebaa334dba40
+    text: Faýly Documents bukjasyna göçürýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 5525370804ec
+    text: Faýly göçürýär ýa-da adyny üýtgedýär.

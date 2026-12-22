@@ -11,3 +11,33 @@ strings:
   description:
     src: a9382d47a647
     text: Ulgama täze topar goşýar. Ulanyjyny oňa goşmak üçin usermod -aG ulanyň.
+  flags/0/meaning:
+    src: ef9c5ea39dfa
+    text: Topar ID-sini belle.
+  flags/1/meaning:
+    src: d750a9809b83
+    text: Ulgam toparyny döret.
+  examples/0/title:
+    src: 1e1cfbef9922
+    text: Topar döret
+  examples/0/explanation:
+    src: 447efcd600ee
+    text: gelistiriciler toparyny döredýär.
+  examples/1/title:
+    src: 9ed3836a4abe
+    text: Ulanyjy goş
+  examples/1/explanation:
+    src: dbc5547d260a
+    text: ayse-ni topara goşýar (indiki girişden soň güýje girýär).
+  examples/2/title:
+    src: 078c74618b08
+    text: Ulgam topary
+  examples/2/explanation:
+    src: ef19015d0f6b
+    text: Hyzmatlar üçin ulgam toparyny döredýär.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 3caf69f84976
+    text: Windows-da ýerli topar döredýär (admin gerek).

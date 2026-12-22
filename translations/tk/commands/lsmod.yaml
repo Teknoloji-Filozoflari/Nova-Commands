@@ -11,3 +11,15 @@ strings:
   description:
     src: 2dddd7b79358
     text: '/proc/modules-y okalýan görnüşde görkezýär: moduluň ady, ölçegi we ony ulanýan modullar.'
+  examples/0/title:
+    src: 328b2952a774
+    text: Modullary sanawla
+  examples/0/explanation:
+    src: 53201ab7ab8c
+    text: Ýüklenen ähli modullary görkezýär.
+  examples/1/title:
+    src: c811cc8249aa
+    text: Draýwer ýüklenenmi
+  examples/1/explanation:
+    src: 7304296743fa
+    text: NVIDIA modullarynyň ýüklenendigini görkezýär.

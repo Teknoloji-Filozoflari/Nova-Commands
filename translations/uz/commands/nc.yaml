@@ -12,3 +12,27 @@ strings:
     src: 093be7a90de7
     text: Tinglash, portlarni tekshirish va maʼlumot uzatish. Implementatsiyalar (openbsd-netcat, gnu-netcat,
       nmap-ncat) har xil; bayroqlar farq qiladi.
+  flags/0/meaning:
+    src: 802de8ec3d32
+    text: Tinglash rejimi.
+  flags/1/meaning:
+    src: 0b0824f3ed30
+    text: UDP dan foydalanish.
+  flags/2/meaning:
+    src: 05118a67e038
+    text: Zero-I/O skanerlash (OpenBSD/ncat).
+  flags/3/meaning:
+    src: '274967598825'
+    text: Batafsil.
+  examples/0/title:
+    src: 55089d6f82d0
+    text: Port ochiqmi?
+  examples/0/explanation:
+    src: 63c9b1e893b9
+    text: TCP 443 ni sinab koʻradi (flaglar netcat turiga qarab farq qiladi).
+  examples/1/title:
+    src: a1c899df05dc
+    text: Oddiy tinglovchi
+  examples/1/explanation:
+    src: b7ae51f67443
+    text: 9999 portida tinglaydi; firewall/huquqlar taʼsir qilishi mumkin.

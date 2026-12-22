@@ -13,3 +13,28 @@ strings:
     text: dosfstools `mkfs.fat` (koʻpincha `mkfs.vfat` bilan bir xil binar fayl) FAT12/16/32 yaratadi
       — USB, ESP va SD kartalar uchun keng tarqalgan. Notoʻgʻri qurilma maʼlumotlarni oʻchirib yuboradi.
       `-n` yorliqni belgilaydi, `-F` FAT oʻlchamini tanlaydi. Koʻrib chiqilgan, tasdiqlanmagan.
+  flags/0/meaning:
+    src: '293939377882'
+    text: Tom nomi / yorligʻi (11 belgigacha).
+  flags/1/meaning:
+    src: 5fa0a08a6e6a
+    text: FAT oʻlchami (12, 16 yoki 32).
+  flags/2/meaning:
+    src: 57808271aba0
+    text: Batafsil bajarish.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Yordam
+  examples/0/explanation:
+    src: ffb45f265835
+    text: Parametrlarni koʻrsatadi; diskka yozmaydi.
+  examples/1/title:
+    src: 9be3db20209d
+    text: Yorliqli FAT32 (XAVFLI)
+  examples/1/explanation:
+    src: 52e8e2cddd9b
+    text: Namuna — ayniqsa USB/ESP yoʻllarida lsblk bilan qayta tekshiring. Windows/EFI umumiy oʻrnatmalarida
+      notoʻgʻri diskni tanlash xatosi koʻp uchraydi.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Notoʻgʻri qurilma maʼlumotlarni butunlay yoʻq qiladi; avval lsblk/diskutil bilan tekshiring.

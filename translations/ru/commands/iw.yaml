@@ -12,3 +12,21 @@ strings:
     src: 234053d41a2f
     text: Показывает состояние связи Wi-Fi-адаптера, уровень сигнала и ближайшие сети. Для сканирования
       нужен root; для повседневного подключения проще nmcli.
+  examples/0/title:
+    src: 93fda4a0355f
+    text: Беспроводные устройства
+  examples/0/explanation:
+    src: 2523e238bab1
+    text: Выводит Wi-Fi-интерфейсы.
+  examples/1/title:
+    src: 743a7b73b69a
+    text: Состояние соединения
+  examples/1/explanation:
+    src: 07eee24e90c5
+    text: Показывает подключённую сеть, уровень сигнала и битрейт.
+  examples/2/title:
+    src: 461516627f0c
+    text: Сканирование сетей
+  examples/2/explanation:
+    src: 2e09c96161ea
+    text: Выводит имена ближайших сетей.

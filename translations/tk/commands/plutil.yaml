@@ -12,3 +12,9 @@ strings:
     src: 610b3670cc21
     text: plutil plist-leri barlaýar we xml1/binary1/json arasynda öwürýär. defaults sazlamalary ýazmak
       üçin — olary garyşdyrmaň.
+  examples/0/title:
+    src: fe6672693616
+    text: Lint barlagy
+  examples/0/explanation:
+    src: 50539ee3b638
+    text: plist sintaksisini barlaýar.

@@ -12,3 +12,33 @@ strings:
     src: 95b0c6d03144
     text: Рұқсат жалаушалары мен кірістірілген құралдар жиынтығы бар Node баламасы. npm үйлесімділігі
       нұсқаға байланысты өзгереді.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 57655a26edbe
+    text: Deno нұсқасы.
+  examples/1/title:
+    src: 3f34ef8e01c0
+    text: Іске қосу
+  examples/1/explanation:
+    src: 62d948098af8
+    text: Скриптті іске қосады (рұқсаттар сұрауы мүмкін).
+  examples/2/title:
+    src: 11ea047e8955
+    text: Рұқсат берілген іске қосу
+  examples/2/explanation:
+    src: bd23f8ff5cac
+    text: Желі рұқсатымен іске қосады.
+  examples/3/title:
+    src: a8f88a25bd32
+    text: Fmt
+  examples/3/explanation:
+    src: 7de0276f5ba3
+    text: Кодты пішімдейді.
+  examples/4/title:
+    src: f908f9583012
+    text: Тест
+  examples/4/explanation:
+    src: a543c547ae2e
+    text: Тесттерді іске қосады.

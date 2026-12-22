@@ -12,3 +12,24 @@ strings:
     src: cfea9e41428e
     text: Бағдарламалардан, кітапханалардан немесе белгісіз файлдардан оқылатын мәтінді алады; нұсқа ақпаратын
       немесе хабарламаларды іздеу үшін қолданылады.
+  flags/0/meaning:
+    src: 71de2c747fe1
+    text: Ең аз жол ұзындығы (әдепкі 4).
+  examples/0/title:
+    src: 7f8c9b0050cd
+    text: Жолдарды шығару
+  examples/0/explanation:
+    src: 0ea8aee6b1ee
+    text: Бинарлық файлдағы алғашқы оқылатын жолдарды көрсетеді.
+  examples/1/title:
+    src: 566eb6ab9359
+    text: Нұсқаны іздеу
+  examples/1/explanation:
+    src: 8a052a2c78c3
+    text: Нұсқа туралы айтылған жолдарды табады.
+  examples/2/title:
+    src: 5d880b735384
+    text: Ұзынырақ жолдар
+  examples/2/explanation:
+    src: f29fdf6ce213
+    text: 10 таңбадан қысқа бөліктерді өткізіп жібереді.

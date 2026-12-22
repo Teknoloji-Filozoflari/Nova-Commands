@@ -12,3 +12,30 @@ strings:
     src: 1c5340c9f7ef
     text: Disk image-ini /dev/loopN kimi blok cihazı şəklində təqdim edir ki, onun içindəki bölmələri
       mount edə biləsiniz.
+  flags/0/meaning:
+    src: 7bcdaffb76de
+    text: Boş loop cihazı tap.
+  flags/1/meaning:
+    src: 4550f61903ef
+    text: Bölmələri skan et.
+  flags/2/meaning:
+    src: e6193d0ee10a
+    text: Cihazı ayır.
+  examples/0/title:
+    src: 2d9bfd362412
+    text: Loop cihazlarını siyahıla
+  examples/0/explanation:
+    src: 79f0a956fc1d
+    text: Qoşulmuş image-ləri göstərir.
+  examples/1/title:
+    src: ba4893e191b3
+    text: Image qoş
+  examples/1/explanation:
+    src: 640cad64769b
+    text: Image-i boş loop cihazına qoşur və bölmələri skan edir.
+  examples/2/title:
+    src: 93e6b119e7ef
+    text: Ayır
+  examples/2/explanation:
+    src: dd4a5ed10461
+    text: Loop cihazını boşaldır.

@@ -11,3 +11,21 @@ strings:
   description:
     src: eff91ac602c6
     text: Joriy ishchi katalogning mutlaq yoʻlini chiqaradi.
+  examples/0/title:
+    src: de9c25513060
+    text: Men qayerdaman?
+  examples/0/explanation:
+    src: 0ef5e7b6f8c5
+    text: Joriy katalogingizni chiqaradi.
+  examples/1/title:
+    src: 978bef8c9eba
+    text: Haqiqiy yoʻlni koʻrsatish
+  examples/1/explanation:
+    src: 94e0237d9768
+    text: Ramziy havolalar ochilgan holda fizik yoʻlni chiqaradi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: e8245505a015
+    text: Joriy jild yoʻlini chiqaradi.

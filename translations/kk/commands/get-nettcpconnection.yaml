@@ -12,3 +12,15 @@ strings:
     src: d010a888725c
     text: Get-NetTCPConnection жергілікті TCP тыңдаушылары мен қосылымдарын көрсетеді. Linux ss/netstat
       немесе CMD netstat-пен бірдей команда емес. Windows NetTCPIP модулін қажет етеді.
+  flags/0/meaning:
+    src: f5c92eb5b03e
+    text: Жергілікті порт бойынша сүзу.
+  flags/1/meaning:
+    src: 37df311c034d
+    text: Күй бойынша сүзу.
+  examples/0/title:
+    src: 8083fcea0f31
+    text: Тыңдайтын порттар
+  examples/0/explanation:
+    src: dee53a8cffdf
+    text: Listen күйіндегі TCP сокеттерді тізімдейді.

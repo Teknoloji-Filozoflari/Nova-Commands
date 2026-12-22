@@ -13,3 +13,21 @@ strings:
     text: ipconfig.exe cmd.exe we PowerShell-den çagyryp bolýan klassiki Windows IP konfigurasiýa guralydyr.
       PowerShell Get-NetIPConfiguration we Linux ip aýry ýazgylar — flaglar deň gelmeýär. /release we
       /renew DHCP-ä täsir edýär.
+  flags/0/meaning:
+    src: 52975896c55e
+    text: Jikme-jik konfigurasiýa.
+  flags/1/meaning:
+    src: 0cc65486b83c
+    text: DNS resolwer keşini arassala.
+  flags/2/meaning:
+    src: 06d658bc025a
+    text: DHCP salgysyny boşat (goşmaça täsiri bar).
+  flags/3/meaning:
+    src: 47c6b5a06772
+    text: DHCP-ni täzele (goşmaça täsiri bar).
+  examples/0/title:
+    src: 6ff4d9fde1e1
+    text: Jikme-jik maglumat
+  examples/0/explanation:
+    src: 97febfa97512
+    text: Ähli interfeýsler üçin jikme-jik IP/DNS maglumatyny görkezýär.

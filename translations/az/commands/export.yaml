@@ -11,3 +11,24 @@ strings:
   description:
     src: 9354ae380ff5
     text: Uşaq proseslərə görünən mühit dəyişənlərini təyin edir.
+  examples/0/title:
+    src: 5863bfdbaabe
+    text: PATH-ı genişləndir
+  examples/0/output_note:
+    src: d52a7c25b8f9
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Yalnız bu terminal sessiyasına aiddir.'
+  examples/0/explanation:
+    src: 6b7cb73e93cb
+    text: İstifadəçinin bin qovluğunu PATH-ın əvvəlinə əlavə edir.
+  examples/1/title:
+    src: 4585af7ef869
+    text: İxrac olunmuş dəyişənləri siyahıla
+  examples/1/explanation:
+    src: 9a4caf43e6b8
+    text: Uşaq proseslərə ötürülən dəyişənləri bash sintaksisində göstərir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 581bb84af0ff
+    text: Bu sessiya üçün mühit dəyişəni təyin edir.

@@ -13,3 +13,18 @@ strings:
     text: softwareupdate выводит список и устанавливает системные обновления и обновления безопасности
       Apple. Homebrew brew upgrade — не обновление ОС. Установка может потребовать перезагрузки; в продакшене
       используйте окно обслуживания.
+  flags/0/meaning:
+    src: ca8566f5ef3c
+    text: Список доступных обновлений.
+  flags/1/meaning:
+    src: 64ea4c82e47c
+    text: Установить обновления.
+  flags/2/meaning:
+    src: 1d10ed9efac9
+    text: Все применимые обновления.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Список
+  examples/0/explanation:
+    src: 1ce3a68ea8af
+    text: Выводит ожидающие обновления (не устанавливает).

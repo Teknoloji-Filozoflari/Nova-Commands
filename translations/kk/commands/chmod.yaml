@@ -11,3 +11,36 @@ strings:
   description:
     src: 2339c613d160
     text: Рұқсаттарды символдық немесе сегіздік түрде орнатады. Қателер қатынауды бұзуы мүмкін.
+  flags/0/meaning:
+    src: e44752071ccb
+    text: Рекурсивті қолдану.
+  examples/0/title:
+    src: 8118d6246167
+    text: Орындалатын ету
+  examples/0/explanation:
+    src: d67e63b0ba05
+    text: Иесіне орындау құқығын қосады.
+  examples/1/title:
+    src: 2a92dd681f33
+    text: Сегіздік
+  examples/1/explanation:
+    src: de5b4c99d17f
+    text: Тек иесіне оқу/жазу (SSH кілттері үшін әдеттегі).
+  examples/2/title:
+    src: f074d5d7252c
+    text: 755 скрипт/каталог
+  examples/2/explanation:
+    src: e22dd15bf51f
+    text: rwxr-xr-x — иесі жазады; басқалар оқиды/орындайды.
+  examples/3/title:
+    src: 6fa7f0086631
+    text: go-w
+  examples/3/explanation:
+    src: 1ea152dbb164
+    text: Топ пен басқалардан жазу құқығын алып тастайды.
+  examples/4/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/4/explanation:
+    src: 851611b1c167
+    text: 'Windows ACL пайдаланады: ayse пайдаланушысына оқу құқығын береді.'

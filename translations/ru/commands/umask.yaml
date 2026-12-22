@@ -12,3 +12,30 @@ strings:
     src: 80f071151e6b
     text: Задаёт или показывает биты, сбрасываемые из режимов по умолчанию для новых файлов/каталогов.
       Встроенная команда оболочки; может не обнаруживаться через PATH.
+  flags/0/meaning:
+    src: 4c24d53edb8d
+    text: Символьный вывод.
+  flags/1/meaning:
+    src: d882d950cca4
+    text: Вывод в форме для повторного использования.
+  examples/0/title:
+    src: 1f761ae40d03
+    text: Показать
+  examples/0/explanation:
+    src: f9bfb493e93f
+    text: Выводит маску в восьмеричном виде.
+  examples/1/title:
+    src: 3296a4353c13
+    text: Символьно
+  examples/1/explanation:
+    src: be4e348bfd70
+    text: Выводит символьную форму вида u=rwx,g=rx,o=rx.
+  examples/2/title:
+    src: 3be99b6260ba
+    text: Строгая маска
+  examples/2/explanation:
+    src: 47ec5409db8e
+    text: Новые файлы закрыты для группы и остальных (в текущей сессии).
+  examples/2/warnings/0:
+    src: dc028223877f
+    text: Действует только в текущей сессии shell; для постоянства задайте в профиле shell.

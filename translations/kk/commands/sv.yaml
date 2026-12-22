@@ -13,3 +13,27 @@ strings:
     text: sv runit бақылайтын қызметтерді status/up/down/restart арқылы басқарады. Бұл Void Linux-тағы
       негізгі қызмет құралы. Ол systemctl, OpenRC rc-service/rc-status немесе BSD service/rcctl-ге балама
       **емес**. status тек оқиды; up/down қызмет күйін өзгертеді.
+  flags/0/meaning:
+    src: 21e7ecd6f220
+    text: Сервис күйін көрсету.
+  flags/1/meaning:
+    src: 7e06959099b8
+    text: Сервисті іске қосу / жұмыс күйінде ұстау.
+  flags/2/meaning:
+    src: dc92dcf7a200
+    text: Сервисті тоқтату.
+  flags/3/meaning:
+    src: 5da3e3b4331c
+    text: Сервисті қайта іске қосу.
+  examples/0/title:
+    src: 6bd8e5afc148
+    text: Сервис күйі
+  examples/0/explanation:
+    src: cee26e317333
+    text: runit sshd сервисінің күйін көрсетеді (systemctl емес).
+  examples/1/title:
+    src: 9984ccc7c1b8
+    text: Сервисті қайта іске қосу
+  examples/1/explanation:
+    src: b5de44703107
+    text: runit бақылайтын sshd-ді қайта іске қосады.

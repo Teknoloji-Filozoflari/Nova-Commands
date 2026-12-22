@@ -12,3 +12,15 @@ strings:
     src: 84a4611f2f9d
     text: sfc.exe қорғалған жүйелік файлдарды сканерлейді/қалпына келтіреді. /scannow ұзақ орындалады
       және әкімші құқығын талап етеді. Көбіне DISM-мен бірге қолданылады; diskpart-пен шатастырмаңыз.
+  flags/0/meaning:
+    src: 70ef1b390839
+    text: Сканерлеу және жөндеуге тырысу.
+  flags/1/meaning:
+    src: 7d8e1f16f6a9
+    text: Жөндемей тексеру.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Анықтама
+  examples/0/explanation:
+    src: 4102fca09bed
+    text: Синтаксисті көрсетеді.

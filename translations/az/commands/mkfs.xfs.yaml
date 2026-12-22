@@ -13,3 +13,31 @@ strings:
     text: xfsprogs `mkfs.xfs` cihazda XFS qurur. Mövcud imzanın üzərinə yazmaq adətən `-f` tələb edir
       — səhv cihazda fəlakətlidir. `-N` yalnız məlumat çap edir (yazmır). XFS kiçildilə bilməz; nəzərdən
       keçirilib, təsdiqlənməyib.
+  flags/0/meaning:
+    src: 96ddbe67cc97
+    text: Fayl sistemi etiketi (ən çox 12 simvol).
+  flags/1/meaning:
+    src: 65af5e0a181e
+    text: Yazmadan konfiqurasiya məlumatını çap edir (no-op).
+  flags/2/meaning:
+    src: ec7f6733718b
+    text: Mövcud fayl sisteminin üzərinə məcburi yazır (çox təhlükəli).
+  examples/0/title:
+    src: 3a2356d9590b
+    text: Məlumat / no-op
+  examples/0/explanation:
+    src: 1efe1fc7e7c0
+    text: XFS parametrlərini yazmadan çap edir; yenə də cihazı yoxlayın.
+  examples/0/warnings/0:
+    src: 0fa67cd12a9f
+    text: Səhv cihaz verilənləri birdəfəlik məhv edir; əvvəlcə lsblk/diskutil ilə yoxlayın.
+  examples/1/title:
+    src: 2a67b939a73e
+    text: Etiketli XFS (TƏHLÜKƏ)
+  examples/1/explanation:
+    src: bf8d73516ccc
+    text: Yer tutucu. Mövcud FS imtinaya səbəb ola bilər; `-f` əlavə etmək riski artırır — yalnız qəsdən
+      seçilmiş, ehtiyat nüsxəsi olan hədəflərdə.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Səhv cihaz verilənləri birdəfəlik məhv edir; əvvəlcə lsblk/diskutil ilə yoxlayın.

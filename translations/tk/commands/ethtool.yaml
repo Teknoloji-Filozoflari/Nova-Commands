@@ -12,3 +12,15 @@ strings:
     src: 99b9f6de2644
     text: Linux tor kartynyň tizligi/duplex/offload maglumatlary. Ýazmak amallarynyň köpüsi ýokarlandyrylan
       hukuk talap edýär; mysallar diňe okamak üçin.
+  examples/0/title:
+    src: 593f7ee0726e
+    text: Baglanyşyk ýagdaýy
+  examples/0/explanation:
+    src: f28712215003
+    text: eth0 üçin baglanyşyk tizligi/duplex (interfeýsiň ady üýtgäp biler).
+  examples/1/title:
+    src: 03099cbc8d5b
+    text: Baglanyşyk tizligini barlamak
+  examples/1/explanation:
+    src: 428bb6e6d008
+    text: Kabeliň tapylandygyny we ylalaşylan tizligi görkezýär.

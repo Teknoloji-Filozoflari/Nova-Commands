@@ -13,3 +13,18 @@ strings:
     text: Get-Help cmdletler we konseptual temalar üçin kömegi görkezýär. Ilki Update-Help gerek bolup
       biler. man/--help bilen birmeňzeş däl — PowerShell-e mahsus. PowerShell 7+ we Windows PowerShell
       5.1-de elýeterli.
+  flags/0/meaning:
+    src: f750fc121ddd
+    text: Doly kömek.
+  flags/1/meaning:
+    src: ab5c329fc213
+    text: Diňe mysallar.
+  flags/2/meaning:
+    src: 5cb134710bfb
+    text: Onlaýn kömegi aç.
+  examples/0/title:
+    src: 1c68ac85efc7
+    text: Mysallar
+  examples/0/explanation:
+    src: c3b3fb27206f
+    text: Get-Service üçin mysallary sanawlaýar.

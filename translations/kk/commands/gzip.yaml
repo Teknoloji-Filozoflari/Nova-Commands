@@ -11,3 +11,27 @@ strings:
   description:
     src: 96878f3da301
     text: Бір файлды сығу; каталог ағаштары үшін tar -z таңдаңыз.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Сығуды ашу (декомпрессия).
+  flags/1/meaning:
+    src: e6f74fb2cba6
+    text: Кіріс файлдарын сақтау (GNU).
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Сығу
+  examples/0/output_note:
+    src: 026e111a23aa
+    text: 'Шығыс жоқ: сәтті болғанда үнсіз қалады. big.log.gz жасалады; -k big.log файлын да сақтайды.'
+  examples/0/explanation:
+    src: 7da0a11562b9
+    text: big.log.gz жасайды және бастапқы файлды сақтайды.
+  examples/1/title:
+    src: 4da723d7b179
+    text: Файлды ашу (декомпрессия)
+  examples/1/output_note:
+    src: f00693efbf7b
+    text: 'Шығыс жоқ: сәтті болғанда үнсіз қалады. big.log қалпына келтіріледі; .gz файлы жойылады.'
+  examples/1/explanation:
+    src: c19c00e33498
+    text: big.log.gz файлын қайтадан big.log-қа ашады.

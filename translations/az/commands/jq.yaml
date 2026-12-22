@@ -12,3 +12,33 @@ strings:
     src: 6f9d8b1c8239
     text: JSON-u filtrləyir, formatlayır və çevirir. Pipeline-larda strukturlaşdırılmış məlumat üçün əsas
       alətdir.
+  flags/0/meaning:
+    src: ceac5bfdefea
+    text: Sətirləri JSON dırnaqları olmadan çap et.
+  flags/1/meaning:
+    src: 6f5f65c2acd3
+    text: Kompakt tək sətirlik JSON.
+  flags/2/meaning:
+    src: 3bd813031d59
+    text: Giriş yoxdur; filtri təkbaşına işlət.
+  flags/3/meaning:
+    src: b51faf61b8fd
+    text: Bütün girişləri bir massivə topla (slurp).
+  examples/0/title:
+    src: 70f8d375b6d1
+    text: Səliqəli çap
+  examples/0/explanation:
+    src: 3d6a3b357df1
+    text: Giriş JSON-unu səliqəli çap edir.
+  examples/1/title:
+    src: b45279b2fc52
+    text: Sahə seç
+  examples/1/explanation:
+    src: 35b42a071008
+    text: name sahəsini xam mətn kimi çap edir.
+  examples/2/title:
+    src: b52534cef9ec
+    text: Massivin uzunluğu
+  examples/2/explanation:
+    src: a9d1d8566b30
+    text: Üst səviyyəli massivin/obyektin uzunluğu.

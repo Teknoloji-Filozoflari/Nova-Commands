@@ -13,3 +13,62 @@ strings:
     text: 'Мәтінді жол-жолымен сүзеді/түрлендіреді; орнында (-i) өңдеу сақтықты талап етеді. macOS/BSD
       sed GNU sed-тен ерекшеленеді (мысалы, орнында өңдеу: BSD `sed -i ''''` және GNU `sed -i`). Платформаға
       тән опцияларды бөлек тексеріңіз.'
+  flags/0/meaning:
+    src: dc19d53ba9dc
+    text: Автоматты шығаруды өшіру.
+  flags/1/meaning:
+    src: e352713062f6
+    text: Файлдарды орнында өңдеу.
+  flags/2/meaning:
+    src: bf7ced039e6e
+    text: Кеңейтілген regex.
+  examples/0/title:
+    src: c0c506e66919
+    text: Ауыстырып шығару
+  examples/0/explanation:
+    src: 23fff00517cc
+    text: Алғашқы foo→bar; тек stdout-қа.
+  examples/1/title:
+    src: fe8c421e3381
+    text: Орнында
+  examples/1/output_note:
+    src: 90def4b01bc9
+    text: 'Шығыс жоқ: сәтті болса, үнсіз қалады. Файл орнында өзгереді; қайтаруға сақтық көшірме жоқ.'
+  examples/1/explanation:
+    src: 4fd56b72fe31
+    text: Файлды өзгертеді — сақтық көшірмесін сақтаңыз.
+  examples/2/title:
+    src: dc4438a0d69c
+    text: Сақтық көшірме жасап, орнында өңдеу
+  examples/2/output_note:
+    src: cf7e646794ea
+    text: 'Шығыс жоқ: сәтті болса, үнсіз қалады. sshd_config.bak сақтық көшірмесі пайда болады; diff арқылы
+      салыстырыңыз.'
+  examples/2/explanation:
+    src: 55a41bac4e3b
+    text: Файлды орнында өңдейді және ескі нұсқасын sshd_config.bak ретінде сақтайды.
+  examples/3/title:
+    src: 297feb299919
+    text: Жолдар ауқымын шығару
+  examples/3/explanation:
+    src: ff122a648747
+    text: Тек 10–15 жолдарды шығарады (-n қалғанын үнсіз қалдырады).
+  examples/4/title:
+    src: ba93612350fe
+    text: Түсініктемелер мен бос жолдарды алып тастау
+  examples/4/explanation:
+    src: 78b72d401823
+    text: 'Тек белсенді баптауларды көрсету үшін # таңбасынан басталатын жолдарды және бос жолдарды алып
+      тастайды. Файлға тиіспейді.'
+  examples/5/title:
+    src: a779b159bf57
+    text: Қармау топтарымен орын ауыстыру
+  examples/5/explanation:
+    src: 61f45b70678b
+    text: 'Қармалған бөліктердің ретін \1 \2 \3 арқылы өзгертеді: 2026-12-05 → 05.12.2026.'
+  examples/6/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/6/explanation:
+    src: dbfce241db7a
+    text: Файлдағы 'eski' сөзін 'yeni' сөзіне ауыстырады.

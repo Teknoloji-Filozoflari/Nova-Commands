@@ -11,3 +11,15 @@ strings:
   description:
     src: f771386da8a6
     text: Sistemin vəziyyətini procs, memory, swap, io və cpu sütunları vasitəsilə ümumiləşdirir.
+  examples/0/title:
+    src: 57ee38bdf450
+    text: Görüntü
+  examples/0/explanation:
+    src: 4e5aa6c47869
+    text: Bir sətirlik xülasə (birinci sətir ortalamalardır).
+  examples/1/title:
+    src: c85c8aa7c672
+    text: 2 saniyəlik interval
+  examples/1/explanation:
+    src: 38300cfbc9fb
+    text: Hər 2 saniyədən bir 5 nümunə.

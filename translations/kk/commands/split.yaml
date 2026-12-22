@@ -12,3 +12,33 @@ strings:
     src: e63f1a195027
     text: Үлкен файлды жолдар саны немесе өлшемі бойынша xaa, xab… деп аталатын бөліктерге бөледі. Оларды
       cat арқылы қайта біріктіріңіз.
+  flags/0/meaning:
+    src: 3710be14e756
+    text: Әр бөліктегі жолдар саны.
+  flags/1/meaning:
+    src: 2311f035ee7a
+    text: Әр бөліктің өлшемі (мысалы, 100M).
+  flags/2/meaning:
+    src: eacaa6c2237f
+    text: N тең бөлікке бөлу.
+  examples/0/title:
+    src: 8d340a40163d
+    text: Жолдар бойынша бөлу
+  examples/0/output_note:
+    src: e8d9eb58acae
+    text: 'Шығыс жоқ: сәтті болса, үнсіз қалады. Бөліктерді ls арқылы тізімдеңіз.'
+  examples/0/explanation:
+    src: 3ef23fdb52dc
+    text: Әрқайсысы 1000 жолдан тұратын parca_aa, parca_ab… файлдарын жасайды.
+  examples/1/title:
+    src: 6eb964a910a0
+    text: Өлшем бойынша бөлу
+  examples/1/explanation:
+    src: 6696dc917197
+    text: 100 MB бөліктер жасайды.
+  examples/2/title:
+    src: c93675b49b37
+    text: Бөліктерді біріктіру
+  examples/2/explanation:
+    src: 3c13d610d68d
+    text: Бөліктерді ретімен қайта біріктіреді.

@@ -12,3 +12,15 @@ strings:
     src: 75f939e13817
     text: Создаёт, конвертирует и запрашивает сведения об образах дисков qcow2/raw. Неудачная конвертация
       может привести к потере данных — примеры сосредоточены на info.
+  examples/0/title:
+    src: de442ba7afac
+    text: Сведения об образе
+  examples/0/explanation:
+    src: 717c243a0727
+    text: Показывает формат и размер существующего образа.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Справка
+  examples/1/explanation:
+    src: 6e3ad529a1ec
+    text: Краткий список подкоманд.

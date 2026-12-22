@@ -12,3 +12,30 @@ strings:
     src: fe30ac4dc9a0
     text: 'Kengaytirilgan nc: TCP, UDP, Unix soketlari, fayllar yoki terminallar kabi ikki nuqta orasida
       maʼlumotlarni uzatadi. Portlarni yoʻnaltirish va soketlarni sinash uchun foydali.'
+  flags/0/meaning:
+    src: 5b69166e061f
+    text: Batafsil chiqish.
+  flags/1/meaning:
+    src: f9e62ea4510c
+    text: Debug xabarlari (koʻproq uchun takrorlang).
+  flags/2/meaning:
+    src: afb8b83d37fc
+    text: 'Bir yoʻnalishli: faqat chapdan oʻngga.'
+  examples/0/title:
+    src: a924ea6e8b45
+    text: Portni yoʻnaltirish
+  examples/0/explanation:
+    src: c6b84feb0bc9
+    text: 8080 dagi har bir ulanishni mahalliy 80-portga yoʻnaltiradi.
+  examples/1/title:
+    src: 2e5d50af919b
+    text: Unix soket bilan muloqot
+  examples/1/explanation:
+    src: e26bb3a34155
+    text: Yozganingizni soketga yuboradi va javobni koʻrsatadi.
+  examples/2/title:
+    src: abff845c043f
+    text: Serverga ulanish
+  examples/2/explanation:
+    src: ede56c966602
+    text: Xom TCP ulanishni ochadi; HTTP soʻrovni qoʻlda yozishingiz mumkin.

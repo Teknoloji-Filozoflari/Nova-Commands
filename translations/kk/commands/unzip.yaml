@@ -11,3 +11,21 @@ strings:
   description:
     src: f50a88935322
     text: ZIP архивтерін тізімдейді немесе шығарады; архивтеу жұмыс ағындарында көбіне zip-пен бірге қолданылады.
+  examples/0/title:
+    src: e6e198e0d392
+    text: Шығарып алу
+  examples/0/explanation:
+    src: c31ae63cdbf6
+    text: Жұмыс қалтасына шығарып алады.
+  examples/1/title:
+    src: 0732a5c5cda0
+    text: Шығармай тізімдеу
+  examples/1/explanation:
+    src: 0be190b6facf
+    text: Ештеңе жазбай, архивтегі файлдар мен өлшемдерді тізімдейді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 78ef024d6894
+    text: Zip-ті қалтаға шығарып алады.

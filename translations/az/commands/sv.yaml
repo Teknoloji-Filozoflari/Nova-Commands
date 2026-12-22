@@ -13,3 +13,27 @@ strings:
     text: sv runit tərəfindən nəzarət edilən xidmətləri status/up/down/restart vasitəsilə idarə edir.
       Void Linux-da əsas xidmət alətidir. systemctl, OpenRC rc-service/rc-status və ya BSD service/rcctl
       ilə ekvivalent **deyil**. status yalnız oxuyur; up/down xidmət vəziyyətini dəyişir.
+  flags/0/meaning:
+    src: 21e7ecd6f220
+    text: Xidmət statusunu göstər.
+  flags/1/meaning:
+    src: 7e06959099b8
+    text: Xidməti başlat / işlək saxla.
+  flags/2/meaning:
+    src: dc92dcf7a200
+    text: Xidməti dayandır.
+  flags/3/meaning:
+    src: 5da3e3b4331c
+    text: Xidməti yenidən başlat.
+  examples/0/title:
+    src: 6bd8e5afc148
+    text: Xidmət statusu
+  examples/0/explanation:
+    src: cee26e317333
+    text: runit sshd xidmətinin statusunu göstərir (systemctl deyil).
+  examples/1/title:
+    src: 9984ccc7c1b8
+    text: Xidməti yenidən başlat
+  examples/1/explanation:
+    src: b5de44703107
+    text: runit nəzarətindəki sshd-ni yenidən başladır.

@@ -12,3 +12,15 @@ strings:
     src: 75f939e13817
     text: qcow2/raw disk tasvirlarini yaratadi/oʻzgartiradi/soʻraydi. Notoʻgʻri konvertatsiya maʼlumot
       yoʻqotilishiga olib kelishi mumkin — misollar asosan info ga qaratilgan.
+  examples/0/title:
+    src: de442ba7afac
+    text: Obraz maʼlumoti
+  examples/0/explanation:
+    src: 717c243a0727
+    text: Mavjud obrazning format/hajm maʼlumotini koʻrsatadi.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Yordam
+  examples/1/explanation:
+    src: 6e3ad529a1ec
+    text: Quyi buyruqlar xulosasi.

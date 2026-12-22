@@ -12,3 +12,27 @@ strings:
     src: e9b0a2bac10e
     text: nix-shell müvəqqəti Nix mühitləri açır. Yeni iş axınları üçün `nix shell` / `nix develop`-a
       üstünlük verin; bu qeyd klassik əmri ayrıca saxlayır.
+  flags/0/meaning:
+    src: 70608902669b
+    text: Paketlərlə shell açır.
+  flags/1/meaning:
+    src: 40d048bc2bb0
+    text: Daha təmiz (pure) mühit.
+  flags/2/meaning:
+    src: 97926b0e2a02
+    text: Əmri shell-in içində işə salır.
+  examples/0/title:
+    src: 608f18d95952
+    text: Paketlərlə shell
+  examples/0/output_note:
+    src: d13ceb10a659
+    text: Paketlər gətirilir, sonra python3 ilə yeni shell açılır; exit ondan çıxır.
+  examples/0/explanation:
+    src: 2f3ec2ac77b3
+    text: python3 ilə müvəqqəti shell (klassik).
+  examples/1/title:
+    src: 27b446f42002
+    text: Bir əmr işə salıb çıxmaq
+  examples/1/explanation:
+    src: 1e002f3d6735
+    text: Paketi müvəqqəti gətirir, əmri işə salır və shell açmadan çıxır.

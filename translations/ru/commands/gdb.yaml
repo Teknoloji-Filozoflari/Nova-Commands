@@ -11,3 +11,33 @@ strings:
   description:
     src: 129d2c51c0cb
     text: Выполняет программу пошагово, ставит точки останова и показывает, где упала программа (backtrace).
+  flags/0/meaning:
+    src: a8ba4ba73710
+    text: Передать программе аргументы, указанные после неё.
+  flags/1/meaning:
+    src: 19ffe5827b5b
+    text: Подключиться к запущенному PID.
+  flags/2/meaning:
+    src: d0a3e15799f3
+    text: Выполнить эту команду gdb при запуске.
+  flags/3/meaning:
+    src: 3806c7c7f822
+    text: Выполнить команды и выйти.
+  examples/0/title:
+    src: 76f1cfbc05d7
+    text: Отладка программы с аргументами
+  examples/0/explanation:
+    src: 846d1ed6c7f3
+    text: Команда `run` внутри gdb запускает программу с этими аргументами.
+  examples/1/title:
+    src: 0c9f0c0bf94d
+    text: Показать место сбоя
+  examples/1/explanation:
+    src: 6f9733d87206
+    text: Запускает программу и при сбое выводит стек вызовов (bt), затем выходит.
+  examples/2/title:
+    src: d4023b30147d
+    text: Подключиться к запущенному процессу
+  examples/2/explanation:
+    src: dbe0a35284d4
+    text: Приостанавливает PID 1234 для анализа; перед выходом отпустите его командой `detach`.

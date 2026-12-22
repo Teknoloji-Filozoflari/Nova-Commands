@@ -11,3 +11,21 @@ strings:
   description:
     src: ce43a7750c92
     text: UUID, LABEL, TYPE көрсетеді; fstab және шифрланған диск баптаулары үшін аса маңызды.
+  flags/0/meaning:
+    src: 66b0e68b448e
+    text: Шығыс форматы.
+  flags/1/meaning:
+    src: 6b0c7efb2484
+    text: Көрсетілген тегті көрсету.
+  examples/0/title:
+    src: 1b889dcac37c
+    text: Барлығы
+  examples/0/explanation:
+    src: cefb3b214371
+    text: Белгілі блок тегтері (құқықтар қажет болуы мүмкін).
+  examples/1/title:
+    src: ca7037bdf784
+    text: UUID
+  examples/1/explanation:
+    src: 3f634eb4228a
+    text: Бір құрылғының UUID мәні.

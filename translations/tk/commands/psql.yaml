@@ -12,3 +12,27 @@ strings:
     src: 060866b69b95
     text: PostgreSQL serwerine birikýär; SQL we meta-buýruklary (.\dt) işledýär. Müşderi paketiniň ady
       distribusiýa görä üýtgeýär.
+  flags/0/meaning:
+    src: 8deb89342c5f
+    text: Serwer hosty.
+  flags/1/meaning:
+    src: 13adef5065fc
+    text: Maglumatlar bazasynyň ulanyjysy.
+  flags/2/meaning:
+    src: c00c91c0e8e4
+    text: Maglumatlar bazasynyň ady.
+  flags/3/meaning:
+    src: e63b5883a25b
+    text: Bir buýrugy işlet we çyk.
+  examples/0/title:
+    src: f6ea9acc2d3f
+    text: Ýerli birikme
+  examples/0/explanation:
+    src: 952aa36be198
+    text: mydb-ni ýerli socket/peer arkaly açýar (sazlama bagly).
+  examples/1/title:
+    src: 135c3badc48e
+    text: Bir sorag
+  examples/1/explanation:
+    src: c439c1c0506a
+    text: Wersiýany görkezýär we çykýar.

@@ -12,3 +12,15 @@ strings:
     src: 2dddd7b79358
     text: '/proc/modules ni oʻqishga qulay shaklda koʻrsatadi: modul nomi, hajmi va undan foydalanayotgan
       modullar.'
+  examples/0/title:
+    src: 328b2952a774
+    text: Modullar roʻyxati
+  examples/0/explanation:
+    src: 53201ab7ab8c
+    text: Barcha yuklangan modullarni koʻrsatadi.
+  examples/1/title:
+    src: c811cc8249aa
+    text: Drayver yuklanganmi
+  examples/1/explanation:
+    src: 7304296743fa
+    text: NVIDIA modullari yuklanganligini koʻrsatadi.

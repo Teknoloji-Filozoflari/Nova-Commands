@@ -12,3 +12,21 @@ strings:
     src: 035011894f2c
     text: chattr bilan oʻrnatilgan bayroqlarni (i, a, e…) koʻrsatadi. Nega hatto root ham faylni oʻchira
       olmasligini aniqlash uchun ishlatiladi.
+  flags/0/meaning:
+    src: 581e45c72931
+    text: Katalog tarkibini emas, katalogning oʻzini koʻrsatish.
+  flags/1/meaning:
+    src: 881cd6302d8a
+    text: Yashirin fayllarni qoʻshish.
+  examples/0/title:
+    src: 2d64b8fe0d31
+    text: Atributlarni koʻrsatish
+  examples/0/explanation:
+    src: 531b42331f1f
+    text: Faylning flaglarini chiqaradi.
+  examples/1/title:
+    src: 3c7199766e1f
+    text: Jilddagi fayllar
+  examples/1/explanation:
+    src: 694ac55b0e41
+    text: Atributlarni yashirin fayllar bilan birga roʻyxatlaydi.

@@ -11,3 +11,27 @@ strings:
   description:
     src: d2f261dbcb28
     text: Dart тілінің құралдары (run, test, pub). Flutter SDK-мен бірге де келеді.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 4f16998bebe8
+    text: Dart нұсқасы.
+  examples/1/title:
+    src: 3f34ef8e01c0
+    text: Іске қосу
+  examples/1/explanation:
+    src: 92a0b1d7052d
+    text: Жобаның кіру нүктесін іске қосады.
+  examples/2/title:
+    src: f908f9583012
+    text: Тест
+  examples/2/explanation:
+    src: a543c547ae2e
+    text: Тесттерді іске қосады.
+  examples/3/title:
+    src: 2006aff166e1
+    text: Тәуелділіктерді алу (pub get)
+  examples/3/explanation:
+    src: 2f46c713f454
+    text: Тәуелділіктерді жүктейді.

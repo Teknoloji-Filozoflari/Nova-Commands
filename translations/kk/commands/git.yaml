@@ -12,3 +12,51 @@ strings:
     src: 40df72b6f0ff
     text: Таратылған нұсқаларды басқару. Ішкі командалардың (status, log, clone, diff, add, commit, push,
       pull) өз анықтамалары бар. force-push және reset --hard жұмысты жойып жіберуі мүмкін.
+  flags/0/meaning:
+    src: 91dac857d857
+    text: Нұсқа ақпараты.
+  flags/1/meaning:
+    src: 84d7b8da678e
+    text: Басқа каталогта іске қосылғандай орындау.
+  flags/2/meaning:
+    src: 9ee2763c66f7
+    text: Жұмыс ағашының күйі (ішкі команда).
+  flags/3/meaning:
+    src: 5b75d0b51960
+    text: Коммиттер тарихы (ішкі команда).
+  flags/4/meaning:
+    src: b6becf9f65a1
+    text: Репозиторийді клондау (ішкі команда).
+  flags/5/meaning:
+    src: 6ec07d7bba81
+    text: Өзгерістерді көрсету (ішкі команда).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Күйі
+  examples/0/explanation:
+    src: 75e8ce5d1634
+    text: Бақыланатын/бақыланбайтын өзгерістер.
+  examples/1/title:
+    src: ba0024a8ce79
+    text: Бір жолдық журнал
+  examples/1/explanation:
+    src: b7c312cb2519
+    text: Соңғы 10 коммиттің қысқаша мазмұны.
+  examples/2/title:
+    src: b8a3637e1df4
+    text: Айырмашылық (diff)
+  examples/2/explanation:
+    src: 10ea64341751
+    text: Индекске қосылмаған айырмашылықтар.
+  examples/3/title:
+    src: 0c9d1310f12f
+    text: Клондау
+  examples/3/explanation:
+    src: f50b57847ddf
+    text: Репозиторийді жаңа каталогқа клондайды (желі).
+  examples/4/title:
+    src: 106f5920adb6
+    text: Тармақтар тізімі
+  examples/4/explanation:
+    src: 16561d04d920
+    text: Бақылау ақпараты бар жергілікті тармақтар.

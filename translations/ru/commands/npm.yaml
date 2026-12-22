@@ -12,3 +12,51 @@ strings:
     src: fc12508e7624
     text: Устанавливает зависимости из package.json, запускает скрипты и работает с реестром. npx — отдельная
       запись. Это не системный менеджер пакетов (pacman/apt) — область языка/проекта.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 943b09990cf4
+    text: Выводит версию npm CLI.
+  examples/1/title:
+    src: 5e5403916dd9
+    text: Установить зависимости
+  examples/1/explanation:
+    src: cb7c19c3dea3
+    text: Устанавливает зависимости из package.json (сеть + запись на диск).
+  examples/2/title:
+    src: 6d324923a6bb
+    text: Добавить пакет
+  examples/2/explanation:
+    src: e8d9d7c25164
+    text: Добавляет пакет как продакшен-зависимость и обновляет package.json.
+  examples/3/title:
+    src: 2c3d88920f6a
+    text: Зависимость для разработки
+  examples/3/explanation:
+    src: c85378f97a1e
+    text: Добавляет в devDependencies.
+  examples/4/title:
+    src: 89cd756ba02d
+    text: Запустить скрипт
+  examples/4/explanation:
+    src: 6868f4e2d8bd
+    text: Запускает цель scripts.build из package.json.
+  examples/5/title:
+    src: 2df1a0ae2230
+    text: Список скриптов
+  examples/5/explanation:
+    src: b698cad9df08
+    text: Без аргументов выводит заданные скрипты.
+  examples/6/title:
+    src: 96a7f93d702a
+    text: Устаревшие пакеты
+  examples/6/explanation:
+    src: bda8308f5e2f
+    text: Показывает зависимости, которые можно обновить (не устанавливает).
+  examples/7/title:
+    src: 89c241bae664
+    text: Список глобальных пакетов
+  examples/7/explanation:
+    src: f73e358a9ef6
+    text: Выводит глобально установленные пакеты (только верхний уровень).

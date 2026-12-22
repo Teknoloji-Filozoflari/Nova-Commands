@@ -12,3 +12,30 @@ strings:
     src: 84738dad5a07
     text: Skriptlarni ishga tushiradi, REPL ochadi va modul vositalari uchun kirish nuqtasi hisoblanadi.
       Arch tizimida paket nomi koʻpincha python.
+  flags/0/meaning:
+    src: 67f789db82ff
+    text: Kutubxona modulini skript sifatida ishga tushirish.
+  flags/1/meaning:
+    src: ca6a95e5ca2c
+    text: Satr sifatida berilgan dasturni bajarish.
+  flags/2/meaning:
+    src: 7f27994fb77d
+    text: Versiyani chiqarish.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: b90f0b70b980
+    text: Oʻrnatilgan Python versiyasi.
+  examples/1/title:
+    src: b37d5a82e1a5
+    text: Modulni ishga tushirish
+  examples/1/explanation:
+    src: 4046b3707a7f
+    text: Oddiy HTTP fayl serveri (tarmoq portini ochadi).
+  examples/2/title:
+    src: dbc3ff955723
+    text: Bir qatorli kod
+  examples/2/explanation:
+    src: e2b7d9caf29f
+    text: Qisqa ifodani bajaradi.

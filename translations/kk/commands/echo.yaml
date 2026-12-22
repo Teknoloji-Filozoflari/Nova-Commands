@@ -11,3 +11,24 @@ strings:
   description:
     src: 88416cd4607c
     text: Мәтінді stdout-қа шығарады; кірістірілген команда немесе /bin/echo болуы мүмкін.
+  flags/0/meaning:
+    src: 22e6cee2969f
+    text: Соңында жаңа жол таңбасын шығармау.
+  examples/0/title:
+    src: 756a15860ab2
+    text: Шығару
+  examples/0/explanation:
+    src: e3774122744b
+    text: hello шығарады.
+  examples/1/title:
+    src: d17dec255864
+    text: Айнымалының мәнін көру
+  examples/1/explanation:
+    src: d04d16ddfb88
+    text: Орта айнымалысының мазмұнын шығарады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: 28bd4179c324
+    text: Мәтін шығарады; echo — Write-Output командасының алиасы.

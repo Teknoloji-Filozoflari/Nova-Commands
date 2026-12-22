@@ -12,3 +12,36 @@ strings:
     src: 219360541fd6
     text: Команданы фонда қызмет сияқты, ресурс шектеулерімен немесе кейінірек орындайды; оның логтары
       journalctl-ге түседі.
+  flags/0/meaning:
+    src: 21ac19924d5b
+    text: Пайдаланушы менеджерінде іске қосу (sudo-сыз).
+  flags/1/meaning:
+    src: e744d5f91415
+    text: Сервис орнына алдыңғы фонда scope ретінде іске қосу.
+  flags/2/meaning:
+    src: '341613321601'
+    text: Unit қасиетін орнату (мысалы, MemoryMax=1G).
+  flags/3/meaning:
+    src: 3f1d24d8db2b
+    text: Unit-ке атау беру.
+  flags/4/meaning:
+    src: 413e1da51ccb
+    text: Осынша секундтан кейін іске қосу.
+  examples/0/title:
+    src: 158170cd08d9
+    text: Жад шектеуімен іске қосу
+  examples/0/explanation:
+    src: 343e10aa40d3
+    text: app 1 GB-тан артық жад пайдалана алмайды.
+  examples/1/title:
+    src: 7b5424b5a8ed
+    text: Фондық тапсырма
+  examples/1/explanation:
+    src: f975eb9f61d9
+    text: 'Терминалды жапқаннан кейін де жұмысын жалғастырады; журналдар: journalctl --user -u yedek'
+  examples/2/title:
+    src: 9a4da74239e3
+    text: Кейінірек іске қосу
+  examples/2/explanation:
+    src: 3a5495ef1e63
+    text: 10 минуттан кейін бір рет іске қосылады.

@@ -13,3 +13,18 @@ strings:
     text: softwareupdate Apple ulgam we howpsuzlyk täzelemelerini sanawlaýar/gurnaýar. Homebrew brew upgrade
       OS täzelemesi däl. Gurnamalar täzeden ýüklemegi talap edip biler; önümçilikde tehniki hyzmat penjiresini
       ulanyň.
+  flags/0/meaning:
+    src: ca8566f5ef3c
+    text: Elýeterli täzelenmeleri sanawla.
+  flags/1/meaning:
+    src: 64ea4c82e47c
+    text: Täzelenmeleri gurna.
+  flags/2/meaning:
+    src: 1d10ed9efac9
+    text: Ähli degişli täzelenmeler.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Sanaw
+  examples/0/explanation:
+    src: 1ce3a68ea8af
+    text: Garaşýan täzelenmeleri sanawlaýar (gurnamaýar).

@@ -12,3 +12,27 @@ strings:
     src: 145389e319ec
     text: Swap faýlyny ýa-da bölümini işjeňleşdirýär; --show işjeň swap-y sanawlaýar. Öçürmek üçin swapoff-y
       ulanyň.
+  flags/0/meaning:
+    src: 0af44017fce0
+    text: Işjeň swap ýerlerini görkez.
+  flags/1/meaning:
+    src: 5fc0840db395
+    text: /etc/fstab-daky ähli swap-y işjeňleşdir.
+  examples/0/title:
+    src: 159213a74fa2
+    text: Swap-y görkez
+  examples/0/explanation:
+    src: d08554c3d650
+    text: Işjeň swap-y we onuň ulanylyşyny sanawlaýar.
+  examples/1/title:
+    src: a84dd7dc5093
+    text: Swap-y işjeňleşdir
+  examples/1/explanation:
+    src: dd17d05fe9dd
+    text: Swap faýlyny işjeňleşdirýär.
+  examples/2/title:
+    src: 0b9d650ac0b6
+    text: Swap-y öçür
+  examples/2/explanation:
+    src: f8b2da78479a
+    text: Swap faýlyny öçürýär.

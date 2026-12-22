@@ -12,3 +12,24 @@ strings:
     src: f5c70e2ed89f
     text: Interfeýsdäki paketleri tutýar/süzýär. Iň peýdaly ulanylyşy root talap edýär. Duýgur trafik
       bolup biler — çykyşy seresaplyk bilen saklaň.
+  flags/0/meaning:
+    src: 9f768e09050a
+    text: Interfeýsi saýla.
+  flags/1/meaning:
+    src: 7d5251621c18
+    text: Host atlaryny çözme.
+  flags/2/meaning:
+    src: 2a49029f7860
+    text: Paket sanynyň çägi.
+  examples/0/title:
+    src: 1679a17c9e2f
+    text: Interfeýsleri sanawla
+  examples/0/explanation:
+    src: e4fb94857c3f
+    text: Trafik ýazga almak üçin elýeterli interfeýsleri sanawlaýar.
+  examples/1/title:
+    src: 8e33be73f7a2
+    text: Gysga ýazga alyş
+  examples/1/explanation:
+    src: 2478db6af15e
+    text: Islendik interfeýsde 20 paket (ýokary hukuklar bilen). Gizlin maglumatlary öz içine alyp biler.

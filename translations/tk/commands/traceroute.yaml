@@ -12,3 +12,30 @@ strings:
     src: 1f5fef7f352c
     text: TTL-i artdyryp ýoldaky marşrutizatorlary sanawlaýar. Gijikmeleri we ýoldaky kesilmeleri tapmak
       üçin ulanylýar.
+  flags/0/meaning:
+    src: 1b6f754bc7cd
+    text: Salgylary çözme.
+  flags/1/meaning:
+    src: 7c9ca27e4bad
+    text: ICMP ECHO ulan.
+  flags/2/meaning:
+    src: 60bf8b3f968b
+    text: Iň köp geçiş (hop) TTL.
+  examples/0/title:
+    src: 9a363f40836d
+    text: Ýoly yzarla
+  examples/0/explanation:
+    src: fb37c0de528e
+    text: Geçişleri (hop) görkezýär; käbir torlar barlag paketlerini süzýär.
+  examples/1/title:
+    src: bd86b7be25cd
+    text: Sanly
+  examples/1/explanation:
+    src: 652c3b0064c6
+    text: DNS-siz IP geçişleri.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 3631b5292297
+    text: Paketleriň üstünden geçýän routerlerini sanawlaýar.

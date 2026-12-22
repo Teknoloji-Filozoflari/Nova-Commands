@@ -11,3 +11,36 @@ strings:
   description:
     src: b8a3830a58d5
     text: netstat ning koʻp qoʻllanishlarini almashtiradigan voris; soketlarni roʻyxatlaydi.
+  flags/0/meaning:
+    src: d52eec36f118
+    text: TCP soketlarini koʻrsatish.
+  flags/1/meaning:
+    src: bd19c9d7c0a7
+    text: UDP soketlarini koʻrsatish.
+  flags/2/meaning:
+    src: 3e9ba3f0dbd2
+    text: Tinglayotgan soketlarni koʻrsatish.
+  flags/3/meaning:
+    src: c72ba4e60107
+    text: Xizmat nomlarini aniqlamaslik.
+  flags/4/meaning:
+    src: 752436634f4c
+    text: Soketdan foydalanayotgan jarayonni koʻrsatish.
+  examples/0/title:
+    src: e366b36ec9d3
+    text: Tinglayotgan TCP
+  examples/0/explanation:
+    src: 096f0f929499
+    text: Tinglayotgan TCP/UDP portlari va jarayonlar.
+  examples/1/title:
+    src: 941cb2d7c0a0
+    text: Oʻrnatilgan TCP ulanishlari
+  examples/1/explanation:
+    src: 54c710ca7ff1
+    text: Ayni paytda ochiq TCP ulanishlarini raqamli manzillar bilan roʻyxatlaydi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: 6b4a6d1c4224
+    text: Tinglash holatidagi TCP portlari.

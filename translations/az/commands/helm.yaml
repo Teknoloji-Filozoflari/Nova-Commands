@@ -12,3 +12,15 @@ strings:
     src: 1dd88d36e296
     text: Kubernetes tətbiqlərini chart-lar vasitəsilə paketləyir/quraşdırır. Klasteri dəyişən əməliyyatlar
       ehtiyat tələb edir/təhlükəlidir; nümunələr version/list üzərində cəmlənir.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: c329b429356c
+    text: Helm klient versiyası.
+  examples/1/title:
+    src: bab6cd09b177
+    text: Release-ləri siyahıla
+  examples/1/explanation:
+    src: f1a0d21c56bc
+    text: Namespace-lər üzrə release-lər (klaster girişi tələb edir).

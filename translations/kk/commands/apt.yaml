@@ -11,3 +11,27 @@ strings:
   description:
     src: 00a55400f338
     text: Орнату және жаңартуға арналған пайдаланушыға ыңғайлы apt интерфейсі.
+  flags/0/meaning:
+    src: ce57655ea622
+    text: Пакет тізімдерін жаңарту (ішкі команда).
+  flags/1/meaning:
+    src: 149079164fa2
+    text: Пакеттерді жаңарту (ішкі команда).
+  flags/2/meaning:
+    src: 18bc5d8bc239
+    text: Пакеттерді орнату (ішкі команда).
+  flags/3/meaning:
+    src: a41838cafb1f
+    text: Іздеу (ішкі команда).
+  examples/0/title:
+    src: ae62d963bb00
+    text: Жаңарту + upgrade
+  examples/0/explanation:
+    src: 0dbe8dd9e266
+    text: Индекстерді жаңартып, пакеттерді жаңа нұсқаға көтереді.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: e171a24a734a
+    text: curl орнатады.

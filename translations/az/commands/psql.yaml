@@ -12,3 +12,27 @@ strings:
     src: 060866b69b95
     text: PostgreSQL serverinə qoşulur; SQL və meta-əmrləri (.\dt) icra edir. Klient paketinin adı distributivdən
       asılı olaraq dəyişir.
+  flags/0/meaning:
+    src: 8deb89342c5f
+    text: Server hostu.
+  flags/1/meaning:
+    src: 13adef5065fc
+    text: Verilənlər bazası istifadəçisi.
+  flags/2/meaning:
+    src: c00c91c0e8e4
+    text: Verilənlər bazasının adı.
+  flags/3/meaning:
+    src: e63b5883a25b
+    text: Bir əmri icra et və çıx.
+  examples/0/title:
+    src: f6ea9acc2d3f
+    text: Yerli qoşulma
+  examples/0/explanation:
+    src: 952aa36be198
+    text: mydb-ni yerli socket/peer vasitəsilə açır (quraşdırmadan asılıdır).
+  examples/1/title:
+    src: 135c3badc48e
+    text: Bir sorğu
+  examples/1/explanation:
+    src: c439c1c0506a
+    text: Versiyanı çap edir və çıxır.

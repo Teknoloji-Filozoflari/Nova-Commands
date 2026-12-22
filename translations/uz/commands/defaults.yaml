@@ -12,3 +12,9 @@ strings:
     src: fb0630c71139
     text: defaults ilova domenlari sozlamalarini oʻqiydi/yozadi. Notoʻgʻri yozuvlar ilova sozlamalarini
       buzadi. plist tekshiruvi uchun plutil alohida yozuv.
+  examples/0/title:
+    src: a23f12d5516c
+    text: Domenni oʻqish
+  examples/0/explanation:
+    src: 87f504e5ebcf
+    text: Dock belgisi oʻlchamini (agar mavjud boʻlsa) oʻqiydi.

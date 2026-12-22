@@ -12,3 +12,30 @@ strings:
     src: aef588559a79
     text: Ұқсас жылдамдықта gzip-тен жақсырақ сығады; Arch пакеттері мен көптеген сақтық көшірме құралдары
       оны қолданады. Әдепкі бойынша түпнұсқа файлды сақтайды.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Сығуды ашу.
+  flags/1/meaning:
+    src: 13f193f7ed51
+    text: Барлық CPU ядроларын пайдалану.
+  flags/2/meaning:
+    src: e1def35a267e
+    text: Сыққаннан кейін түпнұсқаны жою.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Сығу
+  examples/0/explanation:
+    src: 106c6139cbe7
+    text: kayit.log.zst жасайды.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Сығуды ашу
+  examples/1/explanation:
+    src: efd045adcd20
+    text: .zst файлының сығуын ашады.
+  examples/2/title:
+    src: 58b11739ed9b
+    text: Қалтаны архивтеу
+  examples/2/explanation:
+    src: 596c79ae7cbc
+    text: Барлық ядроларды пайдаланып tar.zst архивін жасайды.

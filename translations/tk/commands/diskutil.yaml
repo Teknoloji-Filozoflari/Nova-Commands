@@ -13,3 +13,21 @@ strings:
     text: diskutil tomlary sanaýar, birikdirýär/dolandyrýar we APFS amallaryny ýerine ýetirýär. eraseDisk
       weýran edijidir — mysallardan aýryldy. lsblk/fdisk-iň aliasy däl. macOS disklerini sanamak üçin
       diskutil list ulanyň.
+  flags/0/meaning:
+    src: f78ba5e4449c
+    text: Diskleri sanawlamak.
+  flags/1/meaning:
+    src: 7f2f715e5fa1
+    text: Tom maglumaty.
+  examples/0/title:
+    src: 23518fd9dce0
+    text: Diskleriň sanawy
+  examples/0/explanation:
+    src: 8257bbad0b7c
+    text: Birikdirilen diskleri we bölümleri sanawlaýar (ýazmaýar).
+  examples/1/title:
+    src: e637b52b1b65
+    text: Tom maglumaty
+  examples/1/explanation:
+    src: a5bab3d58fdb
+    text: Kök tom barada maglumat çap edýär.

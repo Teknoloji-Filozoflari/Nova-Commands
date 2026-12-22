@@ -13,3 +13,18 @@ strings:
     text: softwareupdate Apple жүйелік және қауіпсіздік жаңартуларын тізімдейді/орнатады. Homebrew brew
       upgrade — ОЖ жаңартуы емес. Орнату қайта жүктеуді талап етуі мүмкін; продакшнда техникалық қызмет
       көрсету терезесін пайдаланыңыз.
+  flags/0/meaning:
+    src: ca8566f5ef3c
+    text: Қолжетімді жаңартуларды тізімдеу.
+  flags/1/meaning:
+    src: 64ea4c82e47c
+    text: Жаңартуларды орнату.
+  flags/2/meaning:
+    src: 1d10ed9efac9
+    text: Барлық қолданылатын жаңартулар.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Тізім
+  examples/0/explanation:
+    src: 1ce3a68ea8af
+    text: Күтудегі жаңартуларды тізімдейді (орнатпайды).

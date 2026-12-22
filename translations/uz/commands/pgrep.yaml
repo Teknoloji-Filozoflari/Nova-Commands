@@ -11,3 +11,18 @@ strings:
   description:
     src: 7d3b55daec56
     text: Nom yoki naqshga mos keladigan jarayon IDlarini topadi; procps tarkibidagi pkill ning hamrohi.
+  flags/0/meaning:
+    src: f741fd69b567
+    text: PID va toʻliq buyruq qatorini roʻyxatlash.
+  examples/0/title:
+    src: 8773afffe3e7
+    text: nginx PID lari
+  examples/0/explanation:
+    src: 166bd6851f4c
+    text: nginx jarayonlarini roʻyxatlaydi.
+  examples/1/title:
+    src: 902298b418e8
+    text: Foydalanuvchi jarayonlarini sanash
+  examples/1/explanation:
+    src: 77cc757aac2e
+    text: Faqat nechta jarayon mos kelishini chiqaradi.

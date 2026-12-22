@@ -11,3 +11,39 @@ strings:
   description:
     src: a274801b5088
     text: Мощный мини-язык для отчётов и преобразований по полям.
+  flags/0/meaning:
+    src: 6c22303959ed
+    text: Разделитель полей.
+  flags/1/meaning:
+    src: a210d3731821
+    text: Файл программы.
+  examples/0/title:
+    src: 36f6d47763ee
+    text: Первый столбец
+  examples/0/explanation:
+    src: c385cf6a905f
+    text: Первое поле, разделённое пробелами.
+  examples/1/title:
+    src: 605cec6de7a7
+    text: Почти CSV
+  examples/1/explanation:
+    src: c0c63587b4ff
+    text: Второе поле, разделённое запятыми.
+  examples/2/title:
+    src: 8eef72ecbaf9
+    text: Сумма столбца
+  examples/2/explanation:
+    src: c1fb95e5161a
+    text: Пропускает заголовок (NR>1), суммирует столбец 3 и выводит итог в блоке END.
+  examples/3/title:
+    src: d0d5a43fbc38
+    text: Подсчёт по группам
+  examples/3/explanation:
+    src: 94be9a32bc7d
+    text: Считает запросы по каждому IP в массиве и показывает самые активные.
+  examples/4/title:
+    src: 3795cbecf74f
+    text: Фильтр по условию
+  examples/4/explanation:
+    src: 85128c2f9ea4
+    text: Выводит запросы со статусом (поле 9) 500 и выше вместе с путём.

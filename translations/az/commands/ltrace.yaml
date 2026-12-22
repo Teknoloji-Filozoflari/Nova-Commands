@@ -12,3 +12,27 @@ strings:
     src: e9c2c544b6a4
     text: 'strace-in qardaşı: sistem çağırışları əvəzinə proqramın libc kimi paylaşılan kitabxanalara
       etdiyi çağırışları (malloc, strlen…) göstərir.'
+  flags/0/meaning:
+    src: fb319a71c485
+    text: Çağırışları say və xülasə cədvəli çap et.
+  flags/1/meaning:
+    src: 19ffe5827b5b
+    text: İşləyən PID-ə qoşul.
+  flags/2/meaning:
+    src: 8dc5bc5df107
+    text: Hansı çağırışların izlənəcəyini seç.
+  flags/3/meaning:
+    src: add3b8f54bfd
+    text: Çıxışı fayla yaz.
+  examples/0/title:
+    src: 55030ba3dc87
+    text: Kitabxana çağırışlarını izlə
+  examples/0/explanation:
+    src: 5554374d56f5
+    text: ls-in etdiyi hər kitabxana çağırışını arqumentləri ilə göstərir.
+  examples/1/title:
+    src: a3aa5dc7dbe8
+    text: Xülasə
+  examples/1/explanation:
+    src: 26831be33166
+    text: Hər funksiyanın neçə dəfə çağırıldığını və nə qədər vaxt apardığını cədvəl kimi çap edir.

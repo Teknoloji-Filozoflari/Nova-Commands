@@ -11,3 +11,33 @@ strings:
   description:
     src: 82154ba556b9
     text: pom.xml арқылы Java жобаларын құрастырады, тестілейді және пакеттейді. Gradle — балама.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: efd747ab321e
+    text: Maven/Java нұсқалары.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Компиляциялау
+  examples/1/explanation:
+    src: 96060ff43282
+    text: Бастапқы кодты компиляциялайды.
+  examples/2/title:
+    src: f908f9583012
+    text: Тест
+  examples/2/explanation:
+    src: d7ff086eba77
+    text: Модульдік тесттерді іске қосады.
+  examples/3/title:
+    src: 94dd1ce3edab
+    text: Пакеттеу
+  examples/3/explanation:
+    src: 0c86f779159a
+    text: JAR/WAR жасайды.
+  examples/4/title:
+    src: 885eb6ca1648
+    text: Тазалау
+  examples/4/explanation:
+    src: 053cc9e1c018
+    text: target/ қалтасын тазалайды.

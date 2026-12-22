@@ -11,3 +11,27 @@ strings:
   description:
     src: 923f5ee996d7
     text: Daşky binar faýl däl; shell-iň içki buýrugy. PATH gözleginde bolmazlygy mümkin.
+  examples/0/title:
+    src: 5721f70c71e8
+    text: Öý bukjasyna geçmek
+  examples/0/output_note:
+    src: 3dce2fc5b900
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Öý bukjaňyza geçýär; pwd bilen barlaň.'
+  examples/0/explanation:
+    src: 4132d8813545
+    text: Öý bukjasyna geçýär.
+  examples/1/title:
+    src: ab8ed51ddc82
+    text: Ata bukja
+  examples/1/output_note:
+    src: c0c2c523ff8e
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Bir bukja ýokary geçýär.'
+  examples/1/explanation:
+    src: c7b6e5001b08
+    text: Bir dereje ýokary geçýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 9c6b1041afbb
+    text: Bukjany üýtgedýär; cd PowerShell-de hem işleýär.

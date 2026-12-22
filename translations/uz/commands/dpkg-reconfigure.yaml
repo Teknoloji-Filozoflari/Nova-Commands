@@ -12,3 +12,21 @@ strings:
     src: 0fd5967ca570
     text: 'Oʻrnatish paytida berilgan debconf savollarini qayta ochadi: vaqt mintaqasi, locale, klaviatura
       va shunga oʻxshash sozlamalar uchun ishlatiladi.'
+  flags/0/meaning:
+    src: 933aac9cc2e2
+    text: Barcha savollarni koʻrsatish (past ustuvorlik).
+  flags/1/meaning:
+    src: dd5159f11055
+    text: Soʻramasdan standart qiymatlardan foydalanish.
+  examples/0/title:
+    src: 2d6bb2974bbe
+    text: Vaqt mintaqasi
+  examples/0/explanation:
+    src: bfe07c6fc4b0
+    text: Mintaqa va shaharni soʻraydi, vaqt mintaqasini oʻrnatadi.
+  examples/1/title:
+    src: 226fc8aa5b90
+    text: Lokallar
+  examples/1/explanation:
+    src: 9e101198c5b5
+    text: Lokallarni yaratadi va standartini soʻraydi.

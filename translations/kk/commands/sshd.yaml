@@ -12,3 +12,24 @@ strings:
     src: 50c38c2bdf21
     text: Қашықтан кіру сервері. Әдетте systemctl арқылы басқарылады; `sshd -t` / `sshd -T` — тек оқитын
       конфигурация тесті/шығарылымы (жазу жоқ).
+  flags/0/meaning:
+    src: 548a99d96ba0
+    text: Конфигурацияны тексеріп, шығу.
+  flags/1/meaning:
+    src: 950d204c5988
+    text: Қолданыстағы конфигурацияны шығару.
+  flags/2/meaning:
+    src: 378e079e2887
+    text: Балама конфигурация файлы.
+  examples/0/title:
+    src: 2dd7848a4163
+    text: Конфигурацияны тексеру
+  examples/0/explanation:
+    src: 3cc86ba86b39
+    text: sshd_config синтаксисін тексереді.
+  examples/1/title:
+    src: f759452d9afc
+    text: Қолданыстағы баптаулар
+  examples/1/explanation:
+    src: 1d0d5fb4c7f3
+    text: Аутентификацияға қатысты баптауларды тек оқу үшін шығарады.

@@ -12,3 +12,9 @@ strings:
     src: 1761d2d3fd3c
     text: schtasks.exe tapşırıqları yaradır/sorğulayır/silir. PowerShell Get-ScheduledTask ayrıca qeyddir.
       Dəyişikliklər adətən administrator hüquqları tələb edir.
+  examples/0/title:
+    src: afaf40b4abbf
+    text: Tapşırıqları siyahıla
+  examples/0/explanation:
+    src: 307aabf17563
+    text: Planlaşdırılmış tapşırıqları siyahılayır (yalnız oxuma).

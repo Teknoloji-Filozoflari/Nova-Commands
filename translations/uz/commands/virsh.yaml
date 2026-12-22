@@ -12,3 +12,15 @@ strings:
     src: 3dd3aef95af8
     text: KVM/QEMU va boshqa libvirt gipervizorlarini boshqaradi. Create/destroy buzuvchi boʻlishi mumkin;
       misollar list/status ga qaratilgan.
+  examples/0/title:
+    src: 862967ae0cc9
+    text: Domenlarni roʻyxatlash
+  examples/0/explanation:
+    src: 0c54d359cc19
+    text: Barcha VMʼlarni roʻyxatlaydi (libvirtʼga kirish huquqi kerak).
+  examples/1/title:
+    src: c237cf5a1f4a
+    text: Tugun maʼlumoti
+  examples/1/explanation:
+    src: 8c178f5a73a3
+    text: Gipervizor tuguni haqida qisqacha maʼlumot.

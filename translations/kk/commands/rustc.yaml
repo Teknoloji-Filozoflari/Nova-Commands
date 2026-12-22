@@ -12,3 +12,15 @@ strings:
     src: 6dce68a22697
     text: Жеке файлдарды/crate-терді компиляциялайды. Күнделікті жобалар үшін cargo-ны қолданған жөн;
       rustc — toolchain құрамдас бөлігі.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 78c0908789ae
+    text: rustc нұсқасы.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Компиляциялау
+  examples/1/explanation:
+    src: a729c4195d28
+    text: main.rs файлын компиляциялайды.

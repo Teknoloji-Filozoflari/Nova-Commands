@@ -12,3 +12,9 @@ strings:
     src: 2dc14294e282
     text: chkdsk fayl tizimi xatolarini tekshiradi; /f tuzatadi va tomni qulflashi mumkin. fsck alias’i
       emas. Production’da zaxira nusxalar va texnik xizmat oynasidan foydalaning.
+  examples/0/title:
+    src: 1806438bff18
+    text: Faqat oʻqish rejimida tekshirish
+  examples/0/explanation:
+    src: 6c35e957dbd3
+    text: 'C: ni tuzatmasdan tekshiradi (baribir I/O yuklamasi katta).'

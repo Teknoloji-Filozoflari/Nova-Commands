@@ -12,3 +12,30 @@ strings:
     src: 28f8f8937f1b
     text: 'CPU wagtynyň nirä gidýändigini ölçeýär: hasaplaýjylary okaýar (stat), nusga alýar (record)
       we iň gyzgyn funksiýalary janly görkezýär (top).'
+  flags/0/meaning:
+    src: f8f96650dad0
+    text: record bilen çagyryş grafiklerini ýygna.
+  flags/1/meaning:
+    src: 753509e69404
+    text: Işleýän PID-iň profilini düz.
+  flags/2/meaning:
+    src: 0f6559b8726c
+    text: record çykyş faýly (deslapky perf.data).
+  examples/0/title:
+    src: 1e8692164dd1
+    text: Wakalary sana
+  examples/0/explanation:
+    src: 882ec5ba20fa
+    text: Buýruk gutaranda sikllary, instruksiýalary, keş sypdyrmalaryny we başgalary jemleýär.
+  examples/1/title:
+    src: b9c9ca061958
+    text: Profili ýaz we oka
+  examples/1/explanation:
+    src: 6dca8f92af81
+    text: Nusgalary perf.data faýlyna ýazýar; report iň köp wagt alan funksiýalary sanawlaýar.
+  examples/2/title:
+    src: 26ec59c7acb8
+    text: Janly gyzgyn nokatlar
+  examples/2/explanation:
+    src: aec16e08aa1e
+    text: Ulgam boýunça iň köp CPU ulanýan funksiýalary janly görkezýär.

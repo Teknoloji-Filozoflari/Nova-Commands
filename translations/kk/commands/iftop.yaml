@@ -12,3 +12,24 @@ strings:
     src: b24f311bd3cf
     text: Интерфейстегі белсенді қосылымдарды және әрқайсысы пайдаланатын өткізу жолағын нақты уақытта
       көрсетеді. Шығу үшін q басыңыз.
+  flags/0/meaning:
+    src: 9a4473ef5fef
+    text: Бақыланатын интерфейс.
+  flags/1/meaning:
+    src: f0eccfd3723d
+    text: Атауларды шешпеу.
+  flags/2/meaning:
+    src: e62474439dab
+    text: Порттарды көрсету.
+  examples/0/title:
+    src: ee85d5079249
+    text: Трафикті бақылау
+  examples/0/explanation:
+    src: 12479618d2d5
+    text: Әдепкі интерфейстегі қосылымдарды көрсетеді.
+  examples/1/title:
+    src: c77c818f5be2
+    text: Интерфейс таңдау
+  examples/1/explanation:
+    src: b62ce066327a
+    text: eth0 трафигін IP мекенжайлары мен порттарымен көрсетеді.

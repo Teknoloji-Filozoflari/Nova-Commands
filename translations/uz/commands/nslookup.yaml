@@ -12,3 +12,27 @@ strings:
     src: 4ae76357fc3c
     text: Domenning IP manzilini yoki IP ning nomini topadi. Windows da ham mavjud; batafsil soʻrovlar
       uchun dig yaxshiroq.
+  examples/0/title:
+    src: ebb588df8620
+    text: IP ni topish
+  examples/0/explanation:
+    src: 52b086b2a646
+    text: Domenning IP manzillarini chiqaradi.
+  examples/1/title:
+    src: 9fc22d176112
+    text: Boshqa serverdan soʻrash
+  examples/1/explanation:
+    src: d8b0043f38ff
+    text: Soʻrovni 1.1.1.1 DNS serveriga yuboradi.
+  examples/2/title:
+    src: eedb4e73cd49
+    text: MX yozuvi
+  examples/2/explanation:
+    src: c18cafc4c13d
+    text: Pochta serverlarini koʻrsatadi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/3/explanation:
+    src: 4cb4cd974a8d
+    text: PowerShell da DNS soʻrovini bajaradi (nslookup ham mavjud).

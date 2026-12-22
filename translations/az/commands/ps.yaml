@@ -11,3 +11,27 @@ strings:
   description:
     src: a7ce0fe8dd90
     text: İşləyən prosesləri seçilmiş formatda siyahılayır.
+  flags/0/meaning:
+    src: 00ae4dcf1c58
+    text: BSD üslubunda geniş siyahı (geniş yayılıb).
+  flags/1/meaning:
+    src: fd8fdb5a8109
+    text: Tam siyahı (System V üslubu).
+  examples/0/title:
+    src: 283707dcdf08
+    text: Bütün proseslər
+  examples/0/explanation:
+    src: 7f93d56fffdd
+    text: Geniş proses cədvəli.
+  examples/1/title:
+    src: 586d3e4488a8
+    text: Ada görə süz
+  examples/1/explanation:
+    src: ec0dbd268275
+    text: Tərkibində nginx olan sətirləri göstərir (grep-in özü də uyğun gələ bilər).
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: b4596b5fa0e4
+    text: CPU-ya görə ilk 10 proses.

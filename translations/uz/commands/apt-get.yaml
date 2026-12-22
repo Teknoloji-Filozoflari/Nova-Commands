@@ -12,3 +12,45 @@ strings:
     src: 1d1c07481cb6
     text: apt-get apt bilan bir xil ishlarni barqaror chiqish formatida bajaradi; skriptlar va Dockerfile’larda
       apt oʻrniga undan foydalaning.
+  flags/0/meaning:
+    src: 318c17454f1a
+    text: Paket roʻyxatlarini yangilash.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Paketlarni oʻrnatish.
+  flags/2/meaning:
+    src: db872e204fa8
+    text: Avtomatik "ha" deb javob berish (skriptlar).
+  flags/3/meaning:
+    src: def8cbcb7135
+    text: Tavsiya etilgan paketlarni oʻtkazib yuborish (kichikroq obraz).
+  flags/4/meaning:
+    src: 68439171a4d0
+    text: Paketni oʻchirish, konfiguratsiyani saqlash.
+  flags/5/meaning:
+    src: a5404a2b68fb
+    text: Paketni konfiguratsiyasi bilan birga oʻchirish.
+  flags/6/meaning:
+    src: 93c41420d3f1
+    text: Endi kerak boʻlmagan bogʻliqliklarni oʻchirish.
+  flags/7/meaning:
+    src: e1b00ba3242f
+    text: Bogʻliqlik oʻzgarishlariga ruxsat beruvchi toʻliq yangilash.
+  examples/0/title:
+    src: 57efc6a4ff97
+    text: Roʻyxatlarni yangilash
+  examples/0/explanation:
+    src: ff00f4ad27a8
+    text: Repozitoriy indekslarini yuklab oladi; paketlarni oʻzgartirmaydi.
+  examples/1/title:
+    src: 2320da9e7026
+    text: Skriptda oʻrnatish
+  examples/1/explanation:
+    src: c4d87f8aaa42
+    text: curl ni soʻrovlarsiz va tavsiya etilgan qoʻshimchalarsiz oʻrnatadi.
+  examples/2/title:
+    src: 8656d20d052e
+    text: Qoldiqlarni tozalash
+  examples/2/explanation:
+    src: be4bceb892eb
+    text: Keraksiz bogʻliqliklarni konfiguratsiyasi bilan oʻchiradi; tasdiqlashdan oldin roʻyxatni oʻqing.

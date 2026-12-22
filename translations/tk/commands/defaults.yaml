@@ -12,3 +12,9 @@ strings:
     src: fb0630c71139
     text: defaults programmanyň domen sazlamalaryny okaýar/ýazýar. Nädogry ýazgylar programma sazlamalaryny
       bozýar. plutil plist barlagy üçin aýratyn ýazgydyr.
+  examples/0/title:
+    src: a23f12d5516c
+    text: Domeni okamak
+  examples/0/explanation:
+    src: 87f504e5ebcf
+    text: Bar bolsa, Dock nyşanynyň ölçegini okaýar.

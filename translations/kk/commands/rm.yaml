@@ -11,3 +11,42 @@ strings:
   description:
     src: 3df98153cb82
     text: Файлдарды жояды. Каталогтар үшін -r қажет. Себет жоқ — абай болыңыз.
+  flags/0/meaning:
+    src: 7faf536308c4
+    text: Каталогтарды және олардың мазмұнын жою.
+  flags/1/meaning:
+    src: 21a657a8f46b
+    text: Ешқашан сұрамау; жоқ файлдарды елемеу.
+  flags/2/meaning:
+    src: a3a106a3b146
+    text: Әр жою алдында сұрау.
+  flags/3/meaning:
+    src: 7d6f5b4f0f2a
+    text: Көп файлды жою алдында бір рет сұрау.
+  examples/0/title:
+    src: 2d3d355b4aae
+    text: Файлды жою
+  examples/0/output_note:
+    src: 5db377871723
+    text: 'Шығыс жоқ: сәтті болса, үнсіз қалады. Файл себетке түспейді, біржола жойылады.'
+  examples/0/explanation:
+    src: 6369d1abcfe3
+    text: Бір файлды жояды.
+  examples/0/warnings/0:
+    src: 6b272ff54c6f
+    text: Себет жоқ; жойылған файлдарды әдетте қалпына келтіру мүмкін емес.
+  examples/1/title:
+    src: 03d5b2a04a98
+    text: Каталогты жою (абайлаңыз)
+  examples/1/explanation:
+    src: a6926e03976b
+    text: Сұраулармен рекурсивті түрде жояды. -rf алдында екі рет ойланыңыз.
+  examples/1/warnings/0:
+    src: 5cff821a1658
+    text: Рекурсивті жою қайтарылмайды; `-rf` қолданбас бұрын жолды қайта тексеріңіз.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 0786817e9f02
+    text: -WhatIf не жойылатынын көрсетеді; сенімді болғанда оны алып тастаңыз.

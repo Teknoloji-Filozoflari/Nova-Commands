@@ -12,3 +12,9 @@ strings:
     src: fe9bf09105b0
     text: wevtutil.exe запрашивает и экспортирует журналы событий. PowerShell Get-WinEvent — отдельный
       инструмент. cl (clear) деструктивна — в примерах не приводится.
+  examples/0/title:
+    src: e71c75e48478
+    text: Список каналов
+  examples/0/explanation:
+    src: 3009f0ee65dc
+    text: Выводит имена каналов журнала событий.

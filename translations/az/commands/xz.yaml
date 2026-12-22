@@ -11,3 +11,24 @@ strings:
   description:
     src: c631cb1ce21f
     text: Yüksək nisbətli LZMA2 sıxılması; .tar.xz üçün tez-tez tar ilə birlikdə istifadə olunur.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Aç (dekompressiya).
+  flags/1/meaning:
+    src: 791de3c30cf5
+    text: Girişi saxla.
+  flags/2/meaning:
+    src: 9d623290097f
+    text: Bütövlüyü yoxla.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Sıx
+  examples/0/explanation:
+    src: 19bf51d3b41d
+    text: file.tar.xz yaradır; -k mənbəni saxlayır.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Aç
+  examples/1/explanation:
+    src: 94ee1ea142f4
+    text: Açır və .xz-i saxlayır.

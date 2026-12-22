@@ -11,3 +11,15 @@ strings:
   description:
     src: ca6bbc4af2f6
     text: OCI konteynerlərini idarə edir; Docker-ə bənzər CLI.
+  examples/0/title:
+    src: 5c873d4a43cb
+    text: İşləyənlər
+  examples/0/explanation:
+    src: 3b9ba00a482f
+    text: İşləyən konteynerlər.
+  examples/1/title:
+    src: ff300a035814
+    text: Image-lər
+  examples/1/explanation:
+    src: a9725d9e3a73
+    text: Yerli image-lər.

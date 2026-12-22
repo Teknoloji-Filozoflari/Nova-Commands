@@ -11,3 +11,36 @@ strings:
   description:
     src: b8a3830a58d5
     text: netstat-ın bir çox istifadəsini əvəz edən varis; soketləri siyahılayır.
+  flags/0/meaning:
+    src: d52eec36f118
+    text: TCP socket-lərini göstər.
+  flags/1/meaning:
+    src: bd19c9d7c0a7
+    text: UDP socket-lərini göstər.
+  flags/2/meaning:
+    src: 3e9ba3f0dbd2
+    text: Dinləyən socket-ləri göstər.
+  flags/3/meaning:
+    src: c72ba4e60107
+    text: Xidmət adlarını həll etmə.
+  flags/4/meaning:
+    src: 752436634f4c
+    text: Socket-i istifadə edən prosesi göstər.
+  examples/0/title:
+    src: e366b36ec9d3
+    text: Dinləyən TCP
+  examples/0/explanation:
+    src: 096f0f929499
+    text: Dinləyən TCP/UDP portları və proseslər.
+  examples/1/title:
+    src: 941cb2d7c0a0
+    text: Qurulmuş TCP qoşulmaları
+  examples/1/explanation:
+    src: 54c710ca7ff1
+    text: Hazırda açıq olan TCP qoşulmalarını ədədi ünvanlarla siyahılayır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 6b4a6d1c4224
+    text: Dinləmə vəziyyətində olan TCP portları.

@@ -12,3 +12,54 @@ strings:
     src: 7242957c6134
     text: CLI Docker Engine. Членство в группе docker почти равносильно правам root. Имена пакетов зависят
       от дистрибутива; в Arch используйте pacman -S docker.
+  examples/0/title:
+    src: 3c58af8f8331
+    text: Запущенные контейнеры (ps)
+  examples/0/explanation:
+    src: 3b9ba00a482f
+    text: Запущенные контейнеры.
+  examples/1/title:
+    src: e1979e5f5b8b
+    text: Все контейнеры
+  examples/1/explanation:
+    src: f4da8fcd394c
+    text: Выводит контейнеры, включая остановленные.
+  examples/2/title:
+    src: ff300a035814
+    text: Образы
+  examples/2/explanation:
+    src: ec4a9a9161cd
+    text: Список локальных образов.
+  examples/3/title:
+    src: 662eba241849
+    text: Логи
+  examples/3/explanation:
+    src: bd6ceaa3af4b
+    text: Следит за логами контейнера.
+  examples/4/title:
+    src: 31e412aa3427
+    text: Запуск
+  examples/4/explanation:
+    src: 134e8f7bafde
+    text: Временная оболочка Alpine; --rm удаляет контейнер при выходе. Может скачать образ (сеть).
+  examples/5/title:
+    src: 7d281fe77f6d
+    text: Остановить
+  examples/5/explanation:
+    src: b251cf16a538
+    text: Останавливает запущенный контейнер.
+  flags/0/meaning:
+    src: 9a2c523811c3
+    text: Список контейнеров (подкоманда).
+  flags/1/meaning:
+    src: cccdd277c3f6
+    text: Список образов (подкоманда).
+  flags/2/meaning:
+    src: af48885e941f
+    text: Подробности объекта в JSON (подкоманда).
+  flags/3/meaning:
+    src: fb62746b1b0a
+    text: Логи контейнера (подкоманда).
+  flags/4/meaning:
+    src: bb071e5e7812
+    text: 'ps: включая остановленные.'

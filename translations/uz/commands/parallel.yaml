@@ -12,3 +12,33 @@ strings:
     src: 6685c145c465
     text: GNU parallel roʻyxatdagi har bir element uchun buyruqni bir vaqtning oʻzida bir nechta yadroda
       ishga tushiradi. xargs ning kuchliroq varianti.
+  flags/0/meaning:
+    src: 801121f2dcc1
+    text: Bir vaqtda nechta ish bajariladi.
+  flags/1/meaning:
+    src: 2fa8a733b655
+    text: Buyruqlarni bajarmasdan chiqarish.
+  flags/2/meaning:
+    src: 935e8c514769
+    text: Jarayon chizigʻini koʻrsatish.
+  flags/3/meaning:
+    src: b4907789dcc2
+    text: Chiqishni kirish tartibida saqlash.
+  examples/0/title:
+    src: 91aceff6dce1
+    text: Avval sinov rejimi
+  examples/0/explanation:
+    src: 8d8a3271afee
+    text: Hech narsani oʻzgartirmasdan har bir .log uchun gzip buyrugʻini chiqaradi.
+  examples/1/title:
+    src: 7f1aa2d83322
+    text: 4 ta ish bilan siqish
+  examples/1/explanation:
+    src: 8bb62bedd4be
+    text: Fayllarni bir vaqtda toʻrttadan siqadi va jarayonni koʻrsatadi.
+  examples/2/title:
+    src: 760d27fad33e
+    text: Roʻyxatdan oʻqish
+  examples/2/explanation:
+    src: 7d0a60e05f84
+    text: Har bir qatorni {} oʻrniga qoʻyadi va bir vaqtda 8 ta yuklab olishni bajaradi.

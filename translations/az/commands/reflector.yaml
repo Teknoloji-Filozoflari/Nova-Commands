@@ -12,3 +12,30 @@ strings:
     src: 51a62cb8a99c
     text: Arch güzgülərinin vəziyyətini alır, ölkə, protokol və sürətə görə süzür və nəticəni mirrorlist-ə
       yaza bilər.
+  flags/0/meaning:
+    src: 6ecae609002d
+    text: Ölkəyə görə süz.
+  flags/1/meaning:
+    src: 0bd98a29078e
+    text: Ən son sinxronlaşdırılmış N güzgü.
+  flags/2/meaning:
+    src: 04f6232cbc84
+    text: Yalnız HTTPS.
+  flags/3/meaning:
+    src: 0a6ade0803c1
+    text: Yükləmə sürətinə görə sırala.
+  flags/4/meaning:
+    src: 1c143632e2fb
+    text: Nəticəni fayla yaz.
+  examples/0/title:
+    src: 149f3429e914
+    text: Önizləmə
+  examples/0/explanation:
+    src: 4a6b5d278038
+    text: Seçilmiş güzgüləri çap edir; heç bir faylı dəyişmir.
+  examples/1/title:
+    src: 81447755474b
+    text: Yadda saxla
+  examples/1/explanation:
+    src: 32241e10573e
+    text: mirrorlist-in üzərinə yazır; əvvəlcə ehtiyat nüsxəsini çıxarın.

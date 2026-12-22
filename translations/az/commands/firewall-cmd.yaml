@@ -12,3 +12,33 @@ strings:
     src: 864d061b3d02
     text: firewalld zonalarını, xidmətlərini və portlarını idarə edir. Daimi dəyişikliklər --permanent
       və yenidən yükləmə tələb edir.
+  flags/0/meaning:
+    src: 44a43e648b1d
+    text: firewalld-in işləyib-işləmədiyi.
+  flags/1/meaning:
+    src: 7f2df2d54d9d
+    text: Aktiv zona xülasəsi.
+  flags/2/meaning:
+    src: 13368e3e1599
+    text: Daimi konfiqurasiya.
+  flags/3/meaning:
+    src: 1e1887f3e12a
+    text: Firewall qaydalarını yenidən yüklə.
+  examples/0/title:
+    src: 2f1356751d17
+    text: Vəziyyət
+  examples/0/explanation:
+    src: 350410948f23
+    text: Aktiv olduqda running çap edir.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Siyahı
+  examples/1/explanation:
+    src: 13b1c2dbd841
+    text: Aktiv zona qaydaları.
+  examples/2/title:
+    src: 9c6249539b0a
+    text: Port aç (runtime)
+  examples/2/explanation:
+    src: ebc736594691
+    text: Yalnız runtime; yenidən yükləmə/yenidən başlatmada itə bilər.

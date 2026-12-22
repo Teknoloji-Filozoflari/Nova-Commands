@@ -12,3 +12,27 @@ strings:
     src: 56287a305be6
     text: 'BSD netstat soket/marşrutlaşdırma statistikasını göstərir. Windows netstat qeydi (id: netstat)
       ayrıdır — bu qeyd BSD ailəsi üçündür. Linux ss müasir alternativdir. -an / -r yalnız oxuma üçündür.'
+  flags/0/meaning:
+    src: '136827837596'
+    text: Bütün soketlər.
+  flags/1/meaning:
+    src: 02725afcc1ab
+    text: Rəqəmli ünvanlar/portlar.
+  flags/2/meaning:
+    src: ca0d1df93e84
+    text: Marşrutlaşdırma cədvəli.
+  flags/3/meaning:
+    src: 71284bf368c2
+    text: Statistika.
+  examples/0/title:
+    src: 669b39cb718b
+    text: Dinləyən soketlər
+  examples/0/explanation:
+    src: c40502a70637
+    text: Soket cədvəlinin başlanğıcını çap edir.
+  examples/1/title:
+    src: 068e80a07d88
+    text: Marşrutlaşdırma cədvəli
+  examples/1/explanation:
+    src: ea729163e21d
+    text: Rəqəmli marşrutlaşdırma cədvəlini göstərir.

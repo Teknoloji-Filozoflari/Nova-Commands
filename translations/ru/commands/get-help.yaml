@@ -13,3 +13,18 @@ strings:
     text: Get-Help показывает справку по cmdlet и концептуальным разделам. Возможно, сначала понадобится
       Update-Help. Это не то же самое, что man/--help — особенность PowerShell. Доступна в PowerShell
       7+ и Windows PowerShell 5.1.
+  flags/0/meaning:
+    src: f750fc121ddd
+    text: Полная справка.
+  flags/1/meaning:
+    src: ab5c329fc213
+    text: Только примеры.
+  flags/2/meaning:
+    src: 5cb134710bfb
+    text: Открыть онлайн-справку.
+  examples/0/title:
+    src: 1c68ac85efc7
+    text: Примеры
+  examples/0/explanation:
+    src: c3b3fb27206f
+    text: Выводит примеры для Get-Service.

@@ -12,3 +12,30 @@ strings:
     src: 5a50d6307a40
     text: Дисктің өз денсаулық жазбаларын оқиды; қайта тағайындалған секторлар немесе қателер дисктің
       істен шыға бастағанын көрсетуі мүмкін.
+  flags/0/meaning:
+    src: c173181e3756
+    text: Жалпы денсаулық нәтижесі.
+  flags/1/meaning:
+    src: 1595cd35717e
+    text: Барлық ақпарат.
+  flags/2/meaning:
+    src: 0a357aef505f
+    text: Тест бастау (short/long).
+  examples/0/title:
+    src: 6360f1655ada
+    text: Денсаулық күйі
+  examples/0/explanation:
+    src: 9fa986c5ed72
+    text: Дисктің жалпы денсаулық нәтижесін шығарады.
+  examples/1/title:
+    src: 9c82d0b12ee3
+    text: Барлық мәліметтер
+  examples/1/explanation:
+    src: ba02fde1442c
+    text: Модельді, температураны, қате сандарын және тозуды көрсетеді.
+  examples/2/title:
+    src: b265d9032747
+    text: Қысқа тест
+  examples/2/explanation:
+    src: 7e1516183b40
+    text: Бірнеше минуттық тестті фонда бастайды.

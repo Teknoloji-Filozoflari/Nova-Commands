@@ -13,3 +13,18 @@ strings:
     text: freebsd-update управляет бинарными патчами базовой системы FreeBSD (ядро/userland). pkg upgrade
       обновляет пакеты — это не одно и то же. fetch/show почти только читают; install применяет обновления.
       Это не systemd/apt.
+  flags/0/meaning:
+    src: ed2ee64427d2
+    text: Загрузить обновления.
+  flags/1/meaning:
+    src: 30cc23593e93
+    text: Показать ожидающие обновления.
+  flags/2/meaning:
+    src: a449350d0ec6
+    text: Установить загруженные обновления.
+  examples/0/title:
+    src: 9ff7bd421853
+    text: Показать ожидающие
+  examples/0/explanation:
+    src: f66f9a067b13
+    text: Загружает обновления и пытается вывести начало ожидающих изменений.

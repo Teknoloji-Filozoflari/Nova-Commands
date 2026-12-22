@@ -13,3 +13,51 @@ strings:
     text: GNU Guix — декларативный менеджер пакетов, вдохновлённый Nix, но укоренённый в экосистеме GNU.
       Пользовательские профили (`guix package` / `guix install`), `guix shell`, `guix pull`, `guix time-machine`
       и `guix system` для Guix System используют один CLI.
+  flags/0/meaning:
+    src: d8b850a79c3f
+    text: Установить в профиль пользователя.
+  flags/1/meaning:
+    src: a6a0060203ec
+    text: Удалить из профиля.
+  flags/2/meaning:
+    src: 37761771b4dc
+    text: Искать пакеты.
+  flags/3/meaning:
+    src: 52aeb01377ae
+    text: Временное окружение.
+  flags/4/meaning:
+    src: 67a3a1436dc1
+    text: Обновить каналы.
+  flags/5/meaning:
+    src: ac6bd366e961
+    text: Операции Guix System.
+  flags/6/meaning:
+    src: 13af5305913e
+    text: Вернуться к прошлому состоянию каналов.
+  flags/7/meaning:
+    src: d0e18c67065f
+    text: Классическое управление профилями.
+  examples/0/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/0/explanation:
+    src: 4f3197b1ae2b
+    text: Добавляет curl в профиль пользователя.
+  examples/1/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/1/explanation:
+    src: 77c2cf28824a
+    text: Ищет пакеты.
+  examples/2/title:
+    src: 5ea7fa07b1e5
+    text: Оболочка
+  examples/2/explanation:
+    src: ec335a83d7e4
+    text: Открывает временное окружение.
+  examples/3/title:
+    src: 8643bd2848d2
+    text: Обновление каналов
+  examples/3/explanation:
+    src: 6025c81af43c
+    text: Обновляет каналы Guix.

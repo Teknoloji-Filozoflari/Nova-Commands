@@ -12,3 +12,9 @@ strings:
     src: af05fa486056
     text: Start-Service xizmat holati/xususiyatlarini SCM orqali oʻzgartiradi. systemctl taxallusi emas.
       Administrator (UAC) talab qiladi. Holatni Get-Service bilan tekshiring.
+  examples/0/title:
+    src: '216874580964'
+    text: Xavfsiz misol (nomni oʻzgartiring)
+  examples/0/explanation:
+    src: fc7ad7051760
+    text: -WhatIf bilan natijani taqlid qiladi; haqiqiy oʻzgarish kiritmaydi.

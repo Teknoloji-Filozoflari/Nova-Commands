@@ -12,3 +12,36 @@ strings:
     src: 2923c6013e05
     text: Berilgan nomdagi har bir jarayonga signal yuboradi. PID qidirish shart emas, lekin shu nomdagi
       hammasiga taʼsir qiladi.
+  flags/0/meaning:
+    src: 8476796482ea
+    text: Har bir jarayondan oldin soʻrash.
+  flags/1/meaning:
+    src: 2235b0461a58
+    text: Yuboriladigan signal.
+  flags/2/meaning:
+    src: 4b81753c0acb
+    text: Faqat shu foydalanuvchining jarayonlari.
+  examples/0/title:
+    src: 5eb661f9a062
+    text: Nom boʻyicha yopish
+  examples/0/explanation:
+    src: 3a77e7c83f77
+    text: Har bir firefox jarayoniga tugatish signalini yuboradi.
+  examples/1/title:
+    src: 9e06811f683d
+    text: Avval soʻrash
+  examples/1/explanation:
+    src: f8b2ecafcf70
+    text: Har bir python3 jarayonidan oldin soʻraydi.
+  examples/2/title:
+    src: 4514469086cc
+    text: Majburan tugatish
+  examples/2/explanation:
+    src: e7486ed55031
+    text: Javob bermayotgan jarayonni majburan tugatadi; saqlanmagan maʼlumotlar yoʻqoladi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/3/explanation:
+    src: 7f27c2ab68cc
+    text: Jarayonlarni nom boʻyicha toʻxtatadi.

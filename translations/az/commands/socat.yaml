@@ -12,3 +12,30 @@ strings:
     src: fe30ac4dc9a0
     text: 'Təkmilləşdirilmiş nc: TCP, UDP, Unix soketləri, fayllar və ya terminallar kimi iki son nöqtə
       arasında məlumat ötürür. Port yönləndirmə və soket testi üçün faydalıdır.'
+  flags/0/meaning:
+    src: 5b69166e061f
+    text: Ətraflı çıxış.
+  flags/1/meaning:
+    src: f9e62ea4510c
+    text: Debug mesajları (daha çoxu üçün təkrarlayın).
+  flags/2/meaning:
+    src: afb8b83d37fc
+    text: 'Birtərəfli: yalnız soldan sağa.'
+  examples/0/title:
+    src: a924ea6e8b45
+    text: Portu yönləndir
+  examples/0/explanation:
+    src: c6b84feb0bc9
+    text: 8080-dəki hər qoşulmanı yerli 80 portuna yönləndirir.
+  examples/1/title:
+    src: 2e5d50af919b
+    text: Unix socket ilə əlaqə
+  examples/1/explanation:
+    src: e26bb3a34155
+    text: Yazdığınızı socket-ə göndərir və cavabı göstərir.
+  examples/2/title:
+    src: abff845c043f
+    text: Serverə qoşul
+  examples/2/explanation:
+    src: ede56c966602
+    text: Xam TCP qoşulması açır; HTTP sorğusunu əllə yaza bilərsiniz.

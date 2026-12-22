@@ -12,3 +12,27 @@ strings:
     src: b2c86000b05d
     text: Ашық бастапқы кодты ойын қозғалтқышы. Headless экспорт/скрипт үшін CLI; редактор GUI бөлек.
       Unity мұнда қамтылмаған — ресми Unity Editor CLI ортаға/лицензияға байланысты.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 3c12119addb8
+    text: Godot нұсқасы.
+  examples/1/title:
+    src: ee5753729173
+    text: Анықтама
+  examples/1/explanation:
+    src: db1e7406285e
+    text: CLI қысқаша мазмұны.
+  examples/2/title:
+    src: cf4ccc7e99d9
+    text: Headless режимдегі скрипт
+  examples/2/explanation:
+    src: aa1700c600de
+    text: Скриптті орындайды.
+  examples/3/title:
+    src: 04c1818a9c04
+    text: Экспорт
+  examples/3/explanation:
+    src: 442c6603c742
+    text: Release экспорты (preset қажет).

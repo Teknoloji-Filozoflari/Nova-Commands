@@ -12,3 +12,33 @@ strings:
     src: 8674c8146b61
     text: swift kodu icra edir və paketləri (SwiftPM) idarə edir. Apple platformalarında Xcode ilə; Linux-da
       rəsmi alətlər dəsti.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 579a3ac4ac99
+    text: Swift versiyası.
+  examples/1/title:
+    src: 25f0e837af9a
+    text: REPL (interaktiv)
+  examples/1/explanation:
+    src: 397e67032e35
+    text: İnteraktiv REPL.
+  examples/2/title:
+    src: 180000da4298
+    text: Derləmə
+  examples/2/explanation:
+    src: 4b6cf1007fa9
+    text: Paketi derləyir.
+  examples/3/title:
+    src: f908f9583012
+    text: Test
+  examples/3/explanation:
+    src: a543c547ae2e
+    text: Testləri işlədir.
+  examples/4/title:
+    src: 3f34ef8e01c0
+    text: İşlət
+  examples/4/explanation:
+    src: 951ebb7c7cc9
+    text: Paketi işlədir.

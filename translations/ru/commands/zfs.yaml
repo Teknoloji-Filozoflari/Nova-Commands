@@ -12,3 +12,24 @@ strings:
     src: 8373c0c4a64e
     text: zfs управляет наборами данных (datasets), снимками и свойствами. zpool — уровень пулов. list
       безопасна; destroy деструктивна — не приводится. Не systemd и не Linux LVM.
+  flags/0/meaning:
+    src: fc1aadd1259d
+    text: Список наборов данных.
+  flags/1/meaning:
+    src: 28e3c8e6dfd9
+    text: Получить свойство.
+  flags/2/meaning:
+    src: 61ace88272af
+    text: Снимок (выполняет запись).
+  examples/0/title:
+    src: ccbc019af7e1
+    text: Список наборов данных
+  examples/0/explanation:
+    src: f71fb4d5b961
+    text: Выводит наборы данных ZFS.
+  examples/1/title:
+    src: c6865f0476b8
+    text: Свойство mountpoint
+  examples/1/explanation:
+    src: ccc34a9b151e
+    text: Выводит начало списка свойств mountpoint.

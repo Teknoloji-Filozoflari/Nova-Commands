@@ -12,3 +12,9 @@ strings:
     src: a6ac8bd38609
     text: scutil динамикалық қойманы және DNS конфигурациясын тексереді. networksetup — жоғары деңгейлі
       желі қызметінің CLI-і; толықтырушы, бірақ бірдей емес.
+  examples/0/title:
+    src: 67efda739b6c
+    text: DNS көрсету
+  examples/0/explanation:
+    src: 32d2a6d92f5e
+    text: Резолвер конфигурациясының басын шығарады.

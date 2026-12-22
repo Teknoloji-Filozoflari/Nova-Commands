@@ -12,3 +12,54 @@ strings:
     src: 7242957c6134
     text: Docker Engine CLI. docker guruhiga aʼzolik deyarli root kuchiga teng. Paket nomlari distributivga
       qarab farq qiladi; Arch’da pacman -S docker’dan foydalaning.
+  examples/0/title:
+    src: 3c58af8f8331
+    text: Ishlayotganlar (ps)
+  examples/0/explanation:
+    src: 3b9ba00a482f
+    text: Ishlayotgan konteynerlar.
+  examples/1/title:
+    src: e1979e5f5b8b
+    text: Barcha konteynerlar
+  examples/1/explanation:
+    src: f4da8fcd394c
+    text: Toʻxtatilganlarini ham qoʻshib konteynerlarni roʻyxatlaydi.
+  examples/2/title:
+    src: ff300a035814
+    text: Obrazlar
+  examples/2/explanation:
+    src: ec4a9a9161cd
+    text: Mahalliy obrazlar roʻyxati.
+  examples/3/title:
+    src: 662eba241849
+    text: Loglar
+  examples/3/explanation:
+    src: bd6ceaa3af4b
+    text: Konteyner loglarini kuzatib boradi.
+  examples/4/title:
+    src: 31e412aa3427
+    text: Ishga tushirish
+  examples/4/explanation:
+    src: 134e8f7bafde
+    text: Vaqtinchalik Alpine shell; --rm chiqishda oʻchiradi. Yuklab olishi mumkin (tarmoq).
+  examples/5/title:
+    src: 7d281fe77f6d
+    text: Toʻxtatish
+  examples/5/explanation:
+    src: b251cf16a538
+    text: Ishlayotgan konteynerni toʻxtatadi.
+  flags/0/meaning:
+    src: 9a2c523811c3
+    text: Konteynerlar roʻyxati (quyi buyruq).
+  flags/1/meaning:
+    src: cccdd277c3f6
+    text: Obrazlar roʻyxati (quyi buyruq).
+  flags/2/meaning:
+    src: af48885e941f
+    text: Obyektning JSON tafsilotlari (quyi buyruq).
+  flags/3/meaning:
+    src: fb62746b1b0a
+    text: Konteyner loglari (quyi buyruq).
+  flags/4/meaning:
+    src: bb071e5e7812
+    text: 'ps: toʻxtatilganlarini ham qoʻshish.'

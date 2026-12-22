@@ -14,3 +14,39 @@ strings:
       port alohida yozuv. formula va cask farqiga eʼtibor bering; softwareupdate orqali operatsion tizim
       yangilanishlari bilan adashtirmang. Arch tizimlarida tizim paket menejeri sifatida pacman’ni afzal
       koʻring.
+  flags/0/meaning:
+    src: a3d92ce9976c
+    text: Formula/cask oʻrnatish.
+  flags/1/meaning:
+    src: 7f250c0f3103
+    text: Oʻchirish.
+  flags/2/meaning:
+    src: 91b4cf314557
+    text: brew va formula indekslarini yangilash.
+  flags/3/meaning:
+    src: 96694bfb3014
+    text: Oʻrnatilgan formulalarni yangilash.
+  flags/4/meaning:
+    src: 641a32e59674
+    text: Qidiruv.
+  flags/5/meaning:
+    src: 4aeedf1e1234
+    text: Paket maʼlumoti.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Qidiruv
+  examples/0/explanation:
+    src: 812c80fdf958
+    text: ripgrep ni formula/cask lar orasidan qidiradi.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Maʼlumot
+  examples/1/explanation:
+    src: 5fb5cfee6182
+    text: git formulasi tafsilotlarini koʻrsatadi.
+  examples/2/title:
+    src: 953c3451768b
+    text: Indekslarni yangilash
+  examples/2/explanation:
+    src: 810a4dff8a99
+    text: Homebrew va formula taʼriflarini yangilaydi (paketlarni yangilamaydi).

@@ -12,3 +12,36 @@ strings:
     src: 6c0d000d5d94
     text: slackpkg — высокоуровневый инструмент для загрузки, установки и обновления из официальных репозиториев
       Slackware. Работает вместе с низкоуровневыми installpkg/removepkg/upgradepkg.
+  flags/0/meaning:
+    src: 662fc34b51bc
+    text: Обновить списки пакетов.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Установить пакеты.
+  flags/2/meaning:
+    src: a0565f3e91e8
+    text: Применить все обновления.
+  flags/3/meaning:
+    src: bb5e5ee0b01e
+    text: Искать пакеты.
+  flags/4/meaning:
+    src: 3bbe9d5e28dc
+    text: Удалить пакеты.
+  examples/0/title:
+    src: cf310bced7d5
+    text: Обновить списки
+  examples/0/explanation:
+    src: d98e2c3cafc4
+    text: Обновляет официальные списки пакетов.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: e594e1f267d7
+    text: Устанавливает curl (учитывайте сопоставление имён).
+  examples/2/title:
+    src: b1cbfe44461e
+    text: Обновить всё
+  examples/2/explanation:
+    src: 3271f5f8c2bc
+    text: Применяет ожидающие обновления — подтверждайте внимательно.

@@ -12,3 +12,36 @@ strings:
     src: 5e403e390c6e
     text: opkg OpenWrt маршрутизатор/микробағдарлама орталарында ipk пакеттерін басқарады. Бұл жұмыс үстеліндегі
       apt/pacman баламасы емес; flash көлемі мен архитектура шектеулерін ескеріңіз.
+  flags/0/meaning:
+    src: 662fc34b51bc
+    text: Пакет тізімдерін жаңарту.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Пакеттерді орнату.
+  flags/2/meaning:
+    src: e532aec02c2f
+    text: Пакеттерді жою.
+  flags/3/meaning:
+    src: 01eb5afb6464
+    text: Пакеттерді тізімдеу.
+  flags/4/meaning:
+    src: 290daecee166
+    text: Пакеттерді табу/іздеу.
+  examples/0/title:
+    src: cf310bced7d5
+    text: Тізімдерді жаңарту
+  examples/0/explanation:
+    src: 351a03e2b65b
+    text: Репозиторий индекстерін жаңартады (құрылғыда root қажет болуы мүмкін).
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: cf19406987b3
+    text: Мысал пакетті орнатады — flash жадындағы бос орынды тексеріңіз.
+  examples/2/title:
+    src: 401d5164d803
+    text: Табу
+  examples/2/explanation:
+    src: 2a51fde79aef
+    text: Атау үлгісі бойынша іздейді.

@@ -12,3 +12,30 @@ strings:
     src: 8ff082c412f6
     text: 'Konteynerlarning asosiy qurilish bloki: buyruqni oʻz tarmoq, PID yoki mount koʻrinishi bilan
       ishga tushiradi. Konteynerlar qanday ishlashini oʻrganish uchun juda yaxshi.'
+  flags/0/meaning:
+    src: 583a3a831f4b
+    text: Joriy foydalanuvchini ichkarida rootʼga moslash.
+  flags/1/meaning:
+    src: 811201581e01
+    text: Yangi tarmoq namespaceʼi.
+  flags/2/meaning:
+    src: 29cca4a31448
+    text: Yangi PID namespaceʼi.
+  flags/3/meaning:
+    src: f27255a10b0e
+    text: Dasturni ishga tushirishdan oldin fork qilish (-p bilan kerak).
+  flags/4/meaning:
+    src: 807faa32c075
+    text: Yangi mount namespaceʼi.
+  examples/0/title:
+    src: 9a34cbf25b4b
+    text: Tarmoqsiz shell
+  examples/0/explanation:
+    src: 2a891ad5e19c
+    text: Bu shellʼda faqat lo interfeysi bor; internet yoʻq.
+  examples/1/title:
+    src: 9ab9d5b6b23b
+    text: Alohida PID dunyosi
+  examples/1/explanation:
+    src: cd4858599485
+    text: Ichkarida ps bashʼni PID 1 sifatida koʻrsatadi.

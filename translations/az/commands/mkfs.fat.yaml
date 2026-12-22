@@ -13,3 +13,28 @@ strings:
     text: dosfstools `mkfs.fat` (çox vaxt `mkfs.vfat` ilə eyni binary) FAT12/16/32 yaradır — USB, ESP
       və SD kartlar üçün geniş yayılmışdır. Səhv cihaz məlumatları silir. `-n` etiketi təyin edir, `-F`
       FAT ölçüsünü seçir. Nəzərdən keçirilib, təsdiqlənməyib.
+  flags/0/meaning:
+    src: '293939377882'
+    text: Həcm adı / etiketi (11 simvola qədər).
+  flags/1/meaning:
+    src: 5fa0a08a6e6a
+    text: FAT ölçüsü (12, 16 və ya 32).
+  flags/2/meaning:
+    src: 57808271aba0
+    text: Ətraflı icra.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Yardım
+  examples/0/explanation:
+    src: ffb45f265835
+    text: Seçimləri göstərir; diskə yazmır.
+  examples/1/title:
+    src: 9be3db20209d
+    text: Etiketli FAT32 (TƏHLÜKƏ)
+  examples/1/explanation:
+    src: 52e8e2cddd9b
+    text: Yer tutucu — xüsusən USB/ESP yollarında lsblk ilə iki dəfə yoxlayın. Ortaq Windows/EFI qurğularında
+      səhv disk xətaları tez-tez olur.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Səhv cihaz verilənləri birdəfəlik məhv edir; əvvəlcə lsblk/diskutil ilə yoxlayın.

@@ -12,3 +12,24 @@ strings:
     src: 0518860e97a2
     text: 'Превращает окончания строк CRLF в LF; устраняет ошибку ''\r: command not found'' у скриптов,
       написанных в Windows. Изменяет файл на месте.'
+  flags/0/meaning:
+    src: 5a149b5f9ab6
+    text: Записать результат в новый файл.
+  examples/0/title:
+    src: 62b1b0b5fc40
+    text: Преобразовать на месте
+  examples/0/explanation:
+    src: 4a9316031eeb
+    text: Меняет в файле окончания строк CRLF на LF.
+  examples/1/title:
+    src: 6fd6acc4cc24
+    text: Записать новый файл
+  examples/1/explanation:
+    src: 2c5e2b65600e
+    text: Преобразует, не трогая оригинал.
+  examples/2/title:
+    src: 14fd6de78f00
+    text: Обратное направление
+  examples/2/explanation:
+    src: 2756d29b3557
+    text: Преобразует окончания строк LF в формат Windows.

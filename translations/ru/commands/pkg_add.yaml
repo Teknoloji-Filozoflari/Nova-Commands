@@ -13,3 +13,24 @@ strings:
     text: pkg_add в OpenBSD устанавливает официальные пакеты. Это не то же самое, что pkg во FreeBSD или
       pkgin в NetBSD. Запросы — через pkg_info, удаление — через pkg_delete, это отдельные инструменты;
       эта запись ориентирована на установку. Лучше примеры только для чтения.
+  flags/0/meaning:
+    src: c750d0934794
+    text: Пробный запуск / показать.
+  flags/1/meaning:
+    src: '274967598825'
+    text: Подробный вывод.
+  flags/2/meaning:
+    src: 345c1cfae80e
+    text: Обновить.
+  examples/0/title:
+    src: be9c5fdf341f
+    text: Сведения о пакете (pkg_info)
+  examples/0/explanation:
+    src: 359a22b9396d
+    text: Ищет имена пакетов, совпадающие с nginx (не устанавливает).
+  examples/1/title:
+    src: 0f0a74bd736f
+    text: Пробная установка
+  examples/1/explanation:
+    src: 9414fa2e28bc
+    text: Показывает, что будет сделано, ничего не записывая (зависит от окружения).

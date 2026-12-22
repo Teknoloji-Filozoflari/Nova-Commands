@@ -14,3 +14,39 @@ strings:
       Ports (запись ports) — это дерево исходников, не то же самое. pkg_add в OpenBSD, pkgin/pkgsrc в
       NetBSD и pkg в DragonFly — отдельные экосистемы; похожие имена не означают одно и то же. На хостах
       с Arch системным менеджером пакетов лучше использовать pacman.
+  flags/0/meaning:
+    src: 461cd6ea4d00
+    text: Установить пакет.
+  flags/1/meaning:
+    src: fa506bda9b8e
+    text: Удалить пакет.
+  flags/2/meaning:
+    src: d5a5d403b5ad
+    text: Обновить установленные пакеты.
+  flags/3/meaning:
+    src: 3edc09a4ec0a
+    text: Поиск в репозитории.
+  flags/4/meaning:
+    src: b86af378f02f
+    text: Информация об установленном/удалённом пакете.
+  flags/5/meaning:
+    src: 616e9946cc92
+    text: Обновить каталог репозитория.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/0/explanation:
+    src: 893791fe67ab
+    text: Выводит пакеты из репозитория, соответствующие nginx.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Информация
+  examples/1/explanation:
+    src: 819bb6a10e4e
+    text: Показывает установленные пакеты, соответствующие nginx (только чтение).
+  examples/2/title:
+    src: 045f3514c333
+    text: Обновить каталог
+  examples/2/explanation:
+    src: 6f877fb9c800
+    text: Обновляет индекс удалённых пакетов (пакеты не обновляет).

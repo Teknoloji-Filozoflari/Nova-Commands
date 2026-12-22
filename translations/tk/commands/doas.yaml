@@ -13,3 +13,27 @@ strings:
     text: doas buýruklary OpenBSD-de doas.conf syýasatyna laýyklykda işledýär. Linux/macOS sudo aýratyn
       ýazgydyr — sinonim däl. FreeBSD porty hökmünde bolup biler, ýöne bu bank ilki bilen OpenBSD-e gönükdirilen.
       Nädogry düzgünler size girişi ýapyp biler.
+  flags/0/meaning:
+    src: f47e2814b3b1
+    text: Shell açmak.
+  flags/1/meaning:
+    src: 16e7a8804d71
+    text: Maksat ulanyjy.
+  flags/2/meaning:
+    src: 672cbf1c3298
+    text: Interaktiw däl (şowsuz bolup biler).
+  examples/0/title:
+    src: 654bf45d2de2
+    text: Şahsyýet
+  examples/0/explanation:
+    src: 9617570c28a1
+    text: Syýasat rugsat berse, id-ni işledýär (interaktiw däl).
+  examples/1/title:
+    src: 868cf83f9aed
+    text: Buýrugy root hökmünde işletmek
+  examples/1/output_note:
+    src: ca95e0a69bad
+    text: Parolyňyzy soraýar, soňra buýrugyň öz çykyşyny görkezýär.
+  examples/1/explanation:
+    src: 71d63b74d726
+    text: Administrator hukuklary bilen işledýär; OpenBSD-de (we käbir Linux-larda) sudo-nyň alternatiwasy.

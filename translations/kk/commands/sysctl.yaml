@@ -12,3 +12,30 @@ strings:
     src: be65cf310970
     text: Жұмыс істеп тұрған ядро баптауларын (/proc/sys) көрсетеді және өзгертеді. -w арқылы жасалған
       өзгерістер қайта жүктегенде жоғалады; оларды тұрақты ету үшін /etc/sysctl.d/ қолданыңыз.
+  flags/0/meaning:
+    src: beee48501aeb
+    text: Барлық мәндерді көрсету.
+  flags/1/meaning:
+    src: 535d03bee734
+    text: Мәнді жазу.
+  flags/2/meaning:
+    src: 06860bda16f1
+    text: Баптауларды файлдан жүктеу.
+  examples/0/title:
+    src: 01759e4bd061
+    text: Мәнді оқу
+  examples/0/explanation:
+    src: 34ff5edb81ba
+    text: swappiness мәнін көрсетеді.
+  examples/1/title:
+    src: f48c87e95519
+    text: Мәнді өзгерту
+  examples/1/explanation:
+    src: f7e6c99ca503
+    text: IP forwarding-ті қосады (қайта жүктегенде қалпына келеді).
+  examples/2/title:
+    src: 4da72b49ca6b
+    text: Тұрақты баптауларды жүктеу
+  examples/2/explanation:
+    src: 5d918452c577
+    text: /etc/sysctl.d астындағы әр файлды қолданады.

@@ -11,3 +11,15 @@ strings:
   description:
     src: c4bf3a2e6c04
     text: Man səhifəsinin xülasə sətrini çap edir; əmrin nə etdiyini öyrənməyin sürətli yolu.
+  examples/0/title:
+    src: ff9282bdd886
+    text: Nə edir
+  examples/0/explanation:
+    src: d3eddbca267b
+    text: tar-ın qısa təsvirini çap edir.
+  examples/1/title:
+    src: 873556cb8b09
+    text: Bir neçə əmr
+  examples/1/explanation:
+    src: ee5d15182e07
+    text: Hər biri üçün bir sətir çap edir.

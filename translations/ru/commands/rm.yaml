@@ -11,3 +11,42 @@ strings:
   description:
     src: 3df98153cb82
     text: Удаляет файлы. Для каталогов нужен -r. Корзины нет — будьте осторожны.
+  flags/0/meaning:
+    src: 7faf536308c4
+    text: Удалять каталоги вместе с содержимым.
+  flags/1/meaning:
+    src: 21a657a8f46b
+    text: Никогда не спрашивать; игнорировать отсутствующие файлы.
+  flags/2/meaning:
+    src: a3a106a3b146
+    text: Спрашивать перед каждым удалением.
+  flags/3/meaning:
+    src: 7d6f5b4f0f2a
+    text: Спросить один раз перед удалением многих файлов.
+  examples/0/title:
+    src: 2d3d355b4aae
+    text: Удалить файл
+  examples/0/output_note:
+    src: 5db377871723
+    text: 'Вывода нет: при успехе команда ничего не выводит. Файл минует корзину и удаляется безвозвратно.'
+  examples/0/explanation:
+    src: 6369d1abcfe3
+    text: Удаляет один файл.
+  examples/0/warnings/0:
+    src: 6b272ff54c6f
+    text: Корзины нет; удалённые файлы обычно невозможно восстановить.
+  examples/1/title:
+    src: 03d5b2a04a98
+    text: Удалить каталог (осторожно)
+  examples/1/explanation:
+    src: a6926e03976b
+    text: Рекурсивно удаляет с подтверждениями. Подумайте дважды перед -rf.
+  examples/1/warnings/0:
+    src: 5cff821a1658
+    text: Рекурсивное удаление необратимо; перепроверьте путь перед использованием `-rf`.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 0786817e9f02
+    text: -WhatIf показывает, что будет удалено; уберите его, когда будете уверены.

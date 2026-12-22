@@ -11,3 +11,21 @@ strings:
   description:
     src: 01ec062244ca
     text: DigitalOcean API müşderisi. Mysallarda tokenler/gizlin maglumatlar ýok.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Wersiýa.
+  examples/1/title:
+    src: 7d8db649f20b
+    text: Hasap
+  examples/1/explanation:
+    src: b258aaf6419a
+    text: Hasabyň gysgaça maglumaty (autentifikasiýa gerek).
+  examples/2/title:
+    src: b2eb4942c2d9
+    text: Droplet sanawy
+  examples/2/explanation:
+    src: 7276168a75e8
+    text: Droplet-leri sanawlaýar.

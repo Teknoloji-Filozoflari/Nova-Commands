@@ -12,3 +12,24 @@ strings:
     src: 50c38c2bdf21
     text: Masofaviy kirish serveri. Odatda systemctl orqali boshqariladi; `sshd -t` / `sshd -T` faqat
       oʻqiydigan konfiguratsiya testi/chiqarish (hech narsa yozmaydi).
+  flags/0/meaning:
+    src: 548a99d96ba0
+    text: Konfiguratsiyani tekshirib, chiqish.
+  flags/1/meaning:
+    src: 950d204c5988
+    text: Amaldagi konfiguratsiyani chiqarish.
+  flags/2/meaning:
+    src: 378e079e2887
+    text: Muqobil konfiguratsiya fayli.
+  examples/0/title:
+    src: 2dd7848a4163
+    text: Konfiguratsiya testi
+  examples/0/explanation:
+    src: 3cc86ba86b39
+    text: sshd_config sintaksisini tekshiradi.
+  examples/1/title:
+    src: f759452d9afc
+    text: Amaldagi sozlamalar
+  examples/1/explanation:
+    src: 1d0d5fb4c7f3
+    text: Autentifikatsiyaga oid sozlamalarni faqat oʻqish rejimida chiqaradi.

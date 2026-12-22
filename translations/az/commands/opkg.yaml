@@ -12,3 +12,36 @@ strings:
     src: 5e403e390c6e
     text: opkg OpenWrt router/firmware mühitlərində ipk paketlərini idarə edir. Masaüstü apt/pacman ekvivalenti
       deyil; flash yaddaş həcminə və arxitektura məhdudiyyətlərinə diqqət edin.
+  flags/0/meaning:
+    src: 662fc34b51bc
+    text: Paket siyahılarını yeniləyir.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Paketləri quraşdırır.
+  flags/2/meaning:
+    src: e532aec02c2f
+    text: Paketləri silir.
+  flags/3/meaning:
+    src: 01eb5afb6464
+    text: Paketləri siyahılayır.
+  flags/4/meaning:
+    src: 290daecee166
+    text: Paketləri tapır/axtarır.
+  examples/0/title:
+    src: cf310bced7d5
+    text: Siyahıları yeniləmək
+  examples/0/explanation:
+    src: 351a03e2b65b
+    text: Repozitori indekslərini yeniləyir (cihazda root tələb oluna bilər).
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdırmaq
+  examples/1/explanation:
+    src: cf19406987b3
+    text: Nümunə paketi quraşdırır — flash yaddaşda yeri yoxlayın.
+  examples/2/title:
+    src: 401d5164d803
+    text: Tapmaq
+  examples/2/explanation:
+    src: 2a51fde79aef
+    text: Ad şablonuna görə axtarır.

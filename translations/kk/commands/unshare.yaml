@@ -12,3 +12,30 @@ strings:
     src: 8ff082c412f6
     text: 'Контейнерлердің негізгі құрылыс блогы: команданы өзінің жеке желі, PID немесе mount көрінісімен
       орындайды. Контейнерлердің қалай жұмыс істейтінін үйренуге тамаша.'
+  flags/0/meaning:
+    src: 583a3a831f4b
+    text: Ағымдағы пайдаланушыны ішінде root-қа сәйкестендіру.
+  flags/1/meaning:
+    src: 811201581e01
+    text: Жаңа network namespace.
+  flags/2/meaning:
+    src: 29cca4a31448
+    text: Жаңа PID namespace.
+  flags/3/meaning:
+    src: f27255a10b0e
+    text: Бағдарламаны іске қоспас бұрын fork жасау (-p-мен қажет).
+  flags/4/meaning:
+    src: 807faa32c075
+    text: Жаңа mount namespace.
+  examples/0/title:
+    src: 9a34cbf25b4b
+    text: Желісіз shell
+  examples/0/explanation:
+    src: 2a891ad5e19c
+    text: Бұл shell-де тек lo интерфейсі бар; интернет жоқ.
+  examples/1/title:
+    src: 9ab9d5b6b23b
+    text: Өз PID әлемі
+  examples/1/explanation:
+    src: cd4858599485
+    text: Ішінде ps bash-ты PID 1 ретінде көрсетеді.

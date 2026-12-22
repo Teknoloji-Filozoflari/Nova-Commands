@@ -11,3 +11,24 @@ strings:
   description:
     src: 8703902a8ba0
     text: Обычно используется вместе с sort; находит только соседние дубликаты.
+  flags/0/meaning:
+    src: ea2eec0905f9
+    text: Добавить к строкам число повторов.
+  examples/0/title:
+    src: e02356a3d07e
+    text: Уникальные строки
+  examples/0/explanation:
+    src: 33d586ad44bb
+    text: Сортирует, затем удаляет соседние дубликаты.
+  examples/1/title:
+    src: c5a92a177d19
+    text: Сколько раз встречается каждая
+  examples/1/explanation:
+    src: 3dafc01c7242
+    text: Считает повторы каждой строки и выводит самые частые первыми.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 31616a293f74
+    text: Сортирует и удаляет повторяющиеся строки.

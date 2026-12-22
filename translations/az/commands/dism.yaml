@@ -12,3 +12,9 @@ strings:
     src: 40a01decbd5e
     text: DISM Windows imiclərinə və onlayn komponent anbarına xidmət göstərir. /Cleanup-Image /RestoreHealth
       geniş yayılmış təmir yoludur; administrator tələb edir. Səhv imic yolları sistemə zərər verə bilər.
+  examples/0/title:
+    src: fea90cc230fc
+    text: Komponent anbarının sağlamlığı (məlumat)
+  examples/0/explanation:
+    src: 0bc0339e739e
+    text: Komponent anbarında zədələnmə bayraqlarını yoxlayır (az təsirli).

@@ -11,3 +11,15 @@ strings:
   description:
     src: d9f40234fe1b
     text: Ýadrolaryň, akymlaryň we CPU flaglarynyň jemini çap edýär.
+  examples/0/title:
+    src: 31954f0bd240
+    text: CPU maglumaty
+  examples/0/explanation:
+    src: 3ac37a9affa9
+    text: CPU gysgaça maglumaty.
+  examples/1/title:
+    src: 5e7025ca8296
+    text: Diňe model we ýadro sany
+  examples/1/explanation:
+    src: 3248433a3661
+    text: Uzyn sanawy CPU modeline we ýadro sanyna çenli süzýär.

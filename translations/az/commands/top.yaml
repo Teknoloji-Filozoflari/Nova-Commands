@@ -11,3 +11,24 @@ strings:
   description:
     src: 7936f12c97b8
     text: CPU/yaddaş istifadəsini interaktiv şəkildə yeniləyir. Çıxmaq üçün q basın.
+  examples/0/title:
+    src: 580d3e86eb4c
+    text: İzlə
+  examples/0/output_note:
+    src: 0481e0a7d5dc
+    text: Canlı tam ekran cədvəl açır; çıxmaq üçün q basın.
+  examples/0/explanation:
+    src: 415b4403a65e
+    text: Canlı proses görünüşünü açır.
+  examples/1/title:
+    src: 718cead5827f
+    text: Birdəfəlik görüntü
+  examples/1/explanation:
+    src: 48b4b3afbc46
+    text: Canlı ekran yerinə bir dəfə çap edir ki, saxlaya və ya pipe edə biləsiniz.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 4a2d2866c6ba
+    text: Birdəfəlik top görünüşü; canlı görünüş üçün Task Manager-dən istifadə edin.

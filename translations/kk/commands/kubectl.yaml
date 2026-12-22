@@ -12,3 +12,30 @@ strings:
     src: 7588e2053551
     text: Kubernetes API арқылы ресурстарды басқарады. kubeconfig контекстіне тәуелді; қате контекст production-ға
       әсер етуі мүмкін. Мысалдарда тек оқу операцияларына басымдық беріледі.
+  flags/0/meaning:
+    src: 6b2cd6176cf4
+    text: Ресурстарды тізімдеу.
+  flags/1/meaning:
+    src: f680de55cf35
+    text: Толық күй.
+  flags/2/meaning:
+    src: fcd0fbb6c04c
+    text: Атаулар кеңістігі (namespace).
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: ab8be65a8125
+    text: Клиент нұсқасы (кластер қажет емес).
+  examples/1/title:
+    src: 066ee36f95cc
+    text: Pod-тар
+  examples/1/explanation:
+    src: bbd908acebf9
+    text: Барлық namespace-тердегі pod-тар (кластерге қатынау қажет).
+  examples/2/title:
+    src: 1d0f219ea150
+    text: Контекстер
+  examples/2/explanation:
+    src: 59aaba6c4a76
+    text: kubeconfig контекстерін тізімдейді.

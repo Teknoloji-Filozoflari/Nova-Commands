@@ -12,3 +12,15 @@ strings:
     src: 1b764e670587
     text: Автоматизация конфигурации по SSH/WinRM. Запуск плейбуков изменяет удалённые системы — примеры
       ограничены версией и инвентарём. `ansible-playbook` может быть отдельным бинарным файлом.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: a5f277148af1
+    text: Версия Ansible и пути.
+  examples/1/title:
+    src: 8dd93e2df429
+    text: Список inventory
+  examples/1/explanation:
+    src: ca3a836f5570
+    text: Выводит настроенный inventory в формате JSON.

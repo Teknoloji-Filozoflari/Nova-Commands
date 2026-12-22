@@ -11,3 +11,33 @@ strings:
   description:
     src: 78ac11baa343
     text: Басынан соңына дейін сандарды шығарады; циклдарда және файл атауларын жасауда қолданылады.
+  flags/0/meaning:
+    src: 4440fe5e3fd4
+    text: Бірдей ені үшін нөлдермен толықтыру.
+  flags/1/meaning:
+    src: 1eb85385a015
+    text: Бөлгіш.
+  examples/0/title:
+    src: 4a2041ae71c3
+    text: 1-ден 5-ке дейін
+  examples/0/explanation:
+    src: 582148f89943
+    text: 1-ден 5-ке дейін, әр жолға бір саннан шығарады.
+  examples/1/title:
+    src: f00c79e82ad3
+    text: Қадаммен
+  examples/1/explanation:
+    src: 63b29d0de656
+    text: 0-ден 100-ге дейін 10 қадаммен санайды.
+  examples/2/title:
+    src: d9de66f5d9bf
+    text: Нөлдермен толықтырылған
+  examples/2/explanation:
+    src: 21945ef21282
+    text: dosya_01.txt … dosya_10.txt файлдарын жасайды.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: 9b168ab9648d
+    text: PowerShell-де сандар ауқымын шығарады.

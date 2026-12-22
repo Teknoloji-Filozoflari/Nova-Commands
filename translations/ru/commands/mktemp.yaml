@@ -12,3 +12,30 @@ strings:
     src: ad73779d26e1
     text: Создаёт временный файл без конфликтов имён в /tmp и выводит его имя. В скриптах безопаснее,
       чем придумывать имя в /tmp вручную.
+  flags/0/meaning:
+    src: f585b302cc3a
+    text: Создать каталог вместо файла.
+  examples/0/title:
+    src: 980430b8b71d
+    text: Временный файл
+  examples/0/explanation:
+    src: 2ae965dddc6f
+    text: Создаёт временный файл и выводит его путь.
+  examples/1/title:
+    src: 04eaf27644f2
+    text: Временный каталог
+  examples/1/explanation:
+    src: 8f8f78c9dec2
+    text: Создаёт временный каталог.
+  examples/2/title:
+    src: 7aca6a596558
+    text: Использование в скрипте
+  examples/2/explanation:
+    src: 46fbdd5eeb73
+    text: Создаёт временный файл и удаляет его при завершении скрипта.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: c2cecc9dbe3b
+    text: Создаёт временный файл.

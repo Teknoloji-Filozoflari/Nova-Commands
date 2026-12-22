@@ -12,3 +12,21 @@ strings:
     src: d9ab61724ade
     text: Fly.io қолданбаларын орналастыру CLI. Бинарлық файл fly немесе flyctl болуы мүмкін. Құпиялары
       бар мысалдар жоқ.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Нұсқа.
+  examples/1/title:
+    src: 8a09015f3a49
+    text: Күйі
+  examples/1/explanation:
+    src: aa3b367e557e
+    text: Қолданба күйі (аутентификация қажет).
+  examples/2/title:
+    src: faf999ca1037
+    text: Қолданбалар
+  examples/2/explanation:
+    src: bd1550a31a14
+    text: Қолданбаларды тізімдейді.

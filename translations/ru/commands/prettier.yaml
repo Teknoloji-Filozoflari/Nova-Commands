@@ -12,3 +12,21 @@ strings:
     src: d53362b3f3e8
     text: Форматировщик для многих языков со строгими правилами. Часто запускается локально в проекте
       через npx prettier.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 2ed8db6ddf98
+    text: Версия Prettier.
+  examples/1/title:
+    src: 07eafc69a982
+    text: Проверка
+  examples/1/explanation:
+    src: e20eed262189
+    text: Проверяет форматирование.
+  examples/2/title:
+    src: 2f67dd949e3c
+    text: Запись
+  examples/2/explanation:
+    src: 45bc41a0d834
+    text: Форматирует файлы.

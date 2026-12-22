@@ -12,3 +12,27 @@ strings:
     src: adc430e8fc66
     text: Əmri işləyən konteyner və ya prosesin şəbəkə, mount və ya PID görünüşü daxilində işə salır.
       Konteynerdə alətlər olmadıqda sazlama üçün əlverişlidir.
+  flags/0/meaning:
+    src: 685d60ff4a6a
+    text: Ad sahələrinin götürüləcəyi proses.
+  flags/1/meaning:
+    src: eefc4ea7d4ba
+    text: Şəbəkə ad sahəsinə daxil olur.
+  flags/2/meaning:
+    src: 9e01ed63adcd
+    text: Montaj ad sahəsinə daxil olur.
+  flags/3/meaning:
+    src: 883990deb87d
+    text: Bütün ad sahələrinə daxil olur.
+  examples/0/title:
+    src: 92beb6e074e0
+    text: Konteynerin şəbəkəsini yoxlamaq
+  examples/0/explanation:
+    src: 3bef07fca8ff
+    text: Host-un alətləri ilə PID 1234-ün gördüyü interfeysləri göstərir.
+  examples/1/title:
+    src: 7ef43873db31
+    text: Tam daxil olmaq
+  examples/1/explanation:
+    src: 737c67228c0d
+    text: Prosesin bütün ad sahələrində shell açır.

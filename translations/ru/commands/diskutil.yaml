@@ -13,3 +13,21 @@ strings:
     text: diskutil показывает тома, монтирует их и управляет ими, выполняет операции APFS. eraseDisk деструктивна
       — исключена из примеров. Это не псевдоним lsblk/fdisk. Для списка дисков macOS используйте diskutil
       list.
+  flags/0/meaning:
+    src: f78ba5e4449c
+    text: Список дисков.
+  flags/1/meaning:
+    src: 7f2f715e5fa1
+    text: Информация о томе.
+  examples/0/title:
+    src: 23518fd9dce0
+    text: Список дисков
+  examples/0/explanation:
+    src: 8257bbad0b7c
+    text: Выводит подключённые диски и разделы (без записи).
+  examples/1/title:
+    src: e637b52b1b65
+    text: Информация о томе
+  examples/1/explanation:
+    src: a5bab3d58fdb
+    text: Выводит информацию о корневом томе.

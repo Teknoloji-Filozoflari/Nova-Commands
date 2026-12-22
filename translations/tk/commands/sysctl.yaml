@@ -12,3 +12,30 @@ strings:
     src: be65cf310970
     text: Işleýän ýadronyň sazlamalaryny (/proc/sys) görkezýär we üýtgedýär. -w bilen edilen üýtgeşmeler
       täzeden ýüklenende ýitýär; olary hemişelik etmek üçin /etc/sysctl.d/ ulanyň.
+  flags/0/meaning:
+    src: beee48501aeb
+    text: Ähli bahalary görkez.
+  flags/1/meaning:
+    src: 535d03bee734
+    text: Baha ýaz.
+  flags/2/meaning:
+    src: 06860bda16f1
+    text: Sazlamalary faýldan ýükle.
+  examples/0/title:
+    src: 01759e4bd061
+    text: Bahany oka
+  examples/0/explanation:
+    src: 34ff5edb81ba
+    text: swappiness bahasyny görkezýär.
+  examples/1/title:
+    src: f48c87e95519
+    text: Bahany üýtget
+  examples/1/explanation:
+    src: f7e6c99ca503
+    text: IP forwarding-i işjeňleşdirýär (gaýtadan ýüklenende yzyna gaýdýar).
+  examples/2/title:
+    src: 4da72b49ca6b
+    text: Hemişelik sazlamalary ýükle
+  examples/2/explanation:
+    src: 5d918452c577
+    text: /etc/sysctl.d astyndaky her faýly ulanýar.

@@ -11,3 +11,15 @@ strings:
   description:
     src: eb3168a9bd49
     text: Выводит имена групп указанного (или текущего) пользователя.
+  examples/0/title:
+    src: 0689248be0b7
+    text: Мои группы
+  examples/0/explanation:
+    src: 7d7629758e72
+    text: Группы текущего пользователя.
+  examples/1/title:
+    src: 10c0aa6e176f
+    text: Другой пользователь
+  examples/1/explanation:
+    src: 87caa86f2984
+    text: Группы пользователя alice.

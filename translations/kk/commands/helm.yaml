@@ -12,3 +12,15 @@ strings:
     src: 1dd88d36e296
     text: Kubernetes қолданбаларын chart-тар арқылы пакеттейді/орнатады. Кластерді өзгертетін операциялар
       сақтықты/қауіпті санатқа жатады; мысалдар version/list-ке арналған.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: c329b429356c
+    text: Helm клиентінің нұсқасы.
+  examples/1/title:
+    src: bab6cd09b177
+    text: Релиздер тізімі
+  examples/1/explanation:
+    src: f1a0d21c56bc
+    text: Барлық namespace-тердегі релиздер (кластерге қатынау қажет).

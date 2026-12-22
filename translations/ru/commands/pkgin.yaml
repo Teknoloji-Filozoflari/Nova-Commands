@@ -12,3 +12,30 @@ strings:
     src: 92a99d4f6838
     text: pkgin управляет бинарными пакетами pkgsrc в NetBSD. Дерево исходников pkgsrc — отдельная запись.
       Не путайте с pkg во FreeBSD или pkg_add в OpenBSD.
+  flags/0/meaning:
+    src: 641a32e59674
+    text: Поиск.
+  flags/1/meaning:
+    src: b0863791c5a4
+    text: Доступные удалённые пакеты.
+  flags/2/meaning:
+    src: 54ae1c8eb36e
+    text: Список установленных.
+  flags/3/meaning:
+    src: 168397e947dc
+    text: Обновить индекс.
+  flags/4/meaning:
+    src: 3e681c694a9a
+    text: Установить.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/0/explanation:
+    src: cf930fea0eb2
+    text: Ищет nginx в репозитории бинарных пакетов.
+  examples/1/title:
+    src: b9f602557a32
+    text: Список установленных
+  examples/1/explanation:
+    src: 83b5a46f3da0
+    text: Выводит список пакетов, установленных через pkgin.

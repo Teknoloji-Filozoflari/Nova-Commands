@@ -12,3 +12,21 @@ strings:
     src: 02b9e33d9af6
     text: Yoʻlning oxirgi komponentini olib tashlab, uning katalogini chiqaradi. Koʻpincha skriptning
       oʻz papkasini topish uchun ishlatiladi.
+  examples/0/title:
+    src: fa413f3d4b2c
+    text: Katalogni olish
+  examples/0/explanation:
+    src: 6c61f6c75293
+    text: Fayl joylashgan papkani chiqaradi.
+  examples/1/title:
+    src: 82ba8fcfb996
+    text: Skriptning oʻz papkasi
+  examples/1/explanation:
+    src: 975c4697f00c
+    text: Qayerdan chaqirilganidan qatʼi nazar, skriptning oʻz papkasiga oʻtadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/2/explanation:
+    src: 133675fcbd96
+    text: Yoʻlning papka qismini beradi.

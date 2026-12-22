@@ -12,3 +12,24 @@ strings:
     src: e2aa456d91ca
     text: 'Debian alternativlər sistemi: bir neçəsi quraşdırıldıqda editor və ya java kimi ümumi adın
       hansı proqrama işarə etdiyini idarə edir.'
+  flags/0/meaning:
+    src: 9722d4935bd7
+    text: Seçimləri sırala və birini seç.
+  flags/1/meaning:
+    src: f4b8b9ebac8a
+    text: Cari seçimi göstər.
+  flags/2/meaning:
+    src: f5bc8801887a
+    text: Alternativ yolları sırala.
+  examples/0/title:
+    src: e8e84b09bbdc
+    text: Standart redaktor
+  examples/0/explanation:
+    src: f24830f263cf
+    text: Quraşdırılmış redaktorları nömrə ilə sıralayır; seçiminiz standart olur.
+  examples/1/title:
+    src: a14f683f593f
+    text: Java versiyası
+  examples/1/explanation:
+    src: 586c1d89dbb9
+    text: java adının hansı JDK-ya yönəldiyini göstərir.

@@ -12,3 +12,21 @@ strings:
     src: 02b9e33d9af6
     text: Жолдың соңғы құрамдасын алып тастап, оның каталогын шығарады. Көбіне скрипттің өз қалтасын табу
       үшін қолданылады.
+  examples/0/title:
+    src: fa413f3d4b2c
+    text: Каталогты алу
+  examples/0/explanation:
+    src: 6c61f6c75293
+    text: Файл орналасқан қалтаны шығарады.
+  examples/1/title:
+    src: 82ba8fcfb996
+    text: Скрипттің өз қалтасы
+  examples/1/explanation:
+    src: 975c4697f00c
+    text: Қай жерден шақырылса да, скрипттің өз қалтасына өтеді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: 133675fcbd96
+    text: Жолдың қалта бөлігін береді.

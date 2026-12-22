@@ -12,3 +12,21 @@ strings:
     src: c8441bd9aea0
     text: nix-collect-garbage қолжетімсіз Nix store жолдарын жояды. `-d` ескі буындарды да жояды; кері
       қайтаруы қиын орынды босатады.
+  flags/0/meaning:
+    src: 35f82781ef2e
+    text: Ескі буындарды да жою.
+  flags/1/meaning:
+    src: 9626de73c449
+    text: Көрсетілген уақыттан ескілерін жою.
+  examples/0/title:
+    src: 189a98f0daac
+    text: Қоқысты жинау
+  examples/0/explanation:
+    src: 5f8aa69ff94c
+    text: Қолжетімсіз store жолдарын жояды.
+  examples/1/title:
+    src: 5de00544ed2d
+    text: Ескі буындарды жою
+  examples/1/explanation:
+    src: 8c6aa04392e6
+    text: Ескі буындарды да жояды — кері қайтару мүмкіндіктері азаяды.

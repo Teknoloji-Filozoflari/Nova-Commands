@@ -13,3 +13,69 @@ strings:
     text: Xidmət və kernel jurnallarını systemd jurnalından oxuyur. Bu, OpenRC/syslog fayl yollarına (/var/log/messages)
       və ya macOS log-a **ekvivalent deyil**. -p err geniş yayılmış prioritet filtridir; həddən artıq
       geniş sorğular çox səs-küylü ola bilər.
+  flags/0/meaning:
+    src: 3a7b067b2181
+    text: Unit filtri.
+  flags/1/meaning:
+    src: 72b4eeed7b2a
+    text: Yeni qeydləri izlə.
+  flags/2/meaning:
+    src: 0c7e3f8f9e56
+    text: Son N sətir.
+  flags/3/meaning:
+    src: 29358ac58fe6
+    text: Cari açılışın logları.
+  flags/4/meaning:
+    src: 340c49664cf9
+    text: Prioritet aralığı.
+  flags/5/meaning:
+    src: 20102366e66c
+    text: Tarixdən köhnə olmayan qeydlər.
+  flags/6/meaning:
+    src: 07d6eb8ae8ab
+    text: MESSAGE üzrə grep.
+  examples/0/title:
+    src: e6b56b9ba876
+    text: Unit logu
+  examples/0/explanation:
+    src: 6deb272fb9c3
+    text: sshd-nin son 50 sətri.
+  examples/1/title:
+    src: da53847b6841
+    text: Xətalar
+  examples/1/explanation:
+    src: 6b98b714d154
+    text: Cari açılış üçün xəta və daha ciddi səviyyələr.
+  examples/2/title:
+    src: 708a473f034a
+    text: İzlə
+  examples/2/output_note:
+    src: e492d1bb3f57
+    text: Ən son sətirləri çap edir və yeni qeydləri əlavə etməyə davam edir; Ctrl+C dayandırır.
+  examples/2/explanation:
+    src: 0b9bf1ae5f11
+    text: Yeni qeydləri izləyir.
+  examples/3/title:
+    src: 954b1f7b7bbb
+    text: Zaman aralığında axtar
+  examples/3/explanation:
+    src: 45be3fbbd039
+    text: Son bir saatda nginx loglarından 'error' keçən sətirləri çıxarır.
+  examples/4/title:
+    src: 63010ea2508b
+    text: Əvvəlki açılışın xətaları
+  examples/4/explanation:
+    src: 4da06ab1349b
+    text: Əvvəlki açılışın (-b -1) xəta səviyyəli qeydlərini göstərir; çökmədən sonra faydalıdır.
+  examples/5/title:
+    src: 902ce9b81846
+    text: Logların tutduğu yer
+  examples/5/explanation:
+    src: ea9e7ba0b0d9
+    text: Jurnalın nə qədər disk istifadə etdiyini bildirir. --vacuum-time=2weeks ilə təmizləyin.
+  examples/6/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/6/explanation:
+    src: 956b473e4aa4
+    text: System logunun son 20 qeydi.

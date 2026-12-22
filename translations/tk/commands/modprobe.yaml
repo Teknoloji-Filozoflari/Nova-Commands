@@ -11,3 +11,27 @@ strings:
   description:
     src: 3f641acac24f
     text: Draýwerler ýaly ýadro modullaryny garaşlylyklary bilen bilelikde ýükleýär; -r olary aýyrýar.
+  flags/0/meaning:
+    src: ece56757bac2
+    text: Moduly aýyr.
+  flags/1/meaning:
+    src: 38d79447a94d
+    text: Etmezden görkez.
+  examples/0/title:
+    src: 51e2e23030bd
+    text: Modul ýükle
+  examples/0/explanation:
+    src: b0b16d1ddf85
+    text: loop modulyny ýükleýär.
+  examples/1/title:
+    src: 674ad63bf099
+    text: Moduly aýyr
+  examples/1/explanation:
+    src: 22b7bb80f4b1
+    text: PC speaker modulyny aýyrýar.
+  examples/2/title:
+    src: 5848852eb31d
+    text: Dry run
+  examples/2/explanation:
+    src: 241770b4c20f
+    text: Ýüklemezden nämäniň ýükleneljekdigini görkezýär.

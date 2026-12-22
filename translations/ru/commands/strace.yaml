@@ -12,3 +12,27 @@ strings:
     src: 6ce615f4d780
     text: Показывает, как процесс обращается к ядру (open, read, connect…). Полезно при отладке вопроса
       «почему не сработало?».
+  flags/0/meaning:
+    src: c87f57f12d2d
+    text: Фильтр системных вызовов (например, open,network).
+  flags/1/meaning:
+    src: 3a461f58c5a6
+    text: Следить за дочерними процессами.
+  flags/2/meaning:
+    src: 76bca0803c73
+    text: Записать трассировку в FILE.
+  flags/3/meaning:
+    src: ea35919cf0c3
+    text: Подключиться к запущенному PID.
+  examples/0/title:
+    src: 1d265c27797c
+    text: Трассировка команды
+  examples/0/explanation:
+    src: ec2aac38d3f2
+    text: Показывает вызовы openat, сделанные ls.
+  examples/1/title:
+    src: 0ba4b1745d1f
+    text: Сетевые вызовы
+  examples/1/explanation:
+    src: 21294eff62fd
+    text: Системные вызовы, связанные с сетью.

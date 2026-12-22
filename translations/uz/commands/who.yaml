@@ -12,3 +12,33 @@ strings:
     src: 946ba6869fc8
     text: Faol seanslarni utmp orqali koʻrsatadi. Xavfsizlik tekshiruvlarida kutilmagan kirishlarni aniqlash
       uchun foydali.
+  flags/0/meaning:
+    src: eb53867ab3d3
+    text: Bir nechta batafsil parametrlar bilan bir xil.
+  flags/1/meaning:
+    src: '403028170855'
+    text: Tizim oxirgi marta yuklangan vaqt.
+  flags/2/meaning:
+    src: e03509655986
+    text: Ustun sarlavhalarini chiqarish.
+  flags/3/meaning:
+    src: a6cf4a74f4d5
+    text: Login nomlari soni boʻyicha xulosa.
+  examples/0/title:
+    src: 8afb24bdcc97
+    text: Sessiyalar
+  examples/0/explanation:
+    src: 5ca2df9ab573
+    text: Faol sessiyalarni roʻyxatlaydi.
+  examples/1/title:
+    src: 8df30199aab9
+    text: Sarlavhalar bilan
+  examples/1/explanation:
+    src: 59ba5f9ad1e9
+    text: Sarlavhali roʻyxat.
+  examples/2/title:
+    src: 095d0e86d7e0
+    text: Yuklanish
+  examples/2/explanation:
+    src: e7a26151675e
+    text: Oxirgi yuklanish vaqti.

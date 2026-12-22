@@ -13,3 +13,27 @@ strings:
     text: doas buyruqlarni OpenBSD’da doas.conf siyosati boʻyicha bajaradi. Linux/macOS sudo alohida yozuv
       — sinonim emas. FreeBSD port sifatida mavjud boʻlishi mumkin, lekin bu bank birinchi navbatda OpenBSD’ga
       moʻljallangan. Notoʻgʻri qoidalar sizni tizimga kira olmaydigan qilib qoʻyishi mumkin.
+  flags/0/meaning:
+    src: f47e2814b3b1
+    text: Shell ishga tushirish.
+  flags/1/meaning:
+    src: 16e7a8804d71
+    text: Maqsadli foydalanuvchi.
+  flags/2/meaning:
+    src: 672cbf1c3298
+    text: Interaktiv boʻlmagan (muvaffaqiyatsiz boʻlishi mumkin).
+  examples/0/title:
+    src: 654bf45d2de2
+    text: Identifikator
+  examples/0/explanation:
+    src: 9617570c28a1
+    text: Siyosat ruxsat bersa, id ni ishga tushiradi (interaktiv boʻlmagan).
+  examples/1/title:
+    src: 868cf83f9aed
+    text: Buyruqni root sifatida bajarish
+  examples/1/output_note:
+    src: ca95e0a69bad
+    text: Parolingizni soʻraydi, soʻng buyruqning oʻz natijasini koʻrsatadi.
+  examples/1/explanation:
+    src: 71d63b74d726
+    text: Administrator huquqlari bilan bajaradi; OpenBSD (va baʼzi Linux) dagi sudo muqobili.

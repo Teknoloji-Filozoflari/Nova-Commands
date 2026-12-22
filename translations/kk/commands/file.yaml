@@ -12,3 +12,30 @@ strings:
     src: 6c2c78a6a02c
     text: Түрін/MIME-ді кеңейтуден емес, мазмұннан болжайды. Тексеру кезінде қате белгіленген файлдарды
       байқауға көмектеседі.
+  flags/0/meaning:
+    src: bb0aa2fc56d0
+    text: Файл атауларын алдына қоспау.
+  flags/1/meaning:
+    src: 183964cd39f3
+    text: MIME түрі жолдарын шығару.
+  flags/2/meaning:
+    src: 23add87605de
+    text: Сығылған файлдардың ішіне қарау.
+  examples/0/title:
+    src: dcc45b185ca2
+    text: Түрі
+  examples/0/explanation:
+    src: eacf7191e4f6
+    text: ELF/executable т.б. шығарады.
+  examples/1/title:
+    src: 3df396cebf0e
+    text: MIME
+  examples/1/explanation:
+    src: 06649d4c6c59
+    text: MIME түрін шығарады.
+  examples/2/title:
+    src: f3a82fe7e1db
+    text: Қысқа
+  examples/2/explanation:
+    src: c75c6c67d5b2
+    text: Тек түр жолы.

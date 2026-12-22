@@ -12,3 +12,15 @@ strings:
     src: c26e4650e597
     text: SSH birikmesi kesilse ýa-da terminal ýapylsa-da buýrugy işledip saklaýar. Çykyş deslapky ýagdaýda
       nohup.out-a gidýär.
+  examples/0/title:
+    src: 53ce4f3f11b5
+    text: Fonda işlemegini dowam et
+  examples/0/explanation:
+    src: 27f57544bcba
+    text: Buýruk fonda işleýär we ulgamdan çykylanda-da işlemegini dowam edýär.
+  examples/1/title:
+    src: fec3572d939a
+    text: Çykyşy ugrukdyr
+  examples/1/explanation:
+    src: 8a0335df9928
+    text: Ähli çykyşy sunucu.log faýlyna ýazýar.

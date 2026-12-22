@@ -11,3 +11,24 @@ strings:
   description:
     src: afb64b89a6bd
     text: Faýllaryň mazmunyny standart çykyşa ýazýar.
+  flags/0/meaning:
+    src: 7d47390b9d47
+    text: Çykyş setirlerine nomer goýmak.
+  examples/0/title:
+    src: 105a3a0a385b
+    text: Faýly görkezmek
+  examples/0/explanation:
+    src: 3727224ecffd
+    text: os-release-i çap edýär.
+  examples/1/title:
+    src: 60916741e38c
+    text: Setir nomerleri bilen görkezmek
+  examples/1/explanation:
+    src: 8ec7ddcf331a
+    text: Her setiriň öňüne nomer goşýar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: a8a835d651f8
+    text: Faýlyň mazmunyny çap edýär.

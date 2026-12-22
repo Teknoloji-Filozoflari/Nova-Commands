@@ -12,3 +12,30 @@ strings:
     src: ad73779d26e1
     text: /tmp içinde gapma-garşy gelmeýän wagtlaýyn faýl döredýär we onuň adyny çap edýär. Skriptlerde
       /tmp adyny el bilen oýlap tapmakdan has howpsuz.
+  flags/0/meaning:
+    src: f585b302cc3a
+    text: Faýlyň ýerine bukja döret.
+  examples/0/title:
+    src: 980430b8b71d
+    text: Wagtlaýyn faýl
+  examples/0/explanation:
+    src: 2ae965dddc6f
+    text: Wagtlaýyn faýl döredýär we onuň ýoluny çap edýär.
+  examples/1/title:
+    src: 04eaf27644f2
+    text: Wagtlaýyn bukja
+  examples/1/explanation:
+    src: 8f8f78c9dec2
+    text: Wagtlaýyn bukja döredýär.
+  examples/2/title:
+    src: 7aca6a596558
+    text: Skriptde ulan
+  examples/2/explanation:
+    src: 46fbdd5eeb73
+    text: Wagtlaýyn faýl döredýär we skript tamamlananda ony pozýar.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: c2cecc9dbe3b
+    text: Wagtlaýyn faýl döredýär.

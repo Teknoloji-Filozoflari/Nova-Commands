@@ -12,3 +12,42 @@ strings:
     src: c011d384b452
     text: find/grep chiqishini boshqa buyruqlarga partiyalab uzatadi. NUL ajratgichlari bilan -0 dan foydalanish
       afzal.
+  flags/0/meaning:
+    src: cc86d30c2c9d
+    text: NUL ajratuvchi.
+  flags/1/meaning:
+    src: 2fc587ee4e48
+    text: Har bir buyruq uchun maksimal argumentlar.
+  flags/2/meaning:
+    src: dc3fe9e714fb
+    text: Bajarishdan oldin soʻrash.
+  examples/0/title:
+    src: 36190434828b
+    text: Topish + oʻchirish (ehtiyot boʻling)
+  examples/0/output_note:
+    src: b4c38d34ba10
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. Mos .tmp fayllar oʻchiriladi.'
+  examples/0/explanation:
+    src: 118970e8a0c4
+    text: NUL uchun xavfsiz oʻchirish; avval -print bilan sinab koʻring (dry-run).
+  examples/1/title:
+    src: d18926448e96
+    text: Qatorlarni echo qilish
+  examples/1/explanation:
+    src: ac193f31d92b
+    text: Har bir chaqiruvga bitta argument.
+  examples/2/title:
+    src: deabec0b2ae4
+    text: Parallel ishga tushirish
+  examples/2/output_note:
+    src: a2d6497088a4
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. Kichikroq nusxalar small/ ga yoziladi.'
+  examples/2/explanation:
+    src: f77eb3ee1309
+    text: Har bir faylni alohida convertʼga beradi, bir vaqtda 4 tadan. {} nom qoʻyiladigan joy.
+  examples/3/title:
+    src: c4bfb758c374
+    text: Nima ishga tushishini koʻrsatish
+  examples/3/explanation:
+    src: 52c716572071
+    text: -t har bir buyruqni avval chiqaradi; echo uni dry-run qiladi, hech narsa oʻchirilmaydi.

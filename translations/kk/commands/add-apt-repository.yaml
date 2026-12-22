@@ -12,3 +12,24 @@ strings:
     src: d00d4295b6f4
     text: Репозиторийді немесе PPA-ны apt көздеріне қосып, оның кілтін жүктейді. Үшінші тарап репозиторийі
       root деңгейіндегі пакеттерді орната алады; тек сенімді репозиторийлерді қосыңыз.
+  flags/0/meaning:
+    src: 5e0289ca5366
+    text: Launchpad PPA қосу.
+  flags/1/meaning:
+    src: af9970f1b79d
+    text: Репозиторийді жою.
+  flags/2/meaning:
+    src: 17b912dbe8bd
+    text: Ubuntu universe компонентін қосу.
+  examples/0/title:
+    src: e347c0277194
+    text: universe қосу
+  examples/0/explanation:
+    src: 89d435aa07f1
+    text: Қауымдастық пакеттері бар компонентті қосады.
+  examples/1/title:
+    src: 4fa8bbff3587
+    text: PPA жою
+  examples/1/explanation:
+    src: f188465175a6
+    text: PPA-ны көздерден жояды; орнатылған пакеттер қалады.

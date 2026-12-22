@@ -12,3 +12,24 @@ strings:
     src: d5e3ddde60be
     text: 'nice CPU üçün, ionice disk üçündür: ehtiyat nüsxə kimi ağır işlərin diski zəbt etməsinin qarşısını
       alır.'
+  flags/0/meaning:
+    src: 77149bd69108
+    text: 'Sinif: 1 realtime, 2 best-effort, 3 idle.'
+  flags/1/meaning:
+    src: 8d57ce9f167b
+    text: Sinif daxilində prioritet, 0 (yüksək) - 7 (aşağı).
+  flags/2/meaning:
+    src: db00bd523cb0
+    text: İşləyən PID-lər üzərində işlə.
+  examples/0/title:
+    src: 10f0137efdc7
+    text: Boş olduqda işlət
+  examples/0/explanation:
+    src: 42dff9e487e6
+    text: rsync diski yalnız başqa heç nəyə lazım olmadıqda istifadə edir.
+  examples/1/title:
+    src: 98c4fd3205c0
+    text: Prioriteti göstər
+  examples/1/explanation:
+    src: 4b772e4d6bd8
+    text: PID 1234-ün I/O prioritetini çap edir.

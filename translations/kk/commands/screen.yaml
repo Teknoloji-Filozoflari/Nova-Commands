@@ -12,3 +12,30 @@ strings:
     src: 8381519bc1e7
     text: SSH үзілсе де ішіндегі бағдарламалар жұмысын жалғастырады, кейін қайта қосыласыз. tmux — жаңарақ
       балама.
+  flags/0/meaning:
+    src: 3d6f5ffac3c5
+    text: Сеансқа ат беру.
+  flags/1/meaning:
+    src: 05b7c138cd44
+    text: Сеансқа қайта қосылу.
+  flags/2/meaning:
+    src: 757b9850b626
+    text: Сеанстарды тізімдеу.
+  examples/0/title:
+    src: f34a5b561eec
+    text: Атаулы сеансты бастау
+  examples/0/explanation:
+    src: a18c5e04e552
+    text: yedek атты сеансты бастайды. Ажырату үшін Ctrl+A, содан кейін D басыңыз.
+  examples/1/title:
+    src: 96f8b229614b
+    text: Сеанстарды тізімдеу
+  examples/1/explanation:
+    src: c24c2032a24b
+    text: Ашық сеанстарды көрсетеді.
+  examples/2/title:
+    src: 0377a3aefa8d
+    text: Қайта қосылу
+  examples/2/explanation:
+    src: 0cddd2607d88
+    text: yedek сеансына оралады.

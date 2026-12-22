@@ -12,3 +12,30 @@ strings:
     src: 9d548e0e860a
     text: Сортирует строки текстовых файлов или stdin; поддерживает уникальность, числовую сортировку
       и сортировку по ключу.
+  flags/0/meaning:
+    src: 35d8b4d885bb
+    text: Сравнивать по числовому значению строки.
+  flags/1/meaning:
+    src: de758bb3cee7
+    text: Обратный порядок результата.
+  flags/2/meaning:
+    src: 155866db892f
+    text: Уникальные строки.
+  examples/0/title:
+    src: b34fd1e97bfc
+    text: Числовая сортировка
+  examples/0/explanation:
+    src: 357b062be2d1
+    text: Сортирует по числовому значению.
+  examples/1/title:
+    src: 0a24ea1af634
+    text: Сначала самые большие файлы
+  examples/1/explanation:
+    src: 9494d1e9077c
+    text: Сортирует удобочитаемые размеры (-h) от большего к меньшему (-r).
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: b5728e2dfa3b
+    text: Сортирует строки по алфавиту.

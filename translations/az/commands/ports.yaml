@@ -13,3 +13,21 @@ strings:
     text: FreeBSD Ports /usr/ports altında mənbə koddan yığma ağacıdır. Binar pkg ilə qarışdırmayın. Bu
       qeyd Ports iş axınını sənədləşdirir; ümumi make ayrıca qeyddir. Dağıdıcı make install/deinstall
       nümunələri yoxdur — yalnız search/describe. OpenBSD ports və NetBSD pkgsrc ayrıca qeydlərdir.
+  flags/0/meaning:
+    src: aa5ce359be0d
+    text: make search / port axtarışı.
+  flags/1/meaning:
+    src: 90179f479b74
+    text: Port təsviri.
+  examples/0/title:
+    src: 0231d71d5a88
+    text: Ada görə axtar
+  examples/0/explanation:
+    src: 63d13af3474b
+    text: Ports ağacında ada görə axtarır (ağac mövcud olmalıdır).
+  examples/1/title:
+    src: 5b530e68b8c2
+    text: Portu təsvir et
+  examples/1/explanation:
+    src: 12ddcf7c93d5
+    text: Portun xülasəsini çap edir; quraşdırmır.

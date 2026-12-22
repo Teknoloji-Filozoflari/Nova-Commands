@@ -11,3 +11,33 @@ strings:
   description:
     src: a9382d47a647
     text: Sistemə yeni qrup əlavə edir. İstifadəçini ona daxil etmək üçün usermod -aG istifadə edin.
+  flags/0/meaning:
+    src: ef9c5ea39dfa
+    text: Qrup ID-sini təyin et.
+  flags/1/meaning:
+    src: d750a9809b83
+    text: Sistem qrupu yarat.
+  examples/0/title:
+    src: 1e1cfbef9922
+    text: Qrup yarat
+  examples/0/explanation:
+    src: 447efcd600ee
+    text: gelistiriciler qrupunu yaradır.
+  examples/1/title:
+    src: 9ed3836a4abe
+    text: İstifadəçi əlavə et
+  examples/1/explanation:
+    src: dbc5547d260a
+    text: ayse-ni qrupa əlavə edir (növbəti girişdən sonra qüvvəyə minir).
+  examples/2/title:
+    src: 078c74618b08
+    text: Sistem qrupu
+  examples/2/explanation:
+    src: ef19015d0f6b
+    text: Xidmətlər üçün sistem qrupu yaradır.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 3caf69f84976
+    text: Windows-da lokal qrup yaradır (admin hüquqları tələb edir).

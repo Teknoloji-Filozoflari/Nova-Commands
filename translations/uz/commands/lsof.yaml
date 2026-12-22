@@ -12,3 +12,27 @@ strings:
     src: 4a2edf796a33
     text: Qaysi jarayon fayl/portlarni band qilganini koʻrsatadi; band mount nuqtalari va port toʻqnashuvlarida
       juda zarur.
+  flags/0/meaning:
+    src: c70a9b281e7d
+    text: Internet fayllari/soketlari.
+  flags/1/meaning:
+    src: b63e5844ea13
+    text: PID boʻyicha filtrlash.
+  flags/2/meaning:
+    src: dda666525a95
+    text: Xost nomlarini aniqlamaslik.
+  flags/3/meaning:
+    src: af39b41635e3
+    text: Port nomlarini aniqlamaslik.
+  examples/0/title:
+    src: 1ce9b7c3422f
+    text: 22-port
+  examples/0/explanation:
+    src: bb98a3edf8f3
+    text: 22-portni tinglayotgan jarayon.
+  examples/1/title:
+    src: 3f41aca3434c
+    text: Katalogni kim ishlatyapti
+  examples/1/explanation:
+    src: 24e9c2f80491
+    text: Band montaj nuqtasi tashxisi (sekin boʻlishi mumkin).

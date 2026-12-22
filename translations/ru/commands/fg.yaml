@@ -12,3 +12,15 @@ strings:
     src: 6ff91c31f017
     text: Возвращает на передний план терминала задание, приостановленное через Ctrl+Z или запущенное
       с &.
+  examples/0/title:
+    src: 2bbfdacdcb0c
+    text: Вернуть последнее задание
+  examples/0/explanation:
+    src: 267a68a4a962
+    text: Возобновляет последнее остановленное задание.
+  examples/1/title:
+    src: 61beab2f2fef
+    text: Конкретное задание
+  examples/1/explanation:
+    src: c61c36547af0
+    text: Выводит задание 2 из списка jobs на передний план.

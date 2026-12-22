@@ -12,3 +12,21 @@ strings:
     src: f50a88935322
     text: ZIP arxivlərini siyahılayır və ya açır; arxiv iş axınlarında adətən zip ilə birlikdə istifadə
       olunur.
+  examples/0/title:
+    src: e6e198e0d392
+    text: Çıxar
+  examples/0/explanation:
+    src: c31ae63cdbf6
+    text: İş qovluğuna çıxarır.
+  examples/1/title:
+    src: 0732a5c5cda0
+    text: Çıxarmadan sırala
+  examples/1/explanation:
+    src: 0be190b6facf
+    text: Heç nə yazmadan arxivdəki faylları və ölçüləri sıralayır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 78ef024d6894
+    text: zip-i qovluğa çıxarır.

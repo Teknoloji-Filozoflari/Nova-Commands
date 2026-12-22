@@ -12,3 +12,33 @@ strings:
     src: 766deb2d3a15
     text: Nisbi yolları, simvolik keçidləri və .. hissələrini real mütləq yola çevirir. Skriptlərdə faylın
       harada olduğunu tapmaq üçün istifadə olunur.
+  flags/0/meaning:
+    src: 99b025138258
+    text: Simvolik keçidləri açma.
+  flags/1/meaning:
+    src: 3821c1c05982
+    text: Mövcud olmayan yollara icazə ver.
+  examples/0/title:
+    src: e9a5b6e7cb74
+    text: Tam yolu göstər
+  examples/0/explanation:
+    src: f4b9c7bdd4c8
+    text: Faylın mütləq yolunu çap edir.
+  examples/1/title:
+    src: 08618ce233eb
+    text: Keçidin hədəfi
+  examples/1/explanation:
+    src: 840601eddf61
+    text: Simvolik keçidin göstərdiyi real faylı verir.
+  examples/2/title:
+    src: 200f53bab39c
+    text: Nisbi yol
+  examples/2/explanation:
+    src: 200a99b19477
+    text: Bir qovluğa nisbətən yolu çap edir.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 11e1fbe6bdc7
+    text: Nisbi yolu tam yola çevirir.

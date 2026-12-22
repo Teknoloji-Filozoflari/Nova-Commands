@@ -12,3 +12,21 @@ strings:
     src: 234053d41a2f
     text: Wi-Fi kartaning ulanish holati, signal kuchi va yaqin atrofdagi tarmoqlarni koʻrsatadi. Skanerlash
       root talab qiladi; kundalik ulanish uchun nmcli osonroq.
+  examples/0/title:
+    src: 93fda4a0355f
+    text: Simsiz qurilmalar
+  examples/0/explanation:
+    src: 2523e238bab1
+    text: Wi-Fi interfeyslarini roʻyxatlaydi.
+  examples/1/title:
+    src: 743a7b73b69a
+    text: Ulanish holati
+  examples/1/explanation:
+    src: 07eee24e90c5
+    text: Ulangan tarmoq, signal va bitreytni koʻrsatadi.
+  examples/2/title:
+    src: 461516627f0c
+    text: Tarmoqlarni skanerlash
+  examples/2/explanation:
+    src: 2e09c96161ea
+    text: Yaqin atrofdagi tarmoqlar nomlarini roʻyxatlaydi.

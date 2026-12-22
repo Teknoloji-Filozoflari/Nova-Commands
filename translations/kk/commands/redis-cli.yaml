@@ -11,3 +11,15 @@ strings:
   description:
     src: 3eabba138ee6
     text: Redis серверіне командалар жібереді. AUTH мысалдарына ешқашан нақты құпияларды жазбаңыз.
+  examples/0/title:
+    src: ba1788a437ee
+    text: Ping тексеру
+  examples/0/explanation:
+    src: dd62ae4277fe
+    text: Жергілікті Redis-ке PING (жұмыс істеп тұрса, PONG).
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Ақпарат
+  examples/1/explanation:
+    src: 1c9419810622
+    text: Сервердің INFO бөлімі (қосылым қажет).

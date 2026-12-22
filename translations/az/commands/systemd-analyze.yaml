@@ -11,3 +11,30 @@ strings:
   description:
     src: 98d2aa6c819c
     text: Yüklənmə vaxtlarını, kritik zənciri və unit faylı problemlərini yoxlayır.
+  flags/0/meaning:
+    src: 353407006cbe
+    text: Unit üzrə açılış vaxtı.
+  flags/1/meaning:
+    src: 81156a1ac6d3
+    text: Kritik zəncir.
+  flags/2/meaning:
+    src: 37b7f9bd3974
+    text: Unit faylını yoxla.
+  examples/0/title:
+    src: b4fdbcdbf0f9
+    text: Açılış vaxtı
+  examples/0/explanation:
+    src: ca68e7bf86da
+    text: Ümumi firmware/kernel/userspace vaxtları.
+  examples/1/title:
+    src: 215e68e9ae7f
+    text: Blame (ləngidənlər)
+  examples/1/explanation:
+    src: 413cefb812df
+    text: Açılışda ən yavaş unit-lər.
+  examples/2/title:
+    src: 80ff4533d75b
+    text: Kritik zəncir
+  examples/2/explanation:
+    src: b50bdf8fb12a
+    text: Açılışı gecikdirən asılılıq zənciri.

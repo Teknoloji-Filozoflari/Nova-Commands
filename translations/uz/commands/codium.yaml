@@ -12,3 +12,21 @@ strings:
     src: f3017b399f59
     text: Telemetriyasiz VS Code OSS yigʻmasining CLI’si. code’ga oʻxshash; kengaytmalar marketplace’i
       farq qiladi.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Versiya.
+  examples/1/title:
+    src: abc93e29da78
+    text: Ochish
+  examples/1/explanation:
+    src: a647cc22cb29
+    text: Papkani ochadi.
+  examples/2/title:
+    src: 1f603a5a0fcf
+    text: Kengaytmalar
+  examples/2/explanation:
+    src: 9667a77ebf41
+    text: Kengaytmalar roʻyxati.

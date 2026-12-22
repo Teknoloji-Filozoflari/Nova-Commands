@@ -12,3 +12,30 @@ strings:
     src: 92a99d4f6838
     text: pkgin NetBSD pkgsrc бинарлық пакеттерін басқарады. pkgsrc бастапқы код ағашы — жеке жазба. FreeBSD
       pkg немесе OpenBSD pkg_add-пен шатастырмаңыз.
+  flags/0/meaning:
+    src: 641a32e59674
+    text: Іздеу.
+  flags/1/meaning:
+    src: b0863791c5a4
+    text: Қолжетімді қашықтағы пакеттер.
+  flags/2/meaning:
+    src: 54ae1c8eb36e
+    text: Орнатылғандарды тізімдеу.
+  flags/3/meaning:
+    src: 168397e947dc
+    text: Индексті жаңарту.
+  flags/4/meaning:
+    src: 3e681c694a9a
+    text: Орнату.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/0/explanation:
+    src: cf930fea0eb2
+    text: Бинарлық репозиторийден nginx-ті іздейді.
+  examples/1/title:
+    src: b9f602557a32
+    text: Орнатылғандарды тізімдеу
+  examples/1/explanation:
+    src: 83b5a46f3da0
+    text: Орнатылған pkgin пакеттерін тізімдейді.

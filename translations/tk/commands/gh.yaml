@@ -12,3 +12,15 @@ strings:
     src: 916c5857dcf6
     text: Issue/PR/Actions amallary. `gh auth` tokenleri howpsuz saklaýar; mysallar hiç haçan hakyky tokenleri
       öz içine almaýar.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 57408680c7e6
+    text: gh wersiýasy.
+  examples/1/title:
+    src: 7971466e7775
+    text: Auth ýagdaýy
+  examples/1/explanation:
+    src: bf5ecfb0df75
+    text: Giriş ýagdaýyny görkezýär (tokeni görkezmeýär).

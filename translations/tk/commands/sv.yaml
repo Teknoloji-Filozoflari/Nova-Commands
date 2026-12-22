@@ -13,3 +13,27 @@ strings:
     text: sv runit tarapyndan gözegçilik edilýän hyzmatlary status/up/down/restart arkaly dolandyrýar.
       Ol Void Linux-da esasy hyzmat guralydyr. Ol systemctl, OpenRC rc-service/rc-status ýa-da BSD service/rcctl
       bilen **deňgüýçli däl**. status diňe okaýar; up/down hyzmatyň ýagdaýyny üýtgedýär.
+  flags/0/meaning:
+    src: 21e7ecd6f220
+    text: Hyzmatyň ýagdaýyny görkez.
+  flags/1/meaning:
+    src: 7e06959099b8
+    text: Hyzmaty başlat / işläp durmagyny üpjün et.
+  flags/2/meaning:
+    src: dc92dcf7a200
+    text: Hyzmaty duruz.
+  flags/3/meaning:
+    src: 5da3e3b4331c
+    text: Hyzmaty täzeden başlat.
+  examples/0/title:
+    src: 6bd8e5afc148
+    text: Hyzmatyň ýagdaýy
+  examples/0/explanation:
+    src: cee26e317333
+    text: runit sshd hyzmatynyň ýagdaýyny görkezýär (systemctl däl).
+  examples/1/title:
+    src: 9984ccc7c1b8
+    text: Hyzmaty täzeden başlat
+  examples/1/explanation:
+    src: b5de44703107
+    text: runit gözegçiligindäki sshd-ni täzeden başladýar.

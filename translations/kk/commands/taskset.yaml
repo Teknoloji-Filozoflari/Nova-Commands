@@ -12,3 +12,21 @@ strings:
     src: 8f13977765e9
     text: Команда немесе іске қосылған процесс қай ядроларда жұмыс істей алатынын көрсетеді немесе орнатады
       (CPU affinity).
+  flags/0/meaning:
+    src: 10ed07d02f69
+    text: Ядроларды тізім ретінде беру (мысалы, 0,2-3).
+  flags/1/meaning:
+    src: 2f74bf49f6e4
+    text: Жұмыс істеп тұрған PID-ке қолдану.
+  examples/0/title:
+    src: f293ff18be1e
+    text: Екі ядрода іске қосу
+  examples/0/explanation:
+    src: 402fa29b1b2f
+    text: app тек 0 және 1 ядроларын пайдаланады.
+  examples/1/title:
+    src: 4fbd02a12509
+    text: Ағымдағы affinity-ді көрсету
+  examples/1/explanation:
+    src: e042a402dd83
+    text: PID 1234 үшін рұқсат етілген ядроларды көрсетеді.

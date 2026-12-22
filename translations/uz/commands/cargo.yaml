@@ -11,3 +11,21 @@ strings:
   description:
     src: 7a68da37e6eb
     text: Rust loyihalarini yaratadi, yigʻadi va test qiladi, bogʻliqliklarni crates.io orqali boshqaradi.
+  examples/0/title:
+    src: 035abc7d536f
+    text: Yigʻish
+  examples/0/explanation:
+    src: 95ed46ed5122
+    text: Debug profili bilan yigʻadi.
+  examples/1/title:
+    src: f908f9583012
+    text: Testlash
+  examples/1/explanation:
+    src: 5a21f46051c9
+    text: Loyiha testlarini ishga tushiradi.
+  examples/2/title:
+    src: e834ec0b801d
+    text: Yangi loyiha
+  examples/2/explanation:
+    src: 982eca5c1b52
+    text: hello/ ichida yangi crate yaratadi.

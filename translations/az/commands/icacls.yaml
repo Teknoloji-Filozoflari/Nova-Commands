@@ -12,3 +12,9 @@ strings:
     src: 1f0ceae3c6fa
     text: icacls Windows NTFS icazələrini göstərir/dəyişir. Linux chmod/chown modeli deyil. Səhv /grant
       və ya /reset sizin girişinizi bağlaya bilər; administrator hüquqları tələb oluna bilər.
+  examples/0/title:
+    src: b626b4ce49d6
+    text: ACL-i göstər
+  examples/0/explanation:
+    src: efa1bcfca0fd
+    text: Qovluğun ACL-ini yalnız oxuma rejimində siyahılayır.

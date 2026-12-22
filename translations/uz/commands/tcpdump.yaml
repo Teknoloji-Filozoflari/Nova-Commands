@@ -12,3 +12,25 @@ strings:
     src: f5c70e2ed89f
     text: Interfeysdagi paketlarni ushlaydi/filtrlaydi. Eng foydali qoʻllanishi root talab qiladi. Maxfiy
       trafik boʻlishi mumkin — natijani ehtiyotkorlik bilan saqlang.
+  flags/0/meaning:
+    src: 9f768e09050a
+    text: Interfeysni tanlash.
+  flags/1/meaning:
+    src: 7d5251621c18
+    text: Xost nomlarini aniqlamaslik (resolve qilmaslik).
+  flags/2/meaning:
+    src: 2a49029f7860
+    text: Paketlar soni chegarasi.
+  examples/0/title:
+    src: 1679a17c9e2f
+    text: Interfeyslarni roʻyxatlash
+  examples/0/explanation:
+    src: e4fb94857c3f
+    text: Ushlash (capture) uchun mavjud interfeyslarni roʻyxatlaydi.
+  examples/1/title:
+    src: 8e33be73f7a2
+    text: Qisqa ushlash
+  examples/1/explanation:
+    src: 2478db6af15e
+    text: Istalgan interfeysda 20 ta paket (yuqori huquqlar bilan). Maxfiy maʼlumotlarni oʻz ichiga olishi
+      mumkin.

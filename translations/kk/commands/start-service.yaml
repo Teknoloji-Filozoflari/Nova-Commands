@@ -12,3 +12,9 @@ strings:
     src: af05fa486056
     text: Start-Service қызмет күйін/қасиеттерін SCM арқылы өзгертеді. systemctl-дің бүркеншік аты емес.
       Administrator (UAC) қажет. Күйді Get-Service арқылы тексеріңіз.
+  examples/0/title:
+    src: '216874580964'
+    text: Қауіпсіз мысал (атауын өзгертіңіз)
+  examples/0/explanation:
+    src: fc7ad7051760
+    text: -WhatIf арқылы әсерін симуляциялайды; нақты өзгеріс жасамайды.

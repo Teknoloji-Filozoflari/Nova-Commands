@@ -12,3 +12,24 @@ strings:
     src: b61410531a25
     text: Gaýtadan synanyşmak we aýna nusgasyny almak mümkinçilikleri bilen HTTP/HTTPS/FTP arkaly ýükläp
       alýar.
+  flags/0/meaning:
+    src: 305f6807eb99
+    text: Doly däl ýüklemäni dowam et.
+  examples/0/title:
+    src: d39d5c699f77
+    text: Ýükle
+  examples/0/explanation:
+    src: 105ef9bdd21a
+    text: Iş bukjasyna ýükleýär.
+  examples/1/title:
+    src: 4e0488ad43d9
+    text: Kesilen ýüklemäni dowam et
+  examples/1/explanation:
+    src: 7539f4058f4c
+    text: Doly däl ýüklemäni onuň togtan ýerinden dowam etdirýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 044cdce9bb6b
+    text: Faýly ýükleýär we ýatda saklaýar.

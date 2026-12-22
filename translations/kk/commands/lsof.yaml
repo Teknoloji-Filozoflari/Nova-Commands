@@ -12,3 +12,27 @@ strings:
     src: 4a2edf796a33
     text: Қай процесс файлдарды/порттарды ұстап тұрғанын көрсетеді; бос емес тіркеу нүктелері мен порт
       қақтығыстары үшін таптырмас құрал.
+  flags/0/meaning:
+    src: c70a9b281e7d
+    text: Интернет файлдары/сокеттер.
+  flags/1/meaning:
+    src: b63e5844ea13
+    text: PID бойынша сүзу.
+  flags/2/meaning:
+    src: dda666525a95
+    text: Хост атауларын шешпеу.
+  flags/3/meaning:
+    src: af39b41635e3
+    text: Порт атауларын шешпеу.
+  examples/0/title:
+    src: 1ce9b7c3422f
+    text: 22-порт
+  examples/0/explanation:
+    src: bb98a3edf8f3
+    text: 22-портты тыңдап тұрған процесс.
+  examples/1/title:
+    src: 3f41aca3434c
+    text: Каталогты кім қолданады
+  examples/1/explanation:
+    src: 24e9c2f80491
+    text: Бос емес монтаж нүктесін диагностикалау (баяу болуы мүмкін).

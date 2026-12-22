@@ -12,3 +12,30 @@ strings:
     src: ea4f9e377e4d
     text: Xidmət steklərini compose.yaml-dan idarə edir. Ayrıca binar fayl və ya `docker compose` plagini
       ola bilər — distributivdən asılıdır.
+  flags/0/meaning:
+    src: e499fa044afa
+    text: Xidmətləri yarat/başlat.
+  flags/1/meaning:
+    src: 912a953d4766
+    text: Xidmətləri dayandır/sil.
+  flags/2/meaning:
+    src: 90851cdd0ccf
+    text: Konteynerləri siyahıla.
+  examples/0/title:
+    src: 9aaaed41d032
+    text: Qaldır
+  examples/0/explanation:
+    src: 2850cc91eb85
+    text: Plugin sintaksisi; cari qovluqda compose.yaml tələb edir.
+  examples/1/title:
+    src: 726ab87adeef
+    text: Vəziyyət
+  examples/1/explanation:
+    src: e8935669b7b9
+    text: Layihə konteynerləri.
+  examples/2/title:
+    src: 4a599dad4a06
+    text: Söküb sil
+  examples/2/explanation:
+    src: 2ec0733bdaf1
+    text: Konteynerləri dayandırır; volume siyasətinə diqqət edin.

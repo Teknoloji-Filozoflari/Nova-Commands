@@ -11,3 +11,27 @@ strings:
   description:
     src: 96878f3da301
     text: Ýeke faýl gysyşy; bukja agaçlary üçin tar -z-i saýlaň.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Arhiwden çykar.
+  flags/1/meaning:
+    src: e6f74fb2cba6
+    text: Giriş faýllaryny sakla (GNU).
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Gys
+  examples/0/output_note:
+    src: 026e111a23aa
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. big.log.gz döredilýär; -k big.log-y hem saklaýar.'
+  examples/0/explanation:
+    src: 7da0a11562b9
+    text: big.log.gz döredýär we çeşmäni saklaýar.
+  examples/1/title:
+    src: 4da723d7b179
+    text: Faýly arhiwden çykar
+  examples/1/output_note:
+    src: f00693efbf7b
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. big.log dikeldilýär; .gz faýly pozulýar.'
+  examples/1/explanation:
+    src: c19c00e33498
+    text: big.log.gz-ni yzyna big.log-a açýar.

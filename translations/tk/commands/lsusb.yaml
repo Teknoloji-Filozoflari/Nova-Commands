@@ -11,3 +11,15 @@ strings:
   description:
     src: 9709cea12866
     text: USB enjam agajyny sanawlaýar; enjam inwentarizasiýasy we näsazlyklary düzetmek üçin peýdaly.
+  examples/0/title:
+    src: c862aa194bcd
+    text: USB sanawy
+  examples/0/explanation:
+    src: c37982c79cde
+    text: Birikdirilen USB enjamlary.
+  examples/1/title:
+    src: 693d7771f60a
+    text: Agaç görnüşinde görkez
+  examples/1/explanation:
+    src: 5869a229f3d9
+    text: USB enjamlaryny birikdirilen portlarynyň agajy görnüşinde görkezýär.

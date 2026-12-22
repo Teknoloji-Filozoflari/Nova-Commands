@@ -11,3 +11,21 @@ strings:
   description:
     src: 6cce50dbced0
     text: Kalit asosida kirishni yoqish uchun ochiq kalitingizni masofaviy hisobga nusxalaydi.
+  flags/0/meaning:
+    src: 0e55970b7aaf
+    text: Ochiq kalit fayli.
+  flags/1/meaning:
+    src: 32770cdef9e7
+    text: Masofaviy port.
+  examples/0/title:
+    src: ff9563372550
+    text: Standart kalit
+  examples/0/explanation:
+    src: a9a5a01d7a09
+    text: Standart kalitni masofaviy authorized_keys ga qoʻshadi.
+  examples/1/title:
+    src: 6306900eb50b
+    text: Muayyan kalit
+  examples/1/explanation:
+    src: f0c5e343d1c2
+    text: Ed25519 ochiq kalitini oʻrnatadi.

@@ -11,3 +11,21 @@ strings:
   description:
     src: d06d7ae75cf1
     text: Бөлгішпен бөлінген өрістерді немесе таңбалар ауқымын таңдайды.
+  flags/0/meaning:
+    src: 9f2621c5e842
+    text: Өріс бөлгішін орнату.
+  flags/1/meaning:
+    src: 98d66adee7b0
+    text: Тек осы өрістерді таңдау.
+  examples/0/title:
+    src: fa1629448e84
+    text: Бірінші CSV бағаны
+  examples/0/explanation:
+    src: 77f5e59274d6
+    text: Үтірмен бөлінген бірінші өрісті алады.
+  examples/1/title:
+    src: c82f16bcdec0
+    text: Таңбалар ауқымын алу
+  examples/1/explanation:
+    src: f42f1ecbaa5e
+    text: Әр жолдың алғашқы 10 таңбасын қалдырады (мұнда — күн).

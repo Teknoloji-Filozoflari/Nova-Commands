@@ -11,3 +11,15 @@ strings:
   description:
     src: 993855238a7f
     text: Компилирует исходники .java в байт-код. Для многомодульных проектов лучше mvn/gradle.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 35d47a901242
+    text: Версия javac.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Компиляция
+  examples/1/explanation:
+    src: e14ccae21b44
+    text: Компилирует Hello.java.

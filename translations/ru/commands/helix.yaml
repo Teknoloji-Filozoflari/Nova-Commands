@@ -12,3 +12,21 @@ strings:
     src: e2a8a641c3a9
     text: Современный модальный редактор под влиянием Kakoune/Vim; ориентирован на встроенную поддержку
       LSP.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 5879427468ec
+    text: Версия Helix.
+  examples/1/title:
+    src: abc93e29da78
+    text: Открыть
+  examples/1/explanation:
+    src: a6a935c0b57a
+    text: Открывает файл.
+  examples/2/title:
+    src: c1d09dd5f9fb
+    text: Проверка состояния
+  examples/2/explanation:
+    src: 10143632f037
+    text: Проверка состояния (health).

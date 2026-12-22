@@ -11,3 +11,33 @@ strings:
   description:
     src: a9382d47a647
     text: Добавляет в систему новую группу. Чтобы включить в неё пользователя, используйте usermod -aG.
+  flags/0/meaning:
+    src: ef9c5ea39dfa
+    text: Задать ID группы.
+  flags/1/meaning:
+    src: d750a9809b83
+    text: Создать системную группу.
+  examples/0/title:
+    src: 1e1cfbef9922
+    text: Создать группу
+  examples/0/explanation:
+    src: 447efcd600ee
+    text: Создаёт группу gelistiriciler.
+  examples/1/title:
+    src: 9ed3836a4abe
+    text: Добавить пользователя
+  examples/1/explanation:
+    src: dbc5547d260a
+    text: Добавляет ayse в группу (действует после следующего входа).
+  examples/2/title:
+    src: 078c74618b08
+    text: Системная группа
+  examples/2/explanation:
+    src: ef19015d0f6b
+    text: Создаёт системную группу для служб.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 3caf69f84976
+    text: Создаёт локальную группу в Windows (нужны права администратора).

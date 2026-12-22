@@ -12,3 +12,27 @@ strings:
     src: 8e50bea2770c
     text: composer.json арқылы пакеттерді орнатады. Ғаламдық composer.phar немесе дистрибутив пакеті ретінде
       болады.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 4c259ae35d5d
+    text: Composer нұсқасы.
+  examples/1/title:
+    src: c43b288401bc
+    text: Орнату
+  examples/1/explanation:
+    src: 1f33b9d221d4
+    text: lock файлы бойынша орнатады.
+  examples/2/title:
+    src: c4908bf8679b
+    text: Пакетті талап ету (require)
+  examples/2/explanation:
+    src: 274dbdf38edc
+    text: Пакет қосады.
+  examples/3/title:
+    src: 991cd7b7753b
+    text: Жаңарту
+  examples/3/explanation:
+    src: d04ebc4dff84
+    text: Тәуелділіктерді жаңартады.

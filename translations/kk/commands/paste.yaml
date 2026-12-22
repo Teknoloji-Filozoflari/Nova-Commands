@@ -12,3 +12,27 @@ strings:
     src: df884b85be0b
     text: Әр файлдың сәйкес жолдарын табуляция арқылы біріктіреді; -s арқылы бір файлдың барлық жолдарын
       бір жолға біріктіреді.
+  flags/0/meaning:
+    src: 0f3b8a7a385a
+    text: Табуляция орнына берілген бөлгішті қолдану.
+  flags/1/meaning:
+    src: 0b2c2e42e64e
+    text: Бір файлдың жолдарын бір жолға біріктіру.
+  examples/0/title:
+    src: df0e4a1b3655
+    text: Екі файл қатар
+  examples/0/explanation:
+    src: 254f95a3fe77
+    text: Сәйкес жолдарды табуляциямен біріктіреді.
+  examples/1/title:
+    src: f59b9442ebc7
+    text: Жолдарды үтірмен біріктіру
+  examples/1/explanation:
+    src: 0185d128859d
+    text: Барлық жолдарды үтірмен бөлінген бір жолға айналдырады.
+  examples/2/title:
+    src: 0dcd577e51c6
+    text: CSV ретінде біріктіру
+  examples/2/explanation:
+    src: f13af793b036
+    text: Екі бағанды үтірмен біріктіреді.

@@ -12,3 +12,21 @@ strings:
     src: 6a2e8329c311
     text: Domenning registratori, amal qilish muddati va nom serverlarini yoki IP blok kimga tegishli
       ekanini koʻrsatadi.
+  examples/0/title:
+    src: b7ff86b31011
+    text: Domen maʼlumoti
+  examples/0/explanation:
+    src: c6ad4b9df6b7
+    text: Roʻyxatdan oʻtish maʼlumotlarini chiqaradi.
+  examples/1/title:
+    src: 27849bc4d1fc
+    text: Amal qilish muddati
+  examples/1/explanation:
+    src: 81846f19309d
+    text: Domen muddati qachon tugashini koʻrsatadi.
+  examples/2/title:
+    src: 818041528dc9
+    text: IP egasi
+  examples/2/explanation:
+    src: e8030c5e5157
+    text: IP blokiga qaysi tashkilot egalik qilishini koʻrsatadi.

@@ -11,3 +11,21 @@ strings:
   description:
     src: eff91ac602c6
     text: Cari iş qovluğunun mütləq yolunu çap edir.
+  examples/0/title:
+    src: de9c25513060
+    text: Haradayam?
+  examples/0/explanation:
+    src: 0ef5e7b6f8c5
+    text: Cari qovluğunuzu çap edir.
+  examples/1/title:
+    src: 978bef8c9eba
+    text: Real yolu göstər
+  examples/1/explanation:
+    src: 94e0237d9768
+    text: Simvolik keçidlər açılmış fiziki yolu çap edir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: e8245505a015
+    text: Cari qovluğun yolunu çap edir.

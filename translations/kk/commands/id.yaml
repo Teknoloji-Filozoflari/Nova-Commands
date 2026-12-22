@@ -11,3 +11,15 @@ strings:
   description:
     src: a88d80ff2388
     text: Нақты/тиімді пайдаланушы және топ ID-лерін және қосымша топтарды шығарады.
+  examples/0/title:
+    src: b6c7870b9245
+    text: Менің ID-лерім
+  examples/0/explanation:
+    src: 05b0ef524b40
+    text: UID/GID және топтар.
+  examples/1/title:
+    src: f53c3e9b2f49
+    text: Басқа пайдаланушы
+  examples/1/explanation:
+    src: 387f21f5bf42
+    text: Басқа пайдаланушының ID-лері мен топтарын көрсетеді.

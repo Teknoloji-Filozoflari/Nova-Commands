@@ -11,3 +11,24 @@ strings:
   description:
     src: 9354ae380ff5
     text: Çagalyk proseslerine görünýän gurşaw üýtgeýänlerini kesgitleýär.
+  examples/0/title:
+    src: 5863bfdbaabe
+    text: PATH-y giňeltmek
+  examples/0/output_note:
+    src: d52a7c25b8f9
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Diňe şu terminal sessiýasyna degişli.'
+  examples/0/explanation:
+    src: 6b7cb73e93cb
+    text: Ulanyjynyň bin bukjasyny PATH-yň başyna goşýar.
+  examples/1/title:
+    src: 4585af7ef869
+    text: Eksport edilen üýtgeýjileriň sanawy
+  examples/1/explanation:
+    src: 9a4caf43e6b8
+    text: Çaga proseslere geçirilýän üýtgeýjileri bash sintaksisinde görkezýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 581bb84af0ff
+    text: Şu sessiýa üçin gurşaw üýtgeýjisini belleýär.

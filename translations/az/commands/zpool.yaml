@@ -13,3 +13,24 @@ strings:
     text: zpool ZFS pool-larını yaradır/idarə edir. FreeBSD bazasında geniş yayılıb; OpenBSD-də yoxdur.
       list/status yalnız oxumadır; destroy/replace dağıdıcıdır və daxil edilməyib. Linux OpenZFS ayrıca
       yoxlanılmalıdır.
+  flags/0/meaning:
+    src: b631ab22f6c8
+    text: Pool-ları sırala.
+  flags/1/meaning:
+    src: d1c1027ac28b
+    text: Pool statusu.
+  flags/2/meaning:
+    src: 28e3c8e6dfd9
+    text: Xüsusiyyəti al.
+  examples/0/title:
+    src: 11a4067aa7c3
+    text: Pool-ları sırala
+  examples/0/explanation:
+    src: 6c2c0740fe74
+    text: ZFS pool-larını sıralayır (yoxdursa boş/xəta).
+  examples/1/title:
+    src: 726ab87adeef
+    text: Status
+  examples/1/explanation:
+    src: a42ccd69306d
+    text: Pool sağlamlığını göstərir.

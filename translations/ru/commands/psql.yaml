@@ -12,3 +12,27 @@ strings:
     src: 060866b69b95
     text: Подключается к серверу PostgreSQL; выполняет SQL и метакоманды (.\dt). Имена клиентских пакетов
       зависят от дистрибутива.
+  flags/0/meaning:
+    src: 8deb89342c5f
+    text: Хост сервера.
+  flags/1/meaning:
+    src: 13adef5065fc
+    text: Пользователь базы данных.
+  flags/2/meaning:
+    src: c00c91c0e8e4
+    text: Имя базы данных.
+  flags/3/meaning:
+    src: e63b5883a25b
+    text: Выполнить одну команду и выйти.
+  examples/0/title:
+    src: f6ea9acc2d3f
+    text: Локальное подключение
+  examples/0/explanation:
+    src: 952aa36be198
+    text: Открывает mydb через локальный сокет/peer (зависит от настройки).
+  examples/1/title:
+    src: 135c3badc48e
+    text: Один запрос
+  examples/1/explanation:
+    src: c439c1c0506a
+    text: Выводит версию и завершает работу.

@@ -12,3 +12,39 @@ strings:
     src: 97b3074191ca
     text: Angular layihələrinin skeletini yaradır, dev server işə salır, komponentlər generasiya edir
       və build edir. Adətən `@angular/cli` npm paketi vasitəsilə quraşdırılır; sistem paketləri nadirdir.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 65f40f5e26c0
+    text: CLI və (iş sahəsinin içində) paket versiyalarını göstərir.
+  examples/1/title:
+    src: 8bfc9bc76018
+    text: Yeni tətbiq
+  examples/1/explanation:
+    src: e6f25e802d28
+    text: İnteraktiv sehrbaz vasitəsilə yeni Angular iş sahəsi yaradır (diskə yazır).
+  examples/2/title:
+    src: bfad468dd4db
+    text: İnkişaf serveri
+  examples/2/explanation:
+    src: eea4ce973d41
+    text: Lokal inkişaf serverini başladır (şəbəkə portu açır).
+  examples/3/title:
+    src: 8c6b6dc6de53
+    text: Komponent yaratmaq
+  examples/3/explanation:
+    src: 9d5dcc9a4703
+    text: 'Komponent fayllarını yaradır (qısa forma: ng g c hello).'
+  examples/4/title:
+    src: 6ad2c8f394d4
+    text: Production yığımı
+  examples/4/explanation:
+    src: f122b53cc398
+    text: Production paketi yaradır (dist/ çıxışı).
+  examples/5/title:
+    src: f908f9583012
+    text: Test
+  examples/5/explanation:
+    src: 5872201f977b
+    text: Vahid testlərini işə salır (layihə konfiqurasiyasından asılıdır).

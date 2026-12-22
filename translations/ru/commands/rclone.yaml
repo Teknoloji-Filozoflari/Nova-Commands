@@ -12,3 +12,15 @@ strings:
     src: ad617d4212b4
     text: Копирует и синхронизирует данные с удалёнными хранилищами (S3/Drive/SFTP/…). Учётные данные
       хранятся в rclone.conf — в примерах нет настоящих ключей.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: bfa1b3c3b4ea
+    text: Версия rclone.
+  examples/1/title:
+    src: df6670ce9880
+    text: Список remote
+  examples/1/explanation:
+    src: 0271e3b39348
+    text: Имена настроенных remote (секреты не показываются).

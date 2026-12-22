@@ -12,3 +12,15 @@ strings:
     src: da3ba43119a2
     text: jls выводит список запущенных FreeBSD jails. Это не контейнеры Linux (Docker/Podman) и не zones.
       Вместе с jexec это сторона управления jails, ориентированная на чтение.
+  flags/0/meaning:
+    src: '274967598825'
+    text: Подробно.
+  flags/1/meaning:
+    src: 2f93f38821c3
+    text: Показывать имена в числовом виде.
+  examples/0/title:
+    src: 279ea6b1978c
+    text: Список jail
+  examples/0/explanation:
+    src: 08ce11ab2290
+    text: Выводит запущенные jail в виде таблицы.

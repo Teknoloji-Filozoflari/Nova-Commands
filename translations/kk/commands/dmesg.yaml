@@ -11,3 +11,18 @@ strings:
   description:
     src: 8d6a1092885b
     text: Жүктелу/драйвер хабарламаларын көрсетеді; кейбір жүйелерде артықшылықтар қажет болуы мүмкін.
+  flags/0/meaning:
+    src: 602be50e52a8
+    text: Адамға оқуға ыңғайлы уақыт белгілері.
+  examples/0/title:
+    src: c890c166b532
+    text: Соңғы хабарлар
+  examples/0/explanation:
+    src: cad9bfaf4321
+    text: Ядроның соңғы хабарлары.
+  examples/1/title:
+    src: 73e54eba877e
+    text: Тек қателерді көрсету
+  examples/1/explanation:
+    src: 61b7e55727eb
+    text: Ядро хабарларын тек қателер мен ескертулерге дейін сүзеді.

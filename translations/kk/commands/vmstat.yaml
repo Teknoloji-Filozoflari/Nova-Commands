@@ -11,3 +11,15 @@ strings:
   description:
     src: f771386da8a6
     text: procs, memory, swap, io және cpu бағандары арқылы жүйе күйін қорытындылайды.
+  examples/0/title:
+    src: 57ee38bdf450
+    text: Сурет (snapshot)
+  examples/0/explanation:
+    src: 4e5aa6c47869
+    text: Бір жолдық қысқаша мазмұн (бірінші жол — орташа мәндер).
+  examples/1/title:
+    src: c85c8aa7c672
+    text: 2 секундтық аралық
+  examples/1/explanation:
+    src: 38300cfbc9fb
+    text: Әр 2 секунд сайын 5 үлгі.

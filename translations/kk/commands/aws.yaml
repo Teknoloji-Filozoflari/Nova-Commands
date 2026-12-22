@@ -12,3 +12,15 @@ strings:
     src: 2538e89d0967
     text: Amazon Web Services API клиенті. Мысалдарда ешқашан нақты қатынау кілттері, құпиялар немесе
       сеанс токендері болмайды. Аутентификация `aws configure` немесе орта айнымалылары арқылы жасалады.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: b50abda75eba
+    text: AWS CLI нұсқасы.
+  examples/1/title:
+    src: c9b9b6b8e29d
+    text: Шақырушы сәйкестігі
+  examples/1/explanation:
+    src: cc9c01d33f06
+    text: Бапталған сәйкестіктің ARN/Account мәнін көрсетеді (құпияларды шығармайды).

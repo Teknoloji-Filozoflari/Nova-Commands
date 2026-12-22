@@ -11,3 +11,21 @@ strings:
   description:
     src: 48e7d360b174
     text: Garaşýan blok ýazgylaryny tamamlaýar; köplenç dd-den soň ýa-da göterijini aýyrmazdan öň ulanylýar.
+  examples/0/title:
+    src: e8b5691c405d
+    text: Hemmesini sinhronla
+  examples/0/output_note:
+    src: 7976d8f0c90c
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Ýatdaky garaşýan ýazgylar diske ýazylýar.'
+  examples/0/explanation:
+    src: c82a42612347
+    text: Hapa sahypalary (dirty pages) diske ýazýar.
+  examples/1/title:
+    src: 1b18d9390618
+    text: USB diski çykarmazdan öň
+  examples/1/output_note:
+    src: a21cd3640047
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Ol tamamlanandan soň diski çykaryp bilersiňiz.'
+  examples/1/explanation:
+    src: b4e99dc40d31
+    text: Garaşýan ýazgylary diske ýazýar, soňra diskiň montažyny howpsuz aýyrýar.

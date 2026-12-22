@@ -11,3 +11,24 @@ strings:
   description:
     src: 8703902a8ba0
     text: Odatda sort bilan birga ishlatiladi; faqat qoʻshni takrorlarni aniqlaydi.
+  flags/0/meaning:
+    src: ea2eec0905f9
+    text: Qatorlar oldiga sonini qoʻyish.
+  examples/0/title:
+    src: e02356a3d07e
+    text: Takrorlanmas qatorlar
+  examples/0/explanation:
+    src: 33d586ad44bb
+    text: Avval saralaydi, soʻng yonma-yon takrorlarni tashlaydi.
+  examples/1/title:
+    src: c5a92a177d19
+    text: Har biri necha marta uchrashini sanash
+  examples/1/explanation:
+    src: 3dafc01c7242
+    text: Har bir qator takrorini sanaydi va eng koʻp uchraganini birinchi qoʻyadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: 31616a293f74
+    text: Saralaydi va takroriy qatorlarni tashlaydi.

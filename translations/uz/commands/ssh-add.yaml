@@ -12,3 +12,24 @@ strings:
     src: fd85e69bcb4a
     text: Identifikatsiya kalitlarini ishlayotgan ssh-agent ga yuklaydi. Kerak boʻlsa, avval agentni ishga
       tushiring.
+  flags/0/meaning:
+    src: b27afec2d035
+    text: Barmoq izlarini (fingerprint) roʻyxatlash.
+  flags/1/meaning:
+    src: 82c1258ea39f
+    text: Barcha kalitlarni (identity) oʻchirish.
+  flags/2/meaning:
+    src: 0abb3412cfae
+    text: Amal qilish muddati soniyalarda.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Roʻyxat
+  examples/0/explanation:
+    src: 1d500b0206bc
+    text: Agentdagi kalitlar; hech biri boʻlmasa xato beradi.
+  examples/1/title:
+    src: 148c145125c2
+    text: Qoʻshish
+  examples/1/explanation:
+    src: d522b74a3406
+    text: Shaxsiy kalitni agentga yuklaydi (soʻrashi mumkin).

@@ -12,3 +12,30 @@ strings:
     src: 5a50d6307a40
     text: Diskning oʻz holat yozuvlarini oʻqiydi; qayta ajratilgan sektorlar yoki xatolar disk ishdan
       chiqa boshlaganini koʻrsatishi mumkin.
+  flags/0/meaning:
+    src: c173181e3756
+    text: Umumiy sogʻlik natijasi.
+  flags/1/meaning:
+    src: 1595cd35717e
+    text: Barcha maʼlumotlar.
+  flags/2/meaning:
+    src: 0a357aef505f
+    text: Testni boshlash (short/long).
+  examples/0/title:
+    src: 6360f1655ada
+    text: Sogʻlik holati
+  examples/0/explanation:
+    src: 9fa986c5ed72
+    text: Diskning umumiy sogʻlik natijasini chiqaradi.
+  examples/1/title:
+    src: 9c82d0b12ee3
+    text: Barcha tafsilotlar
+  examples/1/explanation:
+    src: ba02fde1442c
+    text: Model, harorat, xatolar soni va eskirish darajasini koʻrsatadi.
+  examples/2/title:
+    src: b265d9032747
+    text: Qisqa test
+  examples/2/explanation:
+    src: 7e1516183b40
+    text: Fonda bir necha daqiqalik testni boshlaydi.

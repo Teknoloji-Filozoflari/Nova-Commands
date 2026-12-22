@@ -12,3 +12,36 @@ strings:
     src: 66e9caf99cd9
     text: Выключает машину сразу или по расписанию и предупреждает вошедших пользователей. Запланированное
       выключение отменяется через -c.
+  flags/0/meaning:
+    src: 2af01200d525
+    text: Выключить питание.
+  flags/1/meaning:
+    src: d0ad694abc5e
+    text: Перезагрузить.
+  flags/2/meaning:
+    src: e794f07abe02
+    text: Отменить запланированное выключение.
+  examples/0/title:
+    src: 95b36559b738
+    text: Выключить сейчас
+  examples/0/explanation:
+    src: a228f0e8d539
+    text: Немедленно выключает компьютер.
+  examples/1/title:
+    src: 01f96f63018b
+    text: Перезагрузка через 10 минут
+  examples/1/explanation:
+    src: 2145d641975a
+    text: Перезагружает через 10 минут и предупреждает пользователей.
+  examples/2/title:
+    src: 8ce8c7f78363
+    text: Отмена
+  examples/2/explanation:
+    src: 6bc5a126f6bf
+    text: Отменяет запланированное выключение.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 3ebbe1b23235
+    text: Выключает Windows.

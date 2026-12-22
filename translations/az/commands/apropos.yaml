@@ -12,3 +12,15 @@ strings:
     src: 3aae5394e4f3
     text: Adını bilmədiyiniz əmri onu təsvir edən bir sözlə tapmağa imkan verir. Heç nə çıxmırsa, indeksi
       sudo mandb ilə yenidən qurun.
+  examples/0/title:
+    src: d05e2f115a3f
+    text: Sözə görə tap
+  examples/0/explanation:
+    src: a50d0dda9505
+    text: Təsvirində 'partition' keçən əmrləri siyahılayır.
+  examples/1/title:
+    src: b76bfb0fb75d
+    text: Dəqiq söz
+  examples/1/explanation:
+    src: 97fa08aaf79f
+    text: Yalnız dəqiq 'copy' sözünə uyğun gəlir.

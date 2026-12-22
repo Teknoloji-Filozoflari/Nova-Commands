@@ -12,3 +12,9 @@ strings:
     src: b69fe39d704f
     text: diskpart.exe diskləri/bölmələri idarə edir. clean / səhv disk nömrələri məlumat itkisinə səbəb
       olur. PowerShell Get-Disk ayrıdır. Burada dağıdıcı nümunə yoxdur — yalnız siyahı.
+  examples/0/title:
+    src: 5eebf4836d40
+    text: Kömək (qeyri-interaktiv)
+  examples/0/explanation:
+    src: d5567855bc0e
+    text: İstifadə qaydasını göstərir; disklərə yazmır.

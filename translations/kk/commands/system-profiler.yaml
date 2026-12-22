@@ -12,3 +12,9 @@ strings:
     src: 2328715cd890
     text: system_profiler — System Information-ның CLI баламасы. Деректер түрлері (SPHardwareDataType,
       т.б.) арқылы сүзіңіз. lshw/lscpu-дің бүркеншік аты емес.
+  examples/0/title:
+    src: 413ffbbe2d7c
+    text: Жабдыққа шолу
+  examples/0/explanation:
+    src: 0e4d1393e652
+    text: Модель, чип және жад туралы шолуды шығарады.

@@ -12,3 +12,86 @@ strings:
     src: f42279d17f91
     text: systemd birliklerini başladýar/saklaýar/barlaýar. Ol Alpine/Gentoo OpenRC (rc-service/rc-status)
       ýa-da Void runit (sv) bilen **deňgüýçli däl** — diňe systemd hostlarynda esasydyr.
+  flags/0/meaning:
+    src: a432236612a2
+    text: Unit ýagdaýyny görkez.
+  flags/1/meaning:
+    src: e3b0b9957936
+    text: Unit-i başlat.
+  flags/2/meaning:
+    src: 2838819a4a6a
+    text: Unit-i duruz.
+  flags/3/meaning:
+    src: 56d161d76d08
+    text: Unit-i täzeden başlat.
+  flags/4/meaning:
+    src: 4546a216aad8
+    text: Işjeňdigini barla.
+  flags/5/meaning:
+    src: e2dfa842b2fb
+    text: Ýüklenende işjeňleşdirilendigini barla.
+  flags/6/meaning:
+    src: ca41c087411d
+    text: Ýatdaky unit-leri sanawla.
+  flags/7/meaning:
+    src: 756dc66b0eb9
+    text: Ulanyjy hyzmat dolandyryjysy bilen işle.
+  flags/8/meaning:
+    src: bb6f129eed05
+    text: 'list-units: şowsuz unit-ler.'
+  examples/0/title:
+    src: 726ab87adeef
+    text: Ýagdaý
+  examples/0/explanation:
+    src: 88a281e7351f
+    text: sshd unit ýagdaýy (ady ssh/sshd bolup biler).
+  examples/1/title:
+    src: 14705db47d55
+    text: Şowsuzlar
+  examples/1/explanation:
+    src: 0a294c9d8db8
+    text: Şowsuz unit-ler.
+  examples/2/title:
+    src: 718b6a17ff20
+    text: Işjeňleşdirilenmi?
+  examples/2/explanation:
+    src: 29aa6b5c72f3
+    text: enabled/disabled/static…
+  examples/3/title:
+    src: 84631ecebe4b
+    text: Täzeden başlat
+  examples/3/output_note:
+    src: a2e80e29756c
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Hyzmat täzeden başlaýar; systemctl status bilen
+      barlaň.'
+  examples/3/explanation:
+    src: 593d918ce613
+    text: nginx-i täzeden başladýar (gysga wagtlaýyn kesilme).
+  examples/4/title:
+    src: 6d541c765066
+    text: Hyzmatyňyzy işjeňleşdiriň we häzir başladyň
+  examples/4/explanation:
+    src: 2157c6d8d34d
+    text: Hyzmaty ýüklenende işjeňleşdirýär we derrew başladýar.
+  examples/5/title:
+    src: 5090f01b4953
+    text: Unit faýlyny override et
+  examples/5/output_note:
+    src: ee2aea7065f9
+    text: Redaktor açylýar; ýatda saklamak drop-in-i ulanýar (täzeden başlatmak gerek bolup biler).
+  examples/5/explanation:
+    src: ae5c0033542e
+    text: Asyl faýla degmezden override.conf açýar; ýatda saklananda systemd täzeden ýüklenýär.
+  examples/6/title:
+    src: ba8ea96ce9bf
+    text: Taýmerleri sanawla
+  examples/6/explanation:
+    src: 3a0fc43fdc35
+    text: cron-yň ýerine systemd tarapyndan meýilleşdirilen işleri we olaryň indiki haçan işjekdigini
+      görkezýär.
+  examples/7/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/7/explanation:
+    src: f70bd81a0d78
+    text: Işleýän Windows hyzmatlary.

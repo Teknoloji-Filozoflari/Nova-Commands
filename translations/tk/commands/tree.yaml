@@ -11,3 +11,21 @@ strings:
   description:
     src: 0a08622f597f
     text: Iýerarhiýanyň içerik süýşürilen agajyny çap edýär. Deslapky ýagdaýda gurnalmadyk bolup biler.
+  flags/0/meaning:
+    src: 5d1c33527fbe
+    text: Görkezmegiň iň uly çuňlugy.
+  flags/1/meaning:
+    src: 891aa9f2bf5f
+    text: Ähli faýllar.
+  examples/0/title:
+    src: 73b43336fc19
+    text: Çuňluk 2
+  examples/0/explanation:
+    src: 974be9eaad7f
+    text: Iki derejeli agaç.
+  examples/1/title:
+    src: fbf4d167500f
+    text: Gizlin faýllar bilen
+  examples/1/explanation:
+    src: 7e396c811d0c
+    text: Nokat bilen başlaýan faýllary (dotfiles) hem görkezýär, diňe birinji derejede.

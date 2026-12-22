@@ -13,3 +13,18 @@ strings:
     text: softwareupdate Apple sistem və təhlükəsizlik yeniləmələrini siyahılayır/quraşdırır. Homebrew
       brew upgrade ƏS yeniləməsi deyil. Quraşdırmalar yenidən başlatma tələb edə bilər; production-da
       texniki xidmət pəncərəsindən istifadə edin.
+  flags/0/meaning:
+    src: ca8566f5ef3c
+    text: Mövcud yeniləmələri siyahıla.
+  flags/1/meaning:
+    src: 64ea4c82e47c
+    text: Yeniləmələri quraşdır.
+  flags/2/meaning:
+    src: 1d10ed9efac9
+    text: Bütün tətbiq oluna bilən yeniləmələr.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Siyahı
+  examples/0/explanation:
+    src: 1ce3a68ea8af
+    text: Gözləyən yeniləmələri siyahılayır (quraşdırmır).

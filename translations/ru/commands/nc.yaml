@@ -12,3 +12,27 @@ strings:
     src: 093be7a90de7
     text: Прослушивание, проверка портов и передача данных. Реализации (openbsd-netcat, gnu-netcat, nmap-ncat)
       различаются; флаги отличаются.
+  flags/0/meaning:
+    src: 802de8ec3d32
+    text: Режим прослушивания.
+  flags/1/meaning:
+    src: 0b0824f3ed30
+    text: Использовать UDP.
+  flags/2/meaning:
+    src: 05118a67e038
+    text: Сканирование без ввода-вывода (OpenBSD/ncat).
+  flags/3/meaning:
+    src: '274967598825'
+    text: Подробный вывод.
+  examples/0/title:
+    src: 55089d6f82d0
+    text: Порт открыт?
+  examples/0/explanation:
+    src: 63c9b1e893b9
+    text: Пробует TCP 443 (флаги зависят от версии netcat).
+  examples/1/title:
+    src: a1c899df05dc
+    text: Простой слушатель
+  examples/1/explanation:
+    src: b7ae51f67443
+    text: Слушает порт 9999; могут мешать брандмауэр или права.

@@ -13,3 +13,9 @@ strings:
     text: Get-Disk Windows Storage moduli orqali fizik disklarni roʻyxatlaydi. lsblk alias’i emas. Koʻpincha
       disk raqami boʻyicha Get-Partition/Get-Volume bilan birga ishlatiladi. Yozish amallari administrator
       huquqini talab qiladi; bu yozuv faqat oʻqish soʻrovlariga qaratilgan.
+  examples/0/title:
+    src: 23518fd9dce0
+    text: Disklar roʻyxati
+  examples/0/explanation:
+    src: 0a2988e605e9
+    text: Fizik disk raqami, hajmi va holatini koʻrsatadi.

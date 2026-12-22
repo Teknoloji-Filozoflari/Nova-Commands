@@ -12,3 +12,33 @@ strings:
     src: f111b9bd07e9
     text: Отбрасывает каталожную часть пути и оставляет имя файла, при необходимости удаляя суффикс. Часто
       используется в скриптах.
+  flags/0/meaning:
+    src: de4ef6183853
+    text: Удалить суффикс в конце.
+  flags/1/meaning:
+    src: 85357386f582
+    text: Принимать несколько имён.
+  examples/0/title:
+    src: 66ec7ac704ed
+    text: Получить имя файла
+  examples/0/explanation:
+    src: bf03aeefb288
+    text: Выводит последнюю часть пути.
+  examples/1/title:
+    src: 4248709312ba
+    text: Отбросить расширение
+  examples/1/explanation:
+    src: 1681d9359a2d
+    text: Даёт имя без расширения.
+  examples/2/title:
+    src: 7aca6a596558
+    text: Использование в скрипте
+  examples/2/explanation:
+    src: 4c481b3cef36
+    text: Выводит имя каждого изображения без расширения.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 6f6ac555bb29
+    text: Даёт последнюю часть пути.

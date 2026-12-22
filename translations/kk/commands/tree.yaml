@@ -11,3 +11,21 @@ strings:
   description:
     src: 0a08622f597f
     text: Иерархияның шегіністі ағашын шығарады. Әдепкі бойынша орнатылмаған болуы мүмкін.
+  flags/0/meaning:
+    src: 5d1c33527fbe
+    text: Ең үлкен көрсету тереңдігі.
+  flags/1/meaning:
+    src: 891aa9f2bf5f
+    text: Барлық файлдар.
+  examples/0/title:
+    src: 73b43336fc19
+    text: 2-тереңдік
+  examples/0/explanation:
+    src: 974be9eaad7f
+    text: Екі деңгейлі ағаш.
+  examples/1/title:
+    src: fbf4d167500f
+    text: Жасырын файлдарды қоса
+  examples/1/explanation:
+    src: 7e396c811d0c
+    text: Нүктемен басталатын файлдарды да көрсетеді, тек бірінші деңгей.

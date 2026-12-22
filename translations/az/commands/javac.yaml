@@ -12,3 +12,15 @@ strings:
     src: 993855238a7f
     text: Mənbə .java fayllarını bytecode-a kompilyasiya edir. Çoxmodullu layihələr üçün mvn/gradle-a
       üstünlük verin.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 35d47a901242
+    text: javac versiyası.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Kompilyasiya et
+  examples/1/explanation:
+    src: e14ccae21b44
+    text: Hello.java-nı kompilyasiya edir.

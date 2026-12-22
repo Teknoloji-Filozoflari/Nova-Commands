@@ -12,3 +12,33 @@ strings:
     src: 6d6224760a8a
     text: 'Kross-platforma UI freymvorku CLI-ı: create, run, build, doctor. Dart SDK-nı ehtiva edir/tələb
       edir.'
+  examples/0/title:
+    src: 9a0eeddb7312
+    text: Doctor
+  examples/0/explanation:
+    src: 8d81e03237e8
+    text: Mühit diaqnostikası.
+  examples/1/title:
+    src: 8141441d03ec
+    text: Cihazlar
+  examples/1/explanation:
+    src: 016500e700a0
+    text: Qoşulmuş cihazlar.
+  examples/2/title:
+    src: 786dd1838f9e
+    text: Yarat
+  examples/2/explanation:
+    src: e5bb6bc3f5c9
+    text: Yeni layihə.
+  examples/3/title:
+    src: 3f34ef8e01c0
+    text: İşə sal
+  examples/3/explanation:
+    src: 07e84f347feb
+    text: Debug rejimində işə salma.
+  examples/4/title:
+    src: e8a367b3fb50
+    text: apk yığ
+  examples/4/explanation:
+    src: fbd9a5820367
+    text: Android APK yığır.

@@ -13,3 +13,51 @@ strings:
     text: Zypper openSUSE Leap/Tumbleweed we SLES-de ýokary derejeli RPM paket dolandyryjysydyr. Gündelik
       gurnamak/täzelemek üçin ony ulanyň; pes derejeli soraglar üçin rpm peýdaly bolmagynda galýar. Tumbleweed-de
       distribusiýa täzelenmeleri `dup` ulanýar — Leap-iň `update` ýoly bilen garyşdyrmaň.
+  flags/0/meaning:
+    src: ce67d7c08525
+    text: Repozitoriý indekslerini täzele.
+  flags/1/meaning:
+    src: 18bc5d8bc239
+    text: Paketleri gurna (subbuýruk).
+  flags/2/meaning:
+    src: 80f578f4cc1a
+    text: Paketleri patchla/täzele (Leap).
+  flags/3/meaning:
+    src: 6a1bc4ad25a6
+    text: Distributiw täzelemesi (Tumbleweed).
+  flags/4/meaning:
+    src: e075628a0891
+    text: Repozitoriýlerde gözle.
+  flags/5/meaning:
+    src: e532aec02c2f
+    text: Paketleri aýyr.
+  examples/0/title:
+    src: 20bfc60484e1
+    text: Repozitoriýleri täzele
+  examples/0/explanation:
+    src: 2fa380e91b56
+    text: Repozitoriý metamaglumatlaryny täzeleýär.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Gurna
+  examples/1/explanation:
+    src: bc62113ab4e4
+    text: curl paketini gurnaýar.
+  examples/2/title:
+    src: 0fc6f492b365
+    text: Leap täzelemesi
+  examples/2/explanation:
+    src: 9f92590ae5cd
+    text: Leap-de paket täzelemeleri (dup däl).
+  examples/3/title:
+    src: 3a59f2a8db62
+    text: Tumbleweed dup
+  examples/3/explanation:
+    src: 7836a21ae1c5
+    text: Tumbleweed distributiw täzelemesi — seresaplyk bilen ulanyň.
+  examples/4/title:
+    src: c7f3499a06ac
+    text: Gözle
+  examples/4/explanation:
+    src: 1e164117cc8e
+    text: Repozitoriýlerde ripgrep-i gözleýär.

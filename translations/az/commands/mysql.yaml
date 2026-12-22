@@ -12,3 +12,15 @@ strings:
     src: 8cb94507d63c
     text: MySQL protokolu klienti (çox vaxt MariaDB `mariadb` klienti ilə uyğundur). Parolları argv-yə
       yazmayın — interaktiv rejimdən və ya konfiqurasiya fayllarından istifadə edin.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 533b3f5888f8
+    text: Klient versiyası.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Yardım
+  examples/1/explanation:
+    src: af94098f893f
+    text: Bayraqların xülasəsi (bağlantı açmır).

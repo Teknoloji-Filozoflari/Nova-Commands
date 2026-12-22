@@ -12,3 +12,24 @@ strings:
     src: 7fb82dcefaaa
     text: Менеджер пакетов для семейств Fedora/RHEL; устанавливает, обновляет пакеты и выполняет запросы
       к репозиториям.
+  flags/0/meaning:
+    src: 00318ea80928
+    text: Установка (подкоманда).
+  flags/1/meaning:
+    src: 3ac3dff45d19
+    text: Обновление (подкоманда).
+  flags/2/meaning:
+    src: a41838cafb1f
+    text: Поиск (подкоманда).
+  examples/0/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/0/explanation:
+    src: e171a24a734a
+    text: Устанавливает curl.
+  examples/1/title:
+    src: c2e82b4a469a
+    text: Обновление
+  examples/1/explanation:
+    src: 75a3ed508f0e
+    text: Обновляет системные пакеты.

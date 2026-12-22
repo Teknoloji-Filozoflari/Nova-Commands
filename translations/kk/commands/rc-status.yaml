@@ -13,3 +13,24 @@ strings:
     text: rc-status Alpine және Gentoo сияқты OpenRC хосттарында runlevel мен қызмет күйін көрсетеді.
       Ол systemctl, Void sv/runit немесе BSD service/rcctl-ге балама **емес**. Күй сұраулары қауіпсіз;
       start/stop rc-service арқылы жүреді.
+  flags/0/meaning:
+    src: 096a65dc7906
+    text: Барлық runlevel-дерді көрсету.
+  flags/1/meaning:
+    src: 1a192e339dcd
+    text: Тізім түрі / қызметтер тізімі.
+  flags/2/meaning:
+    src: e6d4a9c04838
+    text: Құлаған қызметтерді көрсету.
+  examples/0/title:
+    src: f10c65eff5a4
+    text: Әдепкі runlevel күйі
+  examples/0/explanation:
+    src: 16fa49874fd9
+    text: Ағымдағы runlevel үшін қызметтер мен олардың күйлерін тізімдейді.
+  examples/1/title:
+    src: 96e2de674c90
+    text: Барлық runlevel-дер
+  examples/1/explanation:
+    src: cf17bd45dd73
+    text: Барлық runlevel-дер бойынша қорытынды шығарады.

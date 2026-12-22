@@ -11,3 +11,42 @@ strings:
   description:
     src: 1d1267bfc8a8
     text: pacman bilen gurnaň, täzeläň, aýyryň we sorag ediň. Arch Nova-nyň ileri tutýan host maksadydyr.
+  flags/0/meaning:
+    src: be189f35e7da
+    text: Repolardan sinhronla/gurna.
+  flags/1/meaning:
+    src: 00c8e2fab128
+    text: DB-ni täzele we ulgamy kämilleşdir.
+  flags/2/meaning:
+    src: 06701ca6dc6f
+    text: Paketi baglylyklary/konfigurasiýasy bilen aýyr (köp ulanylýan utgaşma).
+  flags/3/meaning:
+    src: dc1a38137295
+    text: Ýerli paket DB-sini sora.
+  flags/4/meaning:
+    src: 74f5a92932be
+    text: Sinhronizasiýa bazasynda gözle.
+  examples/0/title:
+    src: afd136a199da
+    text: Ulgamy kämilleşdir
+  examples/0/explanation:
+    src: 321b292568b2
+    text: Ähli paketleri kämilleşdirýär.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Gurna
+  examples/1/explanation:
+    src: 3f7feddfbfe1
+    text: curl gurnaýar.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Gözle
+  examples/2/explanation:
+    src: 1e164117cc8e
+    text: Repolarda ripgrep gözleýär.
+  examples/3/title:
+    src: a9a392c328b2
+    text: Faýlyň eýesi
+  examples/3/explanation:
+    src: 9bc3db2f43c0
+    text: Faýl haýsy pakete degişli.

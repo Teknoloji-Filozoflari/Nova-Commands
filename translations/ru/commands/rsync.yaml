@@ -12,3 +12,36 @@ strings:
     src: 1ad50665c1ad
     text: Синхронизирует локальные или удалённые (часто через SSH) деревья. Часто используется для резервного
       копирования; неверные флаги могут удалить данные.
+  flags/0/meaning:
+    src: dd01e2bb3623
+    text: Режим архива (большинство атрибутов).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Подробный вывод.
+  flags/2/meaning:
+    src: 7371b008a199
+    text: Сжатие при передаче.
+  flags/3/meaning:
+    src: 88b8afe48cf1
+    text: Пробный запуск.
+  flags/4/meaning:
+    src: 7681bb730d3b
+    text: Удалять лишние файлы в месте назначения.
+  examples/0/title:
+    src: 9bfa8bd0cfb0
+    text: Пробный запуск
+  examples/0/explanation:
+    src: 39f30edf0535
+    text: Показывает, что будет скопировано, ничего не записывая.
+  examples/1/title:
+    src: fc70420c2ab6
+    text: Локальное копирование
+  examples/1/explanation:
+    src: 6399048e4bf1
+    text: Синхронизирует содержимое каталога в режиме архива.
+  examples/2/title:
+    src: 926bfbdece14
+    text: Через SSH
+  examples/2/explanation:
+    src: 40d25d6d173d
+    text: Удалённое резервное копирование; перед --delete сделайте пробный запуск.

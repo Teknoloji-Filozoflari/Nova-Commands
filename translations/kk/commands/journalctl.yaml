@@ -13,3 +13,69 @@ strings:
     text: Қызмет және ядро журналдарын systemd журналынан оқиды. Бұл OpenRC/syslog файл жолдарына (/var/log/messages)
       немесе macOS log-қа **балама емес**. -p err — жиі қолданылатын басымдық сүзгісі; тым кең сұраулар
       шуылды болуы мүмкін.
+  flags/0/meaning:
+    src: 3a7b067b2181
+    text: Юнит сүзгісі.
+  flags/1/meaning:
+    src: 72b4eeed7b2a
+    text: Жаңа жазбаларды бақылау.
+  flags/2/meaning:
+    src: 0c7e3f8f9e56
+    text: Соңғы N жол.
+  flags/3/meaning:
+    src: 29358ac58fe6
+    text: Ағымдағы жүктеудің журналдары.
+  flags/4/meaning:
+    src: 340c49664cf9
+    text: Басымдық ауқымы.
+  flags/5/meaning:
+    src: 20102366e66c
+    text: Көрсетілген күннен ескі емес жазбалар.
+  flags/6/meaning:
+    src: 07d6eb8ae8ab
+    text: MESSAGE бойынша grep.
+  examples/0/title:
+    src: e6b56b9ba876
+    text: Юнит журналы
+  examples/0/explanation:
+    src: 6deb272fb9c3
+    text: sshd-тің соңғы 50 жолы.
+  examples/1/title:
+    src: da53847b6841
+    text: Қателер
+  examples/1/explanation:
+    src: 6b98b714d154
+    text: Ағымдағы жүктеудегі қате және одан жоғары деңгейлер.
+  examples/2/title:
+    src: 708a473f034a
+    text: Бақылау
+  examples/2/output_note:
+    src: e492d1bb3f57
+    text: Соңғы жолдарды шығарады және жаңа жазбаларды қоса береді; Ctrl+C тоқтатады.
+  examples/2/explanation:
+    src: 0b9bf1ae5f11
+    text: Жаңа жазбаларды бақылайды.
+  examples/3/title:
+    src: 954b1f7b7bbb
+    text: Уақыт аралығында іздеу
+  examples/3/explanation:
+    src: 45be3fbbd039
+    text: Соңғы бір сағаттағы nginx журналдарынан 'error' кездесетін жолдарды алады.
+  examples/4/title:
+    src: 63010ea2508b
+    text: Алдыңғы жүктеудегі қателер
+  examples/4/explanation:
+    src: 4da06ab1349b
+    text: Алдыңғы жүктеудегі қате деңгейіндегі жазбаларды көрсетеді (-b -1); апаттан кейін пайдалы.
+  examples/5/title:
+    src: 902ce9b81846
+    text: Журналдар алатын орын
+  examples/5/explanation:
+    src: ea9e7ba0b0d9
+    text: Журналдың қанша диск орнын алатынын көрсетеді. --vacuum-time=2weeks арқылы тазалаңыз.
+  examples/6/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/6/explanation:
+    src: 956b473e4aa4
+    text: System журналының соңғы 20 жазбасы.

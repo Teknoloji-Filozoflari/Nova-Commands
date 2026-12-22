@@ -11,3 +11,21 @@ strings:
   description:
     src: f3017b399f59
     text: CLI сборки VS Code OSS без телеметрии. Похож на code; маркетплейс расширений отличается.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Версия.
+  examples/1/title:
+    src: abc93e29da78
+    text: Открыть
+  examples/1/explanation:
+    src: a647cc22cb29
+    text: Открывает папку.
+  examples/2/title:
+    src: 1f603a5a0fcf
+    text: Расширения
+  examples/2/explanation:
+    src: 9667a77ebf41
+    text: Список расширений.

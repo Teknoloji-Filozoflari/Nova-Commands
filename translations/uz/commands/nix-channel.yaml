@@ -11,3 +11,27 @@ strings:
   description:
     src: 9c6ddf2f665a
     text: Kanal nixpkgs relizini koʻrsatadi. Flakes ishlatilmasa, yangilanishlar kanallar orqali keladi.
+  flags/0/meaning:
+    src: 53c511cf9866
+    text: Kanallarni roʻyxatlash.
+  flags/1/meaning:
+    src: ff6360414e47
+    text: Kanal qoʻshish.
+  flags/2/meaning:
+    src: e27d758ca93b
+    text: Kanallarni yuklab olish/yangilash.
+  flags/3/meaning:
+    src: bc0f95d38537
+    text: Oldingi kanal avlodiga qaytish.
+  examples/0/title:
+    src: ff20322e6bcc
+    text: Kanallar
+  examples/0/explanation:
+    src: 892008bf2b0e
+    text: Belgilangan kanallar va URL lar.
+  examples/1/title:
+    src: bd01155a526f
+    text: Yangilash
+  examples/1/explanation:
+    src: 8005907a6902
+    text: Eng soʻnggi nixpkgs ni yuklab oladi; paketlarni yangilash alohida qadam.

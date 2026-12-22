@@ -12,3 +12,21 @@ strings:
     src: 8f13977765e9
     text: Buýrugyň ýa-da işleýän prosesiň haýsy ýadrolarda işläp biljekdigini görkezýär ýa-da belleýär
       (CPU affinity).
+  flags/0/meaning:
+    src: 10ed07d02f69
+    text: Ýadrolary sanaw hökmünde ber (meselem 0,2-3).
+  flags/1/meaning:
+    src: 2f74bf49f6e4
+    text: Işleýän PID üstünde işle.
+  examples/0/title:
+    src: f293ff18be1e
+    text: Iki ýadroda işlet
+  examples/0/explanation:
+    src: 402fa29b1b2f
+    text: app diňe 0 we 1 ýadrolary ulanýar.
+  examples/1/title:
+    src: 4fbd02a12509
+    text: Häzirki ýadro baglanyşygyny (affinity) görkez
+  examples/1/explanation:
+    src: e042a402dd83
+    text: PID 1234-iň rugsat berlen ýadrolaryny görkezýär.

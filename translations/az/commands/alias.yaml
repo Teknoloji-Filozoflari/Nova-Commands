@@ -12,3 +12,27 @@ strings:
     src: 14fb58e2bfae
     text: Uzun əmrlər üçün qısayollar təyin edir. Daimi saxlamaq üçün tərifi ~/.bashrc və ya ~/.zshrc
       faylına əlavə edin.
+  examples/0/title:
+    src: fd64f01ae9d2
+    text: Qısayol təyin et
+  examples/0/explanation:
+    src: bffa5f0e2157
+    text: ll yazdıqda ls -lah işə düşür.
+  examples/1/title:
+    src: a5c4caf89458
+    text: Alias-ları siyahıla
+  examples/1/explanation:
+    src: f386f1376b55
+    text: Təyin olunmuş bütün alias-ları göstərir.
+  examples/2/title:
+    src: 19ee2ed932c9
+    text: Daimi et
+  examples/2/explanation:
+    src: 48d676d29719
+    text: Alias-ı sonrakı sessiyalar üçün saxlayır.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 4b38d7edf7de
+    text: PowerShell-də qısa ad təyin edir.

@@ -12,3 +12,30 @@ strings:
     src: 51a62cb8a99c
     text: Arch koʻzgu serverlari holatini oladi, mamlakat, protokol va tezlik boʻyicha saralaydi va natijani
       mirrorlist ga yozishi mumkin.
+  flags/0/meaning:
+    src: 6ecae609002d
+    text: Mamlakat boʻyicha filtrlash.
+  flags/1/meaning:
+    src: 0bd98a29078e
+    text: Eng soʻnggi sinxronlangan N ta koʻzgu (mirror).
+  flags/2/meaning:
+    src: 04f6232cbc84
+    text: Faqat HTTPS.
+  flags/3/meaning:
+    src: 0a6ade0803c1
+    text: Yuklab olish tezligi boʻyicha saralash.
+  flags/4/meaning:
+    src: 1c143632e2fb
+    text: Natijani faylga yozish.
+  examples/0/title:
+    src: 149f3429e914
+    text: Oldindan koʻrish
+  examples/0/explanation:
+    src: 4a6b5d278038
+    text: Tanlangan koʻzgularni chiqaradi; hech bir faylni oʻzgartirmaydi.
+  examples/1/title:
+    src: 81447755474b
+    text: Saqlash
+  examples/1/explanation:
+    src: 32241e10573e
+    text: mirrorlist ni qayta yozadi; avval uning zaxira nusxasini oling.

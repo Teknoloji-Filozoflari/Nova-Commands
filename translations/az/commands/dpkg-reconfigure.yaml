@@ -12,3 +12,21 @@ strings:
     src: 0fd5967ca570
     text: 'Quraşdırma zamanı verilən debconf suallarını yenidən açır: saat qurşağı, locale, klaviatura
       və oxşar parametrlər üçün istifadə olunur.'
+  flags/0/meaning:
+    src: 933aac9cc2e2
+    text: Bütün sualları göstər (aşağı prioritet).
+  flags/1/meaning:
+    src: dd5159f11055
+    text: Soruşmadan defolt dəyərləri istifadə et.
+  examples/0/title:
+    src: 2d6bb2974bbe
+    text: Saat qurşağı
+  examples/0/explanation:
+    src: bfe07c6fc4b0
+    text: Region və şəhəri soruşur, saat qurşağını təyin edir.
+  examples/1/title:
+    src: 226fc8aa5b90
+    text: Lokallar
+  examples/1/explanation:
+    src: 9e101198c5b5
+    text: Lokalları yaradır və defoltu soruşur.

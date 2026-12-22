@@ -12,3 +12,24 @@ strings:
     src: d5e3ddde60be
     text: 'nice CPU uchun, ionice disk uchun: zaxira nusxa olish kabi ogʻir ishlar diskni band qilib qoʻymasligini
       taʼminlaydi.'
+  flags/0/meaning:
+    src: 77149bd69108
+    text: 'Sinf: 1 realtime, 2 best-effort, 3 idle.'
+  flags/1/meaning:
+    src: 8d57ce9f167b
+    text: Sinf ichidagi ustuvorlik, 0 (yuqori) dan 7 (past) gacha.
+  flags/2/meaning:
+    src: db00bd523cb0
+    text: Ishlayotgan PID lar ustida ishlash.
+  examples/0/title:
+    src: 10f0137efdc7
+    text: Tizim boʻsh boʻlganda ishga tushirish
+  examples/0/explanation:
+    src: 42dff9e487e6
+    text: rsync diskdan faqat boshqa hech narsa unga muhtoj boʻlmaganda foydalanadi.
+  examples/1/title:
+    src: 98c4fd3205c0
+    text: Ustuvorlikni koʻrsatish
+  examples/1/explanation:
+    src: 4b772e4d6bd8
+    text: PID 1234 ning I/O ustuvorligini chiqaradi.

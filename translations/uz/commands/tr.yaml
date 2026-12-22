@@ -12,3 +12,36 @@ strings:
     src: 381a04fb3a0d
     text: 'Standart kirishni oʻqiydi; bir belgilar toʻplamini boshqasiga moslaydi, belgilarni oʻchiradi
       yoki takrorlarni siqadi. Fayl nomini qabul qilmaydi: maʼlumotni pipe yoki < orqali bering.'
+  flags/0/meaning:
+    src: dc61f70293a5
+    text: SET1 dagi belgilarni oʻchirish.
+  flags/1/meaning:
+    src: ec4eb2c5527f
+    text: Takrorlangan belgilarni bittaga qisqartirish.
+  flags/2/meaning:
+    src: f3890fc7716a
+    text: SET1 ning toʻldiruvchisidan foydalanish.
+  examples/0/title:
+    src: fd1a740bc236
+    text: Katta harflarga
+  examples/0/explanation:
+    src: 4b134b0c4c36
+    text: Kichik harflarni katta harflarga aylantiradi.
+  examples/1/title:
+    src: b307d959fdc1
+    text: Belgilarni oʻchirish
+  examples/1/explanation:
+    src: 6ed176a7fd1c
+    text: Windows qator oxirlaridagi \r belgilarini olib tashlaydi.
+  examples/2/title:
+    src: eee01f06418a
+    text: Boʻshliqlarni qisqartirish
+  examples/2/explanation:
+    src: 02bee5dc66e5
+    text: Ketma-ket boʻshliqlarni bittaga qisqartiradi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/3/explanation:
+    src: 902aa6273649
+    text: PowerShell xuddi shuni satr metodlari bilan bajaradi.

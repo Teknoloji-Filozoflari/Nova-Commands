@@ -14,3 +14,48 @@ strings:
       oluna bilən deklarativ paket meneceridir. Müasir iş axınları `nix profile`, `nix develop`, `nix
       run`, `nix build`, `nix flake` və `nix shell` ətrafında qurulur. Köhnə `nix-env` / klassik `nix-shell`-i
       müasir CLI ilə qarışdırmayın.
+  flags/0/meaning:
+    src: d89be9d121ca
+    text: İstifadəçi profilinin idarəsi.
+  flags/1/meaning:
+    src: 060bd5255810
+    text: İnkişaf shell-i (flake).
+  flags/2/meaning:
+    src: ecc89a26ca68
+    text: Paketi daimi quraşdırma olmadan işə salır.
+  flags/3/meaning:
+    src: a72ec4346207
+    text: Derivation yığır.
+  flags/4/meaning:
+    src: 2b10a9d1bfb6
+    text: Flake alt əmrləri.
+  flags/5/meaning:
+    src: 99f49318cfd8
+    text: Müvəqqəti mühit shell-i.
+  flags/6/meaning:
+    src: 37761771b4dc
+    text: Paketlərdə axtarır.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Axtarış
+  examples/0/explanation:
+    src: b6edf94f5243
+    text: nixpkgs-də ripgrep axtarır.
+  examples/1/title:
+    src: 31e412aa3427
+    text: İşə salmaq
+  examples/1/explanation:
+    src: deaf768b0955
+    text: Paketi daimi quraşdırma olmadan işə salır.
+  examples/2/title:
+    src: 140e298473bc
+    text: Profilə quraşdırmaq
+  examples/2/explanation:
+    src: 655638e6bfa6
+    text: curl-u istifadəçi profilinə əlavə edir (müasir yol).
+  examples/3/title:
+    src: e52b6a694839
+    text: İnkişaf shell-i
+  examples/3/explanation:
+    src: bb268de5fa90
+    text: Flake əsaslı inkişaf mühitini açır.

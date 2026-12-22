@@ -12,3 +12,21 @@ strings:
     src: 18e75f7f1f54
     text: Skriptlarda qadamlar orasiga pauza qoʻshadi. Standart birlik — soniya; m, h va d qoʻshimchalari
       ishlaydi.
+  examples/0/title:
+    src: 73e372f818f7
+    text: 5 soniya kutish
+  examples/0/explanation:
+    src: 7b52be124817
+    text: 5 soniya kutadi.
+  examples/1/title:
+    src: dd7cd27c2d93
+    text: Kutib, soʻng ishga tushirish
+  examples/1/explanation:
+    src: bcc358e98ec7
+    text: 10 daqiqadan keyin bildirishnoma koʻrsatadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: 7b52be124817
+    text: 5 soniya kutadi.

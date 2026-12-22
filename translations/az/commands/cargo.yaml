@@ -11,3 +11,21 @@ strings:
   description:
     src: 7a68da37e6eb
     text: Rust layihələrini yaradır, qurur və test edir, asılılıqları crates.io vasitəsilə idarə edir.
+  examples/0/title:
+    src: 035abc7d536f
+    text: Yığ
+  examples/0/explanation:
+    src: 95ed46ed5122
+    text: debug profili ilə yığır.
+  examples/1/title:
+    src: f908f9583012
+    text: Test
+  examples/1/explanation:
+    src: 5a21f46051c9
+    text: Layihə testlərini işə salır.
+  examples/2/title:
+    src: e834ec0b801d
+    text: Yeni layihə
+  examples/2/explanation:
+    src: 982eca5c1b52
+    text: hello/ içində yeni crate yaradır.

@@ -13,3 +13,21 @@ strings:
     text: sysrc читает и записывает значения в /etc/rc.conf FreeBSD. Вместе с service это часть модели
       сервисов на основе rc — **не systemd**. Ошибочная запись может нарушить загрузку; сначала предпочитайте
       примеры запросов.
+  flags/0/meaning:
+    src: 936dee85dc1c
+    text: Список всех настроек.
+  flags/1/meaning:
+    src: d8fac1860ccf
+    text: Только значение.
+  examples/0/title:
+    src: d4920578af6b
+    text: Прочитать значение
+  examples/0/explanation:
+    src: 0fdf30942298
+    text: Выводит значение sshd_enable из rc.conf.
+  examples/1/title:
+    src: 146823c4b67d
+    text: Список всех (кратко)
+  examples/1/explanation:
+    src: e10b243983f0
+    text: Выводит начало списка переменных rc.conf.

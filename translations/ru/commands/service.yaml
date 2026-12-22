@@ -13,3 +13,24 @@ strings:
     text: service запускает, останавливает и опрашивает скрипты BSD rc.d. Это **не** эквивалент Linux
       systemctl или OpenBSD rcctl. service -e выводит включённые сервисы; start/stop требуют повышенных
       прав и могут нарушить работу.
+  flags/0/meaning:
+    src: 01ecdcb67122
+    text: Список включённых служб.
+  flags/1/meaning:
+    src: 0de80e937f1d
+    text: Список всех скриптов rc.d.
+  flags/2/meaning:
+    src: 60a737bab6ea
+    text: Состояние службы (аргумент).
+  examples/0/title:
+    src: c1484b7895d1
+    text: Включённые службы
+  examples/0/explanation:
+    src: 5d3481bddb06
+    text: Выводит службы, включённые через rc.conf.
+  examples/1/title:
+    src: e66e32f25cb0
+    text: Состояние sshd
+  examples/1/explanation:
+    src: f83c60ccc942
+    text: Запрашивает состояние sshd через rc.d (не состояние systemd).

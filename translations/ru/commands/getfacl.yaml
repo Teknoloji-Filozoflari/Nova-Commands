@@ -12,3 +12,27 @@ strings:
     src: 4a63b7642091
     text: Выводит дополнительные права файлов, отмеченных + в ls -l. Вывод можно восстановить с помощью
       setfacl.
+  flags/0/meaning:
+    src: 4dfd430386e6
+    text: Выводить рекурсивно.
+  flags/1/meaning:
+    src: d9b6fecc5c30
+    text: Не удалять ведущий /.
+  examples/0/title:
+    src: 00908b77d39a
+    text: Показать права
+  examples/0/explanation:
+    src: 4912bc891315
+    text: Выводит владельца, группу и дополнительные права пользователей/групп.
+  examples/1/title:
+    src: 5b80ed05edb6
+    text: Резервная копия и восстановление
+  examples/1/explanation:
+    src: de991a4cfd86
+    text: Сохраняет права в файл, затем применяет их обратно.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 0a5bc76dde0f
+    text: Владелец и список доступа файла.

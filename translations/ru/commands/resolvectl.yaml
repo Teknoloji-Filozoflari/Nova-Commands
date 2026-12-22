@@ -11,3 +11,30 @@ strings:
   description:
     src: c0b21db1c392
     text: Просмотр и управление DNS через systemd-resolved, включая настройки для отдельных интерфейсов.
+  flags/0/meaning:
+    src: 98d37a0466f4
+    text: Состояние резолвера (подкоманда).
+  flags/1/meaning:
+    src: 5551e961efb6
+    text: DNS-запрос (подкоманда).
+  flags/2/meaning:
+    src: 09279bfdaaa2
+    text: DNS-серверы интерфейса (подкоманда).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Состояние
+  examples/0/explanation:
+    src: 81a0fc9e71ca
+    text: Сводка по резолверу и DNS для каждого интерфейса.
+  examples/1/title:
+    src: 6d82f203a0c4
+    text: Запрос
+  examples/1/explanation:
+    src: 1733be66caef
+    text: Разрешает имя через systemd-resolved.
+  examples/2/title:
+    src: 42e43415e92c
+    text: Очистить кэш
+  examples/2/explanation:
+    src: 6d4e44b6a953
+    text: Очищает кэши DNS.

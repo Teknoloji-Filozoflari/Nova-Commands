@@ -12,3 +12,27 @@ strings:
     src: 057f1b5b2fd0
     text: netstat.exe bağlantı statistikasını siyahılayır. Linux netstat/ss və PowerShell Get-NetTCPConnection
       ayrıca qeydlərdir. -b yüksəldilmiş hüquqlar tələb edir.
+  flags/0/meaning:
+    src: b6d9374850ab
+    text: Rəqəmli ünvanlar/portlar, bütün bağlantılar.
+  flags/1/meaning:
+    src: 1581f2a8fe79
+    text: Sahib icra faylı (admin).
+  examples/0/title:
+    src: 8083fcea0f31
+    text: Dinləyən portlar
+  examples/0/explanation:
+    src: 7da809c64021
+    text: LISTENING vəziyyətindəki soketləri süzür (CMD).
+  examples/1/title:
+    src: 61dc8acacf03
+    text: Dinləyən portlar (Linux/macOS)
+  examples/1/explanation:
+    src: ee9713af249b
+    text: Bağlantı gözləyən portları siyahılayır. Linux-da müasir seçim ss-dir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 6b4a6d1c4224
+    text: Dinləmə vəziyyətindəki TCP portları.

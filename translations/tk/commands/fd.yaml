@@ -12,3 +12,30 @@ strings:
     src: d05d7a490b79
     text: Faýllary ady boýunça tapýar; deslapky ýagdaýda .gitignore-y hasaba alýar we gizlin faýllary
       geçýär. Debian we Ubuntu-da buýruk fdfind diýlip atlandyrylýar.
+  flags/0/meaning:
+    src: 8f33c3f11a1a
+    text: Giňeltme boýunça süzmek.
+  flags/1/meaning:
+    src: cb7c479a980e
+    text: Gizlin faýllary goşmak.
+  flags/2/meaning:
+    src: 16140818ce37
+    text: 'Görnüş boýunça süzmek (f: faýl, d: bukja).'
+  examples/0/title:
+    src: 2517924500de
+    text: At boýunça gözlemek
+  examples/0/explanation:
+    src: 0a1eab292631
+    text: Adynda 'rapor' bolan faýllary tapýar.
+  examples/1/title:
+    src: b582660c3315
+    text: Giňeltme boýunça
+  examples/1/explanation:
+    src: f6591589508a
+    text: Belgeler içindäki ähli PDF-leri sanawlaýar.
+  examples/2/title:
+    src: fa4e98347b11
+    text: Debian/Ubuntu-da
+  examples/2/explanation:
+    src: ae65b2b4cd27
+    text: Guralyň Debian-daky ady bilen bukjalary gözleýär.

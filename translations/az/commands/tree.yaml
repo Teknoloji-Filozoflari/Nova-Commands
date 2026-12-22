@@ -11,3 +11,21 @@ strings:
   description:
     src: 0a08622f597f
     text: İyerarxiyanın girintili ağacını çap edir. Defolt olaraq quraşdırılmamış ola bilər.
+  flags/0/meaning:
+    src: 5d1c33527fbe
+    text: Maksimum göstərmə dərinliyi.
+  flags/1/meaning:
+    src: 891aa9f2bf5f
+    text: Bütün fayllar.
+  examples/0/title:
+    src: 73b43336fc19
+    text: Dərinlik 2
+  examples/0/explanation:
+    src: 974be9eaad7f
+    text: İki səviyyəli ağac.
+  examples/1/title:
+    src: fbf4d167500f
+    text: Gizli fayllar daxil
+  examples/1/explanation:
+    src: 7e396c811d0c
+    text: Nöqtə ilə başlayan faylları da göstərir, yalnız birinci səviyyə.

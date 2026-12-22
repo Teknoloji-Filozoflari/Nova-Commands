@@ -11,3 +11,27 @@ strings:
   description:
     src: 3f641acac24f
     text: Drayverlər kimi kernel modullarını asılılıqları ilə birlikdə yükləyir; -r onları silir.
+  flags/0/meaning:
+    src: ece56757bac2
+    text: Modulu çıxarır.
+  flags/1/meaning:
+    src: 38d79447a94d
+    text: Etmədən göstərir.
+  examples/0/title:
+    src: 51e2e23030bd
+    text: Modul yükləmək
+  examples/0/explanation:
+    src: b0b16d1ddf85
+    text: loop modulunu yükləyir.
+  examples/1/title:
+    src: 674ad63bf099
+    text: Modulu çıxarmaq
+  examples/1/explanation:
+    src: 22b7bb80f4b1
+    text: PC dinamiki modulunu çıxarır.
+  examples/2/title:
+    src: 5848852eb31d
+    text: Sınaq rejimi
+  examples/2/explanation:
+    src: 241770b4c20f
+    text: Yükləmədən nəyin yüklənəcəyini göstərir.

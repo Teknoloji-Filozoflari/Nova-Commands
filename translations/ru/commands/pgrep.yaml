@@ -12,3 +12,18 @@ strings:
     src: 7d3b55daec56
     text: Находит идентификаторы процессов, совпадающих с именем или шаблоном; парная к pkill утилита
       из procps.
+  flags/0/meaning:
+    src: f741fd69b567
+    text: Выводить PID и полную командную строку.
+  examples/0/title:
+    src: 8773afffe3e7
+    text: PID процессов nginx
+  examples/0/explanation:
+    src: 166bd6851f4c
+    text: Выводит процессы nginx.
+  examples/1/title:
+    src: 902298b418e8
+    text: Число процессов пользователя
+  examples/1/explanation:
+    src: 77cc757aac2e
+    text: Выводит только число подходящих процессов.

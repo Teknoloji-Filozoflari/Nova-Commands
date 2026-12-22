@@ -11,3 +11,15 @@ strings:
   description:
     src: a88d80ff2388
     text: Haqiqiy/samarali foydalanuvchi va guruh IDlarini hamda qoʻshimcha guruhlarni chiqaradi.
+  examples/0/title:
+    src: b6c7870b9245
+    text: Mening ID larim
+  examples/0/explanation:
+    src: 05b0ef524b40
+    text: UID/GID va guruhlar.
+  examples/1/title:
+    src: f53c3e9b2f49
+    text: Boshqa foydalanuvchi
+  examples/1/explanation:
+    src: 387f21f5bf42
+    text: Boshqa foydalanuvchining ID lari va guruhlarini koʻrsatadi.

@@ -12,3 +12,33 @@ strings:
     src: e63f1a195027
     text: Böyük faylı sətir sayına və ya ölçüyə görə xaa, xab… adlı hissələrə bölür. Onları cat ilə yenidən
       birləşdirin.
+  flags/0/meaning:
+    src: 3710be14e756
+    text: Hər hissədəki sətir sayı.
+  flags/1/meaning:
+    src: 2311f035ee7a
+    text: Hər hissənin ölçüsü (məs. 100M).
+  flags/2/meaning:
+    src: eacaa6c2237f
+    text: N bərabər hissəyə böl.
+  examples/0/title:
+    src: 8d340a40163d
+    text: Sətirlərə görə böl
+  examples/0/output_note:
+    src: e8d9eb58acae
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Hissələri ls ilə siyahılayın.'
+  examples/0/explanation:
+    src: 3ef23fdb52dc
+    text: Hər biri 1000 sətirlik parca_aa, parca_ab… yaradır.
+  examples/1/title:
+    src: 6eb964a910a0
+    text: Ölçüyə görə böl
+  examples/1/explanation:
+    src: 6696dc917197
+    text: 100 MB-lıq hissələr yaradır.
+  examples/2/title:
+    src: c93675b49b37
+    text: Hissələri birləşdir
+  examples/2/explanation:
+    src: 3c13d610d68d
+    text: Hissələri yenidən ardıcıllıqla birləşdirir.

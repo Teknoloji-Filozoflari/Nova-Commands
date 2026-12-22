@@ -12,3 +12,27 @@ strings:
     src: 6ce615f4d780
     text: Prosesiň ýadro bilen aragatnaşygyny görkezýär (open, read, connect…). „Näme üçin şowsuz boldy?“
       diýen soragy derňemek üçin peýdaly.
+  flags/0/meaning:
+    src: c87f57f12d2d
+    text: Ulgam çagyryşlarynyň süzgüji (meselem, open,network).
+  flags/1/meaning:
+    src: 3a461f58c5a6
+    text: Çaga prosesleri yzarla.
+  flags/2/meaning:
+    src: 76bca0803c73
+    text: Yzarlamany FILE faýlyna ýaz.
+  flags/3/meaning:
+    src: ea35919cf0c3
+    text: Işläp duran PID-e birik.
+  examples/0/title:
+    src: 1d265c27797c
+    text: Buýrugy yzarla
+  examples/0/explanation:
+    src: ec2aac38d3f2
+    text: ls-iň eden openat çagyryşlaryny görkezýär.
+  examples/1/title:
+    src: 0ba4b1745d1f
+    text: Tor çagyryşlary
+  examples/1/explanation:
+    src: 21294eff62fd
+    text: Tor bilen bagly ulgam çagyryşlary.

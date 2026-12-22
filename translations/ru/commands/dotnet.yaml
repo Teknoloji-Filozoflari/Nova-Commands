@@ -12,3 +12,51 @@ strings:
     src: 38e592171803
     text: Создаёт, собирает, запускает и тестирует проекты .NET. `dotnet tool` устанавливает глобальные
       и локальные инструменты. При установке только среды выполнения подкоманды SDK могут отсутствовать.
+  examples/0/title:
+    src: 7026bb4e6e4a
+    text: Сведения о среде
+  examples/0/explanation:
+    src: 021238d58ea0
+    text: Выводит сводку по SDK/runtime и ОС (диагностика).
+  examples/1/title:
+    src: b32728f2a6bf
+    text: Список SDK
+  examples/1/explanation:
+    src: 9b1641dd6e00
+    text: Выводит установленные версии SDK.
+  examples/2/title:
+    src: 0726e521b6e6
+    text: Новое консольное приложение
+  examples/2/explanation:
+    src: 7537f4f22719
+    text: Создаёт консольный проект с именем HelloCli.
+  examples/3/title:
+    src: 035abc7d536f
+    text: Сборка
+  examples/3/explanation:
+    src: 9c5e7d21601b
+    text: Собирает текущий проект/решение.
+  examples/4/title:
+    src: 31e412aa3427
+    text: Запуск
+  examples/4/explanation:
+    src: 3cdca80e55e7
+    text: Собирает (при необходимости) и запускает проект.
+  examples/5/title:
+    src: f908f9583012
+    text: Тесты
+  examples/5/explanation:
+    src: dda4abda6c17
+    text: Запускает тестовый проект.
+  examples/6/title:
+    src: 6d324923a6bb
+    text: Добавить пакет
+  examples/6/explanation:
+    src: 8c6857ef8758
+    text: Добавляет ссылку на пакет NuGet.
+  examples/7/title:
+    src: 53bbb2bd8832
+    text: Список инструментов
+  examples/7/explanation:
+    src: 7ed0de7e339a
+    text: Выводит глобальные инструменты dotnet.

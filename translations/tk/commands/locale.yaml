@@ -11,3 +11,18 @@ strings:
   description:
     src: 4bfaf722f597
     text: LANG we LC_* üýtgeýänleriniň häzirki bahalaryny we ulgamda gurnalan lokallary sanawlaýar.
+  flags/0/meaning:
+    src: 1a530f72cd65
+    text: Gurnalan ähli lokallary sanawla.
+  examples/0/title:
+    src: 0a109d8a858b
+    text: Häzirki sazlamalar
+  examples/0/explanation:
+    src: a834e6af5d75
+    text: LANG we LC_* bahalaryny görkezýär.
+  examples/1/title:
+    src: 14957fbaf8f8
+    text: Gurnalan lokallar
+  examples/1/explanation:
+    src: ecdab7635199
+    text: Türk lokalynyň gurnalandygyny görkezýär.

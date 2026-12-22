@@ -11,3 +11,39 @@ strings:
   description:
     src: a274801b5088
     text: Өрістерге негізделген есептер мен түрлендірулерге арналған қуатты шағын тіл.
+  flags/0/meaning:
+    src: 6c22303959ed
+    text: Өріс бөлгіші.
+  flags/1/meaning:
+    src: a210d3731821
+    text: Бағдарлама файлы.
+  examples/0/title:
+    src: 36f6d47763ee
+    text: Бірінші баған
+  examples/0/explanation:
+    src: c385cf6a905f
+    text: Бос орынмен бөлінген бірінші өріс.
+  examples/1/title:
+    src: 605cec6de7a7
+    text: CSV тәрізді
+  examples/1/explanation:
+    src: c0c63587b4ff
+    text: Үтірмен бөлінген 2-өріс.
+  examples/2/title:
+    src: 8eef72ecbaf9
+    text: Бағанды қосу
+  examples/2/explanation:
+    src: c1fb95e5161a
+    text: Тақырып жолын өткізіп (NR>1), 3-бағанды қосып, жиынды END бөлігінде шығарады.
+  examples/3/title:
+    src: d0d5a43fbc38
+    text: Топ бойынша санау
+  examples/3/explanation:
+    src: 94be9a32bc7d
+    text: Сұраныстарды IP бойынша массивте санап, ең белсенділерін көрсетеді.
+  examples/4/title:
+    src: 3795cbecf74f
+    text: Шарт бойынша сүзу
+  examples/4/explanation:
+    src: 85128c2f9ea4
+    text: Күйі (9-өріс) 500 немесе одан жоғары сұраныстарды жолымен бірге тізімдейді.

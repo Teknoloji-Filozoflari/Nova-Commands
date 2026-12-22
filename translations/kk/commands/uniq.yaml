@@ -11,3 +11,24 @@ strings:
   description:
     src: 8703902a8ba0
     text: Әдетте sort-пен бірге қолданылады; тек көршілес қайталануларды анықтайды.
+  flags/0/meaning:
+    src: ea2eec0905f9
+    text: Жолдардың алдына санын қосу.
+  examples/0/title:
+    src: e02356a3d07e
+    text: Бірегей жолдар
+  examples/0/explanation:
+    src: 33d586ad44bb
+    text: Сұрыптап, содан кейін қатар тұрған қайталауларды алып тастайды.
+  examples/1/title:
+    src: c5a92a177d19
+    text: Әрқайсысы неше рет кездесетінін санау
+  examples/1/explanation:
+    src: 3dafc01c7242
+    text: Әр жолдың қайталануын санап, ең жиілерін бірінші қояды.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 31616a293f74
+    text: Сұрыптап, қайталанатын жолдарды алып тастайды.

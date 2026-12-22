@@ -11,3 +11,33 @@ strings:
   description:
     src: a9382d47a647
     text: Жүйеге жаңа топ қосады. Пайдаланушыны оған қосу үшін usermod -aG қолданыңыз.
+  flags/0/meaning:
+    src: ef9c5ea39dfa
+    text: Топ ID-сін орнату.
+  flags/1/meaning:
+    src: d750a9809b83
+    text: Жүйелік топ жасау.
+  examples/0/title:
+    src: 1e1cfbef9922
+    text: Топ жасау
+  examples/0/explanation:
+    src: 447efcd600ee
+    text: gelistiriciler тобын жасайды.
+  examples/1/title:
+    src: 9ed3836a4abe
+    text: Пайдаланушы қосу
+  examples/1/explanation:
+    src: dbc5547d260a
+    text: ayse-ні топқа қосады (келесі кіруден кейін күшіне енеді).
+  examples/2/title:
+    src: 078c74618b08
+    text: Жүйелік топ
+  examples/2/explanation:
+    src: ef19015d0f6b
+    text: Қызметтер үшін жүйелік топ жасайды.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: 3caf69f84976
+    text: Windows-та жергілікті топ жасайды (әкімші құқығы қажет).

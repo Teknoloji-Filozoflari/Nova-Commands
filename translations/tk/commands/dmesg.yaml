@@ -11,3 +11,18 @@ strings:
   description:
     src: 8d6a1092885b
     text: Ýüklenme/draýwer habarlaryny görkezýär; käbir ulgamlarda hukuklar gerek bolup biler.
+  flags/0/meaning:
+    src: 602be50e52a8
+    text: Adam okap biler ýaly wagt belgileri.
+  examples/0/title:
+    src: c890c166b532
+    text: Soňky habarlar
+  examples/0/explanation:
+    src: cad9bfaf4321
+    text: Ýadronyň soňky habarlary.
+  examples/1/title:
+    src: 73e54eba877e
+    text: Diňe ýalňyşlyklary görkezmek
+  examples/1/explanation:
+    src: 61b7e55727eb
+    text: Ýadro habarlaryny diňe ýalňyşlyklara we duýduryşlara çenli süzýär.

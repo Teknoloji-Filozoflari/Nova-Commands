@@ -12,3 +12,21 @@ strings:
     src: d84d58043470
     text: Kuzatish uchun buyruqni belgilangan oraliqda qayta ishga tushiradi. Yon taʼsirli buyruqlar bilan
       ehtiyot boʻling.
+  flags/0/meaning:
+    src: cc9edc6f3e11
+    text: Interval (soniya).
+  flags/1/meaning:
+    src: b869a4bb3efa
+    text: Farqlarni ajratib koʻrsatish.
+  examples/0/title:
+    src: bfa6fb881430
+    text: Disk
+  examples/0/explanation:
+    src: 177166a2a03a
+    text: dfʼni har 2 s da yangilaydi.
+  examples/1/title:
+    src: 066ee36f95cc
+    text: Podʼlar
+  examples/1/explanation:
+    src: 623c8b74202a
+    text: Tinglayotgan portlar snapshotʼi.

@@ -13,3 +13,51 @@ strings:
     text: GNU Guix Nix-dən ilhamlanmış, lakin GNU ekosisteminə əsaslanan deklarativ paket meneceridir.
       İstifadəçi profilləri (`guix package` / `guix install`), `guix shell`, `guix pull`, `guix time-machine`
       və Guix System üçün `guix system` bir CLI-ı paylaşır.
+  flags/0/meaning:
+    src: d8b850a79c3f
+    text: İstifadəçi profilinə quraşdır.
+  flags/1/meaning:
+    src: a6a0060203ec
+    text: Profildən sil.
+  flags/2/meaning:
+    src: 37761771b4dc
+    text: Paketləri axtar.
+  flags/3/meaning:
+    src: 52aeb01377ae
+    text: Müvəqqəti mühit.
+  flags/4/meaning:
+    src: 67a3a1436dc1
+    text: Kanalları yenilə.
+  flags/5/meaning:
+    src: ac6bd366e961
+    text: Guix System əməliyyatları.
+  flags/6/meaning:
+    src: 13af5305913e
+    text: Kanalın keçmiş vəziyyətinə qayıt.
+  flags/7/meaning:
+    src: d0e18c67065f
+    text: Klassik profil idarəetməsi.
+  examples/0/title:
+    src: 2ca2b1544145
+    text: Quraşdır
+  examples/0/explanation:
+    src: 4f3197b1ae2b
+    text: curl-u istifadəçi profilinə əlavə edir.
+  examples/1/title:
+    src: c7f3499a06ac
+    text: Axtarış
+  examples/1/explanation:
+    src: 77c2cf28824a
+    text: Paketləri axtarır.
+  examples/2/title:
+    src: 5ea7fa07b1e5
+    text: Shell
+  examples/2/explanation:
+    src: ec335a83d7e4
+    text: Müvəqqəti mühit açır.
+  examples/3/title:
+    src: 8643bd2848d2
+    text: Kanalları çək
+  examples/3/explanation:
+    src: 6025c81af43c
+    text: Guix kanallarını yeniləyir.

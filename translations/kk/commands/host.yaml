@@ -11,3 +11,21 @@ strings:
   description:
     src: da0de54472c2
     text: dig-ке қарағанда қарапайым DNS сұраулары. Атау↔мекенжайды жылдам тексеруге ыңғайлы.
+  flags/0/meaning:
+    src: 021a981bbf19
+    text: Сұрау түрі.
+  flags/1/meaning:
+    src: cae5a8e6d77b
+    text: Барлық жазбаларға балама.
+  examples/0/title:
+    src: 31e7d6df6995
+    text: Атауды шешу
+  examples/0/explanation:
+    src: 018c1b6504dd
+    text: A/AAAA және пошта ақпаратының қысқаша мазмұны.
+  examples/1/title:
+    src: 43c822159e28
+    text: Кері DNS
+  examples/1/explanation:
+    src: 76624d81b30d
+    text: PTR жазбасын іздейді.

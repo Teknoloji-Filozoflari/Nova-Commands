@@ -12,3 +12,18 @@ strings:
     src: 5eeb57d367cc
     text: newsyslog FreeBSD/OpenBSD/NetBSD-де журнал файлдарын ротациялайды. Linux logrotate — жеке құрал.
       -n/-v сынақ іске қосуларын қолданған жөн; нақты ротация жазу жасайды.
+  flags/0/meaning:
+    src: e618cdd23b9f
+    text: Сынақ режимі (ротациясыз).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Толық шығыс.
+  flags/2/meaning:
+    src: 0b80fc5f6ecd
+    text: root емес пайдаланушымен іске қосу ескертпесі.
+  examples/0/title:
+    src: f2c96f6185c1
+    text: Ротацияны сынақ режимінде орындау
+  examples/0/explanation:
+    src: 90fa4d60e481
+    text: Файлдарды жазбай, не ротацияланатынын көрсетеді.

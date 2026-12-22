@@ -12,3 +12,27 @@ strings:
     src: 05987cf45bc0
     text: bash/sh скрипттерін іске қоспай талдайды және тырнақшасыз айнымалылар немесе қате шарттар сияқты
       жиі кездесетін қателерді түсіндіреді.
+  flags/0/meaning:
+    src: 98c81333bc13
+    text: Shell диалектісі (sh, bash, dash, ksh).
+  flags/1/meaning:
+    src: 5205a9332d4d
+    text: Осы ескерту кодтарын өткізіп жіберу.
+  examples/0/title:
+    src: d67c9116e252
+    text: Скриптті тексеру
+  examples/0/explanation:
+    src: 7889e68c598a
+    text: Мәселелерді жол нөмірлерімен және SC кодтарымен тізімдейді.
+  examples/1/title:
+    src: 8a95fe9981fe
+    text: sh ретінде тексеру
+  examples/1/explanation:
+    src: a7c3f809460d
+    text: POSIX sh үйлесімділігін тексереді.
+  examples/2/title:
+    src: 2beccaf9db83
+    text: Барлық скрипттер
+  examples/2/explanation:
+    src: b7cb66db553f
+    text: Қалтадағы әр скриптті тексереді.

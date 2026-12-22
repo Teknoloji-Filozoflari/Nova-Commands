@@ -12,3 +12,9 @@ strings:
     src: 8a2047ea38d3
     text: Get-Item ýeke-täk elementi (faýl, bukja, reýestr açary we ş.m.) gaýtarýar. Get-ChildItem çagalyk
       elementlerini sanaýar — olary garyşdyrmaň.
+  examples/0/title:
+    src: 2a37c48adf66
+    text: Faýl obýekti
+  examples/0/explanation:
+    src: 26f4eb4fd767
+    text: Faýlyň metamaglumatlaryny obýekt hökmünde gaýtarýar.

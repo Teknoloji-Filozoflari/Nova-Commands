@@ -12,3 +12,18 @@ strings:
     src: 8da415da2f8b
     text: Bu terminalda & ilə başlatdığınız və ya Ctrl+Z ilə dayandırdığınız işləri fg və bg-də istifadə
       ediləcək nömrələrlə göstərir.
+  flags/0/meaning:
+    src: e4ad6466b3b8
+    text: PID-ləri də göstər.
+  examples/0/title:
+    src: 2a0bb29ac6b8
+    text: İşləri siyahıla
+  examples/0/explanation:
+    src: d56499a30ee2
+    text: Arxa fonda olan və dayandırılmış işləri göstərir.
+  examples/1/title:
+    src: c1a1b0aa1657
+    text: PID-lərlə
+  examples/1/explanation:
+    src: 664ec020957d
+    text: İşləri PID-ləri ilə siyahılayır.

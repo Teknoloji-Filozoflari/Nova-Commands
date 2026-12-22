@@ -12,3 +12,9 @@ strings:
     src: 1f0ceae3c6fa
     text: icacls показывает и изменяет права NTFS в Windows. Это не модель chmod/chown из Linux. Ошибочный
       /grant или /reset может лишить вас доступа; могут потребоваться права администратора.
+  examples/0/title:
+    src: b626b4ce49d6
+    text: Показать ACL
+  examples/0/explanation:
+    src: efa1bcfca0fd
+    text: Выводит ACL каталога (только чтение).

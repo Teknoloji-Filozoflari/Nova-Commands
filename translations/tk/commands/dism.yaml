@@ -13,3 +13,9 @@ strings:
     text: DISM Windows obrazlaryna we onlaýn komponent ammaryna hyzmat edýär. /Cleanup-Image /RestoreHealth
       köp ulanylýan abatlaýyş ýoludyr; administrator hukugy gerek. Nädogry obraz ýollary ulgama zyýan
       ýetirip biler.
+  examples/0/title:
+    src: fea90cc230fc
+    text: Komponent ammarynyň saglygy (maglumat)
+  examples/0/explanation:
+    src: 0bc0339e739e
+    text: Komponent ammarynyň zaýalanma baýdaklaryny barlaýar (täsiri pes).

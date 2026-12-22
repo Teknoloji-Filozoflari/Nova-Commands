@@ -11,3 +11,33 @@ strings:
   description:
     src: 82154ba556b9
     text: Собирает, тестирует и упаковывает Java-проекты через pom.xml. Альтернатива — Gradle.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: efd747ab321e
+    text: Версии Maven/Java.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Компиляция
+  examples/1/explanation:
+    src: 96060ff43282
+    text: Компилирует исходники.
+  examples/2/title:
+    src: f908f9583012
+    text: Тесты
+  examples/2/explanation:
+    src: d7ff086eba77
+    text: Запускает модульные тесты.
+  examples/3/title:
+    src: 94dd1ce3edab
+    text: Упаковка
+  examples/3/explanation:
+    src: 0c86f779159a
+    text: Создаёт JAR/WAR.
+  examples/4/title:
+    src: 885eb6ca1648
+    text: Очистка
+  examples/4/explanation:
+    src: 053cc9e1c018
+    text: Очищает target/.

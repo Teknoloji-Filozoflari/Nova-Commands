@@ -11,3 +11,33 @@ strings:
   description:
     src: 82154ba556b9
     text: Java loyihalarini pom.xml orqali yigʻadi, test qiladi va paketlaydi. Gradle muqobil variant.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: efd747ab321e
+    text: Maven/Java versiyalari.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Kompilyatsiya
+  examples/1/explanation:
+    src: 96060ff43282
+    text: Manba kodlarini kompilyatsiya qiladi.
+  examples/2/title:
+    src: f908f9583012
+    text: Testlash
+  examples/2/explanation:
+    src: d7ff086eba77
+    text: Unit testlarni ishga tushiradi.
+  examples/3/title:
+    src: 94dd1ce3edab
+    text: Paketlash
+  examples/3/explanation:
+    src: 0c86f779159a
+    text: JAR/WAR hosil qiladi.
+  examples/4/title:
+    src: 885eb6ca1648
+    text: Tozalash
+  examples/4/explanation:
+    src: 053cc9e1c018
+    text: target/ ni tozalaydi.

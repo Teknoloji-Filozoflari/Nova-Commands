@@ -12,3 +12,9 @@ strings:
     src: adc3b673b159
     text: Get-ComputerInfo OT, BIOS va apparat haqidagi qisqacha maʼlumotlarni bitta obyektga jamlaydi.
       Windows Server va mijoz tizimlarida inventarizatsiya uchun foydali. uname/hostnamectl alias’i emas.
+  examples/0/title:
+    src: 41b6e7e9599a
+    text: Xulosa
+  examples/0/explanation:
+    src: aabf8d6dade7
+    text: Mahsulot nomi, OS versiyasi va CPU xulosasini tanlaydi.

@@ -11,3 +11,27 @@ strings:
   description:
     src: 7be418f9b8d4
     text: systemd sistemlərində sistem dilini, konsol və X11 klaviatura düzümünü göstərir və dəyişir.
+  examples/0/title:
+    src: 75ca5ebed142
+    text: Vəziyyəti göstər
+  examples/0/explanation:
+    src: 206cf23d560e
+    text: Cari dil və klaviatura parametrlərini çap edir.
+  examples/1/title:
+    src: 055f330362a4
+    text: Dili təyin et
+  examples/1/explanation:
+    src: a343ad26ada4
+    text: Sistem dilini Türk dilinə təyin edir.
+  examples/2/title:
+    src: a30d0dbcd36b
+    text: Türk Q klaviaturası
+  examples/2/explanation:
+    src: a914774857bd
+    text: Konsol klaviaturasını Türk Q-ya təyin edir.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 87b1c1b1ae65
+    text: Windows sistem lokalını göstərir.

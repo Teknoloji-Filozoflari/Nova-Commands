@@ -13,3 +13,28 @@ strings:
     text: GPT/MBR boʻlimlarini yaratadi, oʻchiradi va hajmini oʻzgartiradi. `parted -l` oʻqishga yoʻnaltirilgan;
       `mklabel` / `mkpart` / `rm` maʼlumotlarni yoʻq qiladi. Skript rejimi (`-s`) tasdiqlash soʻrovlarini
       oʻtkazib yuboradi — ayniqsa xavfli. Koʻrib chiqilgan, tasdiqlanmagan.
+  flags/0/meaning:
+    src: 9a07599d4bff
+    text: Barcha blok qurilmalardagi boʻlimlar tuzilishini roʻyxatlash (oʻqish).
+  flags/1/meaning:
+    src: fef8403c8afa
+    text: Hech qachon soʻramaslik; skript rejimi (tasdiqlarsiz — xavfli).
+  flags/2/meaning:
+    src: 0468c6731ac3
+    text: Yordamni koʻrsatish.
+  examples/0/title:
+    src: ecacbf5935d2
+    text: Boʻlimlar roʻyxati
+  examples/0/explanation:
+    src: 963789c91608
+    text: Oʻqishga yoʻnaltirilgan xulosa; jadvallarni oʻzgartirmaydi.
+  examples/1/title:
+    src: 2362e5b5e2dc
+    text: Interaktiv (XAVFLI)
+  examples/1/explanation:
+    src: 6fbcc979ff74
+    text: Namuna disk. Notoʻgʻri qurilma boʻlimlar jadvalini buzadi. Avval `parted -l` / `lsblk` bilan
+      tasdiqlang. Bu misol skript orqali yoʻq qiluvchi buyruqlarni uzatmaydi.
+  examples/1/warnings/0:
+    src: dc0cc506ae98
+    text: Notoʻgʻri qurilma boʻlimlar jadvalini buzadi; avval `parted -l` / `lsblk` bilan tasdiqlang.

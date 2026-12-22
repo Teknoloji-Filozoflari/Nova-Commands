@@ -12,3 +12,18 @@ strings:
     src: 4a04e28bee01
     text: Katalogni / sifatida koʻradigan shell’ni ishga tushiradi. Buzilgan tizimni live USB’dan tiklash
       uchun ishlatiladi, masalan, yuklovchini qayta oʻrnatishda.
+  flags/0/meaning:
+    src: ca58d25a379c
+    text: Buyruqni USER:GROUP sifatida bajarish.
+  examples/0/title:
+    src: f13e51c48663
+    text: Qutqaruv shelli
+  examples/0/explanation:
+    src: 2875a0b5e7ab
+    text: /mnt ga ulangan tizim ichida shell ochadi; exit bilan chiqing.
+  examples/1/title:
+    src: 4d4952e2b5c0
+    text: Bitta buyruq
+  examples/1/explanation:
+    src: 85f11f7ad344
+    text: Ulangan tizim qaysi distributiv ekanini koʻrsatadi.

@@ -12,3 +12,33 @@ strings:
     src: c34cba37438f
     text: Məzmun ünvanlı store vasitəsilə sürətli, təkrarlana bilən quraşdırmalar. Monorepo-lar üçün geniş
       yayılmışdır (pnpm-workspace). npm/Yarn-a alternativdir; sistem paket meneceri deyil.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: dc98fad804e3
+    text: pnpm versiyasını çap edir.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdır
+  examples/1/explanation:
+    src: 11dcc78103f6
+    text: Lockfile-a uyğun quraşdırır.
+  examples/2/title:
+    src: 6d324923a6bb
+    text: Paket əlavə et
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Asılılıq əlavə edir.
+  examples/3/title:
+    src: d05a1d94d972
+    text: Exec ilə icra
+  examples/3/explanation:
+    src: e2e23a71839b
+    text: Layihəyə məxsus binar faylı işə salır (npx kimi).
+  examples/4/title:
+    src: d1dd82570a48
+    text: Skripti işə sal
+  examples/4/explanation:
+    src: 39966eb68b12
+    text: package.json skriptini işə salır.

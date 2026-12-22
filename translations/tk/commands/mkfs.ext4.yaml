@@ -13,3 +13,32 @@ strings:
     text: '`mke2fs` / `mkfs.ext4` (e2fsprogs) blok enjamynda ext4 döredýär we bar bolan signaturalary/maglumatlary
       ýok edýär. Nädogry `/dev/...` hemişelik ýitgi diýmekdir. Bellik üçin `-L` ulanyň. Ýazgy gözden geçirildi,
       tassyklanmady; mysallar orun tutujylara we duýduryşlara gönükdirilen.'
+  flags/0/meaning:
+    src: 7da0385230f2
+    text: Faýl ulgamynyň tom belgisini belle.
+  flags/1/meaning:
+    src: a9f162fb4fe8
+    text: Ýazmazdan näme ediljekdigini görkez (dry-run).
+  flags/2/meaning:
+    src: 9fa835caf625
+    text: Wersiýany / jikme-jik çykyşy çap et.
+  examples/0/title:
+    src: f97bac8e5e77
+    text: Dry-run (takmynan howpsuz)
+  examples/0/explanation:
+    src: 468e982d87df
+    text: '`-n` ýazmazdan meýilnamany çap edýär. Şonda-da enjamy `lsblk -f` bilen tassyklaň; ýer tutujyny
+      şol durşuna işletmäň.'
+  examples/0/warnings/0:
+    src: 0fa67cd12a9f
+    text: Nädogry enjam maglumatlary hemişelik ýok edýär; ilki lsblk/diskutil bilen barlaň.
+  examples/1/title:
+    src: d70a14d49401
+    text: Belgi bilen döret (HOWP)
+  examples/1/explanation:
+    src: 6a31ea21c745
+    text: Ýer tutujy bölüm ýoly. Nädogry enjam maglumatlary pozýar; lsblk/blkid bilen tassyklaň, ätiýaçlyk
+      nusga alyň, soňra üns bilen dowam ediň.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Nädogry enjam maglumatlary hemişelik ýok edýär; ilki lsblk/diskutil bilen barlaň.

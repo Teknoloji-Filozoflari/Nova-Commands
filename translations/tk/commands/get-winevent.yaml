@@ -13,3 +13,18 @@ strings:
     text: Get-WinEvent PowerShell-den Event Viewer / Windows Event Log kanallaryny okaýar. journalctl
       aliasy däl. Öndürijilik üçin FilterHashtable-y saýlaň. Käbir kanallar Administrator hukugyny talap
       edýär.
+  flags/0/meaning:
+    src: ab5b3a5fae18
+    text: Log kanalynyň ady.
+  flags/1/meaning:
+    src: 22375d82fe5a
+    text: Iň köp waka sany.
+  flags/2/meaning:
+    src: a990b157f71f
+    text: Süzgüç hashtable.
+  examples/0/title:
+    src: 7b77bc4cb663
+    text: Soňky System wakalary
+  examples/0/explanation:
+    src: 7992582ccdcf
+    text: System kanalynyň soňky 20 wakasyny alýar.

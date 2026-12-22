@@ -11,3 +11,18 @@ strings:
   description:
     src: 8d6a1092885b
     text: Yuklash/drayver xabarlarini koʻrsatadi; baʼzi tizimlarda imtiyozlar talab qilinishi mumkin.
+  flags/0/meaning:
+    src: 602be50e52a8
+    text: Odam oʻqiy oladigan vaqt belgilari.
+  examples/0/title:
+    src: c890c166b532
+    text: Soʻnggi xabarlar
+  examples/0/explanation:
+    src: cad9bfaf4321
+    text: Soʻnggi kernel xabarlari.
+  examples/1/title:
+    src: 73e54eba877e
+    text: Faqat xatolarni koʻrsatish
+  examples/1/explanation:
+    src: 61b7e55727eb
+    text: Kernel xabarlarini faqat xatolar va ogohlantirishlargacha filtrlaydi.

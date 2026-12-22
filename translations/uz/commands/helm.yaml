@@ -12,3 +12,15 @@ strings:
     src: 1dd88d36e296
     text: Kubernetes ilovalarini chart’lar orqali paketlaydi/oʻrnatadi. Klasterni oʻzgartiruvchi amallar
       ehtiyotkorlik talab qiladi/xavfli; misollar version/list’ga qaratilgan.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: c329b429356c
+    text: Helm mijozi versiyasi.
+  examples/1/title:
+    src: bab6cd09b177
+    text: Relizlar roʻyxati
+  examples/1/explanation:
+    src: f1a0d21c56bc
+    text: Barcha namespacelardagi relizlar (klasterga kirish kerak).

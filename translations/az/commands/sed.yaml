@@ -13,3 +13,62 @@ strings:
     text: 'Mətni sətir-sətir süzür/çevirir; yerində (-i) redaktə ehtiyat tələb edir. macOS/BSD sed GNU
       sed-dən fərqlənir (məs. yerində redaktə: BSD `sed -i ''''`, GNU isə `sed -i`). Platformaya xas seçimləri
       ayrıca yoxlayın.'
+  flags/0/meaning:
+    src: dc19d53ba9dc
+    text: Avtomatik çapı söndür.
+  flags/1/meaning:
+    src: e352713062f6
+    text: Faylları yerində redaktə et.
+  flags/2/meaning:
+    src: bf7ced039e6e
+    text: Genişləndirilmiş regex.
+  examples/0/title:
+    src: c0c506e66919
+    text: Əvəz et və çap et
+  examples/0/explanation:
+    src: 23fff00517cc
+    text: İlk foo→bar; yalnız stdout.
+  examples/1/title:
+    src: fe8c421e3381
+    text: Yerində
+  examples/1/output_note:
+    src: 90def4b01bc9
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Fayl yerində dəyişir; geri qaytarmaq üçün ehtiyat
+      nüsxə yoxdur.'
+  examples/1/explanation:
+    src: 4fd56b72fe31
+    text: Faylı dəyişir — ehtiyat nüsxə saxlayın.
+  examples/2/title:
+    src: dc4438a0d69c
+    text: Ehtiyat nüsxə çıxar, sonra yerində redaktə et
+  examples/2/output_note:
+    src: cf7e646794ea
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. sshd_config.bak ehtiyat nüsxəsi yaranır; diff ilə
+      müqayisə edin.'
+  examples/2/explanation:
+    src: 55a41bac4e3b
+    text: Faylı yerində redaktə edir və köhnə versiyanı sshd_config.bak kimi saxlayır.
+  examples/3/title:
+    src: 297feb299919
+    text: Sətir aralığını çap et
+  examples/3/explanation:
+    src: ff122a648747
+    text: Yalnız 10-15-ci sətirləri çap edir (-n qalanını susdurur).
+  examples/4/title:
+    src: ba93612350fe
+    text: Şərhləri və boş sətirləri çıxar
+  examples/4/explanation:
+    src: 78b72d401823
+    text: 'Yalnız aktiv parametrləri göstərmək üçün # ilə başlayan və boş sətirləri atır. Fayla toxunulmur.'
+  examples/5/title:
+    src: a779b159bf57
+    text: Tutma qrupları ilə yerdəyişmə
+  examples/5/explanation:
+    src: 61f45b70678b
+    text: 'Tutulmuş hissələri \1 \2 \3 ilə yenidən sıralayır: 2026-12-05 → 05.12.2026.'
+  examples/6/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/6/explanation:
+    src: dbfce241db7a
+    text: Faylda 'eski'-ni 'yeni' ilə əvəz edir.

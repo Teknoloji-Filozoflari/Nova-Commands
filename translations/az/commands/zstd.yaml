@@ -12,3 +12,30 @@ strings:
     src: aef588559a79
     text: Oxşar sürətdə gzip-dən daha yaxşı sıxır; Arch paketləri və bir çox ehtiyat nüsxə aləti ondan
       istifadə edir. Standart olaraq orijinal faylı saxlayır.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Aç (dekompressiya).
+  flags/1/meaning:
+    src: 13f193f7ed51
+    text: Bütün CPU nüvələrindən istifadə et.
+  flags/2/meaning:
+    src: e1def35a267e
+    text: Sıxdıqdan sonra orijinalı sil.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Sıx
+  examples/0/explanation:
+    src: 106c6139cbe7
+    text: kayit.log.zst yaradır.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Aç
+  examples/1/explanation:
+    src: efd045adcd20
+    text: .zst faylını açır.
+  examples/2/title:
+    src: 58b11739ed9b
+    text: Qovluğu arxivlə
+  examples/2/explanation:
+    src: 596c79ae7cbc
+    text: Bütün nüvələrdən istifadə edərək tar.zst arxivi yaradır.

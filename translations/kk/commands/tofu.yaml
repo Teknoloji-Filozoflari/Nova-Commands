@@ -11,3 +11,27 @@ strings:
   description:
     src: 21eda94aabad
     text: Terraform форкы. plan/apply инфрақұрылымды өзгертеді. terraform жазбасымен байланысты.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Нұсқа.
+  examples/1/title:
+    src: 89bbff13bcb6
+    text: Инициализация
+  examples/1/explanation:
+    src: 0bc53d5a3145
+    text: Backend/provider инициализациясы.
+  examples/2/title:
+    src: 30ada0d017f7
+    text: Жоспар
+  examples/2/explanation:
+    src: 9b9ac0d1a8d0
+    text: Өзгерістер жоспары.
+  examples/3/title:
+    src: d8170ef4cf79
+    text: Тексеру
+  examples/3/explanation:
+    src: d661f2d74c49
+    text: Конфигурацияны тексеру.

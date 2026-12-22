@@ -11,3 +11,24 @@ strings:
   description:
     src: 8ed7e5feae58
     text: Paketin nədən asılı olduğunu, -r ilə isə ondan nəyin asılı olduğunu ağac şəklində göstərir.
+  flags/0/meaning:
+    src: 6d00c8b421fa
+    text: 'Tərsinə: kim ondan asılıdır.'
+  flags/1/meaning:
+    src: 5d99c271344b
+    text: Dərinlik limiti.
+  flags/2/meaning:
+    src: b78f01a4e761
+    text: Təkrarsız düz siyahı.
+  examples/0/title:
+    src: f3d1bc38054d
+    text: Asılılıqlar
+  examples/0/explanation:
+    src: 236df9bf082a
+    text: git-in birbaşa asılılıqları.
+  examples/1/title:
+    src: 32abc961de1d
+    text: Kim istifadə edir?
+  examples/1/explanation:
+    src: 7a6c87fef505
+    text: openssl-i silmədən əvvəl ona ehtiyacı olan paketlərə baxın.

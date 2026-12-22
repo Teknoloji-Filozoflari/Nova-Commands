@@ -11,3 +11,27 @@ strings:
   description:
     src: a4d447a8b3c8
     text: Defolt olaraq son 10 sətir. -f əlavə edilən məlumatı izləyir.
+  flags/0/meaning:
+    src: 0c7e3f8f9e56
+    text: Son N sətir.
+  flags/1/meaning:
+    src: ab7c53ed00c5
+    text: Əlavə edilən çıxışı izlə.
+  examples/0/title:
+    src: 975659df82b6
+    text: Logu izlə
+  examples/0/explanation:
+    src: 86306fec0106
+    text: Yeni sətirləri göründükcə axınla göstərir.
+  examples/1/title:
+    src: 311be94cc2a4
+    text: Son 50 sətir
+  examples/1/explanation:
+    src: 07ffad3108a2
+    text: Faylın sonunu izləmədən bir dəfə çap edir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 55a5dd78150e
+    text: Son 20 sətri göstərir və yenilərini izləyir (tail -f kimi).

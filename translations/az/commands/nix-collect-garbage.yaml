@@ -12,3 +12,21 @@ strings:
     src: c8441bd9aea0
     text: nix-collect-garbage əlçatmaz Nix store yollarını silir. `-d` köhnə generasiyaları da silir;
       geri qaytarılması çətin olan yer boşaldır.
+  flags/0/meaning:
+    src: 35f82781ef2e
+    text: Köhnə nəsilləri də silir.
+  flags/1/meaning:
+    src: 9626de73c449
+    text: Göstərilən müddətdən köhnə olanları silir.
+  examples/0/title:
+    src: 189a98f0daac
+    text: Zibili toplamaq
+  examples/0/explanation:
+    src: 5f8aa69ff94c
+    text: Əlçatmaz store yollarını silir.
+  examples/1/title:
+    src: 5de00544ed2d
+    text: Köhnə nəsilləri silmək
+  examples/1/explanation:
+    src: 8c6aa04392e6
+    text: Köhnə nəsilləri də silir — geri qaytarma imkanları azalır.

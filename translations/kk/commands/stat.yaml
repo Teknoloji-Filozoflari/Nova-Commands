@@ -12,3 +12,21 @@ strings:
     src: 9e58efbc972c
     text: Өлшем, рұқсаттар, уақыт белгілері және файл түрі сияқты метадеректерді шығарады. macOS/BSD stat
       формат жолдары GNU `stat -c`-пен үйлесімді емес (`-f` және `-c`).
+  flags/0/meaning:
+    src: fd73856c0ec1
+    text: Арнайы пішім жолын қолдану (GNU).
+  flags/1/meaning:
+    src: 9e2c388355fb
+    text: Сілтемелерге еру.
+  examples/0/title:
+    src: dfa46ad14c48
+    text: Файл ақпараты
+  examples/0/explanation:
+    src: f07fad20f1d5
+    text: /etc/passwd метадеректерін көрсетеді.
+  examples/1/title:
+    src: 819f8c4cc3d4
+    text: Тек өлшем мен күн
+  examples/1/explanation:
+    src: 5fb0575c0133
+    text: Пішім жолы арқылы тек сіз сұраған өрістерді шығарады (GNU).

@@ -12,3 +12,21 @@ strings:
     src: 234053d41a2f
     text: Wi-Fi картасының байланыс күйін, сигнал күшін және жақын желілерді көрсетеді. Сканерлеу root
       талап етеді; күнделікті қосылу үшін nmcli оңайырақ.
+  examples/0/title:
+    src: 93fda4a0355f
+    text: Сымсыз құрылғылар
+  examples/0/explanation:
+    src: 2523e238bab1
+    text: Wi-Fi интерфейстерін тізімдейді.
+  examples/1/title:
+    src: 743a7b73b69a
+    text: Байланыс күйі
+  examples/1/explanation:
+    src: 07eee24e90c5
+    text: Қосылған желіні, сигналды және жылдамдықты (bitrate) көрсетеді.
+  examples/2/title:
+    src: 461516627f0c
+    text: Желілерді сканерлеу
+  examples/2/explanation:
+    src: 2e09c96161ea
+    text: Жақын маңдағы желілердің атауларын тізімдейді.

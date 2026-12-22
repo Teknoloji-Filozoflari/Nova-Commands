@@ -11,3 +11,25 @@ strings:
   description:
     src: fae7941c5e13
     text: Hasaby ulanyjy maglumat bazasyndan aýyrýar; -r öý katalogyny hem pozýar — yzyna gaýtarmak kyn.
+  flags/0/meaning:
+    src: c45e618ce544
+    text: Öý bukjasyny we poçta spool-yny aýyr.
+  flags/1/meaning:
+    src: 7982c0c57a77
+    text: Mejbury (howply).
+  examples/0/title:
+    src: ed3127740286
+    text: Hasaby poz
+  examples/0/explanation:
+    src: 12b792fa5ab3
+    text: Hasaby pozýar; öý bukjasy galyp biler.
+  examples/1/title:
+    src: 62376861f1df
+    text: Öý bukjasy bilen poz
+  examples/1/explanation:
+    src: e1b240c5d227
+    text: Öý bukjasyny hem aýyrýar — ýok ediji.
+  examples/1/warnings/0:
+    src: 5d42eaf781f2
+    text: '''-r'' öý bukjasyny we poçta spool-yny hem pozýar; ätiýaçlyk nusga bolmasa, maglumat ýitgisi
+      hemişelikdir.'

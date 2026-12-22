@@ -12,3 +12,33 @@ strings:
     src: 89a0867a1d0c
     text: Node ilə uyğun runtime, üstəlik `bun install` paket meneceri və `bunx` icraçısı. npm lock fayllarıyla
       işləyə bilər; rəsmi binar fayl və ya paket menecerləri ilə quraşdırılır.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 16ef12798102
+    text: Bun versiyasını çap edir.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdır
+  examples/1/explanation:
+    src: 8b568290acfb
+    text: Asılılıqları quraşdırır (lockfile varsa ona əməl edir).
+  examples/2/title:
+    src: d4db44ec87ba
+    text: Skripti işə sal
+  examples/2/explanation:
+    src: 7a061241b443
+    text: TS/JS faylını Bun ilə işə salır.
+  examples/3/title:
+    src: 3334ed5bb70a
+    text: bunx
+  examples/3/explanation:
+    src: c4f76cb78ca4
+    text: Paketi birdəfəlik işə salır (npx-ə bənzər).
+  examples/4/title:
+    src: f908f9583012
+    text: Test
+  examples/4/explanation:
+    src: 1e2f618d6b9d
+    text: Daxili test icraçısını işə salır.

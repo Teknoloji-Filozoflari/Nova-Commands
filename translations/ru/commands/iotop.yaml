@@ -12,3 +12,24 @@ strings:
     src: 9bae4b25e0d7
     text: Показывает, какие процессы активно работают с диском. Часто требует root и определённых параметров
       ядра.
+  flags/0/meaning:
+    src: 0b0285e543ca
+    text: Только процессы, выполняющие ввод-вывод.
+  flags/1/meaning:
+    src: 77be2ecb83be
+    text: Накопленный ввод-вывод.
+  flags/2/meaning:
+    src: 6221cf8e9811
+    text: Неинтерактивный / пакетный режим записи.
+  examples/0/title:
+    src: 797e201fae60
+    text: Ввод-вывод в реальном времени
+  examples/0/explanation:
+    src: 116dc8042023
+    text: Выводит процессы с активным вводом-выводом.
+  examples/1/title:
+    src: 7ff9b42b670f
+    text: Пакетный замер
+  examples/1/explanation:
+    src: f0fe66f66489
+    text: Три обновления, пакетный вывод.

@@ -11,3 +11,36 @@ strings:
   description:
     src: b3fa6d082655
     text: Boş faýllary döredýär ýa-da elýeterlilik/üýtgetme wagtlaryny täzeleýär.
+  flags/0/meaning:
+    src: 6baa1c344ec8
+    text: Hiç hili faýl döretme.
+  flags/1/meaning:
+    src: 2ead2f9cf255
+    text: Diňe giriş wagtyny üýtget.
+  flags/2/meaning:
+    src: e1fb51018cec
+    text: Diňe üýtgedilen wagtyny üýtget.
+  examples/0/title:
+    src: 036056935bbd
+    text: Boş faýl
+  examples/0/output_note:
+    src: 27aba4bd1a9d
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Faýl ýok bolsa, boş faýl döredilýär.'
+  examples/0/explanation:
+    src: c59aa01b46bd
+    text: Ýok bolsa, boş README.md döredýär.
+  examples/1/title:
+    src: f957ac743435
+    text: Faýlyň wagt belgisini täzele
+  examples/1/output_note:
+    src: 99a766b417bf
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Täze wagty ls -l bilen barlaň.'
+  examples/1/explanation:
+    src: a6eaa12c42bc
+    text: Mazmunyny üýtgetmezden üýtgedilen wagtyny häzirki wagta belleýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 0bb4268993f6
+    text: Boş faýl döredýär.

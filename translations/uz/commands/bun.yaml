@@ -12,3 +12,33 @@ strings:
     src: 89a0867a1d0c
     text: Node bilan mos runtime, shuningdek `bun install` paket menejeri va `bunx` ishga tushirgichi.
       npm lock fayllari bilan ishlay oladi; rasmiy binar fayl yoki paket menejerlari orqali oʻrnating.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 16ef12798102
+    text: Bun versiyasini chiqaradi.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: 8b568290acfb
+    text: Bogʻliqliklarni oʻrnatadi (lockfile mavjud boʻlsa, unga amal qiladi).
+  examples/2/title:
+    src: d4db44ec87ba
+    text: Skriptni ishga tushirish
+  examples/2/explanation:
+    src: 7a061241b443
+    text: TS/JS faylni Bun bilan ishga tushiradi.
+  examples/3/title:
+    src: 3334ed5bb70a
+    text: bunx bilan ishga tushirish
+  examples/3/explanation:
+    src: c4f76cb78ca4
+    text: Paketni bir martalik ishga tushiradi (npx kabi).
+  examples/4/title:
+    src: f908f9583012
+    text: Testlash
+  examples/4/explanation:
+    src: 1e2f618d6b9d
+    text: Ichki oʻrnatilgan test runner ni ishga tushiradi.

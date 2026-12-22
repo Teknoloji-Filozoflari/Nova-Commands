@@ -11,3 +11,24 @@ strings:
   description:
     src: 08e36ae31b32
     text: Fayllar və ya qovluqlar arasındakı fərqləri göstərir.
+  flags/0/meaning:
+    src: f2d3f2757c44
+    text: Unified diff formatı.
+  examples/0/title:
+    src: 9739258e161c
+    text: Unified diff
+  examples/0/explanation:
+    src: dbb058bfc77c
+    text: a ilə b-nin fərqi.
+  examples/1/title:
+    src: 7cda967b4c99
+    text: İki qovluğu müqayisə et
+  examples/1/explanation:
+    src: a4122f05b431
+    text: Sətirləri göstərmədən yalnız hansı faylların fərqləndiyini bildirir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 6b4e3501434e
+    text: İki fayl arasında fərqlənən sətirlər.

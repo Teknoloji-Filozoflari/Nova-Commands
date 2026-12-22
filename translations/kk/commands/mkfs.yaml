@@ -13,3 +13,25 @@ strings:
     text: util-linux `mkfs` `mkfs.<type>` көмекші құралдарына бағыттайды. Әдепкі түр жиі ext2; `mkfs.ext4`
       / `mkfs.xfs` / `mkfs.btrfs` тікелей шақырған жөн. Қате құрылғы барлық деректерді өшіреді. Тек қатаң
       ескертулермен қаралған (расталмаған) күйде сақталады.
+  flags/0/meaning:
+    src: c3e9fdc00a38
+    text: Файлдық жүйе түрі (мысалы, ext4, xfs, btrfs, vfat).
+  flags/1/meaning:
+    src: 0d627faee53f
+    text: Толық шығыс; бірнеше -V жазбай-ақ сынақ режимінде орындауы мүмкін.
+  examples/0/title:
+    src: b16f78f34f3c
+    text: Анықтама (қауіпсіз)
+  examples/0/explanation:
+    src: ffb45f265835
+    text: Опцияларды көрсетеді; дискіге жазбайды.
+  examples/1/title:
+    src: 98fea0b8c310
+    text: Түрі бойынша жасау (ҚАУІПТІ)
+  examples/1/explanation:
+    src: 3445fb107788
+    text: Үлгі құрылғы — нақты жолда ешқашан осы күйінде іске қоспаңыз. Алдымен бөлімді `lsblk -f` / `blkid`
+      арқылы растаңыз. Тікелей `mkfs.ext4` қолданған дұрыс.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Қате құрылғы деректерді біржола жояды; алдымен lsblk/diskutil арқылы тексеріңіз.

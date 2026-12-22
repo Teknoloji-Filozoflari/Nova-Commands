@@ -12,3 +12,24 @@ strings:
     src: c057debd708b
     text: Интерактивная оболочка по умолчанию в macOS (Catalina+). В Linux устанавливается через pacman/apt/dnf.
       Синтаксис похож на Bash, но автодополнение и настройка различаются — не смешивайте скрипты вслепую.
+  flags/0/meaning:
+    src: 8295b934a6c8
+    text: Оболочка входа.
+  flags/1/meaning:
+    src: 60cbf2a235bf
+    text: Выполнить команды из строки.
+  flags/2/meaning:
+    src: 69acbd1defd3
+    text: Принудительно интерактивный shell.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 29ccba160d2c
+    text: Установленная версия zsh.
+  examples/1/title:
+    src: 204d36c35627
+    text: Командная строка
+  examples/1/explanation:
+    src: d902512ed391
+    text: Выводит переменную с версией.

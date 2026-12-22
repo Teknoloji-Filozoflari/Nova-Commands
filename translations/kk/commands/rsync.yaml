@@ -12,3 +12,36 @@ strings:
     src: 1ad50665c1ad
     text: Жергілікті немесе қашықтағы (көбіне SSH арқылы) ағаштарды синхрондайды. Сақтық көшірмелер үшін
       кең таралған; қате жалаушалар деректерді жоюы мүмкін.
+  flags/0/meaning:
+    src: dd01e2bb3623
+    text: Архив режимі (атрибуттардың көбі).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Толық шығыс.
+  flags/2/meaning:
+    src: 7371b008a199
+    text: Тасымалдау кезінде сығу.
+  flags/3/meaning:
+    src: 88b8afe48cf1
+    text: Сынақ іске қосу (dry run).
+  flags/4/meaning:
+    src: 7681bb730d3b
+    text: Мақсатты жердегі артық файлдарды жою.
+  examples/0/title:
+    src: 9bfa8bd0cfb0
+    text: Сынақ іске қосу (dry run)
+  examples/0/explanation:
+    src: 39f30edf0535
+    text: Ештеңе жазбай не көшірілетінін көрсетеді.
+  examples/1/title:
+    src: fc70420c2ab6
+    text: Жергілікті көшіру
+  examples/1/explanation:
+    src: 6399048e4bf1
+    text: Каталог мазмұнын архив режимінде синхрондайды.
+  examples/2/title:
+    src: 926bfbdece14
+    text: SSH арқылы
+  examples/2/explanation:
+    src: 40d25d6d173d
+    text: Қашықтағы сақтық көшірме; --delete алдында dry-run жасаңыз.

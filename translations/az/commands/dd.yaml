@@ -11,3 +11,30 @@ strings:
   description:
     src: 1b713c454d02
     text: İmic yazma, sıfırlama, xam kopyalama. Səhv if/of məlumatları məhv edir — dağıdıcıdır.
+  flags/0/meaning:
+    src: 47f6312b19aa
+    text: Giriş faylı/cihazı.
+  flags/1/meaning:
+    src: da3afc7669dc
+    text: Çıxış faylı/cihazı.
+  flags/2/meaning:
+    src: eb704bd7b98b
+    text: Blok ölçüsü.
+  flags/3/meaning:
+    src: 4aea2e2e322d
+    text: Gediş göstəricisinin səviyyəsi.
+  examples/0/title:
+    src: 46e3993a478b
+    text: Gediş göstəricisi ilə fayl
+  examples/0/explanation:
+    src: 0c10b1a3c078
+    text: 10 MiB-lıq sıfır fayl; təhlükəsiz /tmp hədəfi.
+  examples/1/title:
+    src: 08d9465ba02c
+    text: ISO yaz (TƏHLÜKƏ)
+  examples/1/explanation:
+    src: 1bf9ab64a357
+    text: Səhv of= diski silir; lsblk ilə yoxlayın.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Səhv cihaz məlumatları həmişəlik məhv edir; əvvəlcə lsblk/diskutil ilə yoxlayın.

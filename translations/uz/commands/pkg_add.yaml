@@ -13,3 +13,24 @@ strings:
     text: OpenBSD pkg_add rasmiy paketlarni oʻrnatadi. FreeBSD pkg yoki NetBSD pkgin bilan bir xil emas.
       Soʻrov pkg_info, oʻchirish pkg_delete orqali — bular alohida vositalar; bu yozuv oʻrnatishga yoʻnaltirilgan.
       Faqat oʻqish misollari afzal.
+  flags/0/meaning:
+    src: c750d0934794
+    text: Sinov rejimi / koʻrsatish.
+  flags/1/meaning:
+    src: '274967598825'
+    text: Batafsil chiqish.
+  flags/2/meaning:
+    src: 345c1cfae80e
+    text: Yangilash.
+  examples/0/title:
+    src: be9c5fdf341f
+    text: Paket maʼlumoti (pkg_info)
+  examples/0/explanation:
+    src: 359a22b9396d
+    text: nginx ga mos paket nomlarini soʻraydi (oʻrnatmaydi).
+  examples/1/title:
+    src: 0f0a74bd736f
+    text: Sinov rejimida oʻrnatish
+  examples/1/explanation:
+    src: 9414fa2e28bc
+    text: Hech narsa yozmasdan nima qilinishini koʻrsatadi (muhitga bogʻliq).
