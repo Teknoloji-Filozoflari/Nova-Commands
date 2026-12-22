@@ -12,3 +12,21 @@ strings:
     src: 6c0e489cc98b
     text: Faýlyň ölçegini göni belleýär. -s 0 faýly saklap, mazmunyny boşadýar; uly log faýllaryny boşatmak
       üçin ulanylýar.
+  flags/0/meaning:
+    src: 4200643dba5c
+    text: Täze ölçeg (0, 10M, +1G…).
+  examples/0/title:
+    src: 1e89752fe08d
+    text: Log faýlyny boşat
+  examples/0/output_note:
+    src: dc5725f1ae24
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Mazmuny dikeldip bolmaýar.'
+  examples/0/explanation:
+    src: 3ff638b4dbb3
+    text: Mazmuny pozýar; faýl we onuň rugsatlary galýar.
+  examples/1/title:
+    src: 6a1827f9d6e2
+    text: Belli ölçegli faýl döret
+  examples/1/explanation:
+    src: 669bd55b8844
+    text: Häzirlikçe hakyky ýer tutmaýan 1 GB sparse faýl döredýär.

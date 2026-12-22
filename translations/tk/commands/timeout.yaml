@@ -12,3 +12,24 @@ strings:
     src: 9b05c4577c0a
     text: Buýrugy belli bir wagtdan soň saklaýar (deslapky TERM). Asylyp galýan tor/diagnostika işleri
       üçin peýdaly çäk.
+  flags/0/meaning:
+    src: dfc0d87d2da3
+    text: Wagt geçenden soň KILL hem iber.
+  flags/1/meaning:
+    src: b61081e7b944
+    text: Wagt dolanda iberiljek signal.
+  flags/2/meaning:
+    src: 0adff6a7e4c1
+    text: Signallar barada stderr-e diagnostika ýaz.
+  examples/0/title:
+    src: 78724f4a8027
+    text: 10 s ping
+  examples/0/explanation:
+    src: a4fb31908971
+    text: ping-i 10 sekuntdan soň duruzýar.
+  examples/1/title:
+    src: bb6ccb96d0d7
+    text: Yzyndan KILL
+  examples/1/explanation:
+    src: 0a9ef068f8e0
+    text: 30 s-da TERM, soňra ýene 5 s-dan soň KILL.

@@ -12,3 +12,30 @@ strings:
     src: a41e58f0f82b
     text: Store жолдарының тәуелділіктері, ағаштары және қоқыс жинау үшін классикалық Nix құралы. Заманауи
       CLI да `nix store` ішкі командаларын ұсынады.
+  flags/0/meaning:
+    src: 0d72f6f1be59
+    text: Пайдаланылмайтын жолдарды жою.
+  flags/1/meaning:
+    src: d523f06416cb
+    text: Тәуелділіктер ағашы.
+  flags/2/meaning:
+    src: ffa0a3ca637a
+    text: Тікелей сілтемелер.
+  flags/3/meaning:
+    src: ffe96526f3a2
+    text: Бірдей файлдарды қатаң сілтемемен байланыстыру.
+  flags/4/meaning:
+    src: 8cb4e158c819
+    text: Store тұтастығын тексеру.
+  examples/0/title:
+    src: 08efd260092f
+    text: Ағаш
+  examples/0/explanation:
+    src: 7e240082bd43
+    text: Store ішіндегі git тәуелділіктер ағашы.
+  examples/1/title:
+    src: 0224cb8c6858
+    text: Орын босату
+  examples/1/explanation:
+    src: 0737a486b6f7
+    text: Ешбір түбірден қолжетімсіз жолдарды жояды.

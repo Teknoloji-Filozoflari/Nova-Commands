@@ -12,3 +12,30 @@ strings:
     src: aef588559a79
     text: Shunga yaqin tezlikda gzip dan yaxshiroq siqadi; Arch paketlari va koʻplab zaxiralash vositalari
       undan foydalanadi. Standart holatda asl faylni saqlab qoladi.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Siqilgan faylni ochish.
+  flags/1/meaning:
+    src: 13f193f7ed51
+    text: Barcha CPU yadrolaridan foydalanish.
+  flags/2/meaning:
+    src: e1def35a267e
+    text: Siqishdan keyin asl faylni oʻchirish.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Siqish
+  examples/0/explanation:
+    src: 106c6139cbe7
+    text: kayit.log.zst yaratadi.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Siqilgan faylni ochish
+  examples/1/explanation:
+    src: efd045adcd20
+    text: .zst faylni ochadi.
+  examples/2/title:
+    src: 58b11739ed9b
+    text: Papkani arxivlash
+  examples/2/explanation:
+    src: 596c79ae7cbc
+    text: Barcha yadrolardan foydalanib tar.zst arxivini yaratadi.

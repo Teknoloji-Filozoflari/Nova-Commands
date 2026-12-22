@@ -11,3 +11,24 @@ strings:
   description:
     src: 8703902a8ba0
     text: Adətən sort ilə birlikdə istifadə olunur; yalnız qonşu dublikatları aşkarlayır.
+  flags/0/meaning:
+    src: ea2eec0905f9
+    text: Sətirlərin əvvəlinə say əlavə et.
+  examples/0/title:
+    src: e02356a3d07e
+    text: Unikal sətirlər
+  examples/0/explanation:
+    src: 33d586ad44bb
+    text: Sıralayır, sonra qonşu təkrarları atır.
+  examples/1/title:
+    src: c5a92a177d19
+    text: Hər birinin neçə dəfə göründüyünü say
+  examples/1/explanation:
+    src: 3dafc01c7242
+    text: Hər sətrin təkrarlarını sayır və ən çox olanı birinci qoyur.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 31616a293f74
+    text: Sıralayır və təkrar sətirləri atır.

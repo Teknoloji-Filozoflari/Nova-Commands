@@ -12,3 +12,24 @@ strings:
     src: 9bae4b25e0d7
     text: Qaysi jarayonlar disk I/O bilan band ekanini koʻrsatadi. Koʻpincha root talab qiladi; baʼzi
       yadro opsiyalari kerak.
+  flags/0/meaning:
+    src: 0b0285e543ca
+    text: Faqat I/O bajarayotgan jarayonlar.
+  flags/1/meaning:
+    src: 77be2ecb83be
+    text: Yigʻilgan I/O.
+  flags/2/meaning:
+    src: 6221cf8e9811
+    text: Interaktiv boʻlmagan / batch log yozish.
+  examples/0/title:
+    src: 797e201fae60
+    text: Jonli I/O
+  examples/0/explanation:
+    src: 116dc8042023
+    text: Faol I/O ga ega jarayonlarni roʻyxatlaydi.
+  examples/1/title:
+    src: 7ff9b42b670f
+    text: Batch namuna
+  examples/1/explanation:
+    src: f0fe66f66489
+    text: Uchta yangilanish, batch chiqishi.

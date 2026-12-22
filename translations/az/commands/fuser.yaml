@@ -12,3 +12,30 @@ strings:
     src: e05caacfaa51
     text: '''device is busy'' və ya ''address already in use'' xətası ilə qarşılaşdıqda faylı, qoşulma
       nöqtəsini və ya portu hansı prosesin tutduğunu göstərir.'
+  flags/0/meaning:
+    src: 7f6a625dd9c6
+    text: Ətraflı cədvəl.
+  flags/1/meaning:
+    src: 54fe9c247fa4
+    text: Montaj nöqtəsindəki bütün fayllar.
+  flags/2/meaning:
+    src: f98279038714
+    text: Tapılan prosesləri öldür.
+  examples/0/title:
+    src: 216a63c0d50e
+    text: Portu kim istifadə edir
+  examples/0/explanation:
+    src: 5a5ce19e017b
+    text: TCP 8080 portunu tutan prosesi göstərir.
+  examples/1/title:
+    src: 2bf0c645ff6a
+    text: Disk niyə məşğuldur
+  examples/1/explanation:
+    src: ec70a80d8bc4
+    text: Montaj nöqtəsini istifadə edən prosesləri siyahılayır.
+  examples/2/title:
+    src: c83552ed8697
+    text: Portu boşalt
+  examples/2/explanation:
+    src: 9c7ea357da50
+    text: Portu tutan prosesi öldürür.

@@ -11,3 +11,21 @@ strings:
   description:
     src: 018c1c777d27
     text: Windows ilə tez-tez paylaşılan ZIP arxivləri yaradır.
+  examples/0/title:
+    src: b388cfbc1aac
+    text: Qovluğu zip et
+  examples/0/explanation:
+    src: 66201f534415
+    text: project qovluğunu zip edir.
+  examples/1/title:
+    src: 54fdf61d6c3f
+    text: Arxivə fayl əlavə et
+  examples/1/explanation:
+    src: 98c98c5959e8
+    text: notes.txt-ni mövcud arxivə əlavə edir və ya arxivi yaradır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 9f1d055882f4
+    text: Qovluğu zip-ə sıxır.

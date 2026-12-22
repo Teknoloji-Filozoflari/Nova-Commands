@@ -12,3 +12,21 @@ strings:
     src: 39508af6a79e
     text: Vim негізіндегі заманауи редактор. Терминалда немесе GUI-де; бағдарламалық жасақтама әзірлеуде
       кең таралған.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 0b048c9489e6
+    text: Neovim нұсқасы.
+  examples/1/title:
+    src: 132d7bc05d3f
+    text: Файлды ашу
+  examples/1/explanation:
+    src: 79b10d8a2853
+    text: Файлды ашады.
+  examples/2/title:
+    src: 72a9bec9e6a8
+    text: Checkhealth
+  examples/2/explanation:
+    src: 58c9ed788e7a
+    text: Орта күйін тексеру.

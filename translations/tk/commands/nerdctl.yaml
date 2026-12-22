@@ -12,3 +12,15 @@ strings:
     src: b177f5f3b96a
     text: nerdctl containerd-de Docker-e meňzeş buýruklary hödürleýär. Docker Engine bilen şol bir daemon
       däl; Kubernetes düwünlerinde giňden ýaýran.
+  examples/0/title:
+    src: 5c873d4a43cb
+    text: Işleýänler
+  examples/0/explanation:
+    src: a54131723663
+    text: containerd arkaly işleýän konteýnerler.
+  examples/1/title:
+    src: ff300a035814
+    text: Obrazlar
+  examples/1/explanation:
+    src: ec4a9a9161cd
+    text: Ýerli obrazlaryň sanawy.

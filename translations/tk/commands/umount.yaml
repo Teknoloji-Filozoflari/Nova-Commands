@@ -11,3 +11,21 @@ strings:
   description:
     src: 9eb0c7abe924
     text: Mount edilen enjamy/katalogy aýyrýar. Meşgul faýl ulgamlary ret eder (lsof/fuser serediň).
+  flags/0/meaning:
+    src: af1f44e09575
+    text: Ýalta (lazy) montaž aýyrmak.
+  flags/1/meaning:
+    src: 2043e7ff5fff
+    text: Mejbury (seresap boluň).
+  examples/0/title:
+    src: 39b2cb3cf211
+    text: Montažy aýyr
+  examples/0/explanation:
+    src: d922b78a8972
+    text: USB mount nokadynyň montažyny aýyrýar.
+  examples/1/title:
+    src: 21090e2c0b7e
+    text: Ýalta (lazy)
+  examples/1/explanation:
+    src: 7f264747fd70
+    text: Meşgul bolsa, gijikdirip aýyrýar.

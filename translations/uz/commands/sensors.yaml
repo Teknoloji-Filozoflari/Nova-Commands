@@ -12,3 +12,21 @@ strings:
     src: 60a793149746
     text: CPU, GPU va disklardagi harorat, ventilyator va kuchlanish sensorlarini oʻqiydi. Birinchi marta
       sudo sensors-detect ni ishga tushirish kerak boʻlishi mumkin.
+  examples/0/title:
+    src: 9b79879f60ad
+    text: Haroratlarni koʻrsatish
+  examples/0/explanation:
+    src: def016369558
+    text: Barcha sensor koʻrsatkichlarini chiqaradi.
+  examples/1/title:
+    src: ea53e84a5c25
+    text: Jonli kuzatish
+  examples/1/explanation:
+    src: 9c684c816d1f
+    text: Har ikki soniyada yangilanadi.
+  examples/2/title:
+    src: 77fc4b042a3e
+    text: Sensorlarni aniqlash
+  examples/2/explanation:
+    src: 2a0a0877ee58
+    text: Chiplarni skanerlaydi va modullarni taklif qiladi; standart javoblar maʼqul.

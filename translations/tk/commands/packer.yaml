@@ -11,3 +11,27 @@ strings:
   description:
     src: 2e90c60648e7
     text: Maşyn obrazlaryny (AMI/qcow2/…) ýygnaýar. build tory we bulut giriş maglumatlaryny ulanyp biler.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Wersiýa.
+  examples/1/title:
+    src: 89bbff13bcb6
+    text: Init
+  examples/1/explanation:
+    src: 60b9f58aacc6
+    text: Plaginleri taýýarlaýar (init).
+  examples/2/title:
+    src: d8170ef4cf79
+    text: Barla
+  examples/2/explanation:
+    src: 8577e37a3ba2
+    text: Şablony barlaýar.
+  examples/3/title:
+    src: 180000da4298
+    text: Ýygna
+  examples/3/explanation:
+    src: 27819cb5108e
+    text: Obraz ýygnamak (çykdajy döredip biler).

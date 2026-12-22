@@ -11,3 +11,36 @@ strings:
   description:
     src: bb9c18ff3f24
     text: Перемещает источник в место назначения; в пределах одной файловой системы это переименование.
+  flags/0/meaning:
+    src: 4b4ed95ee655
+    text: Спрашивать перед перезаписью.
+  flags/1/meaning:
+    src: bd537692aef3
+    text: Пояснять, что выполняется.
+  flags/2/meaning:
+    src: f5d7fcc113a7
+    text: Не перезаписывать существующий файл.
+  examples/0/title:
+    src: 3aef29d4034c
+    text: Переименовать
+  examples/0/output_note:
+    src: 92f3541b8052
+    text: 'Вывода нет: при успехе команда ничего не печатает. Теперь файл называется new.txt.'
+  examples/0/explanation:
+    src: 61b0d0767572
+    text: Переименовывает old.txt в new.txt.
+  examples/1/title:
+    src: 108308afe043
+    text: Переместить в каталог
+  examples/1/output_note:
+    src: 82191e134d63
+    text: 'Вывода нет: при успехе команда ничего не печатает. Файл перемещается в Documents.'
+  examples/1/explanation:
+    src: ebaa334dba40
+    text: Перемещает файл в Documents.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 5525370804ec
+    text: Перемещает или переименовывает файл.

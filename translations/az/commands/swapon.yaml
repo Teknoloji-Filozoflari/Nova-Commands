@@ -12,3 +12,27 @@ strings:
     src: 145389e319ec
     text: Swap faylını və ya bölməsini aktivləşdirir; --show aktiv swap-ı siyahılayır. Söndürmək üçün
       swapoff istifadə edin.
+  flags/0/meaning:
+    src: 0af44017fce0
+    text: Aktiv swap sahələrini göstər.
+  flags/1/meaning:
+    src: 5fc0840db395
+    text: /etc/fstab-dakı bütün swap-ları aktivləşdir.
+  examples/0/title:
+    src: 159213a74fa2
+    text: Swap-ı göstər
+  examples/0/explanation:
+    src: d08554c3d650
+    text: Aktiv swap-ı və onun istifadəsini sıralayır.
+  examples/1/title:
+    src: a84dd7dc5093
+    text: Swap-ı aktivləşdir
+  examples/1/explanation:
+    src: dd17d05fe9dd
+    text: Swap faylını aktivləşdirir.
+  examples/2/title:
+    src: 0b9d650ac0b6
+    text: Swap-ı söndür
+  examples/2/explanation:
+    src: f8b2da78479a
+    text: Swap faylını söndürür.

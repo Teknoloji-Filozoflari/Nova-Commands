@@ -12,3 +12,54 @@ strings:
     src: 7242957c6134
     text: Docker Engine CLI. docker тобына мүшелік root-қа жақын құқық береді. Пакет атаулары дистрибутивке
       қарай өзгереді; Arch-та pacman -S docker қолданыңыз.
+  examples/0/title:
+    src: 3c58af8f8331
+    text: ps
+  examples/0/explanation:
+    src: 3b9ba00a482f
+    text: Іске қосылған контейнерлер.
+  examples/1/title:
+    src: e1979e5f5b8b
+    text: Барлық контейнерлер
+  examples/1/explanation:
+    src: f4da8fcd394c
+    text: Тоқтатылғандарын қоса контейнерлерді тізімдейді.
+  examples/2/title:
+    src: ff300a035814
+    text: Образдар
+  examples/2/explanation:
+    src: ec4a9a9161cd
+    text: Жергілікті образдар тізімі.
+  examples/3/title:
+    src: 662eba241849
+    text: Логтар
+  examples/3/explanation:
+    src: bd6ceaa3af4b
+    text: Контейнер логтарын бақылап отырады.
+  examples/4/title:
+    src: 31e412aa3427
+    text: Іске қосу
+  examples/4/explanation:
+    src: 134e8f7bafde
+    text: Уақытша Alpine shell; --rm шыққанда жояды. Образды жүктеуі мүмкін (желі).
+  examples/5/title:
+    src: 7d281fe77f6d
+    text: Тоқтату
+  examples/5/explanation:
+    src: b251cf16a538
+    text: Іске қосылған контейнерді тоқтатады.
+  flags/0/meaning:
+    src: 9a2c523811c3
+    text: Контейнерлерді тізімдеу (ішкі команда).
+  flags/1/meaning:
+    src: cccdd277c3f6
+    text: Образдарды тізімдеу (ішкі команда).
+  flags/2/meaning:
+    src: af48885e941f
+    text: Нысанның JSON мәліметтері (ішкі команда).
+  flags/3/meaning:
+    src: fb62746b1b0a
+    text: Контейнер логтары (ішкі команда).
+  flags/4/meaning:
+    src: bb071e5e7812
+    text: 'ps: тоқтатылғандарын қосу.'

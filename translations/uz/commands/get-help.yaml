@@ -13,3 +13,18 @@ strings:
     text: Get-Help cmdlet’lar va konseptual mavzular boʻyicha yordamni koʻrsatadi. Avval Update-Help kerak
       boʻlishi mumkin. man/--help bilan bir xil emas — PowerShell’ga xos. PowerShell 7+ va Windows PowerShell
       5.1 da mavjud.
+  flags/0/meaning:
+    src: f750fc121ddd
+    text: Toʻliq yordam.
+  flags/1/meaning:
+    src: ab5c329fc213
+    text: Faqat misollar.
+  flags/2/meaning:
+    src: 5cb134710bfb
+    text: Onlayn yordamni ochish.
+  examples/0/title:
+    src: 1c68ac85efc7
+    text: Misollar
+  examples/0/explanation:
+    src: c3b3fb27206f
+    text: Get-Service uchun misollarni roʻyxatlaydi.

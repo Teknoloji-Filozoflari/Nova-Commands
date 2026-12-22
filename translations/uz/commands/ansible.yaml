@@ -13,3 +13,15 @@ strings:
     text: SSH/WinRM orqali konfiguratsiyani avtomatlashtirish. Playbook’larni ishga tushirish masofaviy
       tizimlarni oʻzgartiradi — misollar versiya/inventory’ga qaratilgan. `ansible-playbook` alohida binar
       fayl boʻlishi mumkin.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: a5f277148af1
+    text: Ansible versiyasi va yoʻllari.
+  examples/1/title:
+    src: 8dd93e2df429
+    text: Inventar roʻyxati
+  examples/1/explanation:
+    src: ca3a836f5570
+    text: Sozlangan inventarni JSON koʻrinishida chiqaradi.

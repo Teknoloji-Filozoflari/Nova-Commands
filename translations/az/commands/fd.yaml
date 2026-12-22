@@ -12,3 +12,30 @@ strings:
     src: d05d7a490b79
     text: Faylları ada görə tapır; .gitignore-a riayət edir və defolt olaraq gizli faylları ötürür. Debian
       və Ubuntu-da əmrin adı fdfind-dir.
+  flags/0/meaning:
+    src: 8f33c3f11a1a
+    text: Uzantıya görə süz.
+  flags/1/meaning:
+    src: cb7c479a980e
+    text: Gizli faylları daxil et.
+  flags/2/meaning:
+    src: 16140818ce37
+    text: 'Növə görə süz (f: fayl, d: qovluq).'
+  examples/0/title:
+    src: 2517924500de
+    text: Ada görə axtar
+  examples/0/explanation:
+    src: 0a1eab292631
+    text: Adında 'rapor' olan faylları tapır.
+  examples/1/title:
+    src: b582660c3315
+    text: Uzantıya görə
+  examples/1/explanation:
+    src: f6591589508a
+    text: Belgeler altındakı bütün PDF-ləri siyahılayır.
+  examples/2/title:
+    src: fa4e98347b11
+    text: Debian/Ubuntu-da
+  examples/2/explanation:
+    src: ae65b2b4cd27
+    text: Alətin Debian adı ilə qovluqları axtarır.

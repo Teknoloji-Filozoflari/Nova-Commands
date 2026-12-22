@@ -12,3 +12,21 @@ strings:
     src: 48e7d360b174
     text: Gözləyən blok yazmalarını tamamlayır; dd-dən sonra və ya daşıyıcını çıxarmadan əvvəl geniş istifadə
       olunur.
+  examples/0/title:
+    src: e8b5691c405d
+    text: Hamısını sinxronlaşdır
+  examples/0/output_note:
+    src: 7976d8f0c90c
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Yaddaşdakı gözləyən yazılar diskə köçürülür.'
+  examples/0/explanation:
+    src: c82a42612347
+    text: Çirkli səhifələri diskə yazır.
+  examples/1/title:
+    src: 1b18d9390618
+    text: USB diski çıxarmazdan əvvəl
+  examples/1/output_note:
+    src: a21cd3640047
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Əmr bitdikdən sonra diski çıxara bilərsiniz.'
+  examples/1/explanation:
+    src: b4e99dc40d31
+    text: Gözləyən yazıları diskə köçürür, sonra diski təhlükəsiz şəkildə ayırır.

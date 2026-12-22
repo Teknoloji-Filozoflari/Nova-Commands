@@ -11,3 +11,24 @@ strings:
   description:
     src: fd85e69bcb4a
     text: Şahsyýetleri işleýän ssh-agent-e ýükleýär. Gerek bolsa ilki agenti başladyň.
+  flags/0/meaning:
+    src: b27afec2d035
+    text: Barmak yzlaryny sanawla.
+  flags/1/meaning:
+    src: 82c1258ea39f
+    text: Ähli şahsyýet açarlaryny poz.
+  flags/2/meaning:
+    src: 0abb3412cfae
+    text: Ýaşaýyş möhleti sekuntlarda.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Sanaw
+  examples/0/explanation:
+    src: 1d500b0206bc
+    text: Agentdäki açarlar; açar ýok bolsa ýalňyşlyk berýär.
+  examples/1/title:
+    src: 148c145125c2
+    text: Goş
+  examples/1/explanation:
+    src: d522b74a3406
+    text: Hususy açary agente ýükleýär (sorap biler).

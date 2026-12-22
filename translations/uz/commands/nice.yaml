@@ -12,3 +12,18 @@ strings:
     src: 7fd2e83720a3
     text: Jarayonni moslangan CPU niceness qiymati bilan ishga tushiradi. Manfiy nice odatda root talab
       qiladi.
+  flags/0/meaning:
+    src: 1366ccaf24c3
+    text: Niceness qiymatini oʻzgartirish.
+  examples/0/title:
+    src: f1028414fc05
+    text: Pastroq ustuvorlik
+  examples/0/explanation:
+    src: 1af898ffd218
+    text: Paketli (batch) ishlar uchun yumshoq ustuvorlik.
+  examples/1/title:
+    src: dac410b8f298
+    text: Yuqoriroq ustuvorlik
+  examples/1/explanation:
+    src: cf6eaf31762f
+    text: Yuqoriroq ustuvorlik (root).

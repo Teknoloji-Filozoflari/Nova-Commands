@@ -11,3 +11,21 @@ strings:
   description:
     src: 018c1c777d27
     text: Windows bilan keng almashiladigan ZIP arxivlarini yaratadi.
+  examples/0/title:
+    src: b388cfbc1aac
+    text: Papkani zip qilish
+  examples/0/explanation:
+    src: 66201f534415
+    text: project katalogini zip qiladi.
+  examples/1/title:
+    src: 54fdf61d6c3f
+    text: Arxivga fayl qoʻshish
+  examples/1/explanation:
+    src: 98c98c5959e8
+    text: notes.txtʼni mavjud arxivga qoʻshadi yoki arxivni yaratadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: 9f1d055882f4
+    text: Papkani zipʼga siqadi.

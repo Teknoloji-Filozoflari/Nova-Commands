@@ -11,3 +11,21 @@ strings:
   description:
     src: ce43a7750c92
     text: UUID, LABEL, TYPE görkezýär; fstab we şifrlenen disk sazlamalary üçin möhümdir.
+  flags/0/meaning:
+    src: 66b0e68b448e
+    text: Çykyş formaty.
+  flags/1/meaning:
+    src: 6b0c7efb2484
+    text: Görkezilen tegi görkezmek.
+  examples/0/title:
+    src: 1b889dcac37c
+    text: Hemmesi
+  examples/0/explanation:
+    src: cefb3b214371
+    text: Belli blok tegleri (hukuk gerek bolup biler).
+  examples/1/title:
+    src: ca7037bdf784
+    text: UUID
+  examples/1/explanation:
+    src: 3f634eb4228a
+    text: Bir enjamyň UUID bahasy.

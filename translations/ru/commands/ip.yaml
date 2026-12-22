@@ -12,3 +12,45 @@ strings:
     src: 9257db7655c0
     text: Семейство iproute2. Подкоманды чтения (addr/link/route) обычно не требуют root; addr add/del
       и link set опасны, а сохранение настроек зависит от дистрибутива (netplan/NetworkManager).
+  flags/0/meaning:
+    src: 77dba202375e
+    text: Объекты адресов (подкоманда).
+  flags/1/meaning:
+    src: 7c65fd61fd41
+    text: Сетевые устройства (подкоманда).
+  flags/2/meaning:
+    src: e5e6e1816ca8
+    text: Таблица маршрутизации (подкоманда).
+  flags/3/meaning:
+    src: 8331e488452d
+    text: Краткий вывод.
+  flags/4/meaning:
+    src: c0f9c1b57095
+    text: Только IPv4.
+  flags/5/meaning:
+    src: 412898b4bba1
+    text: Только IPv6.
+  examples/0/title:
+    src: b2c1fe2a977b
+    text: Адреса
+  examples/0/explanation:
+    src: adf48c0d6b5c
+    text: Краткая сводка интерфейсов/адресов.
+  examples/1/title:
+    src: f59d5272963c
+    text: Маршруты
+  examples/1/explanation:
+    src: ca0d1df93e84
+    text: Таблица маршрутизации.
+  examples/2/title:
+    src: f1e7450c092e
+    text: Link (интерфейсы)
+  examples/2/explanation:
+    src: afa254b90cff
+    text: Сетевые интерфейсы.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 4d4223cb69ff
+    text: IPv4-адреса сетевых интерфейсов.

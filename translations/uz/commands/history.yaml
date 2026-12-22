@@ -11,3 +11,21 @@ strings:
   description:
     src: d382773409f2
     text: Shell tarixini koʻrsatadi; xatti-harakati shellga bogʻliq.
+  examples/0/title:
+    src: d0778b37641b
+    text: Tarix
+  examples/0/explanation:
+    src: aea99582c611
+    text: Oxirgi 20 ta buyruq.
+  examples/1/title:
+    src: 116b16091054
+    text: Tarixingizdan qidirish
+  examples/1/explanation:
+    src: bedfaef2f5b9
+    text: Avval yozgan ssh buyruqlaringizni topadi; birini !raqam bilan qayta bajaring.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: 57e84bb45c91
+    text: Shu seansda yozilgan buyruqlar.

@@ -12,3 +12,33 @@ strings:
     src: 8216a80ae63d
     text: pgrep bilan bir xil selektorlar; mos PIDlarga signal yuboradi. Notoʻgʻri naqsh koʻplab jarayonlarni
       oʻldirishi mumkin.
+  flags/0/meaning:
+    src: 1987f2a70abd
+    text: Signal nomlarini roʻyxatlash.
+  flags/1/meaning:
+    src: d8612bca330c
+    text: Nomning aniq mosligi.
+  flags/2/meaning:
+    src: d7a29d4ede8e
+    text: Faqat shu foydalanuvchiga moslash.
+  flags/3/meaning:
+    src: 0bb6a8055748
+    text: Faqat eng yangi mos jarayon.
+  examples/0/title:
+    src: 73a070b9b8e9
+    text: TERM yuborish
+  examples/0/explanation:
+    src: cb79458d0e8e
+    text: Aynan mydaemon nomli jarayonga SIGTERM.
+  examples/1/title:
+    src: df3831e584f5
+    text: Signallar roʻyxati
+  examples/1/explanation:
+    src: 9ddac62c4252
+    text: Maʼlum signal nomlari.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: 2aadc8af2d58
+    text: notepad nomli barcha jarayonlarni toʻxtatadi.

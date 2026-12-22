@@ -11,3 +11,30 @@ strings:
   description:
     src: 1b713c454d02
     text: Запись образов, обнуление, побайтовое копирование. Ошибка в if/of уничтожает данные — опасно.
+  flags/0/meaning:
+    src: 47f6312b19aa
+    text: Входной файл/устройство.
+  flags/1/meaning:
+    src: da3afc7669dc
+    text: Выходной файл/устройство.
+  flags/2/meaning:
+    src: eb704bd7b98b
+    text: Размер блока.
+  flags/3/meaning:
+    src: 4aea2e2e322d
+    text: Уровень отображения прогресса.
+  examples/0/title:
+    src: 46e3993a478b
+    text: Файл с прогрессом
+  examples/0/explanation:
+    src: 0c10b1a3c078
+    text: Файл из нулей на 10 MiB; безопасная цель в /tmp.
+  examples/1/title:
+    src: 08d9465ba02c
+    text: Запись ISO (ОПАСНО)
+  examples/1/explanation:
+    src: 1bf9ab64a357
+    text: Ошибочный of= стирает диск; проверьте с помощью lsblk.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Неверно выбранное устройство безвозвратно уничтожает данные; сначала проверьте с помощью lsblk/diskutil.

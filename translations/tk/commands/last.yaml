@@ -12,3 +12,27 @@ strings:
     src: d3f40102ed72
     text: Geçen girişleri wtmp-den (ýa-da deňeçerinden) sanawlaýar. Şowsuz synanyşyklar üçin aýratyn lastb
       ulanylýar.
+  flags/0/meaning:
+    src: d45ab8e62acd
+    text: Näçe setir.
+  flags/1/meaning:
+    src: af54b3293f10
+    text: Host adyny soňky sütünde görkez.
+  flags/2/meaning:
+    src: 5b4f7c5efe84
+    text: IP-ni san görnüşinde görkez.
+  flags/3/meaning:
+    src: 0fbf39d7b23c
+    text: Doly giriş/çykyş wagt belgileri.
+  examples/0/title:
+    src: fa2a734208ce
+    text: Soňky 20
+  examples/0/explanation:
+    src: fb3b923a497f
+    text: Soňky 20 giriş ýazgysy.
+  examples/1/title:
+    src: 44248b3c8c17
+    text: Ulanyjy
+  examples/1/explanation:
+    src: 8011a957541e
+    text: alice-iň giriş taryhy.

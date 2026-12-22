@@ -12,3 +12,33 @@ strings:
     src: 864d061b3d02
     text: firewalld аймақтарын, қызметтерін және порттарын басқару. Тұрақты өзгерістер үшін --permanent
       және қайта жүктеу (reload) қажет.
+  flags/0/meaning:
+    src: 44a43e648b1d
+    text: firewalld іске қосылған-қосылмағаны.
+  flags/1/meaning:
+    src: 7f2df2d54d9d
+    text: Белсенді аймақ қорытындысы.
+  flags/2/meaning:
+    src: 13368e3e1599
+    text: Тұрақты конфигурация.
+  flags/3/meaning:
+    src: 1e1887f3e12a
+    text: Брандмауэр ережелерін қайта жүктеу.
+  examples/0/title:
+    src: 2f1356751d17
+    text: Күйі
+  examples/0/explanation:
+    src: 350410948f23
+    text: Белсенді болса running шығарады.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Тізім
+  examples/1/explanation:
+    src: 13b1c2dbd841
+    text: Белсенді аймақ ережелері.
+  examples/2/title:
+    src: 9c6249539b0a
+    text: Порт ашу (runtime)
+  examples/2/explanation:
+    src: ebc736594691
+    text: Тек runtime; ережелерді қайта жүктегенде немесе жүйе қайта іске қосылғанда жоғалуы мүмкін.

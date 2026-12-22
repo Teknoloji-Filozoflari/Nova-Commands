@@ -13,3 +13,33 @@ strings:
     text: Интерактивті shell және скрипт интерпретаторы. Кірістірілген командалар (cd, umask, …) bash
       ішінде орындалады; PATH арқылы табу bash бинарлық файлын табуы мүмкін, бірақ кірістірілген командаларды
       тізімдемейді.
+  flags/0/meaning:
+    src: 97c2768729ab
+    text: Login shell ретінде іске қосу.
+  flags/1/meaning:
+    src: 60cbf2a235bf
+    text: Командаларды жолдан орындау.
+  flags/2/meaning:
+    src: 0f2a9a4b1e3c
+    text: Интерактивті shell-де ~/.bashrc оқымау.
+  flags/3/meaning:
+    src: 815ba137656e
+    text: POSIX режиміне сәйкес жұмыс істеу.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 0defe26cf70a
+    text: Орнатылған bash нұсқасы.
+  examples/1/title:
+    src: 204d36c35627
+    text: Команда жолы
+  examples/1/explanation:
+    src: 5e2bfd419d15
+    text: Бір реттік bash ішінде umask мәнін символдық түрде шығарады.
+  examples/2/title:
+    src: 08ef5ecebc70
+    text: Login shell режимі
+  examples/2/explanation:
+    src: eb27fffc9254
+    text: Login shell ретінде profile файлдарын оқиды.

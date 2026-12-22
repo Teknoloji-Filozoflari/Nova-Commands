@@ -11,3 +11,15 @@ strings:
   description:
     src: 1e45e6480535
     text: Продолжает в фоне задание, приостановленное через Ctrl+Z, освобождая терминал для другой работы.
+  examples/0/title:
+    src: 7ef9af2d130e
+    text: Продолжить в фоне
+  examples/0/explanation:
+    src: 9604d844c846
+    text: Запускает в фоне последнее остановленное задание.
+  examples/1/title:
+    src: 61beab2f2fef
+    text: Конкретное задание
+  examples/1/explanation:
+    src: d3b564d6fc92
+    text: Продолжает задание 1 в фоне.

@@ -12,3 +12,30 @@ strings:
     src: 8381519bc1e7
     text: Içindäki programmalar SSH kesilse-de işlemegini dowam edýär we soňra gaýtadan birikip bilersiňiz.
       tmux has täze alternatiwadyr.
+  flags/0/meaning:
+    src: 3d6f5ffac3c5
+    text: Sessiýa at ber.
+  flags/1/meaning:
+    src: 05b7c138cd44
+    text: Sessiýa gaýtadan birik.
+  flags/2/meaning:
+    src: 757b9850b626
+    text: Sessiýalary sanawla.
+  examples/0/title:
+    src: f34a5b561eec
+    text: Atly sessiýa başlat
+  examples/0/explanation:
+    src: a18c5e04e552
+    text: yedek atly sessiýa başladýar. Ctrl+A, soňra D bilen aýrylyň.
+  examples/1/title:
+    src: 96f8b229614b
+    text: Sessiýalary sanawla
+  examples/1/explanation:
+    src: c24c2032a24b
+    text: Açyk sessiýalary görkezýär.
+  examples/2/title:
+    src: 0377a3aefa8d
+    text: Gaýtadan birik
+  examples/2/explanation:
+    src: 0cddd2607d88
+    text: yedek sessiýasyna gaýdyp gelýär.

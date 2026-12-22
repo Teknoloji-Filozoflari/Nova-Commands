@@ -12,3 +12,30 @@ strings:
     src: fe30ac4dc9a0
     text: 'Ösen nc: TCP, UDP, Unix soketleri, faýllar ýa-da terminallar ýaly iki ahyrky nokadyň arasynda
       maglumatlary geçirýär. Port ugrukdyrmak we soket barlamak üçin peýdaly.'
+  flags/0/meaning:
+    src: 5b69166e061f
+    text: Jikme-jik çykyş.
+  flags/1/meaning:
+    src: f9e62ea4510c
+    text: Debug habarlary (has köp üçin gaýtalaň).
+  flags/2/meaning:
+    src: afb8b83d37fc
+    text: 'Bir ugurly: diňe çepden saga.'
+  examples/0/title:
+    src: a924ea6e8b45
+    text: Porty ugrukdyr
+  examples/0/explanation:
+    src: c6b84feb0bc9
+    text: 8080-däki ähli birikmeleri ýerli 80-nji porta ugrukdyrýar.
+  examples/1/title:
+    src: 2e5d50af919b
+    text: Unix socket bilen gürleş
+  examples/1/explanation:
+    src: e26bb3a34155
+    text: Ýazan zadyňyzy socket-e iberýär we jogaby görkezýär.
+  examples/2/title:
+    src: abff845c043f
+    text: Serwere birik
+  examples/2/explanation:
+    src: ede56c966602
+    text: Çig TCP birikmesini açýar; HTTP soragyny elde ýazyp bilersiňiz.

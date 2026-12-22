@@ -12,3 +12,18 @@ strings:
     src: 2e6c0cac6d22
     text: Get-Content qatorlarga boʻlingan yoki xom tarkibni oʻqiydi (cat/type alias’lari). Linux cat
       va CMD type alohida yozuvlar. Katta fayllar uchun -TotalCount / -Tail’ni afzal koʻring.
+  flags/0/meaning:
+    src: 68d04dd6916e
+    text: Birinchi N qator.
+  flags/1/meaning:
+    src: 0c7e3f8f9e56
+    text: Oxirgi N qator.
+  flags/2/meaning:
+    src: dded69ba4b7e
+    text: Bitta satr sifatida oʻqish.
+  examples/0/title:
+    src: b0a2988052fe
+    text: Oxirgi qatorlar
+  examples/0/explanation:
+    src: 7c65adddac42
+    text: Faylning oxirgi 50 qatorini chiqaradi.

@@ -12,3 +12,27 @@ strings:
     src: d3f40102ed72
     text: wtmp-тен (немесе баламасынан) бұрынғы кірулерді тізімдейді. Сәтсіз әрекеттер үшін бөлек lastb
       қолданылады.
+  flags/0/meaning:
+    src: d45ab8e62acd
+    text: Қанша жол.
+  flags/1/meaning:
+    src: af54b3293f10
+    text: Хост атауын соңғы бағанда көрсету.
+  flags/2/meaning:
+    src: 5b4f7c5efe84
+    text: IP-ді сандық түрде көрсету.
+  flags/3/meaning:
+    src: 0fbf39d7b23c
+    text: Толық кіру/шығу уақыт белгілері.
+  examples/0/title:
+    src: fa2a734208ce
+    text: Соңғы 20
+  examples/0/explanation:
+    src: fb3b923a497f
+    text: Соңғы 20 кіру жазбасы.
+  examples/1/title:
+    src: 44248b3c8c17
+    text: Пайдаланушы
+  examples/1/explanation:
+    src: 8011a957541e
+    text: alice-тің кіру тарихы.

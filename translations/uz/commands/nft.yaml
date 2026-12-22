@@ -12,3 +12,24 @@ strings:
     src: 52245f20aece
     text: Zamonaviy Linux paket filtri. Notoʻgʻri flush/add masofaviy kirishni uzib qoʻyishi mumkin; avval
       roʻyxatlang va zaxira nusxa oling.
+  flags/0/meaning:
+    src: 0b06a931faa6
+    text: Qoidalarni roʻyxatlash (quyi buyruq).
+  flags/1/meaning:
+    src: f243b14b3464
+    text: Qoida identifikatorlarini (handle) koʻrsatish.
+  flags/2/meaning:
+    src: ad6c28c852ac
+    text: JSON chiqishi.
+  examples/0/title:
+    src: ba5203e5ac5c
+    text: Qoidalar toʻplamini roʻyxatlash
+  examples/0/explanation:
+    src: c9c147886769
+    text: Joriy qoidalar toʻplamini chiqaradi (faqat oʻqish).
+  examples/1/title:
+    src: 36643e07551f
+    text: Jadvallar
+  examples/1/explanation:
+    src: 56f00ab0aedd
+    text: Jadval nomlarini roʻyxatlaydi.

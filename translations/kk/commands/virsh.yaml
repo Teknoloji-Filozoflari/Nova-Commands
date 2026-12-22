@@ -12,3 +12,15 @@ strings:
     src: 3dd3aef95af8
     text: KVM/QEMU және басқа libvirt гипервизорларын басқарады. Create/destroy деструктивті болуы мүмкін;
       мысалдар list/status-қа бағытталған.
+  examples/0/title:
+    src: 862967ae0cc9
+    text: Домендерді тізімдеу
+  examples/0/explanation:
+    src: 0c54d359cc19
+    text: Барлық VM-дерді тізімдейді (libvirt қатынасы қажет).
+  examples/1/title:
+    src: c237cf5a1f4a
+    text: Түйін ақпараты
+  examples/1/explanation:
+    src: 8c178f5a73a3
+    text: Гипервизор түйінінің қысқаша мазмұны.

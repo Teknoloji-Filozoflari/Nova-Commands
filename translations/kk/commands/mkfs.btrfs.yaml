@@ -13,3 +13,28 @@ strings:
     text: btrfs-progs `mkfs.btrfs` бір немесе бірнеше құрылғыда Btrfs құрады. Қайта жазу үшін `-f` қажет.
       Көп дискілі RAID профильдерінде (`-d`/`-m`) қателесу оңай — қате құрылғылар тізімі деректерді жояды.
       Қаралған, расталмаған.
+  flags/0/meaning:
+    src: e638c820d8db
+    text: Файлдық жүйе белгісін орнату.
+  flags/1/meaning:
+    src: fe8c4b21f440
+    text: Бар файлдық жүйені мәжбүрлеп қайта жазу.
+  flags/2/meaning:
+    src: 9b780b76c3c0
+    text: Метадеректер профилі (single, raid1, …).
+  examples/0/title:
+    src: c11eee1a2c19
+    text: Нұсқа / анықтама
+  examples/0/explanation:
+    src: f34169654ea9
+    text: Опцияларды тізімдейді; құрылғыға жазбайды.
+  examples/1/title:
+    src: 8a607abb2b65
+    text: Бір құрылғылы Btrfs (ҚАУІПТІ)
+  examples/1/explanation:
+    src: 79634b9ddfc2
+    text: Үлгі. Көп құрылғылы рецепттерді ойланбай көшірмеңіз; әр мүшені lsblk арқылы тексеріңіз. `-f`
+      қайта жазу қаупін қосады.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Қате құрылғы деректерді біржола жояды; алдымен lsblk/diskutil арқылы тексеріңіз.

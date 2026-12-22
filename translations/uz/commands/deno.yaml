@@ -12,3 +12,33 @@ strings:
     src: 95b0c6d03144
     text: Ruxsat bayroqlari va oʻrnatilgan vositalar toʻplamiga ega, Node’ga muqobil runtime. npm bilan
       moslik versiyaga qarab farq qiladi.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 57655a26edbe
+    text: Deno versiyasi.
+  examples/1/title:
+    src: 3f34ef8e01c0
+    text: Ishga tushirish
+  examples/1/explanation:
+    src: 62d948098af8
+    text: Skriptni ishga tushiradi (ruxsat soʻrashi mumkin).
+  examples/2/title:
+    src: 11ea047e8955
+    text: Ruxsatlar bilan ishga tushirish
+  examples/2/explanation:
+    src: bd23f8ff5cac
+    text: Tarmoq ruxsati bilan ishga tushiradi.
+  examples/3/title:
+    src: a8f88a25bd32
+    text: Formatlash
+  examples/3/explanation:
+    src: 7de0276f5ba3
+    text: Kodni formatlaydi.
+  examples/4/title:
+    src: f908f9583012
+    text: Testlash
+  examples/4/explanation:
+    src: a543c547ae2e
+    text: Testlarni ishga tushiradi.

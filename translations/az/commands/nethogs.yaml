@@ -12,3 +12,15 @@ strings:
     src: 726a09801f5c
     text: Hər proqramın nə qədər yüklədiyini və göndərdiyini canlı göstərir; interneti nəyin yavaşlatdığını
       tapmaq üçün istifadə olunur.
+  examples/0/title:
+    src: 385eb15dad14
+    text: Proqramları izləmək
+  examples/0/explanation:
+    src: 6789fbbfa09a
+    text: Proqramları şəbəkə istifadəsinə görə sıralayır.
+  examples/1/title:
+    src: c77c818f5be2
+    text: İnterfeys seçmək
+  examples/1/explanation:
+    src: cf8c1dd52759
+    text: Yalnız Wi-Fi trafikini göstərir.

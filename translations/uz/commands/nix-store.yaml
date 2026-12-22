@@ -12,3 +12,30 @@ strings:
     src: a41e58f0f82b
     text: Store yoʻllarining bogʻliqliklari, daraxtlari va axlat yigʻish uchun klassik Nix vositasi. Zamonaviy
       CLI ham `nix store` subbuyruqlarini taklif qiladi.
+  flags/0/meaning:
+    src: 0d72f6f1be59
+    text: Ishlatilmayotgan yoʻllarni oʻchirish.
+  flags/1/meaning:
+    src: d523f06416cb
+    text: Bogʻliqliklar daraxti.
+  flags/2/meaning:
+    src: ffa0a3ca637a
+    text: Toʻgʻridan-toʻgʻri havolalar.
+  flags/3/meaning:
+    src: ffe96526f3a2
+    text: Bir xil fayllarni hard-link bilan bogʻlash.
+  flags/4/meaning:
+    src: 8cb4e158c819
+    text: Store yaxlitligini tekshirish.
+  examples/0/title:
+    src: 08efd260092f
+    text: Daraxt
+  examples/0/explanation:
+    src: 7e240082bd43
+    text: Store dagi git bogʻliqliklar daraxti.
+  examples/1/title:
+    src: 0224cb8c6858
+    text: Joy boʻshatish
+  examples/1/explanation:
+    src: 0737a486b6f7
+    text: Hech qaysi ildizdan erishib boʻlmaydigan yoʻllarni oʻchiradi.

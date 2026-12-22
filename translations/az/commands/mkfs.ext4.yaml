@@ -13,3 +13,32 @@ strings:
     text: '`mke2fs` / `mkfs.ext4` (e2fsprogs) blok cihazında ext4 yaradır və mövcud imzaları/məlumatları
       məhv edir. Səhv `/dev/...` daimi itki deməkdir. Etiket üçün `-L` istifadə edin. Qeyd nəzərdən keçirilib,
       təsdiqlənməyib; nümunələr placeholder və xəbərdarlıq yönümlüdür.'
+  flags/0/meaning:
+    src: 7da0385230f2
+    text: Fayl sistemi həcm etiketini təyin edir.
+  flags/1/meaning:
+    src: a9f162fb4fe8
+    text: Yazmadan nə ediləcəyini göstərir (sınaq rejimi).
+  flags/2/meaning:
+    src: 9fa835caf625
+    text: Versiyanı / ətraflı çıxışı çap edir.
+  examples/0/title:
+    src: f97bac8e5e77
+    text: Sınaq rejimi (demək olar ki, təhlükəsiz)
+  examples/0/explanation:
+    src: 468e982d87df
+    text: '`-n` yazmadan planı çap edir. Yenə də cihazı `lsblk -f` ilə təsdiqləyin; yer tutucunu olduğu
+      kimi işə salmayın.'
+  examples/0/warnings/0:
+    src: 0fa67cd12a9f
+    text: Səhv cihaz verilənləri birdəfəlik məhv edir; əvvəlcə lsblk/diskutil ilə yoxlayın.
+  examples/1/title:
+    src: d70a14d49401
+    text: Etiketlə yaratmaq (TƏHLÜKƏ)
+  examples/1/explanation:
+    src: 6a31ea21c745
+    text: Yer tutucu bölmə yolu. Səhv cihaz verilənləri silir; lsblk/blkid ilə təsdiqləyin, ehtiyat nüsxə
+      çıxarın, sonra şüurlu şəkildə davam edin.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Səhv cihaz verilənləri birdəfəlik məhv edir; əvvəlcə lsblk/diskutil ilə yoxlayın.

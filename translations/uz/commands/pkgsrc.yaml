@@ -13,3 +13,15 @@ strings:
     text: pkgsrc — NetBSD dan kelib chiqqan koʻchma manba paketlar daraxti (bmake orqali). Binar pkgin
       frontendi alohida. FreeBSD Ports yoki OpenBSD ports bilan bir xil emas. Destruktiv oʻrnatish misollari
       yoʻq — faqat info/search ga yoʻnaltirilgan.
+  examples/0/title:
+    src: 83054245d6a4
+    text: Daraxt mavjudligini tekshirish
+  examples/0/explanation:
+    src: 2e061348a4b8
+    text: pkgsrc ildiz katalogi mavjudligini tekshiradi.
+  examples/1/title:
+    src: e8f6bd3d17b7
+    text: Toifani roʻyxatlash
+  examples/1/explanation:
+    src: 319cbab75a38
+    text: Namuna toifaning boshini roʻyxatlaydi (daraxt boʻlmasa boʻsh).

@@ -12,3 +12,30 @@ strings:
     src: aef588559a79
     text: Meňzeş tizlikde gzip-den gowy gysýar; Arch paketleri we köp ätiýaçlyk gurallary ony ulanýar.
       Deslapky ýagdaýda asyl faýly saklaýar.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Gysylany aç.
+  flags/1/meaning:
+    src: 13f193f7ed51
+    text: Ähli CPU ýadrolaryny ulan.
+  flags/2/meaning:
+    src: e1def35a267e
+    text: Gysandan soň asyl faýly poz.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Gys
+  examples/0/explanation:
+    src: 106c6139cbe7
+    text: kayit.log.zst döredýär.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Gysylany aç
+  examples/1/explanation:
+    src: efd045adcd20
+    text: .zst faýlyny açýar.
+  examples/2/title:
+    src: 58b11739ed9b
+    text: Bukjany arhiwle
+  examples/2/explanation:
+    src: 596c79ae7cbc
+    text: Ähli ýadrolary ulanyp tar.zst arhiwini döredýär.

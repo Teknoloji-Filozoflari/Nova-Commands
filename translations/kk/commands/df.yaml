@@ -11,3 +11,24 @@ strings:
   description:
     src: e6eed67aac1c
     text: Монтаждалған файлдық жүйелердегі орын пайдалануын көрсетеді.
+  flags/0/meaning:
+    src: ff25edb46861
+    text: Адамға оқуға ыңғайлы өлшемдер.
+  examples/0/title:
+    src: 41b6e7e9599a
+    text: Қысқаша мәлімет
+  examples/0/explanation:
+    src: ac0e77727b29
+    text: Дискіні пайдалану қысқаша мәліметі.
+  examples/1/title:
+    src: 92ca0bd35fce
+    text: Бір қалтаның дискісін тексеру
+  examples/1/explanation:
+    src: 1bfa5071daf7
+    text: Тек үй қалтаңыз орналасқан файлдық жүйені көрсетеді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: 5b0505c3b45d
+    text: Әр диск бойынша пайдаланылған және бос орын.

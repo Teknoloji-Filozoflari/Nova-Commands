@@ -11,3 +11,36 @@ strings:
   description:
     src: c7f6930ed3a4
     text: Жергілікті apt кэшінен іздейді, нұсқалар мен тәуелділіктерді көрсетеді. Ештеңені өзгертпейді.
+  flags/0/meaning:
+    src: bf34af732e2a
+    text: Атаулар мен сипаттамалардан іздеу.
+  flags/1/meaning:
+    src: 2bf19c15bfde
+    text: Пакет мәліметтері.
+  flags/2/meaning:
+    src: d0aa30c2d122
+    text: Орнатылған және кандидат нұсқа, көз репозиторийі.
+  flags/3/meaning:
+    src: d1697708bcc5
+    text: Тәуелділіктер.
+  flags/4/meaning:
+    src: cfe225c2714c
+    text: Кері тәуелділіктер.
+  examples/0/title:
+    src: 41f5a75226b4
+    text: Іздеу
+  examples/0/explanation:
+    src: 9c2e41be9df8
+    text: Атауында не сипаттамасында json бар пакеттер.
+  examples/1/title:
+    src: 2932bcae8d41
+    text: Қай нұсқа?
+  examples/1/explanation:
+    src: f6e52eabcee1
+    text: Орнатылған нұсқа, кандидат нұсқа және репозиторий басымдығы.
+  examples/2/title:
+    src: f3d1bc38054d
+    text: Тәуелділіктер
+  examples/2/explanation:
+    src: e6da2112eefb
+    text: curl қажет ететін пакеттер.

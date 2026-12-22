@@ -12,3 +12,18 @@ strings:
     src: 8ea536c8bf20
     text: route.exe marşrutlaşdırma cədvəlini göstərir və ya dəyişir. route print yalnız oxuyur; add/delete
       administrator hüquqları tələb edir. Linux ip route ayrıca qeyddir.
+  flags/0/meaning:
+    src: 2434978b3763
+    text: Cədvəli çap et (alt əmr).
+  flags/1/meaning:
+    src: d8cc297f66d7
+    text: Marşrut əlavə et (admin).
+  flags/2/meaning:
+    src: 79810f8ab041
+    text: Marşrutu sil (admin).
+  examples/0/title:
+    src: a246291962a3
+    text: Cədvəli çap et
+  examples/0/explanation:
+    src: 8b5b107896d2
+    text: IPv4/IPv6 marşrutlaşdırma cədvəlini çap edir.

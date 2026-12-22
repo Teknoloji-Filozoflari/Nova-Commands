@@ -12,3 +12,39 @@ strings:
     src: 97b3074191ca
     text: Создаёт каркас Angular-проектов, запускает сервер разработки, генерирует компоненты и собирает
       проект. Обычно устанавливается через npm-пакет `@angular/cli`; системные пакеты встречаются редко.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 65f40f5e26c0
+    text: Показывает версии CLI и (внутри рабочего пространства) пакетов.
+  examples/1/title:
+    src: 8bfc9bc76018
+    text: Новое приложение
+  examples/1/explanation:
+    src: e6f25e802d28
+    text: Создаёт новое рабочее пространство Angular через интерактивный мастер (пишет на диск).
+  examples/2/title:
+    src: bfad468dd4db
+    text: Сервер разработки
+  examples/2/explanation:
+    src: eea4ce973d41
+    text: Запускает локальный сервер разработки (открывает сетевой порт).
+  examples/3/title:
+    src: 8c6b6dc6de53
+    text: Сгенерировать компонент
+  examples/3/explanation:
+    src: 9d5dcc9a4703
+    text: 'Генерирует файлы компонента (кратко: ng g c hello).'
+  examples/4/title:
+    src: 6ad2c8f394d4
+    text: Продакшен-сборка
+  examples/4/explanation:
+    src: f122b53cc398
+    text: Создаёт продакшен-бандл (вывод в dist/).
+  examples/5/title:
+    src: f908f9583012
+    text: Тесты
+  examples/5/explanation:
+    src: 5872201f977b
+    text: Запускает модульные тесты (зависит от конфигурации проекта).

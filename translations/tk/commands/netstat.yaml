@@ -12,3 +12,27 @@ strings:
     src: 057f1b5b2fd0
     text: netstat.exe birikme statistikasyny sanawlaýar. Linux netstat/ss we PowerShell Get-NetTCPConnection
       aýry ýazgylar. -b ýokary hukuklary talap edýär.
+  flags/0/meaning:
+    src: b6d9374850ab
+    text: San görnüşli salgylar/portlar, ähli baglanyşyklar.
+  flags/1/meaning:
+    src: 1581f2a8fe79
+    text: Eýesi bolan ýerine ýetiriji faýl (admin).
+  examples/0/title:
+    src: 8083fcea0f31
+    text: Diňleýän portlar
+  examples/0/explanation:
+    src: 7da809c64021
+    text: LISTENING ýagdaýyndaky soketleri süzýär (CMD).
+  examples/1/title:
+    src: 61dc8acacf03
+    text: Diňleýän portlar (Linux/macOS)
+  examples/1/explanation:
+    src: ee9713af249b
+    text: Baglanyşyga garaşýan portlary sanawlaýar. Linux-da häzirki zaman saýlawy ss.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 6b4a6d1c4224
+    text: Diňleme ýagdaýyndaky TCP portlary.

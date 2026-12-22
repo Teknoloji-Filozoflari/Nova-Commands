@@ -12,3 +12,27 @@ strings:
     src: 498b23118a6b
     text: Standart girişden gelen islendik sanawy ýazyşyňyza görä süzýär we saýlanan setiri çykarýar.
       Faýllary, taryhy ýa-da prosesleri saýlamak üçin beýleki buýruklar bilen bilelikde ulanylýar.
+  flags/0/meaning:
+    src: 1c61484ecbbc
+    text: Tab bilen birnäçe saýlamaga rugsat ber.
+  flags/1/meaning:
+    src: e9c99b93f5b2
+    text: Bir sorag bilen başla.
+  examples/0/title:
+    src: e3bfec6e9d49
+    text: Faýl saýla
+  examples/0/explanation:
+    src: af10e2de599e
+    text: Häzirki bukjadaky faýllary gözläp bolýan sanaw hökmünde açýar.
+  examples/1/title:
+    src: 2b79f66fd37d
+    text: Saýlananyny redaktorda aç
+  examples/1/explanation:
+    src: cd52bb800401
+    text: Saýlanan faýly nano-da açýar.
+  examples/2/title:
+    src: 793b33b9c71b
+    text: Öňünden syn bilen saýla
+  examples/2/explanation:
+    src: 6e05cf4ff306
+    text: Saýlanan faýlyň başyny gapdal panelde görkezýär.

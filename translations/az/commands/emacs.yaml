@@ -11,3 +11,21 @@ strings:
   description:
     src: a10c03098406
     text: Genişlənə bilən redaktor/IDE. Terminalda emacs -nw ilə; GUI ayrıdır.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 4568fa1a48ae
+    text: Emacs versiyası.
+  examples/1/title:
+    src: c30d308b4dd6
+    text: Terminal
+  examples/1/explanation:
+    src: eab8bd1f8f63
+    text: TTY rejimində açılır.
+  examples/2/title:
+    src: dc9229994400
+    text: Batch
+  examples/2/explanation:
+    src: da09af52a9ca
+    text: Batch rejimində versiyanı çap edir və çıxır.

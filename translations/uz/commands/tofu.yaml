@@ -11,3 +11,27 @@ strings:
   description:
     src: 21eda94aabad
     text: Terraform forki. plan/apply infratuzilmani oʻzgartiradi. terraform yozuvi bilan bogʻliq.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Versiya.
+  examples/1/title:
+    src: 89bbff13bcb6
+    text: Init (tayyorlash)
+  examples/1/explanation:
+    src: 0bc53d5a3145
+    text: Backend/providerʼni ishga tayyorlash (init).
+  examples/2/title:
+    src: 30ada0d017f7
+    text: Reja
+  examples/2/explanation:
+    src: 9b9ac0d1a8d0
+    text: Oʻzgarishlar rejasi.
+  examples/3/title:
+    src: d8170ef4cf79
+    text: Tekshirish
+  examples/3/explanation:
+    src: d661f2d74c49
+    text: Konfiguratsiyani tekshirish.

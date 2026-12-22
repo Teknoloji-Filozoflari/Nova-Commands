@@ -13,3 +13,28 @@ strings:
     text: util-linux `fsck` ishni `fsck.<type>`ga yoʻnaltiradi (masalan, e2fsck). Ulangan fayl tizimini
       tuzatish xavfli; `-N` faqat rejani koʻrsatadi, `-M` ulanganlarini oʻtkazib yuboradi. Notoʻgʻri tuzatishlar
       maʼlumot yoʻqotilishiga olib kelishi mumkin — xavfli. Koʻrib chiqilgan, tasdiqlanmagan.
+  flags/0/meaning:
+    src: ce84a5bbfc63
+    text: Bajarmaslik; nima qilinishini koʻrsatish.
+  flags/1/meaning:
+    src: b26ae4b35618
+    text: Ulangan fayl tizimlarini tekshirmaslik.
+  flags/2/meaning:
+    src: 89cba00f11ef
+    text: Tekshiriladigan fayl tizimi turlarini belgilash.
+  flags/3/meaning:
+    src: c9f86cde66d6
+    text: fstab da koʻrsatilgan barcha fayl tizimlarini tekshirish.
+  examples/0/title:
+    src: 1d8e33f1963f
+    text: Rejani koʻrsatish
+  examples/0/explanation:
+    src: 28959aee4a78
+    text: Tekshiruv/taʼmirlashni bajarmasdan rejani chiqaradi; qurilma namuna sifatida berilgan.
+  examples/1/title:
+    src: 4a0c57a482d7
+    text: Ulanmagan holatda tekshirish (EHTIYOT)
+  examples/1/explanation:
+    src: dcab5335aeae
+    text: Qurilma uzilganiga (unmount) ishonch hosil qiling. Avtomatik taʼmirlash flaglari (`-y` va h.k.)
+      bu yerda tushirib qoldirilgan — ularni ongli ravishda ishlatish kerak.

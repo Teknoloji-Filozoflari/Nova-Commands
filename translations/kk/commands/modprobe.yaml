@@ -11,3 +11,27 @@ strings:
   description:
     src: 3f641acac24f
     text: Драйверлер сияқты ядро модульдерін тәуелділіктерімен бірге жүктейді; -r оларды алып тастайды.
+  flags/0/meaning:
+    src: ece56757bac2
+    text: Модульді жою.
+  flags/1/meaning:
+    src: 38d79447a94d
+    text: Орындамай көрсету.
+  examples/0/title:
+    src: 51e2e23030bd
+    text: Модульді жүктеу
+  examples/0/explanation:
+    src: b0b16d1ddf85
+    text: loop модулін жүктейді.
+  examples/1/title:
+    src: 674ad63bf099
+    text: Модульді жою
+  examples/1/explanation:
+    src: 22b7bb80f4b1
+    text: PC динамигі модулін жояды.
+  examples/2/title:
+    src: 5848852eb31d
+    text: Сынақ режимі
+  examples/2/explanation:
+    src: 241770b4c20f
+    text: Жүктемей-ақ, не жүктелетінін көрсетеді.

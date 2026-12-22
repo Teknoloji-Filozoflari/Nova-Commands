@@ -12,3 +12,36 @@ strings:
     src: ed2005882422
     text: 'Üç sütün çykarýar: diňe 1-nji faýlda, diňe 2-nji faýlda we ikisinde-de bar setirler. Girişler
       ilki tertiplenmelidir.'
+  flags/0/meaning:
+    src: 9a929a492a91
+    text: Diňe 1-nji faýlda bolan setirleri gizlemek.
+  flags/1/meaning:
+    src: 2427b808a77f
+    text: Diňe 2-nji faýlda bolan setirleri gizlemek.
+  flags/2/meaning:
+    src: a4a189602a5e
+    text: Iki faýlda-da umumy bolan setirleri gizlemek.
+  examples/0/title:
+    src: 88bcb5f7b465
+    text: Umumy setirler
+  examples/0/explanation:
+    src: bf2fb8d4f502
+    text: Diňe iki faýlda-da bar bolan setirleri çap edýär.
+  examples/1/title:
+    src: b2b54f354623
+    text: Diňe birinji faýlda
+  examples/1/explanation:
+    src: 9d3eaa49cb10
+    text: a.txt-de bolup, b.txt-de ýok setirler.
+  examples/2/title:
+    src: a4fef124cd21
+    text: Tertipläp deňeşdirmek
+  examples/2/explanation:
+    src: 42bd96f97cc2
+    text: Tertiplenmedik faýllary şol bada tertipleýär, soňra deňeşdirýär (bash/zsh).
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 9f657d9866a1
+    text: Iki sanawyň tapawutlaryny we umumy setirlerini görkezýär.

@@ -11,3 +11,21 @@ strings:
   description:
     src: d84d58043470
     text: Monitorinq üçün əmri müəyyən intervalla yenidən icra edir. Yan təsirli əmrlərlə ehtiyatlı olun.
+  flags/0/meaning:
+    src: cc9edc6f3e11
+    text: Interval saniyə ilə.
+  flags/1/meaning:
+    src: b869a4bb3efa
+    text: Fərqləri vurğula.
+  examples/0/title:
+    src: bfa6fb881430
+    text: Disk
+  examples/0/explanation:
+    src: 177166a2a03a
+    text: df-i hər 2 saniyədən bir yeniləyir.
+  examples/1/title:
+    src: 066ee36f95cc
+    text: Pod-lar
+  examples/1/explanation:
+    src: 623c8b74202a
+    text: Dinlənən portların görüntüsü.

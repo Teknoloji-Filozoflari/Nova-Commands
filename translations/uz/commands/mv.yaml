@@ -11,3 +11,36 @@ strings:
   description:
     src: bb9c18ff3f24
     text: Manbani manzilga koʻchiradi; bir xil fayl tizimida bu qayta nomlash hisoblanadi.
+  flags/0/meaning:
+    src: 4b4ed95ee655
+    text: Qayta yozishdan oldin soʻrash.
+  flags/1/meaning:
+    src: bd537692aef3
+    text: Nima qilinayotganini tushuntirish.
+  flags/2/meaning:
+    src: f5d7fcc113a7
+    text: Mavjud faylni qayta yozmaslik.
+  examples/0/title:
+    src: 3aef29d4034c
+    text: Nomini oʻzgartirish
+  examples/0/output_note:
+    src: 92f3541b8052
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa hech narsa chiqarmaydi. Fayl endi new.txt deb nomlanadi.'
+  examples/0/explanation:
+    src: 61b0d0767572
+    text: old.txt nomini new.txt ga oʻzgartiradi.
+  examples/1/title:
+    src: 108308afe043
+    text: Katalogga koʻchirish
+  examples/1/output_note:
+    src: 82191e134d63
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa hech narsa chiqarmaydi. Fayl Documents ga koʻchadi.'
+  examples/1/explanation:
+    src: ebaa334dba40
+    text: Faylni Documents ichiga koʻchiradi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: 5525370804ec
+    text: Faylni koʻchiradi yoki nomini oʻzgartiradi.

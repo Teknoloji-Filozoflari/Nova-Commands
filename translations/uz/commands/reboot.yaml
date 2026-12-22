@@ -12,3 +12,21 @@ strings:
     src: 51ba3024a7df
     text: Mashinani darhol qayta ishga tushiradi. Masofaviy serverda avval ishlayotgan vazifalar va SSH
       orqali kirish haqida oʻylab koʻring.
+  examples/0/title:
+    src: c0e25167ab34
+    text: Qayta yuklash
+  examples/0/explanation:
+    src: 81bee1afc586
+    text: Darhol qayta yuklaydi.
+  examples/1/title:
+    src: 58e4ba80e587
+    text: systemd bilan
+  examples/1/explanation:
+    src: 07e6b543f86e
+    text: Xuddi shuni systemctl orqali bajaradi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: a7f9eff6bfb3
+    text: Windows ni qayta ishga tushiradi.

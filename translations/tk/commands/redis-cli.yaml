@@ -11,3 +11,15 @@ strings:
   description:
     src: 3eabba138ee6
     text: Redis serwerine buýruklary iberýär. AUTH mysallaryna hiç haçan hakyky gizlin maglumatlary goýmaň.
+  examples/0/title:
+    src: ba1788a437ee
+    text: Ping
+  examples/0/explanation:
+    src: dd62ae4277fe
+    text: Ýerli Redis-e PING iberýär (işleýän bolsa PONG).
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Maglumat
+  examples/1/explanation:
+    src: 1c9419810622
+    text: Serweriň INFO bölümi (birikme gerek).

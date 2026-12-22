@@ -12,3 +12,18 @@ strings:
     src: 8a1a0734dce9
     text: Get-ChildItem fayl/papkalarni roʻyxatlaydi; dir/ls — PowerShell alias’lari. CMD dir va Linux
       ls alohida yozuvlar — bayroqlar 1:1 mos emas. Yashirin/tizim elementlari uchun -Force’dan foydalaning.
+  flags/0/meaning:
+    src: d19b5080727c
+    text: Ichki elementlarga rekursiv kirish.
+  flags/1/meaning:
+    src: 741ff241aca9
+    text: Yashirin elementlarni qoʻshish.
+  flags/2/meaning:
+    src: 606e8793a7f1
+    text: Provayder filtri.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Roʻyxat
+  examples/0/explanation:
+    src: 30a96ea19aa3
+    text: Yoʻl ostidagi mos exe fayllarni roʻyxatlaydi.

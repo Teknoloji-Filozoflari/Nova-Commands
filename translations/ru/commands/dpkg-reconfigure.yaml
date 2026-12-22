@@ -12,3 +12,21 @@ strings:
     src: 0fd5967ca570
     text: 'Заново открывает вопросы debconf, заданные при установке: используется для часового пояса,
       локали, клавиатуры и подобных настроек.'
+  flags/0/meaning:
+    src: 933aac9cc2e2
+    text: Показать все вопросы (низкий приоритет).
+  flags/1/meaning:
+    src: dd5159f11055
+    text: Использовать значения по умолчанию без вопросов.
+  examples/0/title:
+    src: 2d6bb2974bbe
+    text: Часовой пояс
+  examples/0/explanation:
+    src: bfe07c6fc4b0
+    text: Спрашивает регион и город, задаёт часовой пояс.
+  examples/1/title:
+    src: 226fc8aa5b90
+    text: Локали
+  examples/1/explanation:
+    src: 9e101198c5b5
+    text: Генерирует локали и спрашивает локаль по умолчанию.

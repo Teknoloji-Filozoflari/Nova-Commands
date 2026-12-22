@@ -12,3 +12,21 @@ strings:
     src: 65e00e5da9be
     text: 'Обратная cat: выводит, начиная с последней строки. Удобно, чтобы сначала увидеть самые новые
       записи лога.'
+  examples/0/title:
+    src: 292b478db5f9
+    text: Вывод в обратном порядке
+  examples/0/explanation:
+    src: c9cb4259f473
+    text: Последняя строка выводится первой.
+  examples/1/title:
+    src: dd82149e28f4
+    text: Перевернуть вывод
+  examples/1/explanation:
+    src: 16015756bfee
+    text: Показывает последние команды сверху.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: d0c6b3226048
+    text: Читает строки в массив и переворачивает его.

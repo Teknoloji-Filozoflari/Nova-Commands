@@ -13,3 +13,28 @@ strings:
     text: '`mkfs.fat` из dosfstools (часто тот же бинарный файл, что и `mkfs.vfat`) создаёт FAT12/16/32
       — обычный выбор для USB, ESP и SD-карт. Неверное устройство уничтожает данные. `-n` задаёт метку,
       `-F` выбирает размер FAT. Reviewed, не verified.'
+  flags/0/meaning:
+    src: '293939377882'
+    text: Имя / метка тома (до 11 символов).
+  flags/1/meaning:
+    src: 5fa0a08a6e6a
+    text: Размер FAT (12, 16 или 32).
+  flags/2/meaning:
+    src: 57808271aba0
+    text: Подробный вывод выполнения.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Справка
+  examples/0/explanation:
+    src: ffb45f265835
+    text: Показывает параметры; на диск не пишет.
+  examples/1/title:
+    src: 9be3db20209d
+    text: FAT32 с меткой (ОПАСНО)
+  examples/1/explanation:
+    src: 52e8e2cddd9b
+    text: Заглушка — перепроверьте через lsblk, особенно пути USB/ESP. Ошибки с выбором диска часты при
+      совместной установке Windows/EFI.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Неверное устройство безвозвратно уничтожит данные; сначала проверьте через lsblk/diskutil.

@@ -12,3 +12,9 @@ strings:
     src: eb6ad29c30ab
     text: bcdedit yükləmə qeydlərini göstərir/dəyişir. Səhv düzəlişlər sistemi yüklənməz edə bilər. Administrator
       hüququ tələb olunur; bu qeyd yalnız göstərmə nümunəsi verir.
+  examples/0/title:
+    src: 2574ee18a1df
+    text: BCD xülasəsi
+  examples/0/explanation:
+    src: 16d50e87bfdd
+    text: Yükləmə qeydlərini siyahılayır (yazmır).

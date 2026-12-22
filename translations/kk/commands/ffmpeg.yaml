@@ -12,3 +12,27 @@ strings:
     src: ffd48e7b31c6
     text: Аудио/бейне түрлендіру және талдау. Ойын/медиа конвейерлерінде жиі қолданылады; pygame сияқты
       кітапханалар CLI емес — runtime/pip арқылы орнатыңыз.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 94aaae123543
+    text: Нұсқа/құрастыру конфигурациясы.
+  examples/1/title:
+    src: ee5753729173
+    text: Анықтама
+  examples/1/explanation:
+    src: 487b731d5d19
+    text: Қысқа анықтама.
+  examples/2/title:
+    src: 7c615327ac23
+    text: Түрлендіру
+  examples/2/explanation:
+    src: e2b9d1675492
+    text: Қайта кодтайды.
+  examples/3/title:
+    src: e47c3f1adbb6
+    text: Аудионы шығарып алу
+  examples/3/explanation:
+    src: 9575b79cd897
+    text: Аудионы бөліп алады (demux).

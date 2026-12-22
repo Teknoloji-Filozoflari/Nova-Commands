@@ -13,3 +13,21 @@ strings:
     text: Get-Process ishlayotgan jarayonlarni obyektlar sifatida qaytaradi. Linux ps alias’i emas — alohida
       yozuv. Maqsadi Windows’dagi Task Manager / tasklist’ga oʻxshash. PowerShell 7+ va Windows PowerShell
       5.1.
+  flags/0/meaning:
+    src: 4cb900218023
+    text: Jarayon nomi.
+  flags/1/meaning:
+    src: cacf44570838
+    text: Jarayon ID si.
+  examples/0/title:
+    src: d4e177d28945
+    text: Nom boʻyicha
+  examples/0/explanation:
+    src: 983b5ff1be06
+    text: explorer jarayonlarini roʻyxatlaydi.
+  examples/1/title:
+    src: 231a8b3b56da
+    text: CPU boʻyicha saralash
+  examples/1/explanation:
+    src: 1c9f87282c7d
+    text: CPU boʻyicha eng yuqori 10 ta jarayon.

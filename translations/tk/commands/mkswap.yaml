@@ -12,3 +12,15 @@ strings:
     src: ca213907de95
     text: Faýly ýa-da bölümi swap hökmünde formatlaýar. Ony bölümde ulanmak onuň maglumatlaryny pozýar;
       adatça swap faýly ýeterlik.
+  examples/0/title:
+    src: 2eed05a3bda6
+    text: Swap faýlyny döret
+  examples/0/explanation:
+    src: c02a8d58324c
+    text: 2 GB swap faýlyny taýýarlaýar.
+  examples/1/title:
+    src: 47b8660708d5
+    text: Ony işjeňleşdir
+  examples/1/explanation:
+    src: 5a490fb7c26b
+    text: Taýýarlanan swap faýlyny ulanyp başlaýar.

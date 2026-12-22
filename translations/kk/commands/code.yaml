@@ -13,3 +13,39 @@ strings:
     text: 'Редакторды файлдарда/қалталарда ашады, diff жасайды, кеңейтулерді тізімдейді/орнатады. Shell
       командасы PATH-қа VS Code “Shell Command: Install ''code''” арқылы қосылады. Linux-та Code - OSS
       (`code`) Microsoft құрастырылымынан өзгеше болуы мүмкін.'
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 3dd9ad09830f
+    text: VS Code нұсқасы туралы ақпаратты шығарады.
+  examples/1/title:
+    src: a02f84a1936a
+    text: Қалтаны ашу
+  examples/1/explanation:
+    src: 6ac7410b6f6a
+    text: Ағымдағы каталогты редакторда ашады.
+  examples/2/title:
+    src: 132d7bc05d3f
+    text: Файлды ашу
+  examples/2/explanation:
+    src: fd6d0b3dc710
+    text: Көрсетілген файлды ашады.
+  examples/3/title:
+    src: b8a3637e1df4
+    text: Айырма
+  examples/3/explanation:
+    src: ce65ef92f194
+    text: Екі файлды қатар қойып салыстырады.
+  examples/4/title:
+    src: b26f93722e34
+    text: Кеңейтімдер тізімі
+  examples/4/explanation:
+    src: aefbc52be7b7
+    text: Орнатылған кеңейтімдердің id-лерін тізімдейді.
+  examples/5/title:
+    src: a185a8b15a63
+    text: Кеңейтім орнату
+  examples/5/explanation:
+    src: 8db4007769ee
+    text: Кеңейтімді marketplace-тен орнатады (желі).

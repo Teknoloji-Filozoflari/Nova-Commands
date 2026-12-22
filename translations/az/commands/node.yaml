@@ -12,3 +12,33 @@ strings:
     src: 89762b296a79
     text: JavaScript/TypeScript alətlər zənciri üçün runtime. Skriptləri işə salır, REPL açır və versiya/flag-ları
       bildirir. Layihə paketləri npm/yarn/pnpm/bun vasitəsilə gəlir; sistem paketi çox vaxt nodejs adlanır.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 78847d531600
+    text: Quraşdırılmış Node versiyasını çap edir.
+  examples/1/title:
+    src: 676fd882b602
+    text: Bir sətirlik ifadəni icra etmək
+  examples/1/explanation:
+    src: 3507b8893c07
+    text: Qısa JS ifadəsini işə salır.
+  examples/2/title:
+    src: 13fd3a590444
+    text: Skripti işə salmaq
+  examples/2/explanation:
+    src: 8cc4bee09a3b
+    text: Lokal app.js faylını işə salır.
+  examples/3/title:
+    src: af262ce63793
+    text: Sintaksis yoxlaması
+  examples/3/explanation:
+    src: 8229122b62b4
+    text: Skriptin sintaksisini icra etmədən yoxlayır.
+  examples/4/title:
+    src: 25f0e837af9a
+    text: REPL
+  examples/4/explanation:
+    src: 96d07d620d7d
+    text: İnteraktiv Node shell-i açır (.exit və ya Ctrl-D ilə çıxılır).

@@ -12,3 +12,9 @@ strings:
     src: 9cf8126dfd9c
     text: jexec запускает команду или shell внутри выбранного jail. Это не docker exec. Неверный id jail
       может навредить; сначала проверьте через jls. Примеры ограничены справкой и идентификацией.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Справка
+  examples/0/explanation:
+    src: c2bc41467fb9
+    text: Пытается вывести краткую справку по использованию (без выбора jail).

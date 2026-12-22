@@ -12,3 +12,27 @@ strings:
     src: d9a23e62235b
     text: Hansı prosesin hansını başlatdığını ağac şəklində göstərir; xidmətin törəmə proseslərini anlamaq
       üçün əlverişlidir.
+  flags/0/meaning:
+    src: 5e49359481fa
+    text: PID-ləri göstər.
+  flags/1/meaning:
+    src: bf4b93d8600a
+    text: İstifadəçi dəyişikliklərini göstər.
+  examples/0/title:
+    src: a496b89ebeb8
+    text: Bütün ağac
+  examples/0/explanation:
+    src: d30fe3979fb1
+    text: Bütün proses ağacını çəkir.
+  examples/1/title:
+    src: c1a1b0aa1657
+    text: PID-lərlə
+  examples/1/explanation:
+    src: 8711e8cde439
+    text: sshd-ni və onun alt proseslərini PID-lərlə göstərir.
+  examples/2/title:
+    src: 217fb2269210
+    text: İstifadəçinin prosesləri
+  examples/2/explanation:
+    src: ad64b26f25f2
+    text: Yalnız sizin proseslərinizi göstərir.

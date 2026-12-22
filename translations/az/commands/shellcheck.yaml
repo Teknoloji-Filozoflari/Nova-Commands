@@ -12,3 +12,27 @@ strings:
     src: 05987cf45bc0
     text: bash/sh skriptlərini icra etmədən təhlil edir və dırnaqsız dəyişənlər və ya səhv şərtlər kimi
       yayğın səhvləri izah edir.
+  flags/0/meaning:
+    src: 98c81333bc13
+    text: Shell dialekti (sh, bash, dash, ksh).
+  flags/1/meaning:
+    src: 5205a9332d4d
+    text: Bu xəbərdarlıq kodlarını keç.
+  examples/0/title:
+    src: d67c9116e252
+    text: Skripti yoxla
+  examples/0/explanation:
+    src: 7889e68c598a
+    text: Problemləri sətir nömrələri və SC kodları ilə siyahılayır.
+  examples/1/title:
+    src: 8a95fe9981fe
+    text: sh kimi yoxla
+  examples/1/explanation:
+    src: a7c3f809460d
+    text: POSIX sh uyğunluğunu yoxlayır.
+  examples/2/title:
+    src: 2beccaf9db83
+    text: Bütün skriptlər
+  examples/2/explanation:
+    src: b7cb66db553f
+    text: Qovluqdakı hər skripti yoxlayır.

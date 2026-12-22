@@ -12,3 +12,21 @@ strings:
     src: c8441bd9aea0
     text: nix-collect-garbage удаляет недостижимые пути хранилища Nix. `-d` удаляет и старые поколения;
       освобождённое место трудно вернуть обратно.
+  flags/0/meaning:
+    src: 35f82781ef2e
+    text: Также удалить старые поколения.
+  flags/1/meaning:
+    src: 9626de73c449
+    text: Удалить старше заданного срока.
+  examples/0/title:
+    src: 189a98f0daac
+    text: Сборка мусора
+  examples/0/explanation:
+    src: 5f8aa69ff94c
+    text: Удаляет недостижимые пути в хранилище.
+  examples/1/title:
+    src: 5de00544ed2d
+    text: Удалить старые поколения
+  examples/1/explanation:
+    src: 8c6aa04392e6
+    text: Также удаляет старые поколения — меньше возможностей для отката.

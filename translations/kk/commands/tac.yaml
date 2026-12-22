@@ -12,3 +12,21 @@ strings:
     src: 65e00e5da9be
     text: 'cat-тың керісінше нұсқасы: соңғы жолдан бастап шығарады. Ең жаңа лог жазбаларын бірінші көру
       үшін ыңғайлы.'
+  examples/0/title:
+    src: 292b478db5f9
+    text: Кері ретпен шығару
+  examples/0/explanation:
+    src: c9cb4259f473
+    text: Соңғы жол бірінші шығады.
+  examples/1/title:
+    src: dd82149e28f4
+    text: Шығысты кері аудару
+  examples/1/explanation:
+    src: 16015756bfee
+    text: Ең соңғы командаларды жоғарыда көрсетеді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: d0c6b3226048
+    text: Жолдарды массивке оқып, оны кері аударады.

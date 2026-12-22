@@ -12,3 +12,39 @@ strings:
     src: f7e54fc5d540
     text: Buyruqlarni belgilangan vaqtlarda avtomatik bajarish uchun cron jadvalingizni tahrirlaydi (har
       kuni soat 03:00 da, har 5 daqiqada…).
+  flags/0/meaning:
+    src: 1dbdd8980ea4
+    text: Joriy jadvalni koʻrsatish.
+  flags/1/meaning:
+    src: 502d474a0f08
+    text: Jadvalni muharriringizda tahrirlash.
+  flags/2/meaning:
+    src: c24b2baf7d85
+    text: Butun jadvalni oʻchirish.
+  flags/3/meaning:
+    src: ca0c655a5084
+    text: Boshqa foydalanuvchining jadvali (root kerak).
+  examples/0/title:
+    src: ff67b0046917
+    text: Vazifalar roʻyxati
+  examples/0/explanation:
+    src: 356daa8cf267
+    text: Rejalashtirilgan vazifalaringizni koʻrsatadi.
+  examples/1/title:
+    src: d1eafab5cd07
+    text: Vazifa qoʻshish
+  examples/1/explanation:
+    src: 27143d964a65
+    text: Muharrir ochiladi; masalan, `0 3 * * * ~/yedek.sh` qatori har kecha soat 03:00 da ishga tushadi.
+  examples/2/title:
+    src: 24e3f26f7762
+    text: Jadvalning zaxira nusxasini olish
+  examples/2/explanation:
+    src: 8ee2cf070e2f
+    text: -r ni ishlatishdan oldin yaxshi odat.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/3/explanation:
+    src: 642c93fc4cd2
+    text: Rejalashtirilgan vazifalarni roʻyxatlaydi (crontab -l kabi).

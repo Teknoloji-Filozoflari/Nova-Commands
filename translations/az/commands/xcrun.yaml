@@ -12,3 +12,9 @@ strings:
     src: c23ad8146795
     text: xcrun seçilmiş Developer qovluğundakı alətləri tapır və ya işə salır (məs. xcrun simctl). xcode-select
       ilə birlikdə istifadə olunur.
+  examples/0/title:
+    src: 640757fc5e81
+    text: clang yolunu tap
+  examples/0/explanation:
+    src: 847b5a7f94bb
+    text: Aktiv toolchain-dən clang yolunu çap edir.

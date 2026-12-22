@@ -12,3 +12,30 @@ strings:
     src: ad73779d26e1
     text: /tmp ostida nomi toʻqnashmaydigan vaqtinchalik fayl yaratadi va uning nomini chiqaradi. Skriptlarda
       /tmp nomini qoʻlda oʻylab topishdan xavfsizroq.
+  flags/0/meaning:
+    src: f585b302cc3a
+    text: Fayl oʻrniga katalog yaratish.
+  examples/0/title:
+    src: 980430b8b71d
+    text: Vaqtinchalik fayl
+  examples/0/explanation:
+    src: 2ae965dddc6f
+    text: Vaqtinchalik fayl yaratadi va uning yoʻlini chiqaradi.
+  examples/1/title:
+    src: 04eaf27644f2
+    text: Vaqtinchalik katalog
+  examples/1/explanation:
+    src: 8f8f78c9dec2
+    text: Vaqtinchalik katalog yaratadi.
+  examples/2/title:
+    src: 7aca6a596558
+    text: Skriptda foydalanish
+  examples/2/explanation:
+    src: 46fbdd5eeb73
+    text: Vaqtinchalik fayl yaratadi va skript tugaganda uni oʻchiradi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/3/explanation:
+    src: c2cecc9dbe3b
+    text: Vaqtinchalik fayl yaratadi.

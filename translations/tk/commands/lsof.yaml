@@ -12,3 +12,27 @@ strings:
     src: 4a2edf796a33
     text: Haýsy prosesiň faýllary/portlary saklaýandygyny görkezýär; meşgul birikdirmeler we port gapma-garşylyklary
       üçin zerur.
+  flags/0/meaning:
+    src: c70a9b281e7d
+    text: Internet faýllary/soketleri.
+  flags/1/meaning:
+    src: b63e5844ea13
+    text: PID boýunça süz.
+  flags/2/meaning:
+    src: dda666525a95
+    text: Host adyny çözme.
+  flags/3/meaning:
+    src: af39b41635e3
+    text: Port adyny çözme.
+  examples/0/title:
+    src: 1ce9b7c3422f
+    text: Port 22
+  examples/0/explanation:
+    src: bb98a3edf8f3
+    text: 22-ni diňleýän proses.
+  examples/1/title:
+    src: 3f41aca3434c
+    text: Bukjany kim ulanýar
+  examples/1/explanation:
+    src: 24e9c2f80491
+    text: Band mount diagnostikasy (haýal bolup biler).

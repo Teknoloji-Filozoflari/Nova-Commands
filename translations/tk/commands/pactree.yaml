@@ -11,3 +11,24 @@ strings:
   description:
     src: 8ed7e5feae58
     text: Paketiň nämä baglydygyny ýa-da -r bilen oňa nämäniň baglydygyny agaç görnüşinde görkezýär.
+  flags/0/meaning:
+    src: 6d00c8b421fa
+    text: 'Ters: oňa kim bagly.'
+  flags/1/meaning:
+    src: 5d99c271344b
+    text: Çuňluk çägi.
+  flags/2/meaning:
+    src: b78f01a4e761
+    text: Gaýtalanmaýan tekiz sanaw.
+  examples/0/title:
+    src: f3d1bc38054d
+    text: Baglylyklar
+  examples/0/explanation:
+    src: 236df9bf082a
+    text: git-iň göni baglylyklary.
+  examples/1/title:
+    src: 32abc961de1d
+    text: Ony kim ulanýar?
+  examples/1/explanation:
+    src: 7a6c87fef505
+    text: openssl-i aýyrmazdan öň oňa mätäç paketleri görüň.

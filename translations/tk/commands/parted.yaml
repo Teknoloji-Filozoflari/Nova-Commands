@@ -13,3 +13,28 @@ strings:
     text: GPT/MBR bölümlerini döredýär, pozýar we ölçegini üýtgedýär. `parted -l` okamaga gönükdirilen;
       `mklabel` / `mkpart` / `rm` maglumatlary ýok edýär. Skript tertibi (`-s`) soraglary geçýär — aýratyn
       howply. Gözden geçirildi, tassyklanmady.
+  flags/0/meaning:
+    src: 9a07599d4bff
+    text: Ähli blok enjamlarynda bölüm düzülişini sanawla (okamak).
+  flags/1/meaning:
+    src: fef8403c8afa
+    text: Hiç haçan sorama; skript rejesi (tassyklama ýok — howply).
+  flags/2/meaning:
+    src: 0468c6731ac3
+    text: Kömegi görkez.
+  examples/0/title:
+    src: ecacbf5935d2
+    text: Bölümleri sanawla
+  examples/0/explanation:
+    src: 963789c91608
+    text: Okamaga gönükdirilen gysgaça mazmun; tablisalary üýtgetmeýär.
+  examples/1/title:
+    src: 2362e5b5e2dc
+    text: Interaktiw (HOWP)
+  examples/1/explanation:
+    src: 6fbcc979ff74
+    text: Ýer tutujy disk. Nädogry enjam bölüm tablisasyny weýran edýär. Ilki `parted -l` / `lsblk` bilen
+      tassyklaň. Bu mysal skriptli pozuş buýruklaryny bermeýär.
+  examples/1/warnings/0:
+    src: dc0cc506ae98
+    text: Nädogry enjam bölüm tablisasyny weýran edýär; ilki `parted -l` / `lsblk` bilen tassyklaň.

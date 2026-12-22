@@ -12,3 +12,9 @@ strings:
     src: 05d64b1ad6f5
     text: Restart-Service xidmətin vəziyyətini/xassələrini SCM vasitəsilə dəyişir. systemctl ləqəbi deyil.
       Qısa fasiləyə səbəb olur. Administrator (UAC) tələb edir.
+  examples/0/title:
+    src: '216874580964'
+    text: Təhlükəsiz nümunə (adı dəyişin)
+  examples/0/explanation:
+    src: fc7ad7051760
+    text: -WhatIf ilə təsiri simulyasiya edir; real dəyişiklik etmir.

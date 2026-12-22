@@ -12,3 +12,21 @@ strings:
     src: 18e75f7f1f54
     text: Skriptlərdə addımlar arasında fasilə əlavə edir. Defolt olaraq saniyə; m, h və d şəkilçiləri
       işləyir.
+  examples/0/title:
+    src: 73e372f818f7
+    text: 5 saniyə gözlə
+  examples/0/explanation:
+    src: 7b52be124817
+    text: 5 saniyə gözləyir.
+  examples/1/title:
+    src: dd7cd27c2d93
+    text: Gözlə, sonra işə sal
+  examples/1/explanation:
+    src: bcc358e98ec7
+    text: 10 dəqiqə sonra bildiriş göstərir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 7b52be124817
+    text: 5 saniyə gözləyir.

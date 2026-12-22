@@ -13,3 +13,51 @@ strings:
     text: Zypper openSUSE Leap/Tumbleweed və SLES-də yüksək səviyyəli RPM paket meneceridir. Gündəlik
       quraşdırma/yeniləmə üçün ondan istifadə edin; aşağı səviyyəli sorğular üçün rpm faydalı olaraq qalır.
       Tumbleweed-də distribusiya yeniləmələri `dup` ilə edilir — Leap-in `update` yolu ilə qarışdırmayın.
+  flags/0/meaning:
+    src: ce67d7c08525
+    text: Repozitoriya indekslərini yenilə.
+  flags/1/meaning:
+    src: 18bc5d8bc239
+    text: Paketləri quraşdır (alt əmr).
+  flags/2/meaning:
+    src: 80f578f4cc1a
+    text: Paketləri patch et/yenilə (Leap).
+  flags/3/meaning:
+    src: 6a1bc4ad25a6
+    text: Distribution yeniləməsi (Tumbleweed).
+  flags/4/meaning:
+    src: e075628a0891
+    text: Repozitoriyalarda axtar.
+  flags/5/meaning:
+    src: e532aec02c2f
+    text: Paketləri sil.
+  examples/0/title:
+    src: 20bfc60484e1
+    text: Repozitoriyaları yenilə
+  examples/0/explanation:
+    src: 2fa380e91b56
+    text: Repozitoriya metadata-sını yeniləyir.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdır
+  examples/1/explanation:
+    src: bc62113ab4e4
+    text: curl paketini quraşdırır.
+  examples/2/title:
+    src: 0fc6f492b365
+    text: Leap yeniləməsi
+  examples/2/explanation:
+    src: 9f92590ae5cd
+    text: Leap-də paket yeniləmələri (dup deyil).
+  examples/3/title:
+    src: 3a59f2a8db62
+    text: Tumbleweed dup (distribution yeniləməsi)
+  examples/3/explanation:
+    src: 7836a21ae1c5
+    text: Tumbleweed distribution yeniləməsi — ehtiyatla istifadə edin.
+  examples/4/title:
+    src: c7f3499a06ac
+    text: Axtar
+  examples/4/explanation:
+    src: 1e164117cc8e
+    text: Repozitoriyalarda ripgrep-i axtarır.

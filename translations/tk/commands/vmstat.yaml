@@ -11,3 +11,15 @@ strings:
   description:
     src: f771386da8a6
     text: Ulgamyň ýagdaýyny procs, memory, swap, io we cpu sütünleri arkaly jemleýär.
+  examples/0/title:
+    src: 57ee38bdf450
+    text: Pursatlyk görnüş
+  examples/0/explanation:
+    src: 4e5aa6c47869
+    text: Bir setirlik gysgaça maglumat (birinji setir ortaça bahalar).
+  examples/1/title:
+    src: c85c8aa7c672
+    text: 2 s aralyk
+  examples/1/explanation:
+    src: 38300cfbc9fb
+    text: Her 2 s-da 5 nusga.

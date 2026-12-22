@@ -12,3 +12,51 @@ strings:
     src: 65fcd1028ddd
     text: Sertifikat barlagy, daýjestler, açar döretmek we TLS müşderi synaglary. Nädogry ulanylan enc
       maglumatlaryňyza girişi ýapyp biler.
+  flags/0/meaning:
+    src: 5a7854ad440b
+    text: OpenSSL wersiýasy (kiçi buýruk).
+  flags/1/meaning:
+    src: c1b4a04744d7
+    text: Sertifikat amallary (kiçi buýruk).
+  flags/2/meaning:
+    src: b3cf59adb4c2
+    text: Digest / HMAC (kiçi buýruk).
+  flags/3/meaning:
+    src: efdbe537c1cd
+    text: TLS klient synagy (kiçi buýruk).
+  flags/4/meaning:
+    src: 491d5532b0c5
+    text: 'x509: sertifikatyň kodlanan görnüşini çykarma.'
+  flags/5/meaning:
+    src: ffb1f789cc2e
+    text: 'x509: notBefore/notAfter çap et.'
+  flags/6/meaning:
+    src: 5b79dbdc39f3
+    text: 's_client: host:port.'
+  flags/7/meaning:
+    src: 6c4e206e95d2
+    text: 's_client: SNI ady.'
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: d95cdf2a57a4
+    text: Gurnalan OpenSSL wersiýasy.
+  examples/1/title:
+    src: d48b98460b53
+    text: Sertifikaty görkez
+  examples/1/explanation:
+    src: dc8c56e81ee0
+    text: PEM sertifikatyndan subýekt we seneler.
+  examples/2/title:
+    src: 079bbb9c6d90
+    text: SHA-256
+  examples/2/explanation:
+    src: 45feb3659c84
+    text: Faýlyň digest-i.
+  examples/3/title:
+    src: 3a1377b097e9
+    text: TLS handshake barlagy
+  examples/3/explanation:
+    src: fcddd804092b
+    text: Uzakdaky TLS zynjyryny görkezýär (tor). Sertifikat zynjyryna + Verify return code-a garaşyň.

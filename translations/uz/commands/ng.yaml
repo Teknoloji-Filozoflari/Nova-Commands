@@ -12,3 +12,39 @@ strings:
     src: 97b3074191ca
     text: Angular loyihalari karkasini yaratadi, dev serverni ishga tushiradi, komponentlar generatsiya
       qiladi va yigʻadi. Odatda `@angular/cli` npm paketi orqali oʻrnatiladi; tizim paketlari kam uchraydi.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 65f40f5e26c0
+    text: CLI va (workspace ichida) paket versiyalarini koʻrsatadi.
+  examples/1/title:
+    src: 8bfc9bc76018
+    text: Yangi ilova
+  examples/1/explanation:
+    src: e6f25e802d28
+    text: Interaktiv sehrgar orqali yangi Angular workspace yaratadi (diskka yozadi).
+  examples/2/title:
+    src: bfad468dd4db
+    text: Ishlab chiqish serveri
+  examples/2/explanation:
+    src: eea4ce973d41
+    text: Mahalliy ishlab chiqish serverini ishga tushiradi (tarmoq portini ochadi).
+  examples/3/title:
+    src: 8c6b6dc6de53
+    text: Komponent yaratish
+  examples/3/explanation:
+    src: 9d5dcc9a4703
+    text: 'Komponent fayllarini yaratadi (qisqa shakli: ng g c hello).'
+  examples/4/title:
+    src: 6ad2c8f394d4
+    text: Production yigʻish
+  examples/4/explanation:
+    src: f122b53cc398
+    text: Production toʻplamini (bundle) yaratadi (dist/ chiqishi).
+  examples/5/title:
+    src: f908f9583012
+    text: Testlash
+  examples/5/explanation:
+    src: 5872201f977b
+    text: Unit testlarni ishga tushiradi (loyiha sozlamalariga bogʻliq).

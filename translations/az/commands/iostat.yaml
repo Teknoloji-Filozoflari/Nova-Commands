@@ -11,3 +11,24 @@ strings:
   description:
     src: c0100efbba94
     text: sysstat paketindəndir; hər cihaz üzrə oxuma/yazma və CPU istifadəsi xülasələri.
+  flags/0/meaning:
+    src: 7e2233f6ce81
+    text: Genişləndirilmiş cihaz statistikası.
+  flags/1/meaning:
+    src: 2b1a6f0f588d
+    text: Yalnız cihaz istifadəsi.
+  flags/2/meaning:
+    src: 5d93cc0c3f06
+    text: Açılışdan bəri ilk hesabatı buraxma.
+  examples/0/title:
+    src: 4de9dd34581f
+    text: I/O anlıq görüntüsü
+  examples/0/explanation:
+    src: 43a23a253d3d
+    text: 1 s aralıqla üç nümunə; genişləndirilmiş statistika.
+  examples/1/title:
+    src: 578857ea460c
+    text: Cihazlar
+  examples/1/explanation:
+    src: a8d777b9cd46
+    text: Disk cihazlarının xülasəsi.

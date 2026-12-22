@@ -12,3 +12,30 @@ strings:
     src: 1f5fef7f352c
     text: Перечисляет маршрутизаторы на пути, увеличивая TTL. Используется для поиска задержек и обрывов
       маршрута.
+  flags/0/meaning:
+    src: 1b6f754bc7cd
+    text: Не разрешать адреса.
+  flags/1/meaning:
+    src: 7c9ca27e4bad
+    text: Использовать ICMP ECHO.
+  flags/2/meaning:
+    src: 60bf8b3f968b
+    text: Максимальный TTL (число хопов).
+  examples/0/title:
+    src: 9a363f40836d
+    text: Трассировка маршрута
+  examples/0/explanation:
+    src: fb37c0de528e
+    text: Показывает хопы; некоторые сети фильтруют пробные пакеты.
+  examples/1/title:
+    src: bd86b7be25cd
+    text: Числовой вывод
+  examples/1/explanation:
+    src: 652c3b0064c6
+    text: IP-хопы без DNS.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 3631b5292297
+    text: Выводит маршрутизаторы, через которые проходят пакеты.

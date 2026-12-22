@@ -13,3 +13,21 @@ strings:
     text: ipconfig.exe — классический инструмент IP-конфигурации Windows, вызываемый из cmd.exe и PowerShell.
       Get-NetIPConfiguration в PowerShell и ip в Linux — отдельные записи; флаги не эквивалентны. /release
       и /renew влияют на DHCP.
+  flags/0/meaning:
+    src: 52975896c55e
+    text: Подробная конфигурация.
+  flags/1/meaning:
+    src: 0cc65486b83c
+    text: Очистить кэш DNS-резолвера.
+  flags/2/meaning:
+    src: 06d658bc025a
+    text: Освободить адрес DHCP (побочный эффект).
+  flags/3/meaning:
+    src: 47c6b5a06772
+    text: Обновить аренду DHCP (побочный эффект).
+  examples/0/title:
+    src: 6ff4d9fde1e1
+    text: Подробные сведения
+  examples/0/explanation:
+    src: 97febfa97512
+    text: Выводит подробные сведения IP/DNS для всех интерфейсов.

@@ -12,3 +12,21 @@ strings:
     src: 6c0e489cc98b
     text: Faylın ölçüsünü birbaşa təyin edir. -s 0 məzmunu boşaldır, lakin faylı saxlayır; böyük log fayllarını
       boşaltmaq üçün istifadə olunur.
+  flags/0/meaning:
+    src: 4200643dba5c
+    text: Yeni ölçü (0, 10M, +1G…).
+  examples/0/title:
+    src: 1e89752fe08d
+    text: Log faylını boşalt
+  examples/0/output_note:
+    src: dc5725f1ae24
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Məzmun bərpa edilə bilməz.'
+  examples/0/explanation:
+    src: 3ff638b4dbb3
+    text: Məzmunu silir; fayl və onun icazələri qalır.
+  examples/1/title:
+    src: 6a1827f9d6e2
+    text: Ölçülü fayl yarat
+  examples/1/explanation:
+    src: 669bd55b8844
+    text: Hələ real yer tutmayan 1 GB-lıq seyrək (sparse) fayl yaradır.

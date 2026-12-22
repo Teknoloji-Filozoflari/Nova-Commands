@@ -11,3 +11,21 @@ strings:
   description:
     src: a10c03098406
     text: Кеңейтілетін редактор/IDE. Терминалда emacs -nw арқылы; GUI бөлек.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 4568fa1a48ae
+    text: Emacs нұсқасы.
+  examples/1/title:
+    src: c30d308b4dd6
+    text: Терминал
+  examples/1/explanation:
+    src: eab8bd1f8f63
+    text: TTY режимінде ашады.
+  examples/2/title:
+    src: dc9229994400
+    text: Batch
+  examples/2/explanation:
+    src: da09af52a9ca
+    text: Нұсқаны batch режимінде шығарып, жұмысын аяқтайды.

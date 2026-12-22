@@ -12,3 +12,30 @@ strings:
     src: 1b713c454d02
     text: Obraz ýazmak, nollar bilen doldurmak, çig göçürme. Nädogry if/of maglumatlary ýok edýär — weýran
       ediji.
+  flags/0/meaning:
+    src: 47f6312b19aa
+    text: Giriş faýly/enjamy.
+  flags/1/meaning:
+    src: da3afc7669dc
+    text: Çykyş faýly/enjamy.
+  flags/2/meaning:
+    src: eb704bd7b98b
+    text: Blok ölçegi.
+  flags/3/meaning:
+    src: 4aea2e2e322d
+    text: Progres derejesi.
+  examples/0/title:
+    src: 46e3993a478b
+    text: Progres bilen faýl
+  examples/0/explanation:
+    src: 0c10b1a3c078
+    text: 10 MiB nol faýl; howpsuz /tmp maksady.
+  examples/1/title:
+    src: 08d9465ba02c
+    text: ISO ýazmak (HOWPLY)
+  examples/1/explanation:
+    src: 1bf9ab64a357
+    text: Nädogry of= diski doly pozýar; lsblk bilen barlaň.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Nädogry enjam maglumatlary hemişelik ýok edýär; ilki lsblk/diskutil bilen barlaň.

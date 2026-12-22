@@ -11,3 +11,33 @@ strings:
   description:
     src: dbad58fe4c0a
     text: Зависимости, venv и публикация через pyproject.toml. Обычно устанавливается через pipx.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 4c340a8bf9a5
+    text: Версия Poetry.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: 1f33b9d221d4
+    text: Устанавливает из lock-файла.
+  examples/2/title:
+    src: be66b9b6bf87
+    text: Добавить
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Добавляет зависимость.
+  examples/3/title:
+    src: 3f34ef8e01c0
+    text: Запуск
+  examples/3/explanation:
+    src: 5133c083fd0f
+    text: Запускает внутри venv.
+  examples/4/title:
+    src: 80b075330298
+    text: Оболочка (shell)
+  examples/4/explanation:
+    src: 8d5d43e1b06b
+    text: Shell в venv (зависит от плагина/версии).

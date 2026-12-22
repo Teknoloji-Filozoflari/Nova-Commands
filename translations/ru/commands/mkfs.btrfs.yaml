@@ -13,3 +13,28 @@ strings:
     text: '`mkfs.btrfs` из btrfs-progs создаёт Btrfs на одном или нескольких устройствах. Для перезаписи
       нужен `-f`. В многодисковых профилях RAID (`-d`/`-m`) легко ошибиться — неверный список устройств
       уничтожает данные. Reviewed, не verified.'
+  flags/0/meaning:
+    src: e638c820d8db
+    text: Задать метку файловой системы.
+  flags/1/meaning:
+    src: fe8c4b21f440
+    text: Принудительно перезаписать существующую файловую систему.
+  flags/2/meaning:
+    src: 9b780b76c3c0
+    text: Профиль метаданных (single, raid1, …).
+  examples/0/title:
+    src: c11eee1a2c19
+    text: Версия / справка
+  examples/0/explanation:
+    src: f34169654ea9
+    text: Выводит параметры; на устройство не пишет.
+  examples/1/title:
+    src: 8a607abb2b65
+    text: Btrfs на одном устройстве (ОПАСНО)
+  examples/1/explanation:
+    src: 79634b9ddfc2
+    text: Заглушка. Не копируйте вслепую рецепты для нескольких устройств; проверьте каждое устройство
+      через lsblk. `-f` добавляет риск перезаписи.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Неверное устройство безвозвратно уничтожит данные; сначала проверьте через lsblk/diskutil.

@@ -11,3 +11,25 @@ strings:
   description:
     src: 7936f12c97b8
     text: CPU/ýat ulanylyşyny interaktiw täzeleýär. Çykmak üçin q basyň.
+  examples/0/title:
+    src: 580d3e86eb4c
+    text: Gözegçilik et
+  examples/0/output_note:
+    src: 0481e0a7d5dc
+    text: Janly doly ekranly tablisa açýar; çykmak üçin q basyň.
+  examples/0/explanation:
+    src: 415b4403a65e
+    text: Janly prosess görnüşini açýar.
+  examples/1/title:
+    src: 718cead5827f
+    text: Bir gezeklik pursatlyk görnüş
+  examples/1/explanation:
+    src: 48b4b3afbc46
+    text: Janly ekranyň ýerine bir gezek çykarýar, şeýlelikde ony ýatda saklap ýa-da pipe arkaly geçirip
+      bilersiňiz.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 4a2d2866c6ba
+    text: Bir gezeklik top görnüşi; janly görnüş üçin Task Manager-i ulanyň.

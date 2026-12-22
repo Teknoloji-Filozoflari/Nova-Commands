@@ -12,3 +12,30 @@ strings:
     src: 610d63846fac
     text: nixos-rebuild deklarativ NixOS tizim konfiguratsiyasini boot/switch/test orqali yigʻadi va qoʻllaydi.
       U faqat NixOS xostlarida asosiy tizim vositasi hisoblanadi.
+  flags/0/meaning:
+    src: 3655ff0d9097
+    text: Hozir qoʻllash va yuklash yozuvlarini yangilash.
+  flags/1/meaning:
+    src: a6b3f8ae16ae
+    text: Keyingi yuklashga tayyorlash.
+  flags/2/meaning:
+    src: d2d8bd1a694c
+    text: Vaqtinchalik qoʻllash (doimiy yuklash yozuvisiz).
+  flags/3/meaning:
+    src: 49e29462f996
+    text: Faqat yigʻish.
+  flags/4/meaning:
+    src: 2d6cf34f53fd
+    text: Flake asosidagi konfiguratsiya.
+  examples/0/title:
+    src: f1fca831ff18
+    text: Almashtirish (switch)
+  examples/0/explanation:
+    src: 4144f6000006
+    text: Konfiguratsiyani qoʻllaydi — ishlayotgan tizimga taʼsir qiladi.
+  examples/1/title:
+    src: a4a8cb35354b
+    text: Flake orqali almashtirish
+  examples/1/explanation:
+    src: 06065b7bd821
+    text: Tizimni flake chiqishidan qoʻllaydi.

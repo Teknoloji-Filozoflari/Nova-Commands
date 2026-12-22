@@ -13,3 +13,51 @@ strings:
     text: GNU Guix — Nix’dan ilhomlangan, ammo GNU ekotizimiga asoslangan deklarativ paket menejeri. Foydalanuvchi
       profillari (`guix package` / `guix install`), `guix shell`, `guix pull`, `guix time-machine` va
       Guix System uchun `guix system` bitta CLI’dan foydalanadi.
+  flags/0/meaning:
+    src: d8b850a79c3f
+    text: Foydalanuvchi profiliga oʻrnatish.
+  flags/1/meaning:
+    src: a6a0060203ec
+    text: Profildan olib tashlash.
+  flags/2/meaning:
+    src: 37761771b4dc
+    text: Paketlarni qidirish.
+  flags/3/meaning:
+    src: 52aeb01377ae
+    text: Vaqtinchalik muhit.
+  flags/4/meaning:
+    src: 67a3a1436dc1
+    text: Kanallarni yangilash.
+  flags/5/meaning:
+    src: ac6bd366e961
+    text: Guix System amallari.
+  flags/6/meaning:
+    src: 13af5305913e
+    text: Kanalning oʻtgan holatiga qaytish.
+  flags/7/meaning:
+    src: d0e18c67065f
+    text: Klassik profil boshqaruvi.
+  examples/0/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/0/explanation:
+    src: 4f3197b1ae2b
+    text: curl ni foydalanuvchi profiliga qoʻshadi.
+  examples/1/title:
+    src: c7f3499a06ac
+    text: Qidirish
+  examples/1/explanation:
+    src: 77c2cf28824a
+    text: Paketlarni qidiradi.
+  examples/2/title:
+    src: 5ea7fa07b1e5
+    text: Shell muhiti
+  examples/2/explanation:
+    src: ec335a83d7e4
+    text: Vaqtinchalik muhitni ochadi.
+  examples/3/title:
+    src: 8643bd2848d2
+    text: Kanallarni tortish (pull)
+  examples/3/explanation:
+    src: 6025c81af43c
+    text: Guix kanallarini yangilaydi.

@@ -13,3 +13,21 @@ strings:
     text: Get-Process возвращает запущенные процессы в виде объектов. Это не псевдоним ps из Linux — отдельная
       запись. По назначению похож на Диспетчер задач / tasklist в Windows. PowerShell 7+ и Windows PowerShell
       5.1.
+  flags/0/meaning:
+    src: 4cb900218023
+    text: Имя процесса.
+  flags/1/meaning:
+    src: cacf44570838
+    text: Идентификатор процесса.
+  examples/0/title:
+    src: d4e177d28945
+    text: По имени
+  examples/0/explanation:
+    src: 983b5ff1be06
+    text: Выводит процессы explorer.
+  examples/1/title:
+    src: 231a8b3b56da
+    text: Сортировка по CPU
+  examples/1/explanation:
+    src: 1c9f87282c7d
+    text: 10 процессов с наибольшей загрузкой CPU.

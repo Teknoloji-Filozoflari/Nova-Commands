@@ -12,3 +12,27 @@ strings:
     src: b2c86000b05d
     text: Açyk çeşmeli oýun hereketlendirijisi. Headless eksport/skript üçin CLI; redaktoryň GUI-y aýratyn.
       Unity bu ýerde goşulmady — resmi Unity Editor CLI gurşawa/ygtyýarnama bagly.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 3c12119addb8
+    text: Godot wersiýasy.
+  examples/1/title:
+    src: ee5753729173
+    text: Kömek
+  examples/1/explanation:
+    src: db1e7406285e
+    text: CLI gysgaça maglumaty.
+  examples/2/title:
+    src: cf4ccc7e99d9
+    text: Headless skript
+  examples/2/explanation:
+    src: aa1700c600de
+    text: Skript işledýär.
+  examples/3/title:
+    src: 04c1818a9c04
+    text: Eksport
+  examples/3/explanation:
+    src: 442c6603c742
+    text: Release eksporty (preset gerek).

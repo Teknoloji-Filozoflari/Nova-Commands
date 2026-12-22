@@ -11,3 +11,30 @@ strings:
   description:
     src: c0b21db1c392
     text: systemd-resolved arkaly DNS-i barlamak we dolandyrmak, şol sanda her baglanyşyk üçin sazlamalar.
+  flags/0/meaning:
+    src: 98d37a0466f4
+    text: Çözüjiniň ýagdaýy (kiçi buýruk).
+  flags/1/meaning:
+    src: 5551e961efb6
+    text: DNS sorag (kiçi buýruk).
+  flags/2/meaning:
+    src: 09279bfdaaa2
+    text: Link boýunça DNS serwerleri (kiçi buýruk).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Ýagdaý
+  examples/0/explanation:
+    src: 81a0fc9e71ca
+    text: Çözüjiniň we her link boýunça DNS-iň gysgaça beýany.
+  examples/1/title:
+    src: 6d82f203a0c4
+    text: Sorag
+  examples/1/explanation:
+    src: 1733be66caef
+    text: systemd-resolved arkaly çözýär.
+  examples/2/title:
+    src: 42e43415e92c
+    text: Keşi arassala
+  examples/2/explanation:
+    src: 6d4e44b6a953
+    text: DNS keşlerini arassalaýar.

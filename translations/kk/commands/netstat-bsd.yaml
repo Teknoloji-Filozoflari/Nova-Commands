@@ -12,3 +12,27 @@ strings:
     src: 56287a305be6
     text: 'BSD netstat сокет/маршруттау статистикасын көрсетеді. Windows netstat жазбасы (id: netstat)
       бөлек — бұл жазба BSD отбасына арналған. Linux ss — заманауи балама. -an / -r тек оқуға арналған.'
+  flags/0/meaning:
+    src: '136827837596'
+    text: Барлық сокеттер.
+  flags/1/meaning:
+    src: 02725afcc1ab
+    text: Сандық адрестер/порттар.
+  flags/2/meaning:
+    src: ca0d1df93e84
+    text: Маршруттау кестесі.
+  flags/3/meaning:
+    src: 71284bf368c2
+    text: Статистика.
+  examples/0/title:
+    src: 669b39cb718b
+    text: Тыңдап тұрған сокеттер
+  examples/0/explanation:
+    src: c40502a70637
+    text: Сокет кестесінің басын шығарады.
+  examples/1/title:
+    src: 068e80a07d88
+    text: Маршруттау кестесі
+  examples/1/explanation:
+    src: ea729163e21d
+    text: Маршруттау кестесін сандық түрде көрсетеді.

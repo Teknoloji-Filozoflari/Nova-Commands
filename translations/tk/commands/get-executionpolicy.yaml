@@ -14,3 +14,12 @@ strings:
       ony üýtgedýär we administrator hukugyny talap edip biler / Group Policy tarapyndan ýatyrylyp biler
       — bu ýazgy okamaga gönükdirilen. PowerShell 7+ bilen Windows PowerShell 5.1 arasynda gerimler tapawutlanyp
       biler (CurrentUser vs MachinePolicy).
+  flags/0/meaning:
+    src: da120adfdd9f
+    text: Ähli gerimleri (scope) sanawla.
+  examples/0/title:
+    src: cdfaedbea533
+    text: Syýasatlary sanawla
+  examples/0/explanation:
+    src: 73b56e2e609c
+    text: ExecutionPolicy bahalaryny gerim (scope) boýunça görkezýär.

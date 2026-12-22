@@ -11,3 +11,24 @@ strings:
   description:
     src: 7fb82dcefaaa
     text: Fedora/RHEL отбасылары үшін пакет менеджері; орнатады, жаңартады және репозиторийлерді сұрайды.
+  flags/0/meaning:
+    src: 00318ea80928
+    text: Орнату (ішкі команда).
+  flags/1/meaning:
+    src: 3ac3dff45d19
+    text: Жаңарту (ішкі команда).
+  flags/2/meaning:
+    src: a41838cafb1f
+    text: Іздеу (ішкі команда).
+  examples/0/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/0/explanation:
+    src: e171a24a734a
+    text: curl орнатады.
+  examples/1/title:
+    src: c2e82b4a469a
+    text: Жаңарту
+  examples/1/explanation:
+    src: 75a3ed508f0e
+    text: Жүйе пакеттерін жаңартады.

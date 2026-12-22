@@ -12,3 +12,30 @@ strings:
     src: a41e58f0f82b
     text: Store yollarının asılılıqları, ağacları və zibil toplanması üçün klassik Nix aləti. Müasir CLI
       da `nix store` alt əmrlərini təklif edir.
+  flags/0/meaning:
+    src: 0d72f6f1be59
+    text: İstifadə olunmayan yolları silir.
+  flags/1/meaning:
+    src: d523f06416cb
+    text: Asılılıq ağacı.
+  flags/2/meaning:
+    src: ffa0a3ca637a
+    text: Birbaşa istinadlar.
+  flags/3/meaning:
+    src: ffe96526f3a2
+    text: Eyni faylları sərt keçidlə (hard link) birləşdirir.
+  flags/4/meaning:
+    src: 8cb4e158c819
+    text: Store bütövlüyünü yoxlayır.
+  examples/0/title:
+    src: 08efd260092f
+    text: Ağac
+  examples/0/explanation:
+    src: 7e240082bd43
+    text: git-in store-dakı asılılıq ağacı.
+  examples/1/title:
+    src: 0224cb8c6858
+    text: Yer boşaltmaq
+  examples/1/explanation:
+    src: 0737a486b6f7
+    text: Heç bir kökdən əlçatan olmayan yolları silir.

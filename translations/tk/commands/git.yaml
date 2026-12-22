@@ -12,3 +12,51 @@ strings:
     src: 40df72b6f0ff
     text: Paýlanan wersiýa gözegçiligi. Kiçi buýruklaryň (status, log, clone, diff, add, commit, push,
       pull) öz gollanmalary bar. force-push we reset --hard işi ýok edip biler.
+  flags/0/meaning:
+    src: 91dac857d857
+    text: Wersiýa maglumaty.
+  flags/1/meaning:
+    src: 84d7b8da678e
+    text: Başga bir bukjada başlanan ýaly işlet.
+  flags/2/meaning:
+    src: 9ee2763c66f7
+    text: Iş agajynyň ýagdaýy (subbuýruk).
+  flags/3/meaning:
+    src: 5b75d0b51960
+    text: Commit taryhy (subbuýruk).
+  flags/4/meaning:
+    src: b6becf9f65a1
+    text: Repozitoriýany klonla (subbuýruk).
+  flags/5/meaning:
+    src: 6ec07d7bba81
+    text: Üýtgeşmeleri görkez (subbuýruk).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Ýagdaý
+  examples/0/explanation:
+    src: 75e8ce5d1634
+    text: Yzarlanýan/yzarlanmaýan üýtgeşmeler.
+  examples/1/title:
+    src: ba0024a8ce79
+    text: Bir setirli log
+  examples/1/explanation:
+    src: b7c312cb2519
+    text: Soňky 10 commit-iň gysgaça maglumaty.
+  examples/2/title:
+    src: b8a3637e1df4
+    text: Diff
+  examples/2/explanation:
+    src: 10ea64341751
+    text: Stage edilmedik tapawutlar.
+  examples/3/title:
+    src: 0c9d1310f12f
+    text: Klonla
+  examples/3/explanation:
+    src: f50b57847ddf
+    text: Repozitoriýany täze bukja klonlaýar (tor).
+  examples/4/title:
+    src: 106f5920adb6
+    text: Şahalary sanawla
+  examples/4/explanation:
+    src: 16561d04d920
+    text: Yzarlama maglumaty bilen ýerli şahalar.

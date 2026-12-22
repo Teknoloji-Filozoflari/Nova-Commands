@@ -12,3 +12,9 @@ strings:
     src: 4749b9220e88
     text: pmset yuxu, hibernasiya və enerji profillərini idarə edir. Yazma əməliyyatları sudo tələb edir;
       səhv parametrlər noutbuk batareyasına və serverin əlçatanlığına təsir edir.
+  examples/0/title:
+    src: 7709983b8093
+    text: Enerji parametrlərini göstər
+  examples/0/explanation:
+    src: 183c4165fc47
+    text: Cari enerji idarəetməsi parametrlərini çap edir.

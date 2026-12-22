@@ -12,3 +12,15 @@ strings:
     src: c4bf3a2e6c04
     text: Выводит строку краткого описания из страницы руководства; быстрый способ узнать, что делает
       команда.
+  examples/0/title:
+    src: ff9282bdd886
+    text: Что делает команда
+  examples/0/explanation:
+    src: d3eddbca267b
+    text: Выводит краткое описание tar.
+  examples/1/title:
+    src: 873556cb8b09
+    text: Несколько команд
+  examples/1/explanation:
+    src: ee5d15182e07
+    text: Выводит по одной строке для каждой.

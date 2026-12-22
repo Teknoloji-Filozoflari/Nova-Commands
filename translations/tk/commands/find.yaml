@@ -12,3 +12,52 @@ strings:
     src: a9aeb179b2f4
     text: Faýllary ady, görnüşi, wagty we başgalar boýunça tapýar; hereketleri işledip biler. macOS/BSD
       find GNU findutils-den tapawutlanýar (meselem, -printf ýok; -exec tamamlanyşyny barlaň).
+  flags/0/meaning:
+    src: 397366476ca9
+    text: Esasy at (basename) nusgasyna gabat gelýär.
+  flags/1/meaning:
+    src: afa7a8d6d002
+    text: 'Görnüş: f faýl, d bukja.'
+  flags/2/meaning:
+    src: 4f89e6730753
+    text: Gabat gelen faýllary poz (seresap boluň).
+  examples/0/title:
+    src: 95fa5a22a1a7
+    text: Ady boýunça gözle
+  examples/0/explanation:
+    src: ca015b0e686f
+    text: Öý bukjasyndaky PDF faýllaryny tapýar.
+  examples/1/title:
+    src: '492660942634'
+    text: Boş bukjalar
+  examples/1/explanation:
+    src: 5d735d50776c
+    text: Boş bukjalary sanawlaýar.
+  examples/2/title:
+    src: 46ec668a56d1
+    text: Her tapylana buýruk işlet
+  examples/2/output_note:
+    src: fa95ffa6218c
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Skriptler ýerine ýetirilýän bolýar; ls -l x
+      bitini görkezýär.'
+  examples/2/explanation:
+    src: fd7b94b3ed0f
+    text: Ähli .sh faýllaryny bir gezekde chmod-a berýär ({} + olary toplumlaýar).
+  examples/3/title:
+    src: 7fcb3420f8bc
+    text: Uly, köne faýllar
+  examples/3/explanation:
+    src: 4571db75f3a7
+    text: 90 günden köne we 500 MB-dan uly faýllary ölçegleri bilen sanawlaýar.
+  examples/4/title:
+    src: 3af58bc3175b
+    text: Pozmazdan öň sana
+  examples/4/explanation:
+    src: a7f2b4f8edf7
+    text: -delete goşmazdan öň näçe faýla täsir etjekdigini görüň.
+  examples/5/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/5/explanation:
+    src: 30f9b93711e7
+    text: Içki bukjalar bilen birlikde ähli .txt faýllaryny tapýar.

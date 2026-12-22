@@ -11,3 +11,39 @@ strings:
   description:
     src: dbaeb708da08
     text: Çeşmeleri barmaly ýere göçürýär. Bukjalar üçin adatça -r/-R gerek.
+  flags/0/meaning:
+    src: c791b96693e6
+    text: Bukjalary rekursiw göçürmek.
+  flags/1/meaning:
+    src: 4b4ed95ee655
+    text: Üstünden ýazmazdan öň soramak.
+  flags/2/meaning:
+    src: 6e6f9b856add
+    text: Arhiw režimi (atributlary saklaýar, rekursiw).
+  flags/3/meaning:
+    src: 37f65fb2ee0c
+    text: Näme edilýändigini düşündirmek.
+  examples/0/title:
+    src: 332c88c8e0be
+    text: Faýly göçürmek
+  examples/0/output_note:
+    src: 3068fc33e2be
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. notes.bak döredilýär.'
+  examples/0/explanation:
+    src: 62800bf3dad4
+    text: notes.txt-ni notes.bak-a göçürýär.
+  examples/1/title:
+    src: f61b02e3ac02
+    text: Bukjany göçürmek
+  examples/1/output_note:
+    src: ff2466869ec6
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. project-backup/ bukjasy döredilýär.'
+  examples/1/explanation:
+    src: 20fe1beb2c38
+    text: Bukjany atributlaryny saklap göçürýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: b60d34a5da3e
+    text: Faýly yedek içine göçürýär; bukjalar üçin -Recurse goşuň.

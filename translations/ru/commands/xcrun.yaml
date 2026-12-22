@@ -12,3 +12,9 @@ strings:
     src: c23ad8146795
     text: xcrun находит или запускает инструменты в выбранном каталоге Developer (например, xcrun simctl).
       Используется вместе с xcode-select.
+  examples/0/title:
+    src: 640757fc5e81
+    text: Найти путь к clang
+  examples/0/explanation:
+    src: 847b5a7f94bb
+    text: Выводит путь к clang из активного тулчейна.

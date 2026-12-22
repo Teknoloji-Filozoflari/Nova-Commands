@@ -12,3 +12,24 @@ strings:
     src: 2d79f9bca5e6
     text: Интерактивная или пакетная передача файлов по SFTP. Более гибкие операции с каталогами, чем
       у классического scp.
+  flags/0/meaning:
+    src: f260f9d05ef3
+    text: Удалённый порт (заглавная P).
+  flags/1/meaning:
+    src: 4379dadf645a
+    text: Файл ключа (identity).
+  flags/2/meaning:
+    src: f09303907e92
+    text: Пакетный файл.
+  examples/0/title:
+    src: 3b624f6e1c9f
+    text: Сеанс
+  examples/0/explanation:
+    src: df104eada628
+    text: Интерактивная оболочка SFTP.
+  examples/1/title:
+    src: ef9b5821a7f9
+    text: Один put
+  examples/1/explanation:
+    src: b8d55968ab5d
+    text: Пример пакетного put (подстановка процесса bash).

@@ -13,3 +13,27 @@ strings:
     text: rc-service OpenRC init скрипттерін status/start/stop/restart арқылы басқарады. Alpine мен Gentoo-да
       кең таралған. Ол Linux systemctl, Void sv немесе BSD service/rcctl-дің синонимі **емес**. status
       тек оқиды; start/stop жоғары құқық талап етеді және қызметтерді үзуі мүмкін.
+  flags/0/meaning:
+    src: 58df5cf11aa4
+    text: Қызмет күйін сұрау.
+  flags/1/meaning:
+    src: 43e90a28cdc8
+    text: Қызметті іске қосу.
+  flags/2/meaning:
+    src: dc92dcf7a200
+    text: Қызметті тоқтату.
+  flags/3/meaning:
+    src: 5da3e3b4331c
+    text: Қызметті қайта іске қосу.
+  examples/0/title:
+    src: e66e32f25cb0
+    text: sshd күйі
+  examples/0/explanation:
+    src: 39262a06c079
+    text: OpenRC sshd init күйін сұрайды (systemctl status емес).
+  examples/1/title:
+    src: df29282e929b
+    text: Қызметті іске қосу
+  examples/1/explanation:
+    src: b51154e487af
+    text: sshd-ті OpenRC арқылы іске қосады — қызметке әсер етеді.

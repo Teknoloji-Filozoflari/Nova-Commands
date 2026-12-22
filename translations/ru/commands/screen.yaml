@@ -12,3 +12,30 @@ strings:
     src: 8381519bc1e7
     text: Программы внутри продолжают работать даже при обрыве SSH, а позже к сессии можно переподключиться.
       tmux — более новая альтернатива.
+  flags/0/meaning:
+    src: 3d6f5ffac3c5
+    text: Задать имя сеанса.
+  flags/1/meaning:
+    src: 05b7c138cd44
+    text: Подключиться к сеансу снова.
+  flags/2/meaning:
+    src: 757b9850b626
+    text: Список сеансов.
+  examples/0/title:
+    src: f34a5b561eec
+    text: Запустить именованный сеанс
+  examples/0/explanation:
+    src: a18c5e04e552
+    text: 'Запускает сеанс с именем yedek. Отключиться: Ctrl+A, затем D.'
+  examples/1/title:
+    src: 96f8b229614b
+    text: Список сеансов
+  examples/1/explanation:
+    src: c24c2032a24b
+    text: Показывает открытые сеансы.
+  examples/2/title:
+    src: 0377a3aefa8d
+    text: Повторное подключение
+  examples/2/explanation:
+    src: 0cddd2607d88
+    text: Возвращает в сеанс yedek.

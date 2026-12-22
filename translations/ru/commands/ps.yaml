@@ -11,3 +11,27 @@ strings:
   description:
     src: a7ce0fe8dd90
     text: Выводит запущенные процессы в выбранном формате.
+  flags/0/meaning:
+    src: 00ae4dcf1c58
+    text: Широкий список в стиле BSD (распространён).
+  flags/1/meaning:
+    src: fd8fdb5a8109
+    text: Полный список (в стиле System V).
+  examples/0/title:
+    src: 283707dcdf08
+    text: Все процессы
+  examples/0/explanation:
+    src: 7f93d56fffdd
+    text: Широкая таблица процессов.
+  examples/1/title:
+    src: 586d3e4488a8
+    text: Фильтр по имени
+  examples/1/explanation:
+    src: ec0dbd268275
+    text: Показывает строки, содержащие nginx (может совпасть и сам grep).
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: b4596b5fa0e4
+    text: 10 процессов с наибольшей загрузкой CPU.

@@ -11,3 +11,30 @@ strings:
   description:
     src: 503d3c71203a
     text: Үлкен шығысты айналдырылатын көріністе оқиды. Шығу үшін q басыңыз.
+  flags/0/meaning:
+    src: 4f447f5fe910
+    text: Жол нөмірлерін көрсету.
+  examples/0/title:
+    src: b9d9dad2f64a
+    text: Журналды оқу
+  examples/0/output_note:
+    src: d7ad63d6f8ef
+    text: Толық экранды қарау құралын ашады; келесі бет үшін бос орын (space), шығу үшін q.
+  examples/0/explanation:
+    src: ec49d8dc81b3
+    text: syslog-ты бет-бетімен қарайды.
+  examples/1/title:
+    src: c165259f54cb
+    text: Жол нөмірлерімен оқу
+  examples/1/output_note:
+    src: f10206bb1fc2
+    text: Толық экранды қарау құралын ашады; шығу үшін q басыңыз.
+  examples/1/explanation:
+    src: bb32dc2ace57
+    text: Файлды жол нөмірлерімен бет-бетімен ашады; / іздейді, q шығады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: fe8817a118c7
+    text: Ұзын шығысты бет-бетімен көрсетеді.

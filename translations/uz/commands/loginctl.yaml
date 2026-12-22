@@ -11,3 +11,30 @@ strings:
   description:
     src: f1df1d6ff959
     text: Sessiyalar/seatlar/foydalanuvchilarni roʻyxatlaydi; sessiyalarni bloklashi yoki tugatishi mumkin.
+  flags/0/meaning:
+    src: 757b9850b626
+    text: Seanslarni roʻyxatlash.
+  flags/1/meaning:
+    src: 7905f85d16cd
+    text: Foydalanuvchi holati.
+  flags/2/meaning:
+    src: a8ba98d1d29d
+    text: Seansni qulflash.
+  examples/0/title:
+    src: 8afb24bdcc97
+    text: Seanslar
+  examples/0/explanation:
+    src: 40a38edda849
+    text: Faol seans ID lari.
+  examples/1/title:
+    src: 7db2ddccfb22
+    text: Foydalanuvchi holati
+  examples/1/explanation:
+    src: bba6651ce7f5
+    text: Joriy foydalanuvchi seansi xulosasi.
+  examples/2/title:
+    src: 481f3f63155e
+    text: Tugatish
+  examples/2/explanation:
+    src: ac4166be1b13
+    text: Seansni tugatadi — maʼlumot yoʻqolishi xavfi bor.

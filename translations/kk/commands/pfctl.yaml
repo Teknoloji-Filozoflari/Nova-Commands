@@ -12,3 +12,24 @@ strings:
     src: b34e50be9aad
     text: pfctl BSD Packet Filter ережелерін жүктейді/сұрайды. Linux iptables/nft/ufw-ге **балама емес**.
       -s rules тек оқуға арналған; -f/-d жазу/өшіру қауіпті — мысалдардан алынып тасталған.
+  flags/0/meaning:
+    src: 484ced2cf644
+    text: Күйді көрсету (ережелер/ақпарат/…).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Толық шығыс.
+  flags/2/meaning:
+    src: e23b9007b464
+    text: Синтаксисті тексеру / сынақ.
+  examples/0/title:
+    src: 1533826857ae
+    text: Ережелерді көрсету
+  examples/0/explanation:
+    src: 96b3bcc065c6
+    text: Жүктелген PF ережелерінің басын шығарады (тек оқу).
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Ақпарат
+  examples/1/explanation:
+    src: b4d541eac7e8
+    text: PF күйінің қысқаша мазмұнын көрсетеді.

@@ -11,3 +11,33 @@ strings:
   description:
     src: dbad58fe4c0a
     text: pyproject.toml vasitəsilə asılılıqlar, venv-lər və nəşr. Adətən pipx ilə quraşdırılır.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 4c340a8bf9a5
+    text: Poetry versiyası.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Quraşdır
+  examples/1/explanation:
+    src: 1f33b9d221d4
+    text: Lock faylından quraşdırır.
+  examples/2/title:
+    src: be66b9b6bf87
+    text: Əlavə et
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Asılılıq əlavə edir.
+  examples/3/title:
+    src: 3f34ef8e01c0
+    text: İşə sal
+  examples/3/explanation:
+    src: 5133c083fd0f
+    text: venv daxilində işə salır.
+  examples/4/title:
+    src: 80b075330298
+    text: Shell sessiyası
+  examples/4/explanation:
+    src: 8d5d43e1b06b
+    text: venv shell-i (plugin/versiyadan asılıdır).

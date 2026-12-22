@@ -11,3 +11,36 @@ strings:
   description:
     src: b8a3830a58d5
     text: netstat-тың көп қолданысын алмастыратын мұрагер құрал; сокеттерді тізімдейді.
+  flags/0/meaning:
+    src: d52eec36f118
+    text: TCP сокеттерін көрсету.
+  flags/1/meaning:
+    src: bd19c9d7c0a7
+    text: UDP сокеттерін көрсету.
+  flags/2/meaning:
+    src: 3e9ba3f0dbd2
+    text: Тыңдап тұрған сокеттерді көрсету.
+  flags/3/meaning:
+    src: c72ba4e60107
+    text: Қызмет атауларын шешпеу.
+  flags/4/meaning:
+    src: 752436634f4c
+    text: Сокетті пайдаланатын процесті көрсету.
+  examples/0/title:
+    src: e366b36ec9d3
+    text: Тыңдап тұрған TCP
+  examples/0/explanation:
+    src: 096f0f929499
+    text: Тыңдап тұрған TCP/UDP порттары және процестер.
+  examples/1/title:
+    src: 941cb2d7c0a0
+    text: Орнатылған TCP қосылымдары
+  examples/1/explanation:
+    src: 54c710ca7ff1
+    text: Дәл қазір ашық TCP қосылымдарын сандық мекенжайлармен тізімдейді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 6b4a6d1c4224
+    text: Тыңдау күйіндегі TCP порттары.

@@ -13,3 +13,28 @@ strings:
     text: dosfstools `mkfs.fat` (köplenç `mkfs.vfat` bilen şol bir binar faýl) FAT12/16/32 döredýär —
       USB, ESP we SD kartlar üçin giňden ýaýran. Nädogry enjam maglumatlary pozýar. `-n` bellik belleýär,
       `-F` FAT ölçegini saýlaýar. Gözden geçirildi, tassyklanmady.
+  flags/0/meaning:
+    src: '293939377882'
+    text: Tom ady / belgisi (iň köp 11 nyşan).
+  flags/1/meaning:
+    src: 5fa0a08a6e6a
+    text: FAT ölçegi (12, 16 ýa-da 32).
+  flags/2/meaning:
+    src: 57808271aba0
+    text: Jikme-jik ýerine ýetiriş.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Kömek
+  examples/0/explanation:
+    src: ffb45f265835
+    text: Opsiýalary görkezýär; diske ýazmaýar.
+  examples/1/title:
+    src: 9be3db20209d
+    text: Belgili FAT32 (HOWP)
+  examples/1/explanation:
+    src: 52e8e2cddd9b
+    text: Ýer tutujy — esasanam USB/ESP ýollary üçin lsblk bilen iki gezek barlaň. Umumy Windows/EFI gurnamalarynda
+      nädogry disk ýalňyşlyklary köp bolýar.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Nädogry enjam maglumatlary hemişelik ýok edýär; ilki lsblk/diskutil bilen barlaň.

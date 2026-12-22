@@ -12,3 +12,27 @@ strings:
     src: 48db1c826d93
     text: Faylı sətir nömrələri ilə çap edir. Standart olaraq boş sətirlər nömrələnmir; -ba hər sətri
       nömrələyir.
+  flags/0/meaning:
+    src: fc23fc71ceb2
+    text: 'Hansı sətirlərin nömrələnəcəyi (a: hamısı, t: boş olmayanlar).'
+  flags/1/meaning:
+    src: 9160eae3712a
+    text: Nömrə sütununun eni.
+  examples/0/title:
+    src: c4b2c95960a5
+    text: Sətirləri nömrələmək
+  examples/0/explanation:
+    src: 7772741f0d53
+    text: Boş olmayan sətirləri nömrələyir.
+  examples/1/title:
+    src: c94a96b63f35
+    text: Boş sətirləri də nömrələmək
+  examples/1/explanation:
+    src: d30814908872
+    text: Boşlar daxil olmaqla hər sətri nömrələyir.
+  examples/2/title:
+    src: b149be46a106
+    text: Əmr çıxışını nömrələmək
+  examples/2/explanation:
+    src: cd9d86fd8fe9
+    text: Siyahıya sıra nömrələri əlavə edir.

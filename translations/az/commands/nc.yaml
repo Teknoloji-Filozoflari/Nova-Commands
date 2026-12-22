@@ -12,3 +12,27 @@ strings:
     src: 093be7a90de7
     text: Dinləyir, portları yoxlayır və məlumat ötürür. İmplementasiya (openbsd-netcat, gnu-netcat, nmap-ncat)
       fərqlənir; flag-lar fərqlidir.
+  flags/0/meaning:
+    src: 802de8ec3d32
+    text: Dinləmə rejimi.
+  flags/1/meaning:
+    src: 0b0824f3ed30
+    text: UDP istifadə edir.
+  flags/2/meaning:
+    src: 05118a67e038
+    text: Sıfır-I/O skanı (OpenBSD/ncat).
+  flags/3/meaning:
+    src: '274967598825'
+    text: Ətraflı çıxış.
+  examples/0/title:
+    src: 55089d6f82d0
+    text: Port açıqdır?
+  examples/0/explanation:
+    src: 63c9b1e893b9
+    text: TCP 443-ü sınayır (bayraqlar netcat versiyasına görə dəyişir).
+  examples/1/title:
+    src: a1c899df05dc
+    text: Sadə dinləyici
+  examples/1/explanation:
+    src: b7ae51f67443
+    text: 9999-u dinləyir; firewall/hüquqlar təsir edə bilər.

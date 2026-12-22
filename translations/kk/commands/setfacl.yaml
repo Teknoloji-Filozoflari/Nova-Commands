@@ -12,3 +12,42 @@ strings:
     src: 83778fe490a1
     text: chmod-тың owner/group/other моделі жеткіліксіз болғанда, белгілі бір пайдаланушыға немесе топқа
       рұқсат береді.
+  flags/0/meaning:
+    src: ec9263d012b1
+    text: ACL жазбасын қосу немесе өзгерту.
+  flags/1/meaning:
+    src: 017ff39b7613
+    text: ACL жазбасын жою.
+  flags/2/meaning:
+    src: b6b8fe94e04c
+    text: Барлық кеңейтілген ACL жазбаларын жою.
+  flags/3/meaning:
+    src: 198dbaaadc81
+    text: Рекурсивті түрде қолдану.
+  flags/4/meaning:
+    src: df319c596e6e
+    text: Әдепкі ACL (жаңа файлдар мұраға алады).
+  examples/0/title:
+    src: c01ec26fa85f
+    text: Бір пайдаланушыға оқу рұқсатын беру
+  examples/0/explanation:
+    src: 5811e6504e6b
+    text: Иелікті өзгертпей, ayse-ге оқу рұқсатын береді.
+  examples/1/title:
+    src: 40aa257c34d5
+    text: Каталог және жаңа файлдар
+  examples/1/explanation:
+    src: 61be1be5f9f6
+    text: proje ішінде ekip тобына оқу/жазу рұқсатын береді; жаңа файлдар оны мұраға алады.
+  examples/2/title:
+    src: 24c016db8dc2
+    text: Жазбаны қайтару
+  examples/2/explanation:
+    src: a37a7910fa57
+    text: ayse үшін қосылған жазбаны жояды.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: 227e45dcb6d0
+    text: ayse пайдаланушысына оқу рұқсатын қосады.

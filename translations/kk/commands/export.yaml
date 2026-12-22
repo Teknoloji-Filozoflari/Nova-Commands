@@ -11,3 +11,24 @@ strings:
   description:
     src: 9354ae380ff5
     text: Еншілес процестерге көрінетін орта айнымалыларын анықтайды.
+  examples/0/title:
+    src: 5863bfdbaabe
+    text: PATH кеңейту
+  examples/0/output_note:
+    src: d52a7c25b8f9
+    text: 'Шығыс жоқ: сәтті болса үнсіз қалады. Тек осы терминал сеансына қолданылады.'
+  examples/0/explanation:
+    src: 6b7cb73e93cb
+    text: Пайдаланушы bin каталогын PATH басына қосады.
+  examples/1/title:
+    src: 4585af7ef869
+    text: Экспортталған айнымалыларды тізімдеу
+  examples/1/explanation:
+    src: 9a4caf43e6b8
+    text: Еншілес процестерге берілетін айнымалыларды bash синтаксисімен көрсетеді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: 581bb84af0ff
+    text: Осы сеанс үшін орта айнымалысын орнатады.

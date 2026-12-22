@@ -11,3 +11,15 @@ strings:
   description:
     src: 9709cea12866
     text: USB құрылғылар ағашын тізімдейді; аппараттық құралдарды түгендеу және жөндеу үшін пайдалы.
+  examples/0/title:
+    src: c862aa194bcd
+    text: USB тізімі
+  examples/0/explanation:
+    src: c37982c79cde
+    text: Қосылған USB құрылғылары.
+  examples/1/title:
+    src: 693d7771f60a
+    text: Ағаш түрінде көрсету
+  examples/1/explanation:
+    src: 5869a229f3d9
+    text: USB құрылғыларын олар қосылған порттар ағашы түрінде көрсетеді.

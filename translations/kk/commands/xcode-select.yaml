@@ -12,3 +12,9 @@ strings:
     src: f62c1c593abf
     text: xcode-select компилятор құралдары қай Developer каталогын қолданатынын орнатады. xcrun құралдарды
       осы таңдау бойынша табады. Қате жол құрастыруды бұзады.
+  examples/0/title:
+    src: eb9a4a895dcc
+    text: Жолды шығару
+  examples/0/explanation:
+    src: 8296afdcc8de
+    text: Белсенді әзірлеуші қалтасын шығарады.

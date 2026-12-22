@@ -11,3 +11,21 @@ strings:
   description:
     src: 6cce50dbced0
     text: Açar esasly girişi işjeňleşdirmek üçin açyk açaryňyzy uzakdaky hasaba göçürýär.
+  flags/0/meaning:
+    src: 0e55970b7aaf
+    text: Açyk açar faýly.
+  flags/1/meaning:
+    src: 32770cdef9e7
+    text: Uzakdaky port.
+  examples/0/title:
+    src: ff9563372550
+    text: Deslapky açar
+  examples/0/explanation:
+    src: a9a5a01d7a09
+    text: Deslapky şahsyýet açaryny uzakdaky authorized_keys faýlyna goşýar.
+  examples/1/title:
+    src: 6306900eb50b
+    text: Belli bir açar
+  examples/1/explanation:
+    src: f0c5e343d1c2
+    text: Ed25519 açyk açaryny gurnaýar.

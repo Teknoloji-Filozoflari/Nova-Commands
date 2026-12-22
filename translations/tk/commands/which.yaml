@@ -11,3 +11,21 @@ strings:
   description:
     src: ef5696552a7c
     text: Işe giriziljek ýerine ýetiriji faýlyň ýoluny çykarýar.
+  examples/0/title:
+    src: c117ee347173
+    text: Ol nirede?
+  examples/0/explanation:
+    src: 6f91d0529f1d
+    text: python3 binar faýlynyň ýoluny çykarýar.
+  examples/1/title:
+    src: 3b123f46028b
+    text: Ähli gabat gelmeleri görkez
+  examples/1/explanation:
+    src: 343a93ffc255
+    text: PATH-da şol atly ähli programmalary sanawlaýar; birinjisi ulanylýar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: a33278756125
+    text: git buýrugynyň nireden gelýändigini görkezýär.

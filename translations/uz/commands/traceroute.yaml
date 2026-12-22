@@ -12,3 +12,30 @@ strings:
     src: 1f5fef7f352c
     text: TTL ni oshirib borish orqali yoʻldagi routerlarni roʻyxatlaydi. Kechikish va yoʻldagi uzilishlarni
       aniqlash uchun ishlatiladi.
+  flags/0/meaning:
+    src: 1b6f754bc7cd
+    text: Manzillarni aniqlamaslik (resolve qilmaslik).
+  flags/1/meaning:
+    src: 7c9ca27e4bad
+    text: ICMP ECHOʼdan foydalanish.
+  flags/2/meaning:
+    src: 60bf8b3f968b
+    text: Maksimal hop TTL.
+  examples/0/title:
+    src: 9a363f40836d
+    text: Yoʻlni kuzatish
+  examples/0/explanation:
+    src: fb37c0de528e
+    text: Hopʼlarni koʻrsatadi; baʼzi tarmoqlar zondlarni filtrlaydi.
+  examples/1/title:
+    src: bd86b7be25cd
+    text: Raqamli
+  examples/1/explanation:
+    src: 652c3b0064c6
+    text: DNSʼsiz IP hopʼlar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: 3631b5292297
+    text: Paketlar oʻtadigan routerlarni roʻyxatlaydi.

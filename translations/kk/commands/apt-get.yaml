@@ -12,3 +12,45 @@ strings:
     src: 1d1c07481cb6
     text: apt-get apt-пен бірдей жұмыстарды тұрақты шығыс форматымен орындайды; скрипттер мен Dockerfile-дарда
       apt орнына соны қолданыңыз.
+  flags/0/meaning:
+    src: 318c17454f1a
+    text: Пакет тізімдерін жаңарту.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Пакеттерді орнату.
+  flags/2/meaning:
+    src: db872e204fa8
+    text: Барлығына «иә» деп жауап беру (скрипттер үшін).
+  flags/3/meaning:
+    src: def8cbcb7135
+    text: Ұсынылған пакеттерді өткізіп жіберу (кішірек образ).
+  flags/4/meaning:
+    src: 68439171a4d0
+    text: Пакетті жою, баптауларын сақтау.
+  flags/5/meaning:
+    src: a5404a2b68fb
+    text: Пакетті баптауларымен бірге жою.
+  flags/6/meaning:
+    src: 93c41420d3f1
+    text: Енді қажет емес тәуелділіктерді жою.
+  flags/7/meaning:
+    src: e1b00ba3242f
+    text: Тәуелділіктердің өзгеруіне рұқсат беретін толық жаңарту.
+  examples/0/title:
+    src: 57efc6a4ff97
+    text: Тізімдерді жаңарту
+  examples/0/explanation:
+    src: ff00f4ad27a8
+    text: Репозиторий индекстерін жүктейді; пакеттерді өзгертпейді.
+  examples/1/title:
+    src: 2320da9e7026
+    text: Скриптте орнату
+  examples/1/explanation:
+    src: c4d87f8aaa42
+    text: curl-ды сұрақсыз және ұсынылған қосымшаларсыз орнатады.
+  examples/2/title:
+    src: 8656d20d052e
+    text: Қалдықтарды тазалау
+  examples/2/explanation:
+    src: be4bceb892eb
+    text: Қажетсіз тәуелділіктерді баптауларымен бірге жояды; растамас бұрын тізімді оқыңыз.

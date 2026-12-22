@@ -12,3 +12,36 @@ strings:
     src: 381a04fb3a0d
     text: 'Стандартты кірісті оқиды; бір таңбалар жиынын басқасына сәйкестендіреді, таңбаларды жояды немесе
       қайталануларды қысады. Файл атауын қабылдамайды: деректерді pipe немесе < арқылы беріңіз.'
+  flags/0/meaning:
+    src: dc61f70293a5
+    text: SET1 ішіндегі таңбаларды жою.
+  flags/1/meaning:
+    src: ec4eb2c5527f
+    text: Қайталанған таңбаларды бір таңбаға қысу.
+  flags/2/meaning:
+    src: f3890fc7716a
+    text: SET1 толықтауышын (complement) пайдалану.
+  examples/0/title:
+    src: fd1a740bc236
+    text: Бас әріптерге
+  examples/0/explanation:
+    src: 4b134b0c4c36
+    text: Кіші әріптерді бас әріптерге айналдырады.
+  examples/1/title:
+    src: b307d959fdc1
+    text: Таңбаларды жою
+  examples/1/explanation:
+    src: 6ed176a7fd1c
+    text: Windows жол соңдарындағы \r таңбаларын жояды.
+  examples/2/title:
+    src: eee01f06418a
+    text: Бос орындарды қысу
+  examples/2/explanation:
+    src: 02bee5dc66e5
+    text: Қатар келген бос орындарды бір бос орынға қысады.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: 902aa6273649
+    text: PowerShell мұны жол (string) әдістерімен жасайды.

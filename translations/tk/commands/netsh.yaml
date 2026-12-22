@@ -13,3 +13,9 @@ strings:
     text: netsh interfeýs, firewall, WLAN we beýleki tor kontekstlerini dolandyrýar. Ýazýan buýruklar
       Administrator (UAC) talap edýär. Diňe okaýan mysallary ileri tutuň; nädogry kontekst birikmäni kesip
       biler.
+  examples/0/title:
+    src: 0e4e0e8b36f1
+    text: Interfeýsleri görkez
+  examples/0/explanation:
+    src: d6a3bd843a39
+    text: Tor interfeýslerini diňe okamak tertibinde sanawlaýar.

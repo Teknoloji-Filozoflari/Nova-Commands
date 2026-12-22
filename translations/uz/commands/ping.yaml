@@ -11,3 +11,24 @@ strings:
   description:
     src: 2a37c9037749
     text: Yetib borish imkoniyatini va borib-kelish vaqtini tekshiradi.
+  flags/0/meaning:
+    src: 939e4b6143c1
+    text: count ta javobdan keyin toʻxtash.
+  examples/0/title:
+    src: 22c501a0e12e
+    text: Toʻrtta paket
+  examples/0/explanation:
+    src: 8254f6cbef43
+    text: Cloudflare DNS ga toʻrtta ping.
+  examples/1/title:
+    src: 0439229fecdb
+    text: Umuman ulanish bormi? (Linux)
+  examples/1/explanation:
+    src: 747fb9063a2a
+    text: Bitta paket yuboradi va 2 soniyadan keyin kutishni toʻxtatadi. Skriptlarda qulay.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: b9158cf48028
+    text: Hostga 4 ta ping yuboradi.

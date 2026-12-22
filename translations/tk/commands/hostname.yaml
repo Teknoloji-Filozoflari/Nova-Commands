@@ -11,3 +11,15 @@ strings:
   description:
     src: 088f6a160ae8
     text: Çap etmek üçin argumentsiz işlediň; bellemek üçin adatça root gerek.
+  examples/0/title:
+    src: 5a1d134072fd
+    text: Ady görkez
+  examples/0/explanation:
+    src: ecfe1db81b68
+    text: Häzirki host ady.
+  examples/1/title:
+    src: 5f3a59280de3
+    text: IP salgylaryny görkez (Linux)
+  examples/1/explanation:
+    src: 78ad678c7617
+    text: Bu maşynyň ähli IP salgylaryny bir setirde görkezýär.

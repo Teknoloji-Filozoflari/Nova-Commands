@@ -13,3 +13,51 @@ strings:
     text: Zypper — openSUSE Leap/Tumbleweed va SLES dagi yuqori darajali RPM paket menejeri. Kundalik
       oʻrnatish/yangilash uchun undan foydalaning; past darajali soʻrovlar uchun rpm foydali boʻlib qoladi.
       Tumbleweed da distributivni yangilash `dup` bilan bajariladi — Leapdagi `update` yoʻli bilan adashtirmang.
+  flags/0/meaning:
+    src: ce67d7c08525
+    text: Repozitoriy indekslarini yangilash.
+  flags/1/meaning:
+    src: 18bc5d8bc239
+    text: Paketlarni oʻrnatish (subbuyruq).
+  flags/2/meaning:
+    src: 80f578f4cc1a
+    text: Paketlarni patch/yangilash (Leap).
+  flags/3/meaning:
+    src: 6a1bc4ad25a6
+    text: Distributivni yangilash (Tumbleweed).
+  flags/4/meaning:
+    src: e075628a0891
+    text: Repozitoriylarda qidirish.
+  flags/5/meaning:
+    src: e532aec02c2f
+    text: Paketlarni oʻchirish.
+  examples/0/title:
+    src: 20bfc60484e1
+    text: Repozitoriylarni yangilash
+  examples/0/explanation:
+    src: 2fa380e91b56
+    text: Repozitoriy metamaʼlumotlarini yangilaydi.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: bc62113ab4e4
+    text: curl paketini oʻrnatadi.
+  examples/2/title:
+    src: 0fc6f492b365
+    text: Leap yangilanishi
+  examples/2/explanation:
+    src: 9f92590ae5cd
+    text: Leapʼda paket yangilanishlari (dup emas).
+  examples/3/title:
+    src: 3a59f2a8db62
+    text: Tumbleweedʼda dup
+  examples/3/explanation:
+    src: 7836a21ae1c5
+    text: Tumbleweed distributivini yangilash — ehtiyotkorlik bilan foydalaning.
+  examples/4/title:
+    src: c7f3499a06ac
+    text: Qidirish
+  examples/4/explanation:
+    src: 1e164117cc8e
+    text: Repozitoriylardan ripgrepʼni qidiradi.

@@ -12,3 +12,27 @@ strings:
     src: d3f40102ed72
     text: wtmp-dən (və ya ekvivalentindən) keçmiş girişləri siyahılayır. Uğursuz cəhdlər üçün ayrıca lastb
       istifadə olunur.
+  flags/0/meaning:
+    src: d45ab8e62acd
+    text: Neçə sətir.
+  flags/1/meaning:
+    src: af54b3293f10
+    text: Host adını son sütunda göstər.
+  flags/2/meaning:
+    src: 5b4f7c5efe84
+    text: IP-ni rəqəmsal formada göstər.
+  flags/3/meaning:
+    src: 0fbf39d7b23c
+    text: Tam giriş/çıxış zaman damğaları.
+  examples/0/title:
+    src: fa2a734208ce
+    text: Son 20
+  examples/0/explanation:
+    src: fb3b923a497f
+    text: Son 20 giriş qeydi.
+  examples/1/title:
+    src: 44248b3c8c17
+    text: İstifadəçi
+  examples/1/explanation:
+    src: 8011a957541e
+    text: alice üçün giriş tarixçəsi.

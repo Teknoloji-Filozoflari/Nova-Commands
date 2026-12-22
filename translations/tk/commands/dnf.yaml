@@ -11,3 +11,24 @@ strings:
   description:
     src: 7fb82dcefaaa
     text: Fedora/RHEL maşgalalary üçin paket dolandyryjysy; gurnaýar, täzeleýär we repozitoriýalary soraýar.
+  flags/0/meaning:
+    src: 00318ea80928
+    text: Gurnamak (kiçi buýruk).
+  flags/1/meaning:
+    src: 3ac3dff45d19
+    text: Täze wersiýa geçirmek (kiçi buýruk).
+  flags/2/meaning:
+    src: a41838cafb1f
+    text: Gözlemek (kiçi buýruk).
+  examples/0/title:
+    src: 2ca2b1544145
+    text: Gurnamak
+  examples/0/explanation:
+    src: e171a24a734a
+    text: curl-y gurnaýar.
+  examples/1/title:
+    src: c2e82b4a469a
+    text: Täze wersiýa geçirmek
+  examples/1/explanation:
+    src: 75a3ed508f0e
+    text: Ulgam paketlerini täze wersiýa geçirýär.

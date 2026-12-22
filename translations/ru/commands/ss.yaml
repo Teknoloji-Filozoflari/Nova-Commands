@@ -11,3 +11,36 @@ strings:
   description:
     src: b8a3830a58d5
     text: Замена-преемник для многих применений netstat; выводит список сокетов.
+  flags/0/meaning:
+    src: d52eec36f118
+    text: Показать TCP-сокеты.
+  flags/1/meaning:
+    src: bd19c9d7c0a7
+    text: Показать UDP-сокеты.
+  flags/2/meaning:
+    src: 3e9ba3f0dbd2
+    text: Показать слушающие сокеты.
+  flags/3/meaning:
+    src: c72ba4e60107
+    text: Не разрешать имена служб.
+  flags/4/meaning:
+    src: 752436634f4c
+    text: Показать процесс, использующий сокет.
+  examples/0/title:
+    src: e366b36ec9d3
+    text: Слушающие TCP
+  examples/0/explanation:
+    src: 096f0f929499
+    text: Слушающие порты TCP/UDP и процессы.
+  examples/1/title:
+    src: 941cb2d7c0a0
+    text: Установленные TCP-соединения
+  examples/1/explanation:
+    src: 54c710ca7ff1
+    text: Выводит открытые в данный момент TCP-соединения с числовыми адресами.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 6b4a6d1c4224
+    text: TCP-порты в состоянии прослушивания.

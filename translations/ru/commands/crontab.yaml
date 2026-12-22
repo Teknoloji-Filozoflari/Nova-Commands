@@ -12,3 +12,39 @@ strings:
     src: f7e54fc5d540
     text: Редактирует вашу таблицу cron, чтобы автоматически запускать команды в заданное время (каждый
       день в 03:00, каждые 5 минут…).
+  flags/0/meaning:
+    src: 1dbdd8980ea4
+    text: Показать текущую таблицу.
+  flags/1/meaning:
+    src: 502d474a0f08
+    text: Редактировать таблицу в редакторе.
+  flags/2/meaning:
+    src: c24b2baf7d85
+    text: Удалить всю таблицу.
+  flags/3/meaning:
+    src: ca0c655a5084
+    text: Таблица другого пользователя (нужен root).
+  examples/0/title:
+    src: ff67b0046917
+    text: Список заданий
+  examples/0/explanation:
+    src: 356daa8cf267
+    text: Показывает ваши запланированные задания.
+  examples/1/title:
+    src: d1eafab5cd07
+    text: Добавить задание
+  examples/1/explanation:
+    src: 27143d964a65
+    text: Открывает редактор; например, строка `0 3 * * * ~/yedek.sh` запускается каждую ночь в 03:00.
+  examples/2/title:
+    src: 24e3f26f7762
+    text: Резервная копия таблицы
+  examples/2/explanation:
+    src: 8ee2cf070e2f
+    text: Полезная привычка, прежде чем когда-либо использовать -r.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 642c93fc4cd2
+    text: Выводит запланированные задачи (как crontab -l).

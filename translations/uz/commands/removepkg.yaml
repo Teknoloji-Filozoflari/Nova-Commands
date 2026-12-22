@@ -12,3 +12,15 @@ strings:
     src: 10d9b336062c
     text: removepkg oʻrnatilgan Slackware paketini oʻchiradi. Bogʻliqliklarni tahlil qilmaydi; ehtiyotkorlik
       bilan foydalaning.
+  flags/0/meaning:
+    src: 0f73d69ea3df
+    text: Ogohlantirish rejimi.
+  flags/1/meaning:
+    src: 3b8069bac677
+    text: Himoyalangan fayllarni saqlab qolish.
+  examples/0/title:
+    src: 5eb67a87e881
+    text: Oʻchirish
+  examples/0/explanation:
+    src: 614f33c628bc
+    text: Oʻrnatilgan paketni oʻchiradi.

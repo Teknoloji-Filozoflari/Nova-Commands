@@ -11,3 +11,21 @@ strings:
   description:
     src: d06d7ae75cf1
     text: Bölüji bilen aýrylan meýdanlary ýa-da simwol aralyklaryny saýlaýar.
+  flags/0/meaning:
+    src: 9f2621c5e842
+    text: Meýdan bölüjisini bellemek.
+  flags/1/meaning:
+    src: 98d66adee7b0
+    text: Diňe şu meýdanlary saýlamak.
+  examples/0/title:
+    src: fa1629448e84
+    text: Birinji CSV sütüni
+  examples/0/explanation:
+    src: 77f5e59274d6
+    text: Otur bilen bölünen birinji meýdany alýar.
+  examples/1/title:
+    src: c82f16bcdec0
+    text: Simwol aralygyny almak
+  examples/1/explanation:
+    src: f42f1ecbaa5e
+    text: Her setiriň ilkinji 10 simwolyny saklaýar (bu ýerde sene).

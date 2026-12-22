@@ -12,3 +12,33 @@ strings:
     src: 129d2c51c0cb
     text: Programmany ädimme-ädim işledýär, kesiş nokatlaryny (breakpoint) goýýar we ýykylan programmanyň
       nirede durandygyny görkezýär (backtrace).
+  flags/0/meaning:
+    src: a8ba4ba73710
+    text: Programmadan soňky argumentleri oňa geçir.
+  flags/1/meaning:
+    src: 19ffe5827b5b
+    text: Işleýän PID-e birikdir.
+  flags/2/meaning:
+    src: d0a3e15799f3
+    text: Başlanda şu gdb buýrugyny işlet.
+  flags/3/meaning:
+    src: 3806c7c7f822
+    text: Buýruklary işlet we çyk.
+  examples/0/title:
+    src: 76f1cfbc05d7
+    text: Programmany argumentler bilen debug et
+  examples/0/explanation:
+    src: 846d1ed6c7f3
+    text: gdb-niň içinde `run` ýazmak programmany şu argumentler bilen başladýar.
+  examples/1/title:
+    src: 0c9f0c0bf94d
+    text: Nirede çökendigini görkez
+  examples/1/explanation:
+    src: 6f9733d87206
+    text: Programmany işledýär, çökse çagyryş stegini (bt) görkezýär, soňra çykýar.
+  examples/2/title:
+    src: d4023b30147d
+    text: Işleýän prosese birikdir
+  examples/2/explanation:
+    src: dbe0a35284d4
+    text: PID 1234-i barlamak üçin saklaýar; çykmazdan öň ony `detach` bilen boşadyň.

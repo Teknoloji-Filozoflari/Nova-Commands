@@ -12,3 +12,24 @@ strings:
     src: bc995045f2d1
     text: Host/port kəşfi və xidmətlərin barmaq izinin müəyyənləşdirilməsi. Yalnız icazəli hədəflərdə
       istifadə edin; icazəsiz skan qanunsuz ola bilər. Nümunələr TEST-NET / localhost ilə məhdudlaşır.
+  flags/0/meaning:
+    src: e5a329652d90
+    text: Ping skanı (port skanı yoxdur).
+  flags/1/meaning:
+    src: bb0ca9285093
+    text: Xidmət/versiya aşkarlanması.
+  flags/2/meaning:
+    src: 82a13c222ead
+    text: Port aralığı.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: d5b803f51f6d
+    text: Nmap versiyasını göstərir (şəbəkə skanı yoxdur).
+  examples/1/title:
+    src: 3f3808037b09
+    text: Localhost portları
+  examples/1/explanation:
+    src: 4110a0a058eb
+    text: Yalnız localhost-da seçilmiş portları skan edir.

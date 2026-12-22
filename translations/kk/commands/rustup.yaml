@@ -11,3 +11,27 @@ strings:
   description:
     src: 037416c81b08
     text: rustc/cargo арналарын орнатады және басқарады. Ресми жол дистрибутивтің rust пакеттерінен бөлек.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 39cbd66777db
+    text: rustup нұсқасы.
+  examples/1/title:
+    src: 1351d2b1c7ad
+    text: Көрсету
+  examples/1/explanation:
+    src: 0d762ffe0843
+    text: Белсенді toolchain қорытындысы.
+  examples/2/title:
+    src: 991cd7b7753b
+    text: Жаңарту
+  examples/2/explanation:
+    src: 262cfb54f5b3
+    text: Орнатылған toolchain-дерді жаңартады.
+  examples/3/title:
+    src: 8efda82fa855
+    text: Әдепкі
+  examples/3/explanation:
+    src: 73dc92a572a1
+    text: Әдепкі арнаны stable етіп орнатады.

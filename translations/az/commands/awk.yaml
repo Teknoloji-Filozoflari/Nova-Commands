@@ -11,3 +11,39 @@ strings:
   description:
     src: a274801b5088
     text: Sahə əsaslı hesabatlar və çevirmələr üçün güclü mini-dil.
+  flags/0/meaning:
+    src: 6c22303959ed
+    text: Sahə ayırıcısı.
+  flags/1/meaning:
+    src: a210d3731821
+    text: Proqram faylı.
+  examples/0/title:
+    src: 36f6d47763ee
+    text: Birinci sütun
+  examples/0/explanation:
+    src: c385cf6a905f
+    text: Boşluqla ayrılmış birinci sahə.
+  examples/1/title:
+    src: 605cec6de7a7
+    text: CSV-yə bənzər
+  examples/1/explanation:
+    src: c0c63587b4ff
+    text: Vergüllə ayrılmış 2-ci sahə.
+  examples/2/title:
+    src: 8eef72ecbaf9
+    text: Sütunu topla
+  examples/2/explanation:
+    src: c1fb95e5161a
+    text: Başlığı ötürür (NR>1), 3-cü sütunu toplayır və cəmi END-də çap edir.
+  examples/3/title:
+    src: d0d5a43fbc38
+    text: Qrup üzrə say
+  examples/3/explanation:
+    src: 94be9a32bc7d
+    text: Massivdə hər IP üzrə sorğuları sayır və ən aktivlərini göstərir.
+  examples/4/title:
+    src: 3795cbecf74f
+    text: Şərtə görə süz
+  examples/4/explanation:
+    src: 85128c2f9ea4
+    text: Statusu (9-cu sahə) 500 və ya daha yüksək olan sorğuları yolları ilə birlikdə siyahılayır.

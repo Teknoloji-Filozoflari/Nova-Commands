@@ -14,3 +14,48 @@ strings:
       va macOS da ham ishlatiladi. Zamonaviy ish jarayonlari `nix profile`, `nix develop`, `nix run`,
       `nix build`, `nix flake` va `nix shell` atrofida quriladi. Eski `nix-env` / klassik `nix-shell`
       ni zamonaviy CLI bilan aralashtirmang.
+  flags/0/meaning:
+    src: d89be9d121ca
+    text: Foydalanuvchi profilini boshqarish.
+  flags/1/meaning:
+    src: 060bd5255810
+    text: Ishlab chiqish shelli (flake).
+  flags/2/meaning:
+    src: ecc89a26ca68
+    text: Paketni doimiy oʻrnatmasdan ishga tushirish.
+  flags/3/meaning:
+    src: a72ec4346207
+    text: Derivationni yigʻish.
+  flags/4/meaning:
+    src: 2b10a9d1bfb6
+    text: Flake quyi buyruqlari.
+  flags/5/meaning:
+    src: 99f49318cfd8
+    text: Vaqtinchalik muhit shelli.
+  flags/6/meaning:
+    src: 37761771b4dc
+    text: Paketlarni qidirish.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Qidirish
+  examples/0/explanation:
+    src: b6edf94f5243
+    text: nixpkgs dan ripgrep ni qidiradi.
+  examples/1/title:
+    src: 31e412aa3427
+    text: Ishga tushirish
+  examples/1/explanation:
+    src: deaf768b0955
+    text: Paketni doimiy oʻrnatmasdan ishga tushiradi.
+  examples/2/title:
+    src: 140e298473bc
+    text: Profilga oʻrnatish
+  examples/2/explanation:
+    src: 655638e6bfa6
+    text: curl ni foydalanuvchi profiliga qoʻshadi (zamonaviy usul).
+  examples/3/title:
+    src: e52b6a694839
+    text: Ishlab chiqish shelli
+  examples/3/explanation:
+    src: bb268de5fa90
+    text: Flake asosidagi ishlab chiqish muhitini ochadi.

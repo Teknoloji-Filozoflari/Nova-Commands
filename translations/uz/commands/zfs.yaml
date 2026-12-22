@@ -12,3 +12,24 @@ strings:
     src: 8373c0c4a64e
     text: zfs datasetlar, snapshotlar va xususiyatlarni boshqaradi. zpool — pool qatlami. list xavfsiz;
       destroy destruktiv — kiritilmagan. systemd yoki Linux LVM emas.
+  flags/0/meaning:
+    src: fc1aadd1259d
+    text: Datasetlarni roʻyxatlash.
+  flags/1/meaning:
+    src: 28e3c8e6dfd9
+    text: Xususiyatni olish.
+  flags/2/meaning:
+    src: 61ace88272af
+    text: Snapshot (yozadi).
+  examples/0/title:
+    src: ccbc019af7e1
+    text: Datasetlarni roʻyxatlash
+  examples/0/explanation:
+    src: f71fb4d5b961
+    text: ZFS datasetlarini roʻyxatlaydi.
+  examples/1/title:
+    src: c6865f0476b8
+    text: mountpoint xususiyati
+  examples/1/explanation:
+    src: ccc34a9b151e
+    text: mountpoint xususiyatlarining boshini chiqaradi.

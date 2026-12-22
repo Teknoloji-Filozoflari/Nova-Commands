@@ -11,3 +11,21 @@ strings:
   description:
     src: e2a8a641c3a9
     text: Kakoune/Vim täsirindäki häzirki zaman modal redaktor; içine gurlan LSP goldawyna gönükdirilen.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 5879427468ec
+    text: Helix wersiýasy.
+  examples/1/title:
+    src: abc93e29da78
+    text: Aç
+  examples/1/explanation:
+    src: a6a935c0b57a
+    text: Faýl açýar.
+  examples/2/title:
+    src: c1d09dd5f9fb
+    text: Saglyk
+  examples/2/explanation:
+    src: 10143632f037
+    text: Saglyk barlagy.

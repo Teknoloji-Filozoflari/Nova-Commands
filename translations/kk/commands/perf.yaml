@@ -12,3 +12,30 @@ strings:
     src: 28f8f8937f1b
     text: 'CPU уақыты қайда жұмсалатынын өлшейді: есептегіштерді оқиды (stat), іріктеме алады (record)
       және ең ыстық функцияларды нақты уақытта көрсетеді (top).'
+  flags/0/meaning:
+    src: f8f96650dad0
+    text: record арқылы шақырулар графтарын жинау.
+  flags/1/meaning:
+    src: 753509e69404
+    text: Іске қосылып тұрған PID профильдеу.
+  flags/2/meaning:
+    src: 0f6559b8726c
+    text: record шығыс файлы (әдепкі perf.data).
+  examples/0/title:
+    src: 1e8692164dd1
+    text: Оқиғаларды санау
+  examples/0/explanation:
+    src: 882ec5ba20fa
+    text: Команда аяқталғанда циклдерді, нұсқауларды, кэш жіберіп алуларын және т.б. қорытындылайды.
+  examples/1/title:
+    src: b9c9ca061958
+    text: Профильді жазу және оқу
+  examples/1/explanation:
+    src: 6dca8f92af81
+    text: Үлгілерді perf.data файлына жазады; report ең көп уақыт алған функцияларды тізімдейді.
+  examples/2/title:
+    src: 26ec59c7acb8
+    text: Тікелей ыстық нүктелер
+  examples/2/explanation:
+    src: aec16e08aa1e
+    text: Бүкіл жүйе бойынша CPU-ды ең көп пайдаланатын функцияларды тікелей көрсетеді.

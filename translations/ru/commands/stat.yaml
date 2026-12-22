@@ -12,3 +12,21 @@ strings:
     src: 9e58efbc972c
     text: 'Выводит метаданные: размер, права доступа, временные метки и тип файла. Строки формата stat
       в macOS/BSD несовместимы с GNU `stat -c` (`-f` против `-c`).'
+  flags/0/meaning:
+    src: fd73856c0ec1
+    text: Использовать свою строку формата (GNU).
+  flags/1/meaning:
+    src: 9e2c388355fb
+    text: Следовать по ссылкам.
+  examples/0/title:
+    src: dfa46ad14c48
+    text: Сведения о файле
+  examples/0/explanation:
+    src: f07fad20f1d5
+    text: Показывает метаданные /etc/passwd.
+  examples/1/title:
+    src: 819f8c4cc3d4
+    text: Только размер и дата
+  examples/1/explanation:
+    src: 5fb0575c0133
+    text: Выводит только запрошенные поля по строке формата (GNU).

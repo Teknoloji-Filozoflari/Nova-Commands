@@ -12,3 +12,15 @@ strings:
     src: ca213907de95
     text: Форматирует файл или раздел как swap. При использовании на разделе его данные стираются; обычно
       достаточно файла подкачки.
+  examples/0/title:
+    src: 2eed05a3bda6
+    text: Создать файл подкачки
+  examples/0/explanation:
+    src: c02a8d58324c
+    text: Подготавливает файл подкачки на 2 ГБ.
+  examples/1/title:
+    src: 47b8660708d5
+    text: Включить его
+  examples/1/explanation:
+    src: 5a490fb7c26b
+    text: Начинает использовать подготовленный файл подкачки.

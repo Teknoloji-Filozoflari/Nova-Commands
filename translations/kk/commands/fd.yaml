@@ -12,3 +12,30 @@ strings:
     src: d05d7a490b79
     text: Файлдарды атауы бойынша табады; әдепкі бойынша .gitignore-ды ескереді және жасырын файлдарды
       өткізіп жібереді. Debian мен Ubuntu-да команда fdfind деп аталады.
+  flags/0/meaning:
+    src: 8f33c3f11a1a
+    text: Кеңейтім бойынша сүзу.
+  flags/1/meaning:
+    src: cb7c479a980e
+    text: Жасырын файлдарды қосу.
+  flags/2/meaning:
+    src: 16140818ce37
+    text: 'Түрі бойынша сүзу (f: файл, d: каталог).'
+  examples/0/title:
+    src: 2517924500de
+    text: Атауы бойынша іздеу
+  examples/0/explanation:
+    src: 0a1eab292631
+    text: Атауында 'rapor' бар файлдарды табады.
+  examples/1/title:
+    src: b582660c3315
+    text: Кеңейтім бойынша
+  examples/1/explanation:
+    src: f6591589508a
+    text: Belgeler ішіндегі барлық PDF файлдарын тізімдейді.
+  examples/2/title:
+    src: fa4e98347b11
+    text: Debian/Ubuntu жүйесінде
+  examples/2/explanation:
+    src: ae65b2b4cd27
+    text: Құралдың Debian-дағы атауымен каталогтарды іздейді.

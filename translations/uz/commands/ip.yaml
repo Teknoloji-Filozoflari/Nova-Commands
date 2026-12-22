@@ -12,3 +12,45 @@ strings:
     src: 9257db7655c0
     text: iproute2 oilasi. Oʻqish subbuyruqlari (addr/link/route) odatda root talab qilmaydi; addr add/del
       va link set xavfli, doimiylik esa distributivga bogʻliq (netplan/NetworkManager).
+  flags/0/meaning:
+    src: 77dba202375e
+    text: Manzil obyektlari (quyi buyruq).
+  flags/1/meaning:
+    src: 7c65fd61fd41
+    text: Tarmoq qurilmalari (quyi buyruq).
+  flags/2/meaning:
+    src: e5e6e1816ca8
+    text: Marshrutlash jadvali (quyi buyruq).
+  flags/3/meaning:
+    src: 8331e488452d
+    text: Qisqa chiqish.
+  flags/4/meaning:
+    src: c0f9c1b57095
+    text: Faqat IPv4.
+  flags/5/meaning:
+    src: 412898b4bba1
+    text: Faqat IPv6.
+  examples/0/title:
+    src: b2c1fe2a977b
+    text: Manzillar
+  examples/0/explanation:
+    src: adf48c0d6b5c
+    text: Interfeys/manzil qisqa xulosasi.
+  examples/1/title:
+    src: f59d5272963c
+    text: Marshrut
+  examples/1/explanation:
+    src: ca0d1df93e84
+    text: Marshrutlash jadvali.
+  examples/2/title:
+    src: f1e7450c092e
+    text: Tarmoq linklari
+  examples/2/explanation:
+    src: afa254b90cff
+    text: Tarmoq interfeyslari.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/3/explanation:
+    src: 4d4223cb69ff
+    text: Tarmoq interfeyslarining IPv4 manzillari.

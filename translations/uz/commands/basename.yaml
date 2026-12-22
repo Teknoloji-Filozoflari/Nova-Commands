@@ -12,3 +12,33 @@ strings:
     src: f111b9bd07e9
     text: Yoʻlning katalog qismini olib tashlab, fayl nomini qoldiradi; ixtiyoriy ravishda suffiksni ham
       olib tashlaydi. Skriptlarda keng qoʻllaniladi.
+  flags/0/meaning:
+    src: de4ef6183853
+    text: Oxiridagi qoʻshimchani olib tashlash.
+  flags/1/meaning:
+    src: 85357386f582
+    text: Bir nechta nomni qabul qilish.
+  examples/0/title:
+    src: 66ec7ac704ed
+    text: Fayl nomini olish
+  examples/0/explanation:
+    src: bf03aeefb288
+    text: Yoʻlning oxirgi qismini chiqaradi.
+  examples/1/title:
+    src: 4248709312ba
+    text: Kengaytmani olib tashlash
+  examples/1/explanation:
+    src: 1681d9359a2d
+    text: Nomni kengaytmasiz beradi.
+  examples/2/title:
+    src: 7aca6a596558
+    text: Skriptda ishlatish
+  examples/2/explanation:
+    src: 4c481b3cef36
+    text: Har bir rasm nomini kengaytmasiz chiqaradi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/3/explanation:
+    src: 6f6ac555bb29
+    text: Yoʻlning oxirgi qismini beradi.

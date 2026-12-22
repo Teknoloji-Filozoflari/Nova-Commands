@@ -13,3 +13,18 @@ strings:
     text: freebsd-update FreeBSD bazasının (kernel/userland) binar yamaqlarını idarə edir. pkg upgrade
       paketləri yeniləyir — eyni şey deyil. fetch/show demək olar ki, yalnız oxuyur; install yeniləmələri
       tətbiq edir. systemd/apt deyil.
+  flags/0/meaning:
+    src: ed2ee64427d2
+    text: Yeniləmələri endir.
+  flags/1/meaning:
+    src: 30cc23593e93
+    text: Gözləyən yeniləmələri göstər.
+  flags/2/meaning:
+    src: a449350d0ec6
+    text: Endirilmiş yeniləmələri quraşdır.
+  examples/0/title:
+    src: 9ff7bd421853
+    text: Gözləyənləri göstər
+  examples/0/explanation:
+    src: f66f9a067b13
+    text: Endirir və gözləyən dəyişikliklərin başlanğıcını çap etməyə çalışır.

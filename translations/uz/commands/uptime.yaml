@@ -11,3 +11,15 @@ strings:
   description:
     src: 7755068352e6
     text: Ishlash vaqti, foydalanuvchilar soni va oʻrtacha yuklamani chiqaradi.
+  examples/0/title:
+    src: 9b94bcc286f5
+    text: Ishlash vaqti
+  examples/0/explanation:
+    src: 788dce50c000
+    text: Tizim qancha vaqtdan beri ishlayotgani.
+  examples/1/title:
+    src: 5c82ec1ee5da
+    text: Odamga qulay (Linux)
+  examples/1/explanation:
+    src: a0d320dcb50f
+    text: Mashina qancha vaqtdan beri ishlayotganini oddiy soʻzlar bilan aytadi.

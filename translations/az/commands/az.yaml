@@ -11,3 +11,15 @@ strings:
   description:
     src: 1486a20d5cf9
     text: Microsoft Azure idarəetmə CLI-ı. Nümunələrdə real tenant/abunə sirləri yoxdur.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 6b4089cf296b
+    text: Azure CLI versiyası (JSON).
+  examples/1/title:
+    src: b3ab806c80ce
+    text: Hesabı göstər
+  examples/1/explanation:
+    src: 8a6f8540c708
+    text: Aktiv abunəliyin xülasəsi (daxil olduqda).

@@ -11,3 +11,18 @@ strings:
   description:
     src: 7d3b55daec56
     text: Ada ýa-da nusga gabat gelýän proses ID-lerini tapýar; procps-da pkill-iň ýoldaşy.
+  flags/0/meaning:
+    src: f741fd69b567
+    text: PID-i we doly buýruk setirini sanawla.
+  examples/0/title:
+    src: 8773afffe3e7
+    text: nginx PID-leri
+  examples/0/explanation:
+    src: 166bd6851f4c
+    text: nginx proseslerini sanawlaýar.
+  examples/1/title:
+    src: 902298b418e8
+    text: Ulanyjynyň proseslerini sana
+  examples/1/explanation:
+    src: 77cc757aac2e
+    text: Diňe näçe prosesiň gabat gelýändigini çap edýär.

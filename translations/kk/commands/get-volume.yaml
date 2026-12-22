@@ -12,3 +12,9 @@ strings:
     src: 83f66da33d7c
     text: Get-Volume Windows томдарын (NTFS/ReFS және т.б.) тізімдейді. df бүркеншік аты емес. Сақтау
       құрылғыларын түгендеу үшін Get-Disk-пен бірге қолданылады.
+  examples/0/title:
+    src: 64bf95c66581
+    text: Томдар тізімі
+  examples/0/explanation:
+    src: 40043df2c40c
+    text: Диск әрпін, файлдық жүйені және бос орынды тізімдейді.

@@ -12,3 +12,30 @@ strings:
     src: 8951bf2f27c5
     text: xbps-query жергілікті және қашықтағы XBPS пакет дерекқорларын қарайды. Пакет орнатпайды; тек
       оқуға арналған сұраулар қауіпсіз.
+  flags/0/meaning:
+    src: 721eb66b04e2
+    text: Орнатылған пакеттерді тізімдеу.
+  flags/1/meaning:
+    src: 138c8d2cc643
+    text: Репозиторийлерден іздеу.
+  flags/2/meaning:
+    src: e8329399d270
+    text: Пакеттегі файлдарды тізімдеу.
+  flags/3/meaning:
+    src: 620740d4ca87
+    text: Файлдың иесі болып табылатын пакетті табу.
+  flags/4/meaning:
+    src: 85db4af2a4cd
+    text: Пакеттің қысқаша мазмұнын көрсету.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/0/explanation:
+    src: 1e164117cc8e
+    text: Репозиторийлерден ripgrep-ті іздейді.
+  examples/1/title:
+    src: a9a392c328b2
+    text: Файл иесі
+  examples/1/explanation:
+    src: 60c1da23c84f
+    text: Файлдың иесі болып табылатын пакетті табады.

@@ -11,3 +11,24 @@ strings:
   description:
     src: 7936f12c97b8
     text: CPU/xotira foydalanishini interaktiv yangilab turadi. Chiqish uchun q ni bosing.
+  examples/0/title:
+    src: 580d3e86eb4c
+    text: Kuzatish
+  examples/0/output_note:
+    src: 0481e0a7d5dc
+    text: Jonli toʻliq ekranli jadval ochiladi; chiqish uchun q ni bosing.
+  examples/0/explanation:
+    src: 415b4403a65e
+    text: Jonli jarayonlar koʻrinishini ochadi.
+  examples/1/title:
+    src: 718cead5827f
+    text: Bir martalik snapshot
+  examples/1/explanation:
+    src: 48b4b3afbc46
+    text: Jonli ekran oʻrniga bir marta chiqaradi, shunda uni saqlash yoki pipe orqali uzatish mumkin.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: 4a2d2866c6ba
+    text: Bir martalik top koʻrinishi; jonli koʻrinish uchun Task Managerʼdan foydalaning.

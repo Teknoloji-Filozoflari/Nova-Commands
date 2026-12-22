@@ -11,3 +11,30 @@ strings:
   description:
     src: b9112c11e990
     text: Öz parolyňyzy ýa-da (root hökmünde) başga ulanyjynyň parolyny belleýär. Syýasat PAM-dan gelýär.
+  flags/0/meaning:
+    src: 23fb7cce35a6
+    text: Parol ýagdaýy.
+  flags/1/meaning:
+    src: 4d6523f01421
+    text: Gulpla (root).
+  flags/2/meaning:
+    src: 1f7281172df2
+    text: Gulpy aç (root).
+  examples/0/title:
+    src: c37fa166a008
+    text: Öz parolyň
+  examples/0/explanation:
+    src: 8ee95d11bff4
+    text: Paroly interaktiw üýtgetmek.
+  examples/1/title:
+    src: 726ab87adeef
+    text: Ýagdaý
+  examples/1/explanation:
+    src: 83991fd5f5b5
+    text: alice-iň parol ýagdaýy (root gerek bolup biler).
+  examples/2/title:
+    src: 10c0aa6e176f
+    text: Başga ulanyjy
+  examples/2/explanation:
+    src: 0dbf8c37e3ff
+    text: Root alice-iň parolyny belleýär.

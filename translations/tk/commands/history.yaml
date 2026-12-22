@@ -11,3 +11,21 @@ strings:
   description:
     src: d382773409f2
     text: Shell taryhyny görkezýär; özüni alyp barşy shell-e bagly.
+  examples/0/title:
+    src: d0778b37641b
+    text: Taryh
+  examples/0/explanation:
+    src: aea99582c611
+    text: Soňky 20 buýruk.
+  examples/1/title:
+    src: 116b16091054
+    text: Taryhyňyzda gözläň
+  examples/1/explanation:
+    src: bedfaef2f5b9
+    text: Öň ýazan ssh buýruklaryňyzy tapýar; birini !belgi bilen gaýtadan işlediň.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 57e84bb45c91
+    text: Şu sessiýada ýazylan buýruklar.

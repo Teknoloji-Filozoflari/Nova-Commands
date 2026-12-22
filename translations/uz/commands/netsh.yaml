@@ -13,3 +13,9 @@ strings:
     text: netsh interfeys, firewall, WLAN va boshqa tarmoq kontekstlarini boshqaradi. Yozish buyruqlari
       Administrator (UAC) huquqini talab qiladi. Faqat oʻqish misollari afzal; notoʻgʻri kontekst ulanishni
       uzib qoʻyishi mumkin.
+  examples/0/title:
+    src: 0e4e0e8b36f1
+    text: Interfeyslarni koʻrsatish
+  examples/0/explanation:
+    src: d6a3bd843a39
+    text: Tarmoq interfeyslarini faqat oʻqish rejimida roʻyxatlaydi.

@@ -12,3 +12,30 @@ strings:
     src: b9112c11e990
     text: Өз құпиясөзіңізді немесе (root ретінде) басқа пайдаланушының құпиясөзін орнатады. Саясат PAM-нан
       алынады.
+  flags/0/meaning:
+    src: 23fb7cce35a6
+    text: Құпия сөз күйі.
+  flags/1/meaning:
+    src: 4d6523f01421
+    text: Құлыптау (root).
+  flags/2/meaning:
+    src: 1f7281172df2
+    text: Құлыпты ашу (root).
+  examples/0/title:
+    src: c37fa166a008
+    text: Өз құпия сөзіңіз
+  examples/0/explanation:
+    src: 8ee95d11bff4
+    text: Құпия сөзді интерактивті түрде өзгерту.
+  examples/1/title:
+    src: 726ab87adeef
+    text: Күй
+  examples/1/explanation:
+    src: 83991fd5f5b5
+    text: alice құпия сөзінің күйі (root қажет болуы мүмкін).
+  examples/2/title:
+    src: 10c0aa6e176f
+    text: Басқа пайдаланушы
+  examples/2/explanation:
+    src: 0dbf8c37e3ff
+    text: root alice құпия сөзін орнатады.

@@ -11,3 +11,21 @@ strings:
   description:
     src: d21886b96df9
     text: Ruby gem-дерін орнатады/тізімдейді. Жоба тәуелділіктері үшін bundle-ды таңдаңыз.
+  examples/0/title:
+    src: 73e757115fd2
+    text: Тізім
+  examples/0/explanation:
+    src: 4cc995128254
+    text: Орнатылған gem-дер.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: 81af878a03a1
+    text: Gem орнатады.
+  examples/2/title:
+    src: b7cb33243056
+    text: Орта
+  examples/2/explanation:
+    src: dcc158451500
+    text: RubyGems ортасы.

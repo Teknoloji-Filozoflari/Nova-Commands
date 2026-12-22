@@ -12,3 +12,9 @@ strings:
     src: f62c1c593abf
     text: xcode-select kompilýator gurallarynyň haýsy Developer bukjasyny ulanýandygyny kesgitleýär. xcrun
       gurallary şol saýlawdan tapýar. Nädogry ýol ýygnamalary (build) bozýar.
+  examples/0/title:
+    src: eb9a4a895dcc
+    text: Ýoly çykar
+  examples/0/explanation:
+    src: 8296afdcc8de
+    text: Işjeň dörediji (developer) bukjasyny çykarýar.

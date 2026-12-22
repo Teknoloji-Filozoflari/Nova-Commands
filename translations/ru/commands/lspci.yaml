@@ -11,3 +11,21 @@ strings:
   description:
     src: de21c8133b40
     text: Показывает PCI-устройства, например GPU и сетевые карты (NIC).
+  flags/0/meaning:
+    src: 37238887366e
+    text: Показывать драйверы ядра.
+  flags/1/meaning:
+    src: fb671e700028
+    text: Числовые ID.
+  examples/0/title:
+    src: 1cae144e5a6c
+    text: Список PCI
+  examples/0/explanation:
+    src: 8a203f1d42f3
+    text: Устройства + ID.
+  examples/1/title:
+    src: 9906206118aa
+    text: Какой драйвер используется
+  examples/1/explanation:
+    src: a7e69447108e
+    text: Показывает видеокарту и используемый ею драйвер ядра.

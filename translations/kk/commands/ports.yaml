@@ -13,3 +13,21 @@ strings:
     text: FreeBSD Ports — /usr/ports астындағы бастапқы кодтан құрастыру ағашы. Бинарлық pkg-мен шатастырмаңыз.
       Бұл жазба Ports жұмыс ағынын сипаттайды; жалпы make — бөлек жазба. Деструктивті make install/deinstall
       мысалдары жоқ — тек іздеу/сипаттау. OpenBSD ports және NetBSD pkgsrc бөлек.
+  flags/0/meaning:
+    src: aa5ce359be0d
+    text: make search / порт іздеу.
+  flags/1/meaning:
+    src: 90179f479b74
+    text: Порт сипаттамасы.
+  examples/0/title:
+    src: 0231d71d5a88
+    text: Атау бойынша іздеу
+  examples/0/explanation:
+    src: 63d13af3474b
+    text: Ports ағашынан атау бойынша іздейді (ағаш болуы керек).
+  examples/1/title:
+    src: 5b530e68b8c2
+    text: Портты сипаттау
+  examples/1/explanation:
+    src: 12ddcf7c93d5
+    text: Порттың қысқаша сипаттамасын шығарады; орнатпайды.

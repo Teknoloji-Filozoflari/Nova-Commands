@@ -11,3 +11,24 @@ strings:
   description:
     src: 08e36ae31b32
     text: Показывает различия между файлами или каталогами.
+  flags/0/meaning:
+    src: f2d3f2757c44
+    text: Формат unified diff.
+  examples/0/title:
+    src: 9739258e161c
+    text: Унифицированный diff
+  examples/0/explanation:
+    src: dbb058bfc77c
+    text: Различия между a и b.
+  examples/1/title:
+    src: 7cda967b4c99
+    text: Сравнить две папки
+  examples/1/explanation:
+    src: a4122f05b431
+    text: Сообщает только, какие файлы различаются, не показывая строки.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 6b4e3501434e
+    text: Строки, различающиеся в двух файлах.

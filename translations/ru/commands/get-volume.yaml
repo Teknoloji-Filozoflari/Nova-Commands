@@ -12,3 +12,9 @@ strings:
     src: 83f66da33d7c
     text: Get-Volume выводит тома Windows (NTFS/ReFS и т. д.). Это не псевдоним df. Используется вместе
       с Get-Disk для инвентаризации хранилища.
+  examples/0/title:
+    src: 64bf95c66581
+    text: Список томов
+  examples/0/explanation:
+    src: 40043df2c40c
+    text: Выводит букву диска, файловую систему и свободное место.

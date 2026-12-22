@@ -12,3 +12,21 @@ strings:
     src: d4673f7c12e5
     text: CLI құралдарын оқшауланған venv-терге орнатады (poetry, black, …). Кітапхана тәуелділіктері
       үшін pip/uv қолданыңыз.
+  examples/0/title:
+    src: 73e757115fd2
+    text: Тізім
+  examples/0/explanation:
+    src: 91b5eaa0a24a
+    text: Орнатылған қолданбалар.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: 6a55f720bf06
+    text: CLI қолданбасын оқшауланған түрде орнатады.
+  examples/2/title:
+    src: 31e412aa3427
+    text: Іске қосу
+  examples/2/explanation:
+    src: ed7ee4efd845
+    text: Уақытша іске қосады.

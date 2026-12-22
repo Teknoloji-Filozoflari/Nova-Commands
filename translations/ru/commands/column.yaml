@@ -12,3 +12,27 @@ strings:
     src: dead45543a8e
     text: Выравнивает текст, разделённый пробелами или заданным разделителем, в таблицу. Делает читаемыми
       файлы CSV или /etc/passwd.
+  flags/0/meaning:
+    src: 10e7ff114e98
+    text: Выровнять в таблицу.
+  flags/1/meaning:
+    src: 483d32dddd39
+    text: Разделитель во входных данных.
+  examples/0/title:
+    src: 79809b43661f
+    text: Сделать таблицу
+  examples/0/explanation:
+    src: 6c19fa16a72d
+    text: Разбивает вывод на выровненные столбцы.
+  examples/1/title:
+    src: e1d949870425
+    text: Прочитать CSV
+  examples/1/explanation:
+    src: 05d0ebec3784
+    text: Показывает файл с разделителями-запятыми в виде таблицы.
+  examples/2/title:
+    src: 24c6f0ebe04d
+    text: Выровнять passwd
+  examples/2/explanation:
+    src: c64b632f65d6
+    text: Выравнивает поля, разделённые двоеточием.

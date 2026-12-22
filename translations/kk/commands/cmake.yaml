@@ -12,3 +12,27 @@ strings:
     src: 9849b4bc5e18
     text: Бастапқы код ағашынан нативті құрастыру файлдарын (Ninja/Make) жасайды. Конфигурациялау мен
       құрастыру — бөлек кезеңдер.
+  flags/0/meaning:
+    src: 60260427ff81
+    text: Бастапқы код каталогы.
+  flags/1/meaning:
+    src: b5d2c573f296
+    text: Құрастыру каталогы.
+  flags/2/meaning:
+    src: ea292da40e9b
+    text: Бапталған каталогты құрастыру.
+  flags/3/meaning:
+    src: e8c6bb26cc6b
+    text: Генератор (Ninja, Unix Makefiles…).
+  examples/0/title:
+    src: bb19b513bee4
+    text: Баптау
+  examples/0/explanation:
+    src: c7099e148f66
+    text: Бастапқы кодты Ninja арқылы build/ ішіне баптайды.
+  examples/1/title:
+    src: 035abc7d536f
+    text: Құрастыру
+  examples/1/explanation:
+    src: 6ebe360f3040
+    text: Бапталған ағашты параллель құрастырады.

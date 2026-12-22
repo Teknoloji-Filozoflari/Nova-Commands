@@ -12,3 +12,27 @@ strings:
     src: 498b23118a6b
     text: Фильтрует любой список со стандартного ввода по мере набора и выводит выбранную строку. Сочетается
       с другими командами для выбора файлов, истории или процессов.
+  flags/0/meaning:
+    src: 1c61484ecbbc
+    text: Разрешить множественный выбор клавишей Tab.
+  flags/1/meaning:
+    src: e9c99b93f5b2
+    text: Начать с заданного запроса.
+  examples/0/title:
+    src: e3bfec6e9d49
+    text: Выбрать файл
+  examples/0/explanation:
+    src: af10e2de599e
+    text: Открывает файлы текущей папки в виде списка с поиском.
+  examples/1/title:
+    src: 2b79f66fd37d
+    text: Открыть выбранное в редакторе
+  examples/1/explanation:
+    src: cd52bb800401
+    text: Открывает выбранный файл в nano.
+  examples/2/title:
+    src: 793b33b9c71b
+    text: Выбор с предпросмотром
+  examples/2/explanation:
+    src: 6e05cf4ff306
+    text: Показывает начало выбранного файла в боковой панели.

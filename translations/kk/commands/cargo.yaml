@@ -11,3 +11,21 @@ strings:
   description:
     src: 7a68da37e6eb
     text: Rust жобаларын жасайды, құрастырады, тестілейді және тәуелділіктерді crates.io арқылы басқарады.
+  examples/0/title:
+    src: 035abc7d536f
+    text: Құрастыру
+  examples/0/explanation:
+    src: 95ed46ed5122
+    text: debug профилімен құрастырады.
+  examples/1/title:
+    src: f908f9583012
+    text: Тест
+  examples/1/explanation:
+    src: 5a21f46051c9
+    text: Жоба тесттерін іске қосады.
+  examples/2/title:
+    src: e834ec0b801d
+    text: Жаңа жоба
+  examples/2/explanation:
+    src: 982eca5c1b52
+    text: hello/ ішінде жаңа crate жасайды.

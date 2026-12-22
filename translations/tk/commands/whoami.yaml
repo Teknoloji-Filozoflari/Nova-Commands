@@ -11,3 +11,15 @@ strings:
   description:
     src: d88765dd0fba
     text: Häzirki ulanyjynyň effektiw ulanyjy adyny çykarýar (köplenç id -un bilen deňgüýçli).
+  examples/0/title:
+    src: 60b06b034f0d
+    text: Men kim?
+  examples/0/explanation:
+    src: c6a65d8a0299
+    text: Ulanyjy adyňyz.
+  examples/1/title:
+    src: 314522e38078
+    text: sudo astynda men kim?
+  examples/1/explanation:
+    src: f4474fd5e7e9
+    text: sudo-nyň buýrugy root hökmünde işledýändigini tassyklaýar.

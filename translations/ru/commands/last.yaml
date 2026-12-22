@@ -12,3 +12,27 @@ strings:
     src: d3f40102ed72
     text: Выводит прошлые входы в систему из wtmp (или аналога). Неудачные попытки показывает отдельная
       команда lastb.
+  flags/0/meaning:
+    src: d45ab8e62acd
+    text: Сколько строк.
+  flags/1/meaning:
+    src: af54b3293f10
+    text: Показывать имя хоста в последнем столбце.
+  flags/2/meaning:
+    src: 5b4f7c5efe84
+    text: Показывать IP в числовом виде.
+  flags/3/meaning:
+    src: 0fbf39d7b23c
+    text: Полные метки времени входа/выхода.
+  examples/0/title:
+    src: fa2a734208ce
+    text: Последние 20
+  examples/0/explanation:
+    src: fb3b923a497f
+    text: Последние 20 записей о входе.
+  examples/1/title:
+    src: 44248b3c8c17
+    text: Пользователь
+  examples/1/explanation:
+    src: 8011a957541e
+    text: История входов пользователя alice.

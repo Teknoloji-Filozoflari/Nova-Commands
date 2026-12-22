@@ -13,3 +13,28 @@ strings:
     text: dosfstools `mkfs.fat` (жиі `mkfs.vfat`-пен бірдей бинарлы файл) FAT12/16/32 құрады — USB, ESP
       және SD карталар үшін кең таралған. Қате құрылғы деректерді өшіреді. `-n` белгіні орнатады, `-F`
       FAT өлшемін таңдайды. Қаралған, расталмаған.
+  flags/0/meaning:
+    src: '293939377882'
+    text: Том аты / белгісі (11 таңбаға дейін).
+  flags/1/meaning:
+    src: 5fa0a08a6e6a
+    text: FAT өлшемі (12, 16 немесе 32).
+  flags/2/meaning:
+    src: 57808271aba0
+    text: Толық шығыспен орындау.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Анықтама
+  examples/0/explanation:
+    src: ffb45f265835
+    text: Опцияларды көрсетеді; дискіге жазбайды.
+  examples/1/title:
+    src: 9be3db20209d
+    text: Белгісі бар FAT32 (ҚАУІПТІ)
+  examples/1/explanation:
+    src: 52e8e2cddd9b
+    text: Үлгі — әсіресе USB/ESP жолдары үшін lsblk арқылы екі рет тексеріңіз. Ортақ Windows/EFI орнатымдарында
+      қате дискіні таңдау жиі кездеседі.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Қате құрылғы деректерді біржола жояды; алдымен lsblk/diskutil арқылы тексеріңіз.

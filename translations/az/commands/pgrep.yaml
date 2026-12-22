@@ -11,3 +11,18 @@ strings:
   description:
     src: 7d3b55daec56
     text: Ada və ya şablona uyğun gələn proses ID-lərini tapır; procps-də pkill-in yoldaşıdır.
+  flags/0/meaning:
+    src: f741fd69b567
+    text: PID-i və tam əmr sətrini siyahılayır.
+  examples/0/title:
+    src: 8773afffe3e7
+    text: nginx PID-ləri
+  examples/0/explanation:
+    src: 166bd6851f4c
+    text: nginx proseslərini siyahılayır.
+  examples/1/title:
+    src: 902298b418e8
+    text: İstifadəçinin proseslərini saymaq
+  examples/1/explanation:
+    src: 77cc757aac2e
+    text: Yalnız neçə prosesin uyğun gəldiyini çap edir.

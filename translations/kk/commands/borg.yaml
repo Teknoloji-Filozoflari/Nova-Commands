@@ -12,3 +12,27 @@ strings:
     src: 52c053d85139
     text: Borg сығылған/дедупликацияланған архивтер жасайды. `borg create` деректерді жазады; мысалдар
       info/list-ке арналған.
+  flags/0/meaning:
+    src: bb78b52c003d
+    text: Архивтерді/репозиторийді тізімдеу (ішкі команда).
+  flags/1/meaning:
+    src: a11025473c3f
+    text: Репозиторий/архив ақпараты (ішкі команда).
+  flags/2/meaning:
+    src: 6875c7376543
+    text: Тұтастықты тексеру (ішкі команда).
+  flags/3/meaning:
+    src: ec36f9e116b0
+    text: Архив жасау (ішкі команда).
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 0d9a42846e23
+    text: Borg нұсқасы.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Анықтама
+  examples/1/explanation:
+    src: 6915b8368897
+    text: Ішкі командалар анықтамасы.

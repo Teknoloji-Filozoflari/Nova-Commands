@@ -12,3 +12,27 @@ strings:
     src: 1c1a8044d58c
     text: C/C++ бастапқы кодын объектілерге немесе бинарлық файлдарға компиляциялайды. Жалаушалар ABI
       мен ескерту деңгейлеріне әсер етеді.
+  flags/0/meaning:
+    src: 38446eeffa29
+    text: Шығыс файл атауы.
+  flags/1/meaning:
+    src: 0dd0e8457b8f
+    text: Жиі кездесетін ескертулерді қосу.
+  flags/2/meaning:
+    src: 59f64b104d4d
+    text: Оңтайландыру деңгейі 2.
+  flags/3/meaning:
+    src: 34feb012b074
+    text: Тек компиляциялау; байланыстырмау (link).
+  examples/0/title:
+    src: 454ee29d8c05
+    text: Қарапайым компиляция
+  examples/0/explanation:
+    src: d569b2cede6d
+    text: hello.c → hello бинарлық файлы.
+  examples/1/title:
+    src: b7d25b19243b
+    text: Объектілік файл
+  examples/1/explanation:
+    src: 7da0dc609a42
+    text: Байланыстырусыз объектілік файл жасайды.

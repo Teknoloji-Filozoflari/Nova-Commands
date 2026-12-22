@@ -11,3 +11,27 @@ strings:
   description:
     src: e078fe7e62b9
     text: CLI из npm-пакета typescript. Часто запускается локально в проекте через npx tsc.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 8bd0637064c7
+    text: Версия tsc.
+  examples/1/title:
+    src: 035abc7d536f
+    text: Сборка
+  examples/1/explanation:
+    src: e8f84ac00613
+    text: Компилирует согласно tsconfig.
+  examples/2/title:
+    src: 8dfce6088711
+    text: Без вывода файлов
+  examples/2/explanation:
+    src: 287f9af5d61c
+    text: Только проверка типов.
+  examples/3/title:
+    src: 89bbff13bcb6
+    text: Инициализация
+  examples/3/explanation:
+    src: 6bb84552fb6c
+    text: Создаёт tsconfig.json.

@@ -11,3 +11,15 @@ strings:
   description:
     src: 088f6a160ae8
     text: Көрсету үшін аргументсіз іске қосыңыз; орнату әдетте root талап етеді.
+  examples/0/title:
+    src: 5a1d134072fd
+    text: Атауды көрсету
+  examples/0/explanation:
+    src: ecfe1db81b68
+    text: Ағымдағы хост атауы.
+  examples/1/title:
+    src: 5f3a59280de3
+    text: IP мекенжайларын көрсету (Linux)
+  examples/1/explanation:
+    src: 78ad678c7617
+    text: Осы машинаның барлық IP мекенжайларын бір жолда шығарады.

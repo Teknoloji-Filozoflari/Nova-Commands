@@ -12,3 +12,30 @@ strings:
     src: d05d7a490b79
     text: Ищет файлы по имени; по умолчанию учитывает .gitignore и пропускает скрытые файлы. В Debian
       и Ubuntu команда называется fdfind.
+  flags/0/meaning:
+    src: 8f33c3f11a1a
+    text: Фильтр по расширению.
+  flags/1/meaning:
+    src: cb7c479a980e
+    text: Включать скрытые файлы.
+  flags/2/meaning:
+    src: 16140818ce37
+    text: 'Фильтр по типу (f: файл, d: каталог).'
+  examples/0/title:
+    src: 2517924500de
+    text: Поиск по имени
+  examples/0/explanation:
+    src: 0a1eab292631
+    text: Находит файлы, в имени которых есть 'rapor'.
+  examples/1/title:
+    src: b582660c3315
+    text: По расширению
+  examples/1/explanation:
+    src: f6591589508a
+    text: Выводит все PDF внутри Belgeler.
+  examples/2/title:
+    src: fa4e98347b11
+    text: В Debian/Ubuntu
+  examples/2/explanation:
+    src: ae65b2b4cd27
+    text: Ищет каталоги, используя имя инструмента в Debian.

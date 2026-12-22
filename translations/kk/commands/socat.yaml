@@ -12,3 +12,30 @@ strings:
     src: fe30ac4dc9a0
     text: 'Кеңейтілген nc: TCP, UDP, Unix сокеттері, файлдар немесе терминалдар сияқты екі соңғы нүкте
       арасында деректерді жеткізеді. Порт қайта бағыттау және сокеттерді тексеру үшін пайдалы.'
+  flags/0/meaning:
+    src: 5b69166e061f
+    text: Толық шығыс.
+  flags/1/meaning:
+    src: f9e62ea4510c
+    text: Жөндеу хабарлары (көбірек үшін қайталаңыз).
+  flags/2/meaning:
+    src: afb8b83d37fc
+    text: 'Бір бағытты: тек солдан оңға.'
+  examples/0/title:
+    src: a924ea6e8b45
+    text: Портты бағыттау
+  examples/0/explanation:
+    src: c6b84feb0bc9
+    text: 8080 портындағы әр қосылымды жергілікті 80 портына бағыттайды.
+  examples/1/title:
+    src: 2e5d50af919b
+    text: Unix сокетімен сөйлесу
+  examples/1/explanation:
+    src: e26bb3a34155
+    text: Терген мәтініңізді сокетке жіберіп, жауапты көрсетеді.
+  examples/2/title:
+    src: abff845c043f
+    text: Серверге қосылу
+  examples/2/explanation:
+    src: ede56c966602
+    text: Шикі TCP қосылымын ашады; HTTP сұрауын қолмен теруге болады.

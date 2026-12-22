@@ -12,3 +12,36 @@ strings:
     src: 8e29c3c0a9a9
     text: gitignore-ды ескеретін, өте жылдам мазмұн іздеу. Классикалық grep+find тіркесімдеріне заманауи
       балама.
+  flags/0/meaning:
+    src: 7288e50583fd
+    text: Регистрді ескермеу.
+  flags/1/meaning:
+    src: 4f447f5fe910
+    text: Жол нөмірлерін көрсету.
+  flags/2/meaning:
+    src: b763808e2a4e
+    text: Тек сәйкестігі бар жолдар (path).
+  flags/3/meaning:
+    src: 64974afea9b7
+    text: Glob арқылы қосу/шығарып тастау.
+  flags/4/meaning:
+    src: 9c083d9c14e7
+    text: Ақылды регистр бойынша сәйкестендіру (smart-case).
+  examples/0/title:
+    src: 678179201b07
+    text: Үлгіні іздеу
+  examples/0/explanation:
+    src: 61fdbbf81d69
+    text: src/ ішінен TODO іздеу.
+  examples/1/title:
+    src: 4f1cc1890eb9
+    text: YAML файлдары
+  examples/1/explanation:
+    src: e53fe8e7ea59
+    text: Тек .yaml файлдарынан іздеу.
+  examples/2/title:
+    src: 4c7e7f50aa8b
+    text: Файлдар тізімі
+  examples/2/explanation:
+    src: 548a89e82f87
+    text: Сәйкес файл жолдарын тізімдейді.

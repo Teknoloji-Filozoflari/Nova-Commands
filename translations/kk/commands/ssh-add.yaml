@@ -12,3 +12,24 @@ strings:
     src: fd85e69bcb4a
     text: Іске қосылған ssh-agent-ке сәйкестендіргіштерді жүктейді. Қажет болса, алдымен агентті іске
       қосыңыз.
+  flags/0/meaning:
+    src: b27afec2d035
+    text: Саусақ іздерін (fingerprint) тізімдеу.
+  flags/1/meaning:
+    src: 82c1258ea39f
+    text: Барлық сәйкестендірулерді (identity) жою.
+  flags/2/meaning:
+    src: 0abb3412cfae
+    text: Секундпен берілген қолданылу мерзімі.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Тізім
+  examples/0/explanation:
+    src: 1d500b0206bc
+    text: Агенттегі кілттер; кілт жоқ болса, қате береді.
+  examples/1/title:
+    src: 148c145125c2
+    text: Қосу
+  examples/1/explanation:
+    src: d522b74a3406
+    text: Жеке кілтті агентке жүктейді (сұрауы мүмкін).

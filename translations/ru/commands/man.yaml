@@ -12,3 +12,33 @@ strings:
     src: 0d2775986f42
     text: Открывает официальную документацию команды. Поиск внутри — через /, переход к следующему совпадению
       — n, выход — q.
+  flags/0/meaning:
+    src: 191c2942df88
+    text: Искать в описаниях (как apropos).
+  flags/1/meaning:
+    src: 3f60a14fbc93
+    text: Вывести краткое описание (как whatis).
+  examples/0/title:
+    src: 4d1f02dfce34
+    text: Открыть справку
+  examples/0/explanation:
+    src: 99b32a5ffc4b
+    text: Открывает справку по ls.
+  examples/1/title:
+    src: a9f057921a9f
+    text: Выбрать раздел
+  examples/1/explanation:
+    src: 917c05f27449
+    text: Открывает страницу о формате файла /etc/passwd, а не о команде.
+  examples/2/title:
+    src: f8da0201dbc7
+    text: Поиск по теме
+  examples/2/explanation:
+    src: 9204b3e16a2c
+    text: Выводит страницы, в описании которых есть это слово.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 7a4effe66d9c
+    text: Открывает справку по командам PowerShell.

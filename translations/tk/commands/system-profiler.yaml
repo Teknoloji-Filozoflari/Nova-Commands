@@ -12,3 +12,9 @@ strings:
     src: 2328715cd890
     text: system_profiler System Information-yň CLI deňdeşidir. Maglumat görnüşleri (SPHardwareDataType
       we ş.m.) bilen süzüň. lshw/lscpu-nyň lakamy däl.
+  examples/0/title:
+    src: 413ffbbe2d7c
+    text: Enjamlara umumy syn
+  examples/0/explanation:
+    src: 0e4d1393e652
+    text: Model, çip we ýat barada umumy maglumaty çykarýar.

@@ -13,3 +13,18 @@ strings:
     text: Get-ChildItem faylları/qovluqları siyahıya salır; dir/ls PowerShell ləqəbləridir. CMD dir və
       Linux ls ayrıca qeydlərdir — bayraqlar 1:1 uyğun deyil. Gizli/sistem elementləri üçün -Force istifadə
       edin.
+  flags/0/meaning:
+    src: d19b5080727c
+    text: Alt elementlərə rekursiv daxil ol.
+  flags/1/meaning:
+    src: 741ff241aca9
+    text: Gizli elementləri daxil et.
+  flags/2/meaning:
+    src: 606e8793a7f1
+    text: Provayder filtri.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Siyahı
+  examples/0/explanation:
+    src: 30a96ea19aa3
+    text: Yol altındakı uyğun exe fayllarını siyahılayır.

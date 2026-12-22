@@ -12,3 +12,42 @@ strings:
     src: c011d384b452
     text: find/grep çykyşyny toparlaýyn beýleki buýruklara berýär. NUL bölüjiler bilen -0 ulanmak has
       gowy.
+  flags/0/meaning:
+    src: cc86d30c2c9d
+    text: NUL bölüji.
+  flags/1/meaning:
+    src: 2fc587ee4e48
+    text: Her buýruk üçin iň köp argument.
+  flags/2/meaning:
+    src: dc3fe9e714fb
+    text: Işletmezden öň sora.
+  examples/0/title:
+    src: 36190434828b
+    text: Tap + poz (seresap)
+  examples/0/output_note:
+    src: b4c38d34ba10
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Gabat gelýän .tmp faýllary pozulýar.'
+  examples/0/explanation:
+    src: 118970e8a0c4
+    text: NUL-howpsuz pozmak; ilki -print bilen dry-run ediň.
+  examples/1/title:
+    src: d18926448e96
+    text: Setirleri echo et
+  examples/1/explanation:
+    src: ac193f31d92b
+    text: Her çagyryşda bir argument.
+  examples/2/title:
+    src: deabec0b2ae4
+    text: Parallel işlet
+  examples/2/output_note:
+    src: a2d6497088a4
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. Kiçeldilen nusgalar small/ bukjasyna ýazylýar.'
+  examples/2/explanation:
+    src: f77eb3ee1309
+    text: Her faýly öz convert-ine berýär, bir wagtda 4-den. {} adyň goýulýan ýeri.
+  examples/3/title:
+    src: c4bfb758c374
+    text: Näme işletjekdigini görkez
+  examples/3/explanation:
+    src: 52c716572071
+    text: -t her buýrugy ilki çykarýar; echo ony dry-run edýär, hiç zat pozulmaýar.

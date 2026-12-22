@@ -12,3 +12,24 @@ strings:
     src: cb5a3f4e8b67
     text: Бағдарламаны нақты атауы бойынша іздеп, оның PID-лерін шығарады. Ішінара атаулар үшін pgrep
       икемдірек.
+  flags/0/meaning:
+    src: 1c6fd169bb7f
+    text: Тек бір PID шығару.
+  examples/0/title:
+    src: 7a6699a9f2f8
+    text: PID табу
+  examples/0/explanation:
+    src: 5f4765b04439
+    text: nginx процестерінің PID-терін шығарады.
+  examples/1/title:
+    src: 8243963a78dd
+    text: Жалғыз PID
+  examples/1/explanation:
+    src: 33a8840da669
+    text: Тек бір PID қайтарады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: 2f550df6f96b
+    text: Процесс идентификаторын береді.

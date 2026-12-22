@@ -12,3 +12,27 @@ strings:
     src: dead45543a8e
     text: Бос орындармен немесе берілген бөлгішпен бөлінген мәтінді кесте етіп туралайды. CSV файлдарын
       немесе /etc/passwd-ті оқуға ыңғайлы етеді.
+  flags/0/meaning:
+    src: 10e7ff114e98
+    text: Кесте түрінде туралау.
+  flags/1/meaning:
+    src: 483d32dddd39
+    text: Кіріс бөлгіші.
+  examples/0/title:
+    src: 79809b43661f
+    text: Кесте жасау
+  examples/0/explanation:
+    src: 6c19fa16a72d
+    text: Шығысты туралы бағандарға бөледі.
+  examples/1/title:
+    src: e1d949870425
+    text: CSV оқу
+  examples/1/explanation:
+    src: 05d0ebec3784
+    text: Үтірмен бөлінген файлды кесте түрінде көрсетеді.
+  examples/2/title:
+    src: 24c6f0ebe04d
+    text: passwd туралау
+  examples/2/explanation:
+    src: c64b632f65d6
+    text: Қос нүктемен бөлінген өрістерді туралайды.

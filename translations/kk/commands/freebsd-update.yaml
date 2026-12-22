@@ -13,3 +13,18 @@ strings:
     text: freebsd-update FreeBSD базасының (kernel/userland) бинарлық патчтарын басқарады. pkg upgrade
       пакеттерді жаңартады — бұл бір нәрсе емес. fetch/show тек оқуға жақын; install жаңартуларды қолданады.
       systemd/apt емес.
+  flags/0/meaning:
+    src: ed2ee64427d2
+    text: Жаңартуларды жүктеп алу.
+  flags/1/meaning:
+    src: 30cc23593e93
+    text: Күтудегі жаңартуларды көрсету.
+  flags/2/meaning:
+    src: a449350d0ec6
+    text: Жүктеп алынған жаңартуларды орнату.
+  examples/0/title:
+    src: 9ff7bd421853
+    text: Күтудегілерді көрсету
+  examples/0/explanation:
+    src: f66f9a067b13
+    text: Жаңартуларды жүктеп алып, күтудегі өзгерістердің басын шығаруға тырысады.

@@ -12,3 +12,27 @@ strings:
     src: 4a63b7642091
     text: ls -l шығысында + белгісі бар файлдардың қосымша рұқсаттарын тізімдейді. Оның шығысын setfacl
       арқылы қалпына келтіруге болады.
+  flags/0/meaning:
+    src: 4dfd430386e6
+    text: Рекурсивті тізімдеу.
+  flags/1/meaning:
+    src: d9b6fecc5c30
+    text: Басындағы / белгісін алып тастамау.
+  examples/0/title:
+    src: 00908b77d39a
+    text: Рұқсаттарды көрсету
+  examples/0/explanation:
+    src: 4912bc891315
+    text: Иесін, тобын және қосымша пайдаланушы/топ рұқсаттарын тізімдейді.
+  examples/1/title:
+    src: 5b80ed05edb6
+    text: Сақтық көшірме жасау және қалпына келтіру
+  examples/1/explanation:
+    src: de991a4cfd86
+    text: Рұқсаттарды файлға сақтайды, содан кейін оларды қайта қолданады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 0a5bc76dde0f
+    text: Файлдың иесі мен қатынау тізімі.

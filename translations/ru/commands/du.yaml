@@ -11,3 +11,30 @@ strings:
   description:
     src: 13e8e237a696
     text: Подсчитывает место, занятое файлами и каталогами.
+  flags/0/meaning:
+    src: 2a4ec18e889e
+    text: В удобочитаемом виде.
+  flags/1/meaning:
+    src: 0f11255da52b
+    text: Только итог.
+  flags/2/meaning:
+    src: a32af1e46be2
+    text: Максимальная глубина (GNU).
+  examples/0/title:
+    src: 7f6778a01f3a
+    text: Итог по каталогу
+  examples/0/explanation:
+    src: d6fc47f8eb2d
+    text: Подсчитывает размер Downloads.
+  examples/1/title:
+    src: 5efe166d5b2c
+    text: Найти самые большие папки
+  examples/1/explanation:
+    src: 3bb78d33a368
+    text: Сортирует папки в домашнем каталоге по размеру и показывает 5 самых больших.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: c6cba7e7dd80
+    text: Общий размер папки proje в МБ.

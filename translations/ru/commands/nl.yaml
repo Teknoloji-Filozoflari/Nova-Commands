@@ -11,3 +11,27 @@ strings:
   description:
     src: 48db1c826d93
     text: Выводит файл с номерами строк. По умолчанию пустые строки не нумеруются; -ba нумерует все строки.
+  flags/0/meaning:
+    src: fc23fc71ceb2
+    text: 'Какие строки нумеровать (a: все, t: непустые).'
+  flags/1/meaning:
+    src: 9160eae3712a
+    text: Ширина столбца с номерами.
+  examples/0/title:
+    src: c4b2c95960a5
+    text: Пронумеровать строки
+  examples/0/explanation:
+    src: 7772741f0d53
+    text: Нумерует непустые строки.
+  examples/1/title:
+    src: c94a96b63f35
+    text: Нумеровать и пустые строки
+  examples/1/explanation:
+    src: d30814908872
+    text: Нумерует все строки, включая пустые.
+  examples/2/title:
+    src: b149be46a106
+    text: Пронумеровать вывод команды
+  examples/2/explanation:
+    src: cd9d86fd8fe9
+    text: Добавляет порядковые номера к списку.

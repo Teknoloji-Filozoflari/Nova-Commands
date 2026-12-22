@@ -11,3 +11,24 @@ strings:
   description:
     src: afb64b89a6bd
     text: Выводит содержимое файлов в стандартный вывод.
+  flags/0/meaning:
+    src: 7d47390b9d47
+    text: Нумеровать строки вывода.
+  examples/0/title:
+    src: 105a3a0a385b
+    text: Показать файл
+  examples/0/explanation:
+    src: 3727224ecffd
+    text: Выводит os-release.
+  examples/1/title:
+    src: 60916741e38c
+    text: Показать с номерами строк
+  examples/1/explanation:
+    src: 8ec7ddcf331a
+    text: Добавляет номер перед каждой строкой.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: a8a835d651f8
+    text: Выводит содержимое файла.

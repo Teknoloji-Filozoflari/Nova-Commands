@@ -12,3 +12,30 @@ strings:
     src: 8951bf2f27c5
     text: xbps-query yerli və uzaq XBPS paket verilənlər bazalarını yoxlayır. Paket quraşdırmır; yalnız
       oxuma sorğuları təhlükəsizdir.
+  flags/0/meaning:
+    src: 721eb66b04e2
+    text: Quraşdırılmış paketləri sırala.
+  flags/1/meaning:
+    src: 138c8d2cc643
+    text: Repozitoriyalarda axtar.
+  flags/2/meaning:
+    src: e8329399d270
+    text: Paketdəki faylları sırala.
+  flags/3/meaning:
+    src: 620740d4ca87
+    text: Faylın aid olduğu paketi tap.
+  flags/4/meaning:
+    src: 85db4af2a4cd
+    text: Paket xülasəsini göstər.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Axtar
+  examples/0/explanation:
+    src: 1e164117cc8e
+    text: Repozitoriyalarda ripgrep-i axtarır.
+  examples/1/title:
+    src: a9a392c328b2
+    text: Fayl sahibi
+  examples/1/explanation:
+    src: 60c1da23c84f
+    text: Faylın aid olduğu paketi tapır.

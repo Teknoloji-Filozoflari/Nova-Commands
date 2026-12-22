@@ -12,3 +12,27 @@ strings:
     src: d41c7a913a28
     text: pacman істейтіннің бәрін істейді, сонымен қатар AUR пакеттерін құрастырады. Үшінші тарап құралы;
       AUR пакеттерін тексермей орнатпаңыз.
+  flags/0/meaning:
+    src: 767a128ad1ed
+    text: Репозиторийлерден немесе AUR-дан орнату.
+  flags/1/meaning:
+    src: e8dd761f0683
+    text: Жүйе мен AUR пакеттерін жаңарту.
+  flags/2/meaning:
+    src: 7d08aa130b0a
+    text: Репозиторийлер + AUR бойынша іздеу.
+  flags/3/meaning:
+    src: 8ac10116437e
+    text: Қажетсіз тәуелділіктерді тазалау.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/0/explanation:
+    src: 8c7118016e2f
+    text: Ресми репозиторийлер мен AUR бойынша іздейді.
+  examples/1/title:
+    src: 3efe41c98da0
+    text: Толық жаңарту
+  examples/1/explanation:
+    src: e422a86d63d5
+    text: pacman жаңартуы және AUR пакеттері; sudo-ны өзі сұрайды.

@@ -12,3 +12,33 @@ strings:
     src: 6f9d8b1c8239
     text: JSON ni filtrlaydi, formatlaydi va oʻzgartiradi. Pipelinelarda tuzilmali maʼlumotlar uchun asosiy
       vosita.
+  flags/0/meaning:
+    src: ceac5bfdefea
+    text: Satrlarni JSON qoʻshtirnoqlarisiz chiqarish.
+  flags/1/meaning:
+    src: 6f5f65c2acd3
+    text: Ixcham bir qatorli JSON.
+  flags/2/meaning:
+    src: 3bd813031d59
+    text: Kirish yoʻq; filtrni yolgʻiz ishga tushirish.
+  flags/3/meaning:
+    src: b51faf61b8fd
+    text: Barcha kirishlarni bitta massivga yigʻish (slurp).
+  examples/0/title:
+    src: 70f8d375b6d1
+    text: Chiroyli chiqarish
+  examples/0/explanation:
+    src: 3d6a3b357df1
+    text: Kirish JSON ini chiroyli formatlab chiqaradi.
+  examples/1/title:
+    src: b45279b2fc52
+    text: Maydonni tanlash
+  examples/1/explanation:
+    src: 35b42a071008
+    text: name maydonini xom matn sifatida chiqaradi.
+  examples/2/title:
+    src: b52534cef9ec
+    text: Massiv uzunligi
+  examples/2/explanation:
+    src: a9d1d8566b30
+    text: Yuqori darajadagi massiv/obyekt uzunligi.

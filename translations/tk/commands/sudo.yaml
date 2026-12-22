@@ -11,3 +11,24 @@ strings:
   description:
     src: 1f72e668f7f0
     text: Ýokary hukukly buýruklary sudoers syýasatyna görä işledýär. Seresaplyk bilen ulanyň.
+  flags/0/meaning:
+    src: 098379597812
+    text: Maksat ulanyjy hökmünde işlet.
+  flags/1/meaning:
+    src: 70c1a1882a11
+    text: Başlangyç girişi (login) simulýasiýa et.
+  flags/2/meaning:
+    src: 6081cc54f003
+    text: Rugsat berlen buýruklary sanawla.
+  examples/0/title:
+    src: 743d3baadf8f
+    text: Root buýrugy
+  examples/0/explanation:
+    src: 12b8ea68a0a8
+    text: Arch-da ulgamy täzeleýär.
+  examples/1/title:
+    src: c20eb08c4684
+    text: Meniň hukuklarym
+  examples/1/explanation:
+    src: 5ecf69a4b4e1
+    text: sudo-nyň näme rugsat berýändigini sanawlaýar.

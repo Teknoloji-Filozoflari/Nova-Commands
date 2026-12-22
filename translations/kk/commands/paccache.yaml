@@ -12,3 +12,27 @@ strings:
     src: 13e0533fa673
     text: /var/cache/pacman/pkg ішінен ескі пакет нұсқаларын жояды; әдепкі бойынша әрқайсысының соңғы
       3 нұсқасын сақтайды.
+  flags/0/meaning:
+    src: dd52395e30bd
+    text: 'Сынақ режимі: не жойылатынын көрсету.'
+  flags/1/meaning:
+    src: bdae5647d5a3
+    text: Жою.
+  flags/2/meaning:
+    src: b7bb648d0828
+    text: Әр пакеттің N нұсқасын сақтау.
+  flags/3/meaning:
+    src: 745b4c70d9b1
+    text: Тек енді орнатылмаған пакеттер.
+  examples/0/title:
+    src: 8b5ab57aba47
+    text: Сынақ режимі
+  examples/0/explanation:
+    src: deb7b0467ec4
+    text: Жойылатын файлдар мен босайтын орынды көрсетеді.
+  examples/1/title:
+    src: 885eb6ca1648
+    text: Тазалау
+  examples/1/explanation:
+    src: 2074b01eaec8
+    text: Әр пакеттің тек ең соңғы нұсқасын қалдырады.

@@ -11,3 +11,21 @@ strings:
   description:
     src: d382773409f2
     text: Shell tarixçəsini göstərir; davranış shell-dən asılıdır.
+  examples/0/title:
+    src: d0778b37641b
+    text: Tarixçə
+  examples/0/explanation:
+    src: aea99582c611
+    text: Son 20 əmr.
+  examples/1/title:
+    src: 116b16091054
+    text: Tarixçədə axtar
+  examples/1/explanation:
+    src: bedfaef2f5b9
+    text: Əvvəllər yazdığınız ssh əmrlərini tapır; birini !nömrə ilə yenidən işlədin.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 57e84bb45c91
+    text: Bu sessiyada yazılmış əmrlər.

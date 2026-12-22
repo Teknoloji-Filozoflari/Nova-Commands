@@ -12,3 +12,27 @@ strings:
     src: 917a271f43dc
     text: Yalnız boş qovluqları silir, qovluqda məzmun olduqda isə xəta verir; bu da onu rm -r-dən daha
       təhlükəsiz edir.
+  flags/0/meaning:
+    src: '191506065859'
+    text: Boş qalan üst qovluqları da sil.
+  examples/0/title:
+    src: 603b85e099df
+    text: Boş qovluğu sil
+  examples/0/output_note:
+    src: a963b341cdd2
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır.'
+  examples/0/explanation:
+    src: 82c02202f1c7
+    text: Qovluq boşdursa onu silir, əks halda 'Directory not empty' deyir.
+  examples/1/title:
+    src: d73677d4add0
+    text: İç-içə boş qovluqlar
+  examples/1/explanation:
+    src: 62cecc084a77
+    text: c, b və a-nı hər biri boşaldıqca silir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: e9510ea4945a
+    text: Boş qovluğu silir; məzmunu varsa əvvəlcə soruşur.

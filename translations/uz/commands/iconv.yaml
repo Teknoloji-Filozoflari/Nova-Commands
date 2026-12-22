@@ -12,3 +12,30 @@ strings:
     src: 9268ae0da93f
     text: Eski Windows-1254 yoki ISO-8859-9 fayllarini (masalan, turkcha matnni) UTF-8 ga oʻgirish uchun
       ishlatiladi.
+  flags/0/meaning:
+    src: 437f4efce494
+    text: Manba kodirovkasi.
+  flags/1/meaning:
+    src: c6381b822d9b
+    text: Maqsad kodirovkasi.
+  flags/2/meaning:
+    src: 4f035052f74a
+    text: Qoʻllab-quvvatlanadigan kodirovkalarni roʻyxatlash.
+  examples/0/title:
+    src: e1d6ae883b56
+    text: UTF-8 ga oʻgirish
+  examples/0/explanation:
+    src: 1bbe4a478341
+    text: Buzilgan turkcha belgilarni tuzatadi.
+  examples/1/title:
+    src: 0dd50caec39a
+    text: Kodirovkalar roʻyxati
+  examples/1/explanation:
+    src: 035c8647a0c6
+    text: ISO-8859 oilasini roʻyxatlaydi.
+  examples/2/title:
+    src: 5a6ac0424437
+    text: Transliteratsiya
+  examples/2/explanation:
+    src: e11d301e9162
+    text: ASCII boʻlmagan harflarni ASCII da taxminiy ifodalaydi.

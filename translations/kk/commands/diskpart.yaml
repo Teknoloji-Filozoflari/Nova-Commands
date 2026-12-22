@@ -12,3 +12,9 @@ strings:
     src: b69fe39d704f
     text: diskpart.exe дискілер/бөлімдерді басқарады. clean / қате диск нөмірлері деректердің жоғалуына
       әкеледі. PowerShell Get-Disk — бөлек. Мұнда деструктивті мысалдар жоқ — тек тізімдеу.
+  examples/0/title:
+    src: 5eebf4836d40
+    text: Анықтама (интерактивті емес)
+  examples/0/explanation:
+    src: d5567855bc0e
+    text: Қолданылуын көрсетеді; дискілерге жазбайды.

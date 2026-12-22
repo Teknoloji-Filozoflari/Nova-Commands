@@ -13,3 +13,36 @@ strings:
     text: winget — Microsoft-yň Windows paket dolandyryjysy. Chocolatey/Scoop aýratyn ýazgylar (bankda
       entek bolmazlygy mümkin). Gurnamak/täzelemek üçin ygtyýarlygy ýokarlandyrmak gerimine bagly. Arch/pacman
       bilen baglanyşygy ýok.
+  flags/0/meaning:
+    src: aef74d9d3767
+    text: Repozitoriýde gözle (subbuýruk).
+  flags/1/meaning:
+    src: b5cc2873c57d
+    text: Paket gurna (subbuýruk).
+  flags/2/meaning:
+    src: 01428905eced
+    text: Paketi täzele.
+  flags/3/meaning:
+    src: 721eb66b04e2
+    text: Gurnalan paketleri sanawla.
+  flags/4/meaning:
+    src: 6e268464db35
+    text: Paketiň jikme-jikliklerini görkez.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Gözle
+  examples/0/explanation:
+    src: acc91662b934
+    text: vscode-a gabat gelýän paketleri gözleýär.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Sanaw
+  examples/1/explanation:
+    src: 663d454b6dd9
+    text: Gurnalan WinGet paketlerini sanawlaýar.
+  examples/2/title:
+    src: 1f761ae40d03
+    text: Görkez
+  examples/2/explanation:
+    src: e32a3029cf66
+    text: PowerShell paketiniň manifestiniň gysgaça maglumatyny görkezýär.

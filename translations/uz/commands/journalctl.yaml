@@ -13,3 +13,70 @@ strings:
     text: systemd jurnalidan xizmat va yadro loglarini oʻqiydi. U OpenRC/syslog fayl yoʻllari (/var/log/messages)
       yoki macOS log bilan ekvivalent **emas**. -p err keng tarqalgan ustuvorlik filtri; haddan tashqari
       keng soʻrovlar ortiqcha shovqin berishi mumkin.
+  flags/0/meaning:
+    src: 3a7b067b2181
+    text: Unit filtri.
+  flags/1/meaning:
+    src: 72b4eeed7b2a
+    text: Yangi yozuvlarni kuzatish.
+  flags/2/meaning:
+    src: 0c7e3f8f9e56
+    text: Oxirgi N qator.
+  flags/3/meaning:
+    src: 29358ac58fe6
+    text: Joriy yuklanish loglari.
+  flags/4/meaning:
+    src: 340c49664cf9
+    text: Ustuvorlik oraligʻi.
+  flags/5/meaning:
+    src: 20102366e66c
+    text: Sanadan eski boʻlmagan yozuvlar.
+  flags/6/meaning:
+    src: 07d6eb8ae8ab
+    text: MESSAGE boʻyicha grep.
+  examples/0/title:
+    src: e6b56b9ba876
+    text: Unit logi
+  examples/0/explanation:
+    src: 6deb272fb9c3
+    text: Oxirgi 50 ta sshd qatori.
+  examples/1/title:
+    src: da53847b6841
+    text: Xatolar
+  examples/1/explanation:
+    src: 6b98b714d154
+    text: Joriy yuklanish uchun xatolar va undan yuqorisi.
+  examples/2/title:
+    src: 708a473f034a
+    text: Kuzatish
+  examples/2/output_note:
+    src: e492d1bb3f57
+    text: Eng soʻnggi qatorlarni chiqaradi va yangi yozuvlarni qoʻshib boradi; Ctrl+C toʻxtatadi.
+  examples/2/explanation:
+    src: 0b9bf1ae5f11
+    text: Yangi yozuvlarni kuzatadi.
+  examples/3/title:
+    src: 954b1f7b7bbb
+    text: Vaqt oraligʻida qidirish
+  examples/3/explanation:
+    src: 45be3fbbd039
+    text: Oxirgi bir soatdagi nginx loglaridan “error” soʻzi bor qatorlarni chiqaradi.
+  examples/4/title:
+    src: 63010ea2508b
+    text: Oldingi yuklanishdagi xatolar
+  examples/4/explanation:
+    src: 4da06ab1349b
+    text: Oldingi yuklanishdagi (-b -1) xato darajasidagi yozuvlarni koʻrsatadi; ishdan chiqishdan keyin
+      foydali.
+  examples/5/title:
+    src: 902ce9b81846
+    text: Loglar egallagan joy
+  examples/5/explanation:
+    src: ea9e7ba0b0d9
+    text: Jurnal qancha disk joyini egallashini aytadi. --vacuum-time=2weeks bilan tozalang.
+  examples/6/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/6/explanation:
+    src: 956b473e4aa4
+    text: System logining oxirgi 20 ta yozuvi.

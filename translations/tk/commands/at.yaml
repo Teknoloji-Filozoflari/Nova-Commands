@@ -12,3 +12,27 @@ strings:
     src: 9cfc1c013721
     text: Cron gaýtalanýan işler üçin; at bolsa işi berlen wagtda bir gezek işledýär. atd hyzmaty işläp
       durmalydyr.
+  flags/0/meaning:
+    src: 6f8fdbbc69bf
+    text: Garaşýan işleriň sanawy (atq).
+  flags/1/meaning:
+    src: 979a21567290
+    text: Işi pozmak (atrm).
+  examples/0/title:
+    src: 9a4d137e76f7
+    text: Belli wagtda işletmek
+  examples/0/explanation:
+    src: 08c6b0011f84
+    text: Skripti şu gije sagat 23:00-da bir gezek işledýär.
+  examples/1/title:
+    src: 9074adf94fd9
+    text: Bir sagatdan soň
+  examples/1/explanation:
+    src: 144eee17f72e
+    text: Bir sagatdan soň bildiriş görkezýär.
+  examples/2/title:
+    src: cf8c3bf3f1bc
+    text: Garaşýan işler
+  examples/2/explanation:
+    src: 087346402f49
+    text: Nobatdaky işleri sanawlaýar.

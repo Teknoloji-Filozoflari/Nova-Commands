@@ -12,3 +12,24 @@ strings:
     src: 9bae4b25e0d7
     text: Haýsy prosesleriň disk I/O bilen meşguldygyny görkezýär. Köplenç root gerek; käbir ýadro opsiýalary
       talap edilýär.
+  flags/0/meaning:
+    src: 0b0285e543ca
+    text: Diňe I/O edýän prosesler.
+  flags/1/meaning:
+    src: 77be2ecb83be
+    text: Jemlenen I/O.
+  flags/2/meaning:
+    src: 6221cf8e9811
+    text: Interaktiw däl / batch log ýazmak.
+  examples/0/title:
+    src: 797e201fae60
+    text: Janly I/O
+  examples/0/explanation:
+    src: 116dc8042023
+    text: Işjeň I/O-ly prosesleri sanawlaýar.
+  examples/1/title:
+    src: 7ff9b42b670f
+    text: Batch nusgasy
+  examples/1/explanation:
+    src: f0fe66f66489
+    text: Üç täzeleme, batch çykyşy.

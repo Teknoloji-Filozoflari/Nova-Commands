@@ -11,3 +11,24 @@ strings:
   description:
     src: 88416cd4607c
     text: Matnni stdout’ga chiqaradi; ichki buyruq yoki /bin/echo boʻlishi mumkin.
+  flags/0/meaning:
+    src: 22e6cee2969f
+    text: Oxiriga yangi qator belgisini qoʻshmaslik.
+  examples/0/title:
+    src: 756a15860ab2
+    text: Chiqarish
+  examples/0/explanation:
+    src: e3774122744b
+    text: hello ni chiqaradi.
+  examples/1/title:
+    src: d17dec255864
+    text: Oʻzgaruvchi qiymatini koʻrish
+  examples/1/explanation:
+    src: d04d16ddfb88
+    text: Muhit oʻzgaruvchisining mazmunini chiqaradi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/2/explanation:
+    src: 28bd4179c324
+    text: Matnni chiqaradi; echo — Write-Output ning aliasi.

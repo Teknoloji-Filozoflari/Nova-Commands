@@ -12,3 +12,21 @@ strings:
     src: 02b9e33d9af6
     text: Удаляет последний компонент пути и выводит его каталог. Часто используется, чтобы найти папку
       самого скрипта.
+  examples/0/title:
+    src: fa413f3d4b2c
+    text: Получить каталог
+  examples/0/explanation:
+    src: 6c61f6c75293
+    text: Выводит папку, в которой лежит файл.
+  examples/1/title:
+    src: 82ba8fcfb996
+    text: Папка самого скрипта
+  examples/1/explanation:
+    src: 975c4697f00c
+    text: Переходит в папку самого скрипта, откуда бы он ни был вызван.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 133675fcbd96
+    text: Даёт папку из пути.

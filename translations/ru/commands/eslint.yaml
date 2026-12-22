@@ -12,3 +12,21 @@ strings:
     src: d5f012557b3a
     text: Проверяет правила стиля кода и ошибок. Обычно устанавливается локально в проект и запускается
       через npx eslint.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 3e0febc11bad
+    text: Версия ESLint.
+  examples/1/title:
+    src: e8f6b78cd8dd
+    text: Проверить каталог
+  examples/1/explanation:
+    src: 56ad166b3919
+    text: Проверяет каталог линтером.
+  examples/2/title:
+    src: 494948027d35
+    text: Исправить
+  examples/2/explanation:
+    src: 0ff3f0db3b38
+    text: Исправляет то, что можно исправить автоматически.

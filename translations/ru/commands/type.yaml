@@ -12,3 +12,24 @@ strings:
     src: e00399bcb1de
     text: Сообщает, является ли имя псевдонимом, встроенной командой, функцией или файлом. В отличие от
       which, знает также псевдонимы и встроенные команды.
+  flags/0/meaning:
+    src: 5386918b0863
+    text: Показать все совпадения.
+  examples/0/title:
+    src: 5ca0dabea4d6
+    text: Узнать, что это
+  examples/0/explanation:
+    src: 7c96e367573a
+    text: Показывает, что ll — это алиас, и во что он раскрывается.
+  examples/1/title:
+    src: 3c042b454e75
+    text: Все расположения
+  examples/1/explanation:
+    src: 9a880403f157
+    text: Показывает все python3 в PATH.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: d52d2cc6da00
+    text: Показывает, чему соответствует имя в PowerShell.

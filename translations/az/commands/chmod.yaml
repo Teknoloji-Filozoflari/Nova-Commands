@@ -11,3 +11,36 @@ strings:
   description:
     src: 2339c613d160
     text: İcazələri simvolik və ya oktal şəkildə təyin edir. Səhvlər girişi poza bilər.
+  flags/0/meaning:
+    src: e44752071ccb
+    text: Rekursiv tətbiq et.
+  examples/0/title:
+    src: 8118d6246167
+    text: İcra edilə bilən et
+  examples/0/explanation:
+    src: d67e63b0ba05
+    text: Sahibə icra hüququ əlavə edir.
+  examples/1/title:
+    src: 2a92dd681f33
+    text: Səkkizlik
+  examples/1/explanation:
+    src: de5b4c99d17f
+    text: Yalnız sahib üçün oxuma/yazma (SSH açarları üçün tipik).
+  examples/2/title:
+    src: f074d5d7252c
+    text: 755 skript/qovluq
+  examples/2/explanation:
+    src: e22dd15bf51f
+    text: rwxr-xr-x — sahib yazır; digərləri oxuyur/icra edir.
+  examples/3/title:
+    src: 6fa7f0086631
+    text: go-w
+  examples/3/explanation:
+    src: 1ea152dbb164
+    text: Qrupdan və digərlərindən yazma hüququnu götürür.
+  examples/4/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/4/explanation:
+    src: 851611b1c167
+    text: 'Windows ACL istifadə edir: ayse-yə oxuma icazəsi verir.'

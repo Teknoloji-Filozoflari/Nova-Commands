@@ -12,3 +12,9 @@ strings:
     src: 2dc14294e282
     text: chkdsk faýl ulgamynyň ýalňyşlyklaryny barlaýar; /f düzedýär we tomy gulplap biler. fsck-yň aliasy
       däl. Önümçilikde ätiýaçlyk nusgalaryny we tehniki hyzmat wagtyny ulanyň.
+  examples/0/title:
+    src: 1806438bff18
+    text: Diňe okamak üçin barlag
+  examples/0/explanation:
+    src: 6c35e957dbd3
+    text: C:-ni düzetmezden barlaýar (ýene-de I/O taýdan agyr).

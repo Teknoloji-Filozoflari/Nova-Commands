@@ -11,3 +11,15 @@ strings:
   description:
     src: a88d80ff2388
     text: Hakyky/täsirli ulanyjy we topar ID-lerini hem-de goşmaça toparlary çap edýär.
+  examples/0/title:
+    src: b6c7870b9245
+    text: Meniň id-lerim
+  examples/0/explanation:
+    src: 05b0ef524b40
+    text: UID/GID we toparlar.
+  examples/1/title:
+    src: f53c3e9b2f49
+    text: Başga ulanyjy
+  examples/1/explanation:
+    src: 387f21f5bf42
+    text: Başga ulanyjynyň id-lerini we toparlaryny görkezýär.

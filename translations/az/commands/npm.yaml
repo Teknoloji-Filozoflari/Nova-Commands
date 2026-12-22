@@ -12,3 +12,51 @@ strings:
     src: fc12508e7624
     text: package.json asılılıqlarını quraşdırır, skriptləri işə salır və registry ilə əlaqə saxlayır.
       npx ayrıca qeyddir. Sistem paket meneceri (pacman/apt) deyil — dil/layihə miqyaslıdır.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 943b09990cf4
+    text: npm CLI versiyasını çap edir.
+  examples/1/title:
+    src: 5e5403916dd9
+    text: Asılılıqları quraşdırmaq
+  examples/1/explanation:
+    src: cb7c19c3dea3
+    text: Asılılıqları package.json-dan quraşdırır (şəbəkə + diskə yazma).
+  examples/2/title:
+    src: 6d324923a6bb
+    text: Paket əlavə etmək
+  examples/2/explanation:
+    src: e8d9d7c25164
+    text: Paketi production asılılığı kimi əlavə edir və package.json-u yeniləyir.
+  examples/3/title:
+    src: 2c3d88920f6a
+    text: İnkişaf asılılığı
+  examples/3/explanation:
+    src: c85378f97a1e
+    text: devDependencies-ə əlavə edir.
+  examples/4/title:
+    src: 89cd756ba02d
+    text: Skripti işə salmaq
+  examples/4/explanation:
+    src: 6868f4e2d8bd
+    text: package.json-dakı scripts.build hədəfini işə salır.
+  examples/5/title:
+    src: 2df1a0ae2230
+    text: Skriptləri siyahılamaq
+  examples/5/explanation:
+    src: b698cad9df08
+    text: Arqumentsiz təyin edilmiş skriptləri siyahılayır.
+  examples/6/title:
+    src: 96a7f93d702a
+    text: Köhnəlmiş paketlər
+  examples/6/explanation:
+    src: bda8308f5e2f
+    text: Yenilənə bilən asılılıqları göstərir (quraşdırmır).
+  examples/7/title:
+    src: 89c241bae664
+    text: Qlobal paketləri siyahılamaq
+  examples/7/explanation:
+    src: f73e358a9ef6
+    text: Qlobal quraşdırılmış paketləri dayaz siyahılayır.

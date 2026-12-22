@@ -12,3 +12,30 @@ strings:
     src: 182b9c129e91
     text: Выводит количество переводов строк, слов и байтов/символов; часто используется в конвейерах
       shell.
+  flags/0/meaning:
+    src: cd1e0d598f41
+    text: Число строк.
+  flags/1/meaning:
+    src: cd5aca892737
+    text: Число слов.
+  flags/2/meaning:
+    src: 1f0a2e06864c
+    text: Число байтов.
+  examples/0/title:
+    src: 3d50c4432ab0
+    text: Подсчёт строк
+  examples/0/explanation:
+    src: 50afd71306c9
+    text: Выводит число строк.
+  examples/1/title:
+    src: f3df2f458fe4
+    text: Подсчёт слов
+  examples/1/explanation:
+    src: 4672e1f59b11
+    text: Выводит число слов в файле.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 9f94bbc55897
+    text: Число строк, слов и символов.

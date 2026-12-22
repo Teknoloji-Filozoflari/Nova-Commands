@@ -12,3 +12,36 @@ strings:
     src: 6c0d000d5d94
     text: slackpkg rasmiy Slackware repolaridan yuklab olish/oʻrnatish/yangilash uchun yuqori darajali
       vosita. U quyi darajali installpkg/removepkg/upgradepkg bilan birga ishlaydi.
+  flags/0/meaning:
+    src: 662fc34b51bc
+    text: Paketlar roʻyxatini yangilash.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Paketlarni oʻrnatish.
+  flags/2/meaning:
+    src: a0565f3e91e8
+    text: Barcha yangilanishlarni qoʻllash.
+  flags/3/meaning:
+    src: bb5e5ee0b01e
+    text: Paketlarni qidirish.
+  flags/4/meaning:
+    src: 3bbe9d5e28dc
+    text: Paketlarni oʻchirish.
+  examples/0/title:
+    src: cf310bced7d5
+    text: Roʻyxatlarni yangilash
+  examples/0/explanation:
+    src: d98e2c3cafc4
+    text: Rasmiy paket roʻyxatlarini yangilaydi.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: e594e1f267d7
+    text: curl ni oʻrnatadi (nom mosligiga eʼtibor bering).
+  examples/2/title:
+    src: b1cbfe44461e
+    text: Hammasini yangilash
+  examples/2/explanation:
+    src: 3271f5f8c2bc
+    text: Kutilayotgan yangilanishlarni qoʻllaydi — diqqat bilan tasdiqlang.

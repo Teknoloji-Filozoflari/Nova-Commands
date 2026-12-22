@@ -12,3 +12,15 @@ strings:
     src: d044b6e6ed7f
     text: upgradepkg орнатылған пакетті жергілікті пакет файлынан жаңартады/ауыстырады. Ресми репозиторий
       жұмыс ағындары үшін slackpkg-ті қолданған жөн.
+  flags/0/meaning:
+    src: e0f96ed17929
+    text: Жоқ болса, орнату.
+  flags/1/meaning:
+    src: 70b241d6a802
+    text: Сол нұсқаны қайта орнату.
+  examples/0/title:
+    src: c2e82b4a469a
+    text: Жаңарту
+  examples/0/explanation:
+    src: b826c928a474
+    text: Жергілікті пакет файлы арқылы жаңартады.

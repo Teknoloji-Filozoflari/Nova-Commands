@@ -12,3 +12,9 @@ strings:
     src: 610b3670cc21
     text: plutil plist-ləri lint edir və xml1/binary1/json arasında çevirir. defaults parametrləri yazmaq
       üçündür — onları qarışdırmayın.
+  examples/0/title:
+    src: fe6672693616
+    text: Yoxla (lint)
+  examples/0/explanation:
+    src: 50539ee3b638
+    text: plist sintaksisini yoxlayır.

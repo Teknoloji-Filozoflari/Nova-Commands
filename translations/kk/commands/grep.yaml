@@ -11,3 +11,33 @@ strings:
   description:
     src: 72063cad1e53
     text: Файлдардан немесе stdin-нен regex немесе тұрақты жолдарды іздейді.
+  flags/0/meaning:
+    src: e0eecda8b8a3
+    text: Регистрді ескермеу.
+  flags/1/meaning:
+    src: d1cc8e7f90b5
+    text: Каталогтар астындағы барлық файлдарды оқу.
+  flags/2/meaning:
+    src: aa67218467eb
+    text: Жол нөмірлерін шығару.
+  flags/3/meaning:
+    src: e8ea0c5266ac
+    text: Кеңейтілген тұрақты өрнектер.
+  examples/0/title:
+    src: a7ecfcbaa87b
+    text: Файлдан іздеу
+  examples/0/explanation:
+    src: 5b2a61341104
+    text: TODO жолдарын нөмірлерімен көрсетеді.
+  examples/1/title:
+    src: a86ff0d973f9
+    text: Ағаштан іздеу
+  examples/1/explanation:
+    src: 5cf3058cf1be
+    text: src/ астында рекурсивті іздейді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 8b488f88ce18
+    text: Журнал файлдарынан ERROR бар жолдарды табады.

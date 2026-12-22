@@ -12,3 +12,24 @@ strings:
     src: 322699e8a5d0
     text: Жаңадан бастаушылар үшін ең оңай терминал редакторы; пернелер тіркесімдері төменде көрсетілген.
       Ctrl+O сақтайды, Ctrl+X шығады.
+  flags/0/meaning:
+    src: 8f5abe655873
+    text: Жол нөмірлерін көрсету.
+  examples/0/title:
+    src: 2bedadd1173b
+    text: Файлды ашу
+  examples/0/explanation:
+    src: 82e4cdf4c984
+    text: Файлды өңдеуге ашады; жоқ болса, жасайды.
+  examples/1/title:
+    src: c7b2f85b3ef8
+    text: Жүйелік файл
+  examples/1/explanation:
+    src: 2714e338e400
+    text: Жүйелік файлды әкімші құқықтарымен өңдейді.
+  examples/2/title:
+    src: 8c5154653f90
+    text: Жолға өту
+  examples/2/explanation:
+    src: 748478be9014
+    text: Файлды 25-жолдан ашады.

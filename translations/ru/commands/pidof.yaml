@@ -11,3 +11,24 @@ strings:
   description:
     src: cb5a3f4e8b67
     text: Ищет программу по точному имени и выводит её PID. Для частичных имён гибче pgrep.
+  flags/0/meaning:
+    src: 1c6fd169bb7f
+    text: Выводить только один PID.
+  examples/0/title:
+    src: 7a6699a9f2f8
+    text: Найти PID
+  examples/0/explanation:
+    src: 5f4765b04439
+    text: Выводит PID процессов nginx.
+  examples/1/title:
+    src: 8243963a78dd
+    text: Один PID
+  examples/1/explanation:
+    src: 33a8840da669
+    text: Возвращает только один PID.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 2f550df6f96b
+    text: Выдаёт идентификатор процесса.

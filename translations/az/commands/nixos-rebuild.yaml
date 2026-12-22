@@ -12,3 +12,30 @@ strings:
     src: 610d63846fac
     text: nixos-rebuild deklarativ NixOS sistem konfiqurasiyasını boot/switch/test vasitəsilə build edir
       və tətbiq edir. Yalnız NixOS hostlarında əsas sistem alətidir.
+  flags/0/meaning:
+    src: 3655ff0d9097
+    text: İndi tətbiq edir və yükləmə qeydlərini yeniləyir.
+  flags/1/meaning:
+    src: a6b3f8ae16ae
+    text: Növbəti yükləmə üçün hazırlayır.
+  flags/2/meaning:
+    src: d2d8bd1a694c
+    text: Müvəqqəti tətbiq (daimi yükləmə qeydi yoxdur).
+  flags/3/meaning:
+    src: 49e29462f996
+    text: Yalnız yığır.
+  flags/4/meaning:
+    src: 2d6cf34f53fd
+    text: Flake əsaslı konfiqurasiya.
+  examples/0/title:
+    src: f1fca831ff18
+    text: Keçid (switch)
+  examples/0/explanation:
+    src: 4144f6000006
+    text: Konfiqurasiyanı tətbiq edir — işləyən sistemə təsir edir.
+  examples/1/title:
+    src: a4a8cb35354b
+    text: Flake ilə keçid
+  examples/1/explanation:
+    src: 06065b7bd821
+    text: Sistemi flake çıxışından tətbiq edir.

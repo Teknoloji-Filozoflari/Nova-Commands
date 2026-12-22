@@ -12,3 +12,45 @@ strings:
     src: f07cfe088524
     text: emerge — Gentoo Portage tizimining asosiy CLI’si. Manbadan yigʻish, USE bayroqlari va `@world`
       yangilanishlari muhim. `ebuild` quyi darajadagi yordamchi; kundalik ishda emerge ishlatiladi.
+  flags/0/meaning:
+    src: e3663e500e11
+    text: ebuild daraxtini sinxronlash.
+  flags/1/meaning:
+    src: 97f8e9bcb461
+    text: Amallarni bajarishdan oldin soʻrash.
+  flags/2/meaning:
+    src: 5b69166e061f
+    text: Batafsil chiqish.
+  flags/3/meaning:
+    src: 37761771b4dc
+    text: Paketlarni qidirish.
+  flags/4/meaning:
+    src: 47ac9ed9efa4
+    text: Unmerge/oʻchirish (ehtiyot boʻling).
+  flags/5/meaning:
+    src: b496bb211597
+    text: '@world ni yangilash (keng tarqalgan kombinatsiya).'
+  examples/0/title:
+    src: 81a52681db60
+    text: Daraxtni sinxronlash
+  examples/0/explanation:
+    src: 77fca2495455
+    text: Portage daraxtini yangilaydi.
+  examples/1/title:
+    src: 6706fcec067b
+    text: Oʻrnatish (soʻrab)
+  examples/1/explanation:
+    src: b9a7afea8231
+    text: curl ni kompilyatsiya qilish/oʻrnatishdan oldin soʻraydi.
+  examples/2/title:
+    src: c4a45554fb10
+    text: world ni yangilash
+  examples/2/explanation:
+    src: 735ad0b95718
+    text: Oʻrnatilgan @world toʻplamini yangilaydi — uzoq davom etishi mumkin.
+  examples/3/title:
+    src: c7f3499a06ac
+    text: Qidiruv
+  examples/3/explanation:
+    src: b92fed9d717d
+    text: Paket nomi boʻyicha qidiradi.

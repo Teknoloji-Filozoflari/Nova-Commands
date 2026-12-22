@@ -12,3 +12,15 @@ strings:
     src: c26e4650e597
     text: SSH қосылымы үзілсе немесе терминал жабылса да команданың жұмысын жалғастырады. Шығыс әдепкі
       бойынша nohup.out-қа жазылады.
+  examples/0/title:
+    src: 53ce4f3f11b5
+    text: Фонда жұмыс істеуін жалғастыру
+  examples/0/explanation:
+    src: 27f57544bcba
+    text: Команда фонда жұмыс істейді және жүйеден шыққаннан кейін де тоқтамайды.
+  examples/1/title:
+    src: fec3572d939a
+    text: Шығысты қайта бағыттау
+  examples/1/explanation:
+    src: 8a0335df9928
+    text: Барлық шығысты sunucu.log файлына жазады.

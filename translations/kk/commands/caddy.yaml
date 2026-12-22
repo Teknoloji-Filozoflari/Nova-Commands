@@ -12,3 +12,15 @@ strings:
     src: 9999da7c797e
     text: Caddy — ACME арқылы HTTPS ала алатын веб-сервер/прокси. Production Caddyfile өзгерістері сақтықты
       қажет етеді.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 6ae2e3a82ad4
+    text: Caddy нұсқасы.
+  examples/1/title:
+    src: 93c13b5a0819
+    text: Конфигурацияны тексеру
+  examples/1/explanation:
+    src: f9e1bd3d637e
+    text: Caddyfile файлын тексереді (сервисті өзгертпейді).

@@ -12,3 +12,24 @@ strings:
     src: c057debd708b
     text: macOS (Catalina+) da standart interaktiv shell. Linuxda pacman/apt/dnf orqali oʻrnatiladi. Sintaksisi
       Bashga oʻxshaydi, lekin toʻldirish/sozlash farq qiladi — skriptlarni koʻr-koʻrona aralashtirmang.
+  flags/0/meaning:
+    src: 8295b934a6c8
+    text: Kirish (login) shellʼi.
+  flags/1/meaning:
+    src: 60cbf2a235bf
+    text: Buyruqlarni satrdan ishga tushirish.
+  flags/2/meaning:
+    src: 69acbd1defd3
+    text: Interaktiv shellʼni majburlash.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 29ccba160d2c
+    text: Oʻrnatilgan zsh versiyasi.
+  examples/1/title:
+    src: 204d36c35627
+    text: Buyruq satri
+  examples/1/explanation:
+    src: d902512ed391
+    text: Versiya oʻzgaruvchisini chiqaradi.

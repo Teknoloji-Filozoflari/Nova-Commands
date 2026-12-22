@@ -12,3 +12,42 @@ strings:
     src: 1d1267bfc8a8
     text: Установка, обновление, удаление и запросы через pacman. Arch — предпочтительная целевая платформа
       для Nova.
+  flags/0/meaning:
+    src: be189f35e7da
+    text: Синхронизация/установка из репозиториев.
+  flags/1/meaning:
+    src: 00c8e2fab128
+    text: Обновить базу и систему.
+  flags/2/meaning:
+    src: 06701ca6dc6f
+    text: Удалить пакет с зависимостями и конфигами (частая комбинация).
+  flags/3/meaning:
+    src: dc1a38137295
+    text: Запрос к локальной базе пакетов.
+  flags/4/meaning:
+    src: 74f5a92932be
+    text: Поиск в базе синхронизации.
+  examples/0/title:
+    src: afd136a199da
+    text: Обновить систему
+  examples/0/explanation:
+    src: 321b292568b2
+    text: Обновляет все пакеты.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: 3f7feddfbfe1
+    text: Устанавливает curl.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/2/explanation:
+    src: 1e164117cc8e
+    text: Ищет ripgrep в репозиториях.
+  examples/3/title:
+    src: a9a392c328b2
+    text: Владелец файла
+  examples/3/explanation:
+    src: 9bc3db2f43c0
+    text: Какому пакету принадлежит файл.

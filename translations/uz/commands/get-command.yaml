@@ -13,3 +13,24 @@ strings:
     text: Get-Command PowerShell seansida qaysi buyruqlar mavjudligini roʻyxatlaydi. U Linux which/type
       alias’i emas — alohida yozuv. PowerShell 7+ (pwsh) va Windows PowerShell 5.1 da ishlaydi; baʼzi
       modullar faqat Windows uchun.
+  flags/0/meaning:
+    src: 6b5ead37d745
+    text: Buyruq nomi / wildcard.
+  flags/1/meaning:
+    src: 8a0611a83e8d
+    text: Moduldan roʻyxatlash.
+  flags/2/meaning:
+    src: f02e21e04cef
+    text: CommandType boʻyicha filtrlash.
+  examples/0/title:
+    src: 8a8ef314ecd6
+    text: Cmdlet topish
+  examples/0/explanation:
+    src: 67e38d441d6f
+    text: Get-Process uchun metamaʼlumotlarni koʻrsatadi.
+  examples/1/title:
+    src: ed48ef704321
+    text: Wildcard shabloni
+  examples/1/explanation:
+    src: c1dbde8357b0
+    text: Get-Net* ga mos buyruqlarni roʻyxatlaydi.

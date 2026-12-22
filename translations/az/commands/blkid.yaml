@@ -11,3 +11,21 @@ strings:
   description:
     src: ce43a7750c92
     text: UUID, LABEL, TYPE göstərir; fstab və şifrələnmiş disk quraşdırmaları üçün vacibdir.
+  flags/0/meaning:
+    src: 66b0e68b448e
+    text: Çıxış formatı.
+  flags/1/meaning:
+    src: 6b0c7efb2484
+    text: Göstərilən teqi göstər.
+  examples/0/title:
+    src: 1b889dcac37c
+    text: Hamısı
+  examples/0/explanation:
+    src: cefb3b214371
+    text: Məlum blok teqləri (hüquq tələb edə bilər).
+  examples/1/title:
+    src: ca7037bdf784
+    text: UUID
+  examples/1/explanation:
+    src: 3f634eb4228a
+    text: Bir cihaz üçün UUID dəyəri.

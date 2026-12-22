@@ -12,3 +12,30 @@ strings:
     src: f1df1d6ff959
     text: Sessiýalary/iş orunlaryny (seat)/ulanyjylary sanawlaýar; sessiýalary gulplap ýa-da tamamlap
       bilýär.
+  flags/0/meaning:
+    src: 757b9850b626
+    text: Sessiýalary sanawla.
+  flags/1/meaning:
+    src: 7905f85d16cd
+    text: Ulanyjy ýagdaýy.
+  flags/2/meaning:
+    src: a8ba98d1d29d
+    text: Sessiýany gulpla.
+  examples/0/title:
+    src: 8afb24bdcc97
+    text: Sessiýalar
+  examples/0/explanation:
+    src: 40a38edda849
+    text: Işjeň sessiýa id-leri.
+  examples/1/title:
+    src: 7db2ddccfb22
+    text: Ulanyjy ýagdaýy
+  examples/1/explanation:
+    src: bba6651ce7f5
+    text: Häzirki ulanyjynyň sessiýa gysgaça maglumaty.
+  examples/2/title:
+    src: 481f3f63155e
+    text: Tamamla
+  examples/2/explanation:
+    src: ac4166be1b13
+    text: Sessiýany tamamlaýar — maglumat ýitmek howpy bar.

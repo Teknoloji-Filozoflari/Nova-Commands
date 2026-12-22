@@ -11,3 +11,15 @@ strings:
   description:
     src: a27a7af6cba9
     text: Показывает пути к исполняемым файлам, исходникам и руководствам в стандартных иерархиях.
+  examples/0/title:
+    src: b10c4a8ccf60
+    text: Расположения ls
+  examples/0/explanation:
+    src: db2af5cc80d4
+    text: Выводит известные пути для ls.
+  examples/1/title:
+    src: 5cf1d72f3668
+    text: Только страница руководства
+  examples/1/explanation:
+    src: f6f6a0e6193d
+    text: Показывает, где находится man-страница команды.

@@ -12,3 +12,30 @@ strings:
     src: 28f8f8937f1b
     text: 'Измеряет, на что уходит время CPU: читает счётчики (stat), собирает выборки (record) и в реальном
       времени показывает самые нагруженные функции (top).'
+  flags/0/meaning:
+    src: f8f96650dad0
+    text: Вместе с record собирать графы вызовов.
+  flags/1/meaning:
+    src: 753509e69404
+    text: Профилировать запущенный PID.
+  flags/2/meaning:
+    src: 0f6559b8726c
+    text: Выходной файл record (по умолчанию perf.data).
+  examples/0/title:
+    src: 1e8692164dd1
+    text: Подсчёт событий
+  examples/0/explanation:
+    src: 882ec5ba20fa
+    text: По завершении команды выводит сводку по циклам, инструкциям, промахам кеша и другому.
+  examples/1/title:
+    src: b9c9ca061958
+    text: Записать и прочитать профиль
+  examples/1/explanation:
+    src: 6dca8f92af81
+    text: Записывает выборки в perf.data; report выводит функции, занявшие больше всего времени.
+  examples/2/title:
+    src: 26ec59c7acb8
+    text: Горячие точки в реальном времени
+  examples/2/explanation:
+    src: aec16e08aa1e
+    text: Показывает функции, больше всего нагружающие CPU во всей системе, в реальном времени.

@@ -11,3 +11,21 @@ strings:
   description:
     src: 6cce50dbced0
     text: Копирует ваш открытый ключ в удалённую учётную запись, чтобы включить вход по ключу.
+  flags/0/meaning:
+    src: 0e55970b7aaf
+    text: Файл открытого ключа.
+  flags/1/meaning:
+    src: 32770cdef9e7
+    text: Удалённый порт.
+  examples/0/title:
+    src: ff9563372550
+    text: Ключ по умолчанию
+  examples/0/explanation:
+    src: a9a5a01d7a09
+    text: Добавляет ключ по умолчанию в удалённый authorized_keys.
+  examples/1/title:
+    src: 6306900eb50b
+    text: Конкретный ключ
+  examples/1/explanation:
+    src: f0c5e343d1c2
+    text: Устанавливает открытый ключ Ed25519.

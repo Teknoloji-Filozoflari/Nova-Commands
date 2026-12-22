@@ -13,3 +13,21 @@ strings:
     text: Infrastrukturany deklaratiw kod hökmünde dolandyrýar. `apply`/`destroy` weýran ediji bolup biler;
       OpenTofu aýry guraldyr (entek aýry ýazgysy ýok). Provaýder hasaba alyş maglumatlarynyň mysallarynda
       hiç haçan hakyky gizlin maglumatlar ýok.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: b913d6c380e4
+    text: Terraform wersiýasy.
+  examples/1/title:
+    src: d8170ef4cf79
+    text: Barla
+  examples/1/explanation:
+    src: 0ea45b4ecb04
+    text: Iş bukjasyndaky konfigurasiýany barlaýar (ulanmaýar).
+  examples/2/title:
+    src: 30ada0d017f7
+    text: Meýilnama
+  examples/2/explanation:
+    src: 061176e5e005
+    text: Üýtgeşme meýilnamasy (ulanmaýar). Provider giriş maglumatlary gerek.

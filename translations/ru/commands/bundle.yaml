@@ -11,3 +11,27 @@ strings:
   description:
     src: 7279f9c93257
     text: Согласованная установка gem через Gemfile. Стандарт в проектах Rails.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: cda71be5beb3
+    text: Версия Bundler.
+  examples/1/title:
+    src: c43b288401bc
+    text: Установка
+  examples/1/explanation:
+    src: 36478a19ff5a
+    text: Устанавливает по Gemfile.
+  examples/2/title:
+    src: d05a1d94d972
+    text: Выполнение (exec)
+  examples/2/explanation:
+    src: 15d3d57eedfa
+    text: Команда с набором gem из проекта.
+  examples/3/title:
+    src: 991cd7b7753b
+    text: Обновление
+  examples/3/explanation:
+    src: 29c13be69a23
+    text: Обновляет gem.

@@ -12,3 +12,27 @@ strings:
     src: e001caab5ec5
     text: Unified/context diff-ləri mənbə ağacına tətbiq edir. Səhv qovluq və ya tərs tətbiq faylları
       zədələyə bilər.
+  flags/0/meaning:
+    src: 6a919ce2a6f5
+    text: Yolun ilk komponentini atır.
+  flags/1/meaning:
+    src: 865a224f31fb
+    text: Patch-i tərsinə tətbiq edir.
+  flags/2/meaning:
+    src: 13aeafb9c070
+    text: Patch-i FILE-dan oxuyur.
+  flags/3/meaning:
+    src: 1f6e0474b34e
+    text: Yazmadan sınaq icrası.
+  examples/0/title:
+    src: 1ddb65e9573e
+    text: Sınaq rejimi
+  examples/0/explanation:
+    src: 71be5c48b142
+    text: Faylları dəyişmədən tətbiq oluna biləcəyini yoxlayır.
+  examples/1/title:
+    src: 385c094cf83f
+    text: Tətbiq etmək
+  examples/1/explanation:
+    src: 4c84e1142771
+    text: Patch-i ağaca yazır — əvvəlcə commit/ehtiyat nüsxə edin.

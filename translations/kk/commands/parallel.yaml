@@ -12,3 +12,33 @@ strings:
     src: 6685c145c465
     text: GNU parallel тізімнің әр элементі үшін команданы бірнеше ядрода бір уақытта іске қосады. xargs-тың
       қуаттырақ нұсқасы.
+  flags/0/meaning:
+    src: 801121f2dcc1
+    text: Бір уақытта неше жұмыс орындалады.
+  flags/1/meaning:
+    src: 2fa8a733b655
+    text: Командаларды іске қоспай шығару.
+  flags/2/meaning:
+    src: 935e8c514769
+    text: Орындалу жолағын көрсету.
+  flags/3/meaning:
+    src: b4907789dcc2
+    text: Шығысты кіріс ретімен сақтау.
+  examples/0/title:
+    src: 91aceff6dce1
+    text: Алдымен сынақ режимі
+  examples/0/explanation:
+    src: 8d8a3271afee
+    text: Әр .log үшін gzip командасын ештеңе өзгертпей шығарады.
+  examples/1/title:
+    src: 7f1aa2d83322
+    text: 4 жұмыспен сығу
+  examples/1/explanation:
+    src: 8bb62bedd4be
+    text: Файлдарды бір уақытта төрттен сығады және орындалу барысын көрсетеді.
+  examples/2/title:
+    src: 760d27fad33e
+    text: Тізімнен оқу
+  examples/2/explanation:
+    src: 7d0a60e05f84
+    text: Әр жолды {} орнына қойып, бір уақытта 8 жүктеп алуды іске қосады.

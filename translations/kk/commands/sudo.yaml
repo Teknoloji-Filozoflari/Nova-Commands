@@ -11,3 +11,24 @@ strings:
   description:
     src: 1f72e668f7f0
     text: Артықшылықты командаларды sudoers саясатына сәйкес орындайды. Абайлап қолданыңыз.
+  flags/0/meaning:
+    src: 098379597812
+    text: Мақсатты пайдаланушы ретінде іске қосу.
+  flags/1/meaning:
+    src: 70c1a1882a11
+    text: Бастапқы кіруді (login) имитациялау.
+  flags/2/meaning:
+    src: 6081cc54f003
+    text: Рұқсат етілген командаларды тізімдеу.
+  examples/0/title:
+    src: 743d3baadf8f
+    text: Root командасы
+  examples/0/explanation:
+    src: 12b8ea68a0a8
+    text: Arch жүйесін жаңарту.
+  examples/1/title:
+    src: c20eb08c4684
+    text: Менің құқықтарым
+  examples/1/explanation:
+    src: 5ecf69a4b4e1
+    text: sudo нені рұқсат ететінін тізімдейді.

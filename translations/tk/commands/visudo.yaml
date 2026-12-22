@@ -12,3 +12,28 @@ strings:
     src: 3f2a3cd1641a
     text: Girişiň ýapylmagynyň öňüni almak üçin sudoers-i gulplamak we sintaksis barlagy bilen redaktirleýär.
       Diňe barlamak üçin -c ulanyň. NOPASSWD/ALL-y biperwaý goşmaň.
+  flags/0/meaning:
+    src: 1657a5292072
+    text: Diňe barlag tertibi.
+  flags/1/meaning:
+    src: 3f5ba246df69
+    text: sudoers faýlyny kesgitle.
+  flags/2/meaning:
+    src: abd0ed23a6ab
+    text: Berk sintaksis barlagy.
+  examples/0/title:
+    src: 5e0cee8779c8
+    text: Barla
+  examples/0/explanation:
+    src: dcfd7cbb2b92
+    text: sudoers sintaksisini barlaýar (ýazmaýar).
+  examples/1/title:
+    src: abab10a3949e
+    text: Redaktirle
+  examples/1/explanation:
+    src: 7ebd893007b6
+    text: sudoers-y deslapky redaktorda açýar.
+  examples/1/warnings/0:
+    src: 1c895e280a36
+    text: Ätiýaçlyk nusgasyz/ikinji sessiýasyz üýtgetmeleri töwekgelçilige salmaň; sintaksis ýalňyşlyklary
+      sizi ulgamdan daşarda galdyryp biler.

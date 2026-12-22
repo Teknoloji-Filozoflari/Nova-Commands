@@ -12,3 +12,27 @@ strings:
     src: 52c053d85139
     text: Borg gysylan/deduplikasiýaly arhiwleri döredýär. `borg create` maglumat ýazýar; mysallar info/list-e
       gönükdirilen.
+  flags/0/meaning:
+    src: bb78b52c003d
+    text: Arhiwleri/repozitoriýany sanawlamak (kiçi buýruk).
+  flags/1/meaning:
+    src: a11025473c3f
+    text: Repozitoriýa/arhiw maglumaty (kiçi buýruk).
+  flags/2/meaning:
+    src: 6875c7376543
+    text: Bitewilik barlagy (kiçi buýruk).
+  flags/3/meaning:
+    src: ec36f9e116b0
+    text: Arhiw döretmek (kiçi buýruk).
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 0d9a42846e23
+    text: Borg wersiýasy.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Kömek
+  examples/1/explanation:
+    src: 6915b8368897
+    text: Kiçi buýruk boýunça kömek.

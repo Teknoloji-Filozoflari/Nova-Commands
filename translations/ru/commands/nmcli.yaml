@@ -12,3 +12,36 @@ strings:
     src: fe003c067af3
     text: Вывод списка и подключение Wi-Fi/Ethernet, управление состоянием устройств. Распространён на
       настольных системах и ноутбуках с Linux.
+  flags/0/meaning:
+    src: 01736554aedb
+    text: Подкоманда для устройств.
+  flags/1/meaning:
+    src: abd401b58327
+    text: Подкоманда для соединений.
+  flags/2/meaning:
+    src: 6589d1f479a3
+    text: Подкоманда для радио (Wi-Fi/WWAN).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Статус
+  examples/0/explanation:
+    src: 13b61de11917
+    text: Общий статус NetworkManager.
+  examples/1/title:
+    src: 578857ea460c
+    text: Устройства
+  examples/1/explanation:
+    src: c1d6ebdac762
+    text: Интерфейсы и их состояние.
+  examples/2/title:
+    src: c317eacc45e5
+    text: Список Wi-Fi
+  examples/2/explanation:
+    src: 68a1448c3cee
+    text: Видимые SSID.
+  examples/3/title:
+    src: b056b7b3b79f
+    text: Подключиться к Wi-Fi
+  examples/3/explanation:
+    src: 0165c4322549
+    text: 'Не передавайте пароли в аргументах командной строки: они попадают в историю оболочки.'

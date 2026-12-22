@@ -13,3 +13,24 @@ strings:
     text: Qurilma yoki obrazni katalog daraxtiga ulaydi. Argumentsiz `mount` jadvalni oʻqiydi (xavfsiz).
       Yozish uchun mount qilish va loop ISO mount qilish ehtiyotkorlikni talab qiladi; notoʻgʻri qurilma
       yoki opsiyalar tizimni buzishi mumkin.
+  flags/0/meaning:
+    src: 65cc88700e51
+    text: Vergul bilan ajratilgan ulash parametrlari (masalan, loop, ro).
+  flags/1/meaning:
+    src: 82c388281c0c
+    text: Fayl tizimi turi.
+  flags/2/meaning:
+    src: 38cf539f9956
+    text: fstab dagi barcha mos yozuvlarni ulash (ehtiyot boʻling).
+  examples/0/title:
+    src: 84e9a164f1a4
+    text: Nimalar ulangan
+  examples/0/explanation:
+    src: a7acab50d101
+    text: Joriy ulanishlar jadvali (oʻqish). Oʻqish qulayligi uchun `findmnt` maʼqulroq.
+  examples/1/title:
+    src: 445d1425acb6
+    text: ISO ni ulash (loop)
+  examples/1/explanation:
+    src: 70e22721b16d
+    text: ISO ni loop orqali faqat oʻqish uchun ulaydi; maqsad katalog oldindan mavjud boʻlishi kerak.

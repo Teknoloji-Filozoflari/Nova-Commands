@@ -12,3 +12,33 @@ strings:
     src: e0d7f972ad8f
     text: 'Astral uv: pip bilan mos oʻrnatishlar, venv lar, loyiha lock fayllari. pip/poetry ga tezlikka
       yoʻnaltirilgan muqobil.'
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 74e96089bae6
+    text: uv versiyasi.
+  examples/1/title:
+    src: 5e8cb75312cb
+    text: Sinxronlash
+  examples/1/explanation:
+    src: 8b6221e86d3a
+    text: Loyiha muhitini sinxronlaydi.
+  examples/2/title:
+    src: be66b9b6bf87
+    text: Qoʻshish
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Bogʻliqlik qoʻshadi.
+  examples/3/title:
+    src: 3f34ef8e01c0
+    text: Ishga tushirish
+  examples/3/explanation:
+    src: edfc0e1bb70a
+    text: Muhit ichida buyruqni ishga tushiradi.
+  examples/4/title:
+    src: 386f59fbb3f5
+    text: pip interfeysi
+  examples/4/explanation:
+    src: 80f1300cf808
+    text: pip bilan mos oʻrnatish.

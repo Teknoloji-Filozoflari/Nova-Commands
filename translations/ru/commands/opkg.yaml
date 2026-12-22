@@ -12,3 +12,36 @@ strings:
     src: 5e403e390c6e
     text: opkg управляет пакетами ipk в средах маршрутизаторов/прошивок OpenWrt. Это не аналог настольных
       apt/pacman; учитывайте ограничения по объёму flash-памяти и архитектуре.
+  flags/0/meaning:
+    src: 662fc34b51bc
+    text: Обновить списки пакетов.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Установить пакеты.
+  flags/2/meaning:
+    src: e532aec02c2f
+    text: Удалить пакеты.
+  flags/3/meaning:
+    src: 01eb5afb6464
+    text: Вывести список пакетов.
+  flags/4/meaning:
+    src: 290daecee166
+    text: Найти пакеты.
+  examples/0/title:
+    src: cf310bced7d5
+    text: Обновить списки
+  examples/0/explanation:
+    src: 351a03e2b65b
+    text: Обновляет индексы репозиториев (на устройстве могут понадобиться права root).
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: cf19406987b3
+    text: Устанавливает пример пакета — проверьте свободное место во flash-памяти.
+  examples/2/title:
+    src: 401d5164d803
+    text: Поиск
+  examples/2/explanation:
+    src: 2a51fde79aef
+    text: Ищет по шаблону имени.

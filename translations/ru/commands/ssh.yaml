@@ -11,3 +11,64 @@ strings:
   description:
     src: c950327e7b14
     text: Выполняет вход на удалённую машину по протоколу SSH.
+  flags/0/meaning:
+    src: 32770cdef9e7
+    text: Удалённый порт.
+  flags/1/meaning:
+    src: 1d4d0f69921d
+    text: Файл ключа (закрытый ключ).
+  flags/2/meaning:
+    src: ec85178887f3
+    text: Подробная отладка.
+  flags/3/meaning:
+    src: ec01b7493282
+    text: Локальный проброс порта.
+  flags/4/meaning:
+    src: e471c48b3da1
+    text: Параметр ssh_config.
+  examples/0/title:
+    src: bda5d3715db7
+    text: Подключение
+  examples/0/explanation:
+    src: a63569ea20bd
+    text: Открывает удалённый сеанс.
+  examples/1/title:
+    src: 633ce9c2c3f4
+    text: Порт
+  examples/1/explanation:
+    src: 6ec6bcffaefa
+    text: Подключается к порту 2222.
+  examples/2/title:
+    src: 0622ea39846f
+    text: Пакетная проверка
+  examples/2/explanation:
+    src: 111b60283f69
+    text: Неинтерактивная проверка соединения (без ключа завершается ошибкой).
+  examples/3/title:
+    src: f6c7b0fa6009
+    text: Локальный проброс порта (туннель)
+  examples/3/output_note:
+    src: 9aec1659be07
+    text: Вывода нет; терминал ждёт, пока туннель открыт. Ctrl+C закрывает его.
+  examples/3/explanation:
+    src: 013f1f0ddc30
+    text: Доступ к PostgreSQL сервера через ваш собственный порт 5432. -N не выполняет команду, а только
+      держит туннель.
+  examples/4/title:
+    src: fc4b50f3081f
+    text: Подключение через промежуточный хост
+  examples/4/explanation:
+    src: b60b883eda41
+    text: Одной командой проходит через bastion к внутренней машине.
+  examples/5/title:
+    src: 0150d61fbaff
+    text: Выполнить одну удалённую команду
+  examples/5/explanation:
+    src: d86b698c5ce5
+    text: Выполняет команду на сервере без сеанса и возвращает её вывод.
+  examples/6/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/6/explanation:
+    src: bfbc0964cf95
+    text: В Windows 10+ клиент OpenSSH входит в поставку; использование такое же.

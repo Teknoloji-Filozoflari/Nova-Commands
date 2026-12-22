@@ -12,3 +12,15 @@ strings:
     src: da3ba43119a2
     text: jls işləyən FreeBSD jail-lərini siyahılayır. Linux konteynerləri (Docker/Podman) və ya zone-lar
       deyil. jexec ilə birlikdə jail idarəetməsinin oxuma yönümlü tərəfidir.
+  flags/0/meaning:
+    src: '274967598825'
+    text: Ətraflı.
+  flags/1/meaning:
+    src: 2f93f38821c3
+    text: Adları rəqəmsal göstər.
+  examples/0/title:
+    src: 279ea6b1978c
+    text: Jail-ləri siyahıla
+  examples/0/explanation:
+    src: 08ce11ab2290
+    text: İşləyən jail-ləri cədvəl kimi çap edir.

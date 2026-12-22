@@ -12,3 +12,27 @@ strings:
     src: 093be7a90de7
     text: Diňlemek, portlary barlamak we maglumat geçirmek. Realizasiýa (openbsd-netcat, gnu-netcat, nmap-ncat)
       tapawutlanýar; flaglar dürli.
+  flags/0/meaning:
+    src: 802de8ec3d32
+    text: Diňleme rejesi.
+  flags/1/meaning:
+    src: 0b0824f3ed30
+    text: UDP ulan.
+  flags/2/meaning:
+    src: 05118a67e038
+    text: Zero-I/O skanirleme (OpenBSD/ncat).
+  flags/3/meaning:
+    src: '274967598825'
+    text: Jikme-jik çykyş.
+  examples/0/title:
+    src: 55089d6f82d0
+    text: Port açykmy?
+  examples/0/explanation:
+    src: 63c9b1e893b9
+    text: TCP 443-i synap görýär (opsiýalar netcat görnüşine görä tapawutlanýar).
+  examples/1/title:
+    src: a1c899df05dc
+    text: Ýönekeý diňleýji
+  examples/1/explanation:
+    src: b7ae51f67443
+    text: 9999 portunda diňleýär; firewall/hukuklar täsir edip biler.

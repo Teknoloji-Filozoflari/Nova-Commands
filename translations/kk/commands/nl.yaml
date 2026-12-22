@@ -12,3 +12,27 @@ strings:
     src: 48db1c826d93
     text: Файлды жол нөмірлерімен шығарады. Әдепкі бойынша бос жолдар нөмірленбейді; -ba барлық жолды
       нөмірлейді.
+  flags/0/meaning:
+    src: fc23fc71ceb2
+    text: 'Қай жолдарды нөмірлеу (a: барлығы, t: бос еместері).'
+  flags/1/meaning:
+    src: 9160eae3712a
+    text: Нөмір бағанының ені.
+  examples/0/title:
+    src: c4b2c95960a5
+    text: Жолдарды нөмірлеу
+  examples/0/explanation:
+    src: 7772741f0d53
+    text: Бос емес жолдарды нөмірлейді.
+  examples/1/title:
+    src: c94a96b63f35
+    text: Бос жолдарды да нөмірлеу
+  examples/1/explanation:
+    src: d30814908872
+    text: Бос жолдарды қоса, әр жолды нөмірлейді.
+  examples/2/title:
+    src: b149be46a106
+    text: Команда шығысын нөмірлеу
+  examples/2/explanation:
+    src: cd9d86fd8fe9
+    text: Тізімге реттік нөмірлер қосады.

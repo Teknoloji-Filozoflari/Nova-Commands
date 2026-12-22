@@ -13,3 +13,21 @@ strings:
     text: ifconfig BSD ulanyjy giňişliginde interfeýs salgylaryny görkezýär/belleýär. Linux-da häzirki
       zaman kärdeşi ip aýry ýazgy; Windows ipconfig / PowerShell Get-NetIPConfiguration hem aýry. Ýazmak
       (up/down/add address) howply bolup biler — mysallar diňe okamak üçin.
+  flags/0/meaning:
+    src: 32895ec2d02b
+    text: Ähli interfeýsler.
+  flags/1/meaning:
+    src: 94b6ec77dbe4
+    text: Diňe atlar sanawy.
+  examples/0/title:
+    src: 7e2dc7a0abd8
+    text: Ähli interfeýsler
+  examples/0/explanation:
+    src: dfebcde0161c
+    text: Ähli interfeýsleriň konfigurasiýasyny görkezýär.
+  examples/1/title:
+    src: 1057918b3758
+    text: Atlar sanawy
+  examples/1/explanation:
+    src: f09a5eeb2707
+    text: Interfeýs atlaryny sanawlaýar.

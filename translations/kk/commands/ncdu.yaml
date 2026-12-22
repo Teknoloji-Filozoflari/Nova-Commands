@@ -12,3 +12,27 @@ strings:
     src: f3f15d1d6ad0
     text: Қалталарды өлшемі бойынша сұрыптайды; көрсеткі пернелерімен шолып, d арқылы жойыңыз. Дискіні
       не толтырып тұрғанын табудың ең жылдам жолы.
+  flags/0/meaning:
+    src: a7b40fb78924
+    text: Бір файлдық жүйеде қалу.
+  flags/1/meaning:
+    src: edad0e9566d4
+    text: Тек оқу (жоюды өшіреді).
+  examples/0/title:
+    src: cf2a784b4781
+    text: Үй қалтасын сканерлеу
+  examples/0/explanation:
+    src: cace4bfd433a
+    text: Үй қалтаңызда не орын алып жатқанын көрсетеді.
+  examples/1/title:
+    src: 10cd31cffbde
+    text: Жүйені сканерлеу
+  examples/1/explanation:
+    src: 5443c718733b
+    text: Түбірлік файлдық жүйені монтаждау нүктелерінен өтпей сканерлейді.
+  examples/2/title:
+    src: f3f17989bb05
+    text: Тек оқу
+  examples/2/explanation:
+    src: 8084e23da866
+    text: Жою өшірілген күйде сканерлейді.

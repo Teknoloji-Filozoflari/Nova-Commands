@@ -11,3 +11,15 @@ strings:
   description:
     src: 7755068352e6
     text: Işleýiş wagtyny, ulanyjy sanyny we ortaça ýüklemeleri çap edýär.
+  examples/0/title:
+    src: 9b94bcc286f5
+    text: Işleýiş wagty
+  examples/0/explanation:
+    src: 788dce50c000
+    text: Ulgamyň näçe wagtdan bäri işleýändigi.
+  examples/1/title:
+    src: 5c82ec1ee5da
+    text: Adam üçin düşnükli (Linux)
+  examples/1/explanation:
+    src: a0d320dcb50f
+    text: Maşynyň näçe wagtdan bäri işleýändigini ýönekeý sözler bilen aýdýar.

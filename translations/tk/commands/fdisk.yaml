@@ -11,3 +11,21 @@ strings:
   description:
     src: 4fc9a8f327ed
     text: GPT/MBR bölümlerini sanaýar/redaktirleýär. Nädogry enjamy saýlamak maglumatlary ýok edýär.
+  flags/0/meaning:
+    src: '207824128356'
+    text: Bölümleri sanawlamak.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Sanaw
+  examples/0/explanation:
+    src: 2794c0b31efe
+    text: Disk/bölüm gysgaça maglumaty (okamak).
+  examples/1/title:
+    src: 4cdc0bbff463
+    text: Interaktiw
+  examples/1/explanation:
+    src: 03c651c10f07
+    text: Nädogry enjam = maglumat ýitgisi; ilki -l bilen tassyklaň.
+  examples/1/warnings/0:
+    src: 5dd0b25cc61b
+    text: Nädogry enjam maglumatlary hemişelik ýok edýär; ilki `fdisk -l` / `lsblk` bilen tassyklaň.

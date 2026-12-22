@@ -12,3 +12,15 @@ strings:
     src: 3aae5394e4f3
     text: Adyny bilmeýän buýrugyňyzy ony beýan edýän söz arkaly tapmaga mümkinçilik berýär. Hiç zat çykmasa,
       indeksi sudo mandb bilen täzeden guruň.
+  examples/0/title:
+    src: d05e2f115a3f
+    text: Söz boýunça tapmak
+  examples/0/explanation:
+    src: a50d0dda9505
+    text: Beýanynda 'partition' sözi geçýän buýruklary sanawlaýar.
+  examples/1/title:
+    src: b76bfb0fb75d
+    text: Takyk söz
+  examples/1/explanation:
+    src: 97fa08aaf79f
+    text: Diňe takyk 'copy' sözüne gabat gelýär.

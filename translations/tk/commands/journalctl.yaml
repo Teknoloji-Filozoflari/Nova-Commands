@@ -13,3 +13,69 @@ strings:
     text: Hyzmat we ýadro žurnallaryny systemd journal-dan okaýar. OpenRC/syslog faýl ýollaryna (/var/log/messages)
       ýa-da macOS log-a **deň däl**. -p err giňden ulanylýan ileri tutulyş süzgüjidir; aşa giň soraglar
       artykmaç köp netije berip biler.
+  flags/0/meaning:
+    src: 3a7b067b2181
+    text: Unit süzgüji.
+  flags/1/meaning:
+    src: 72b4eeed7b2a
+    text: Täze ýazgylary yzarla.
+  flags/2/meaning:
+    src: 0c7e3f8f9e56
+    text: Soňky N setir.
+  flags/3/meaning:
+    src: 29358ac58fe6
+    text: Häzirki açylyşyň loglary.
+  flags/4/meaning:
+    src: 340c49664cf9
+    text: Ileri tutma aralygy.
+  flags/5/meaning:
+    src: 20102366e66c
+    text: Senedden köne bolmadyk ýazgylar.
+  flags/6/meaning:
+    src: 07d6eb8ae8ab
+    text: MESSAGE boýunça grep.
+  examples/0/title:
+    src: e6b56b9ba876
+    text: Unit logy
+  examples/0/explanation:
+    src: 6deb272fb9c3
+    text: Soňky 50 sshd setiri.
+  examples/1/title:
+    src: da53847b6841
+    text: Ýalňyşlyklar
+  examples/1/explanation:
+    src: 6b98b714d154
+    text: Häzirki açylyş üçin ýalňyşlyklar we ondan ýokarysy.
+  examples/2/title:
+    src: 708a473f034a
+    text: Yzarla
+  examples/2/output_note:
+    src: e492d1bb3f57
+    text: Soňky setirleri görkezýär we täze ýazgylary goşmagyny dowam edýär; Ctrl+C ony saklaýar.
+  examples/2/explanation:
+    src: 0b9bf1ae5f11
+    text: Täze ýazgylary yzarlaýar.
+  examples/3/title:
+    src: 954b1f7b7bbb
+    text: Wagt aralygynda gözle
+  examples/3/explanation:
+    src: 45be3fbbd039
+    text: Soňky bir sagadyň nginx loglaryndan 'error' agzalýan setirleri çykarýar.
+  examples/4/title:
+    src: 63010ea2508b
+    text: Öňki açylyşdaky ýalňyşlyklar
+  examples/4/explanation:
+    src: 4da06ab1349b
+    text: Öňki açylyşdaky (-b -1) error derejeli ýazgylary görkezýär; çökmeden soň peýdaly.
+  examples/5/title:
+    src: 902ce9b81846
+    text: Loglaryň eýeleýän ýeri
+  examples/5/explanation:
+    src: ea9e7ba0b0d9
+    text: Journal-yň diskde näçe ýer eýeleýändigini aýdýar. --vacuum-time=2weeks bilen arassalaň.
+  examples/6/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/6/explanation:
+    src: 956b473e4aa4
+    text: System logunyň soňky 20 ýazgysy.

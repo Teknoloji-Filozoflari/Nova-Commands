@@ -11,3 +11,24 @@ strings:
   description:
     src: 8ed7e5feae58
     text: Paket nimalarga bogʻliqligini yoki -r bilan unga nimalar bogʻliqligini daraxt koʻrinishida koʻrsatadi.
+  flags/0/meaning:
+    src: 6d00c8b421fa
+    text: 'Teskari: unga kim bogʻliq.'
+  flags/1/meaning:
+    src: 5d99c271344b
+    text: Chuqurlik chegarasi.
+  flags/2/meaning:
+    src: b78f01a4e761
+    text: Takrorlanmas tekis roʻyxat.
+  examples/0/title:
+    src: f3d1bc38054d
+    text: Bogʻliqliklar
+  examples/0/explanation:
+    src: 236df9bf082a
+    text: git ning toʻgʻridan-toʻgʻri bogʻliqliklari.
+  examples/1/title:
+    src: 32abc961de1d
+    text: Undan kim foydalanadi?
+  examples/1/explanation:
+    src: 7a6c87fef505
+    text: openssl ni oʻchirishdan oldin unga muhtoj paketlarni koʻring.

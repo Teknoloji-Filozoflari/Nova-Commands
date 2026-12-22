@@ -11,3 +11,36 @@ strings:
   description:
     src: b3fa6d082655
     text: Бос файлдар жасайды немесе қол жеткізу/өзгерту уақыттарын жаңартады.
+  flags/0/meaning:
+    src: 6baa1c344ec8
+    text: Ешқандай файл жасамау.
+  flags/1/meaning:
+    src: 2ead2f9cf255
+    text: Тек қатынау уақытын өзгерту.
+  flags/2/meaning:
+    src: e1fb51018cec
+    text: Тек өзгерту уақытын өзгерту.
+  examples/0/title:
+    src: 036056935bbd
+    text: Бос файл
+  examples/0/output_note:
+    src: 27aba4bd1a9d
+    text: 'Шығыс жоқ: сәтті болғанда ештеңе шығармайды. Файл жоқ болса, бос файл жасалады.'
+  examples/0/explanation:
+    src: c59aa01b46bd
+    text: README.md жоқ болса, бос файл жасайды.
+  examples/1/title:
+    src: f957ac743435
+    text: Файлдың уақыт белгісін жаңарту
+  examples/1/output_note:
+    src: 99a766b417bf
+    text: 'Шығыс жоқ: сәтті болғанда ештеңе шығармайды. Жаңа уақытты ls -l арқылы тексеріңіз.'
+  examples/1/explanation:
+    src: a6eaa12c42bc
+    text: Мазмұнын өзгертпей, өзгерту уақытын қазіргі уақытқа орнатады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 0bb4268993f6
+    text: Бос файл жасайды.

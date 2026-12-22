@@ -11,3 +11,27 @@ strings:
   description:
     src: 4ae76357fc3c
     text: Находит IP-адрес домена или имя по IP. Есть и в Windows; для подробных запросов лучше dig.
+  examples/0/title:
+    src: ebb588df8620
+    text: Узнать IP
+  examples/0/explanation:
+    src: 52b086b2a646
+    text: Выводит IP-адреса домена.
+  examples/1/title:
+    src: 9fc22d176112
+    text: Спросить другой сервер
+  examples/1/explanation:
+    src: d8b0043f38ff
+    text: Отправляет запрос DNS-серверу 1.1.1.1.
+  examples/2/title:
+    src: eedb4e73cd49
+    text: Запись MX
+  examples/2/explanation:
+    src: c18cafc4c13d
+    text: Показывает почтовые серверы.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 4cb4cd974a8d
+    text: Запрашивает DNS в PowerShell (nslookup тоже есть).

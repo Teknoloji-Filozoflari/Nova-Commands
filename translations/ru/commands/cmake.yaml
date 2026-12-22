@@ -12,3 +12,27 @@ strings:
     src: 9849b4bc5e18
     text: Генерирует нативные файлы сборки (Ninja/Make) из дерева исходников. Конфигурация и сборка —
       отдельные этапы.
+  flags/0/meaning:
+    src: 60260427ff81
+    text: Каталог исходников.
+  flags/1/meaning:
+    src: b5d2c573f296
+    text: Каталог сборки.
+  flags/2/meaning:
+    src: ea292da40e9b
+    text: Собрать сконфигурированный каталог.
+  flags/3/meaning:
+    src: e8c6bb26cc6b
+    text: Генератор (Ninja, Unix Makefiles…).
+  examples/0/title:
+    src: bb19b513bee4
+    text: Конфигурация
+  examples/0/explanation:
+    src: c7099e148f66
+    text: Конфигурирует исходники в build/ с Ninja.
+  examples/1/title:
+    src: 035abc7d536f
+    text: Сборка
+  examples/1/explanation:
+    src: 6ebe360f3040
+    text: Собирает сконфигурированное дерево параллельно.

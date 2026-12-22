@@ -12,3 +12,33 @@ strings:
     src: 95b0c6d03144
     text: Rugsat baýdaklary we içine gurlan gurallar toplumy bolan, Node-a alternatiwa runtime. npm bilen
       gabat gelşi wersiýa görä üýtgeýär.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 57655a26edbe
+    text: Deno wersiýasy.
+  examples/1/title:
+    src: 3f34ef8e01c0
+    text: Işletmek
+  examples/1/explanation:
+    src: 62d948098af8
+    text: Skripti işledýär (rugsat sorap biler).
+  examples/2/title:
+    src: 11ea047e8955
+    text: Rugsatly işletmek
+  examples/2/explanation:
+    src: bd23f8ff5cac
+    text: Tor rugsady bilen işledýär.
+  examples/3/title:
+    src: a8f88a25bd32
+    text: Fmt
+  examples/3/explanation:
+    src: 7de0276f5ba3
+    text: Kody formatlaýar.
+  examples/4/title:
+    src: f908f9583012
+    text: Test
+  examples/4/explanation:
+    src: a543c547ae2e
+    text: Testleri işledýär.

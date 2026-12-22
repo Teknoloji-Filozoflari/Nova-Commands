@@ -13,3 +13,18 @@ strings:
     text: Get-Help cmdlet-тер мен тұжырымдамалық тақырыптар бойынша анықтаманы көрсетеді. Алдымен Update-Help
       қажет болуы мүмкін. man/--help-пен бірдей емес — PowerShell-ге тән. PowerShell 7+ және Windows PowerShell
       5.1-де қолжетімді.
+  flags/0/meaning:
+    src: f750fc121ddd
+    text: Толық анықтама.
+  flags/1/meaning:
+    src: ab5c329fc213
+    text: Тек мысалдар.
+  flags/2/meaning:
+    src: 5cb134710bfb
+    text: Онлайн анықтаманы ашу.
+  examples/0/title:
+    src: 1c68ac85efc7
+    text: Мысалдар
+  examples/0/explanation:
+    src: c3b3fb27206f
+    text: Get-Service үшін мысалдарды тізімдейді.

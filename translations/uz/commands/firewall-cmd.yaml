@@ -12,3 +12,33 @@ strings:
     src: 864d061b3d02
     text: firewalld zonalari, xizmatlari va portlarini boshqaradi. Doimiy oʻzgarishlar uchun --permanent
       va qayta yuklash kerak.
+  flags/0/meaning:
+    src: 44a43e648b1d
+    text: firewalld ishlayaptimi.
+  flags/1/meaning:
+    src: 7f2df2d54d9d
+    text: Faol zona xulosasi.
+  flags/2/meaning:
+    src: 13368e3e1599
+    text: Doimiy konfiguratsiya.
+  flags/3/meaning:
+    src: 1e1887f3e12a
+    text: Firewall qoidalarini qayta yuklash.
+  examples/0/title:
+    src: 2f1356751d17
+    text: Holat
+  examples/0/explanation:
+    src: 350410948f23
+    text: Faol boʻlsa running chiqaradi.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Roʻyxat
+  examples/1/explanation:
+    src: 13b1c2dbd841
+    text: Faol zona qoidalari.
+  examples/2/title:
+    src: 9c6249539b0a
+    text: Portni ochish (runtime)
+  examples/2/explanation:
+    src: ebc736594691
+    text: Faqat runtime; reload/qayta yuklashda yoʻqolishi mumkin.

@@ -12,3 +12,32 @@ strings:
     src: 34414c5da326
     text: Faylın məzmununun üzərinə bir neçə dəfə təsadüfi məlumat yazır. SSD-lərdə və ya jurnallı fayl
       sistemlərində (ext4, btrfs) tam zəmanət vermir.
+  flags/0/meaning:
+    src: dcff9484169a
+    text: Üzərinə yazdıqdan sonra faylı sil.
+  flags/1/meaning:
+    src: edce0d001385
+    text: Üzərinə yazma keçidlərinin sayı.
+  flags/2/meaning:
+    src: 87f6604cde56
+    text: Sonda sıfırlarla bir keçid əlavə et.
+  examples/0/title:
+    src: efc93c849a66
+    text: Faylı məhv et
+  examples/0/explanation:
+    src: cb384610650a
+    text: Məzmunun üzərinə yazır, sonra faylı silir.
+  examples/0/warnings/0:
+    src: 45c0feb40c35
+    text: 'Geri qaytarıla bilməz: faylın məzmunu birdəfəlik yox olur. Düzgün faylı seçdiyinizdən əmin
+      olun.'
+  examples/1/title:
+    src: 38c16c669c95
+    text: Daha çox keçid
+  examples/1/explanation:
+    src: dd9d15348044
+    text: Beş dəfə təsadüfi məlumat, sonra sıfırlar yazır və silir.
+  examples/1/warnings/0:
+    src: 45c0feb40c35
+    text: 'Geri qaytarıla bilməz: faylın məzmunu birdəfəlik yox olur. Düzgün faylı seçdiyinizdən əmin
+      olun.'

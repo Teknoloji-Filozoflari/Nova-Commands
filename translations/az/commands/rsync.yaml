@@ -12,3 +12,36 @@ strings:
     src: 1ad50665c1ad
     text: Lokal və ya uzaq (çox vaxt SSH üzərindən) ağacları sinxronlaşdırır. Ehtiyat nüsxələr üçün geniş
       yayılıb; səhv bayraqlar məlumatı silə bilər.
+  flags/0/meaning:
+    src: dd01e2bb3623
+    text: Arxiv rejimi (əksər atributlar).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Ətraflı çıxış.
+  flags/2/meaning:
+    src: 7371b008a199
+    text: Ötürmə zamanı sıxışdır.
+  flags/3/meaning:
+    src: 88b8afe48cf1
+    text: Sınaq icrası.
+  flags/4/meaning:
+    src: 7681bb730d3b
+    text: Hədəfdəki artıq faylları sil.
+  examples/0/title:
+    src: 9bfa8bd0cfb0
+    text: Sınaq icrası
+  examples/0/explanation:
+    src: 39f30edf0535
+    text: Yazmadan nəyin kopyalanacağını göstərir.
+  examples/1/title:
+    src: fc70420c2ab6
+    text: Yerli kopyalama
+  examples/1/explanation:
+    src: 6399048e4bf1
+    text: Qovluq məzmununu arxiv rejimində sinxronlaşdırır.
+  examples/2/title:
+    src: 926bfbdece14
+    text: SSH üzərindən
+  examples/2/explanation:
+    src: 40d25d6d173d
+    text: Uzaq ehtiyat nüsxə; --delete-dən əvvəl sınaq icrası edin.

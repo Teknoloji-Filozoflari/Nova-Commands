@@ -12,3 +12,9 @@ strings:
     src: 4d69ca00d7e5
     text: log vositasi unified logging oqimini koʻrsatadi/yigʻadi. Bu journalctl taxallusi emas. log show
       ogʻir boʻlishi mumkin; predicate filtrlaridan foydalaning.
+  examples/0/title:
+    src: 01a4153dd1cd
+    text: Soʻnggi qatorlar (qisqa)
+  examples/0/explanation:
+    src: 0f011535f787
+    text: Oxirgi 2 daqiqadagi ixcham logni koʻrsatadi.

@@ -11,3 +11,24 @@ strings:
   description:
     src: c0100efbba94
     text: sysstat пакетінен; әр құрылғы бойынша оқу/жазу және CPU жүктемесінің жиынтықтары.
+  flags/0/meaning:
+    src: 7e2233f6ce81
+    text: Кеңейтілген құрылғы статистикасы.
+  flags/1/meaning:
+    src: 2b1a6f0f588d
+    text: Тек құрылғы жүктемесі.
+  flags/2/meaning:
+    src: 5d93cc0c3f06
+    text: Жүктелгеннен бергі бірінші есепті өткізіп жіберу.
+  examples/0/title:
+    src: 4de9dd34581f
+    text: I/O лездік күйі
+  examples/0/explanation:
+    src: 43a23a253d3d
+    text: 1 с аралықпен үш үлгі; кеңейтілген статистика.
+  examples/1/title:
+    src: 578857ea460c
+    text: Құрылғылар
+  examples/1/explanation:
+    src: a8d777b9cd46
+    text: Диск құрылғыларының қорытындысы.

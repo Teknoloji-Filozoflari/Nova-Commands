@@ -12,3 +12,15 @@ strings:
     src: 3dd3aef95af8
     text: Управляет KVM/QEMU и другими гипервизорами libvirt. Create/destroy могут быть разрушительными;
       примеры сосредоточены на list/status.
+  examples/0/title:
+    src: 862967ae0cc9
+    text: Список доменов
+  examples/0/explanation:
+    src: 0c54d359cc19
+    text: Выводит все VM (нужен доступ к libvirt).
+  examples/1/title:
+    src: c237cf5a1f4a
+    text: Сведения об узле
+  examples/1/explanation:
+    src: 8c178f5a73a3
+    text: Сводка по узлу гипервизора.

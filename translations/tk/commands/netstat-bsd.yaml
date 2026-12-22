@@ -13,3 +13,27 @@ strings:
     text: 'BSD netstat soket/marşrutlaşdyrma statistikasyny görkezýär. Windows netstat ýazgysy (id: netstat)
       aýry — bu ýazgy BSD maşgalasy üçin. Linux ss häzirki zaman alternatiwasydyr. -an / -r diňe okamak
       üçin.'
+  flags/0/meaning:
+    src: '136827837596'
+    text: Ähli soketler.
+  flags/1/meaning:
+    src: 02725afcc1ab
+    text: San görnüşli salgylar/portlar.
+  flags/2/meaning:
+    src: ca0d1df93e84
+    text: Marşrutlaşdyrma tablisasy.
+  flags/3/meaning:
+    src: 71284bf368c2
+    text: Statistika.
+  examples/0/title:
+    src: 669b39cb718b
+    text: Diňleýän soketler
+  examples/0/explanation:
+    src: c40502a70637
+    text: Soket tablisasynyň başyny çap edýär.
+  examples/1/title:
+    src: 068e80a07d88
+    text: Marşrutlaşdyrma tablisasy
+  examples/1/explanation:
+    src: ea729163e21d
+    text: San görnüşli marşrutlaşdyrma tablisasyny görkezýär.

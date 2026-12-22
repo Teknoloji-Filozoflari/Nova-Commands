@@ -12,3 +12,33 @@ strings:
     src: bf7fe925d88c
     text: İnteraktiv shell və skript interpretatoru. Daxili əmrlər (cd, umask, …) bash-ın içində işləyir;
       PATH kəşfi bash binar faylını tapa bilər, lakin daxili əmrləri siyahıya salmır.
+  flags/0/meaning:
+    src: 97c2768729ab
+    text: Login shell kimi başlat.
+  flags/1/meaning:
+    src: 60cbf2a235bf
+    text: Əmrləri sətirdən icra et.
+  flags/2/meaning:
+    src: 0f2a9a4b1e3c
+    text: İnteraktiv shell-lərdə ~/.bashrc-ni oxuma.
+  flags/3/meaning:
+    src: 815ba137656e
+    text: POSIX rejiminə uyğunlaş.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 0defe26cf70a
+    text: Quraşdırılmış bash versiyası.
+  examples/1/title:
+    src: 204d36c35627
+    text: Əmr sətri
+  examples/1/explanation:
+    src: 5e2bfd419d15
+    text: Birdəfəlik bash-da simvolik umask-ı çap edir.
+  examples/2/title:
+    src: 08ef5ecebc70
+    text: Login shell
+  examples/2/explanation:
+    src: eb27fffc9254
+    text: Login shell kimi profil fayllarını oxuyur.

@@ -12,3 +12,46 @@ strings:
     src: ad03c361d003
     text: Fayl daraxtlarini arxivlaydi; koʻpincha gzip/xz bilan birga ishlatiladi. macOS/BSD tar parametrlari
       GNU tar bilan 1:1 mos emas (masalan, --selinux yoʻq; baʼzi uzun parametrlar farq qiladi).
+  flags/0/meaning:
+    src: 52be7a6ed1cf
+    text: Ochish (extract).
+  flags/1/meaning:
+    src: f9d72457711b
+    text: Yaratish.
+  flags/2/meaning:
+    src: 3708aa77a47b
+    text: Arxiv fayli.
+  flags/3/meaning:
+    src: 4fb7495d793d
+    text: gzip orqali filtrlash.
+  flags/4/meaning:
+    src: e17f52f824df
+    text: xz orqali filtrlash.
+  flags/5/meaning:
+    src: 1ab19a809179
+    text: Batafsil roʻyxat.
+  examples/0/title:
+    src: 1ea3da7b3029
+    text: gzipʼni ochish
+  examples/0/output_note:
+    src: 13870d03f1dc
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. project/ papkasi paydo boʻladi.'
+  examples/0/explanation:
+    src: 1d96d350ed1a
+    text: tar.gz arxivini ochadi.
+  examples/1/title:
+    src: 79316d4567ef
+    text: Yaratish
+  examples/1/output_note:
+    src: e0a5ac6bbc24
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. backup.tar.gz yaratiladi. Fayllarni roʻyxatlash
+      uchun -v qoʻshing.'
+  examples/1/explanation:
+    src: ce547c2deed9
+    text: notes/ dan siqilgan arxiv yaratadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: d3573e1828c2
+    text: Windows 10+ tarkibida tar.exe bor; xuddi shu flaglar ishlaydi.

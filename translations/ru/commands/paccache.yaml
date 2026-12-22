@@ -12,3 +12,27 @@ strings:
     src: 13e0533fa673
     text: Удаляет старые версии пакетов из /var/cache/pacman/pkg; по умолчанию сохраняет последние 3 версии
       каждого.
+  flags/0/meaning:
+    src: dd52395e30bd
+    text: 'Пробный запуск: показать, что будет удалено.'
+  flags/1/meaning:
+    src: bdae5647d5a3
+    text: Удалить.
+  flags/2/meaning:
+    src: b7bb648d0828
+    text: Хранить N версий каждого пакета.
+  flags/3/meaning:
+    src: 745b4c70d9b1
+    text: Только пакеты, которые больше не установлены.
+  examples/0/title:
+    src: 8b5ab57aba47
+    text: Пробный запуск
+  examples/0/explanation:
+    src: deb7b0467ec4
+    text: Показывает файлы, которые будут удалены, и сколько места освободится.
+  examples/1/title:
+    src: 885eb6ca1648
+    text: Очистка
+  examples/1/explanation:
+    src: 2074b01eaec8
+    text: Оставляет только последнюю версию каждого пакета.

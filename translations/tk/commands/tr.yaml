@@ -12,3 +12,36 @@ strings:
     src: 381a04fb3a0d
     text: 'Standart girişi okaýar; bir nyşan toplumyny başga birine öwürýär, nyşanlary pozýar ýa-da gaýtalanmalary
       gysýar. Faýl adyny kabul etmeýär: oňa pipe ýa-da < bilen maglumat beriň.'
+  flags/0/meaning:
+    src: dc61f70293a5
+    text: SET1-däki nyşanlary poz.
+  flags/1/meaning:
+    src: ec4eb2c5527f
+    text: Gaýtalanýan nyşanlary bir nyşana gysyr.
+  flags/2/meaning:
+    src: f3890fc7716a
+    text: SET1-iň tersini (komplementini) ulan.
+  examples/0/title:
+    src: fd1a740bc236
+    text: Baş harplara
+  examples/0/explanation:
+    src: 4b134b0c4c36
+    text: Kiçi harplary baş harplara öwürýär.
+  examples/1/title:
+    src: b307d959fdc1
+    text: Nyşanlary poz
+  examples/1/explanation:
+    src: 6ed176a7fd1c
+    text: Windows setir soňlarynyň \r nyşanlaryny aýyrýar.
+  examples/2/title:
+    src: eee01f06418a
+    text: Boşluklary gysyr
+  examples/2/explanation:
+    src: 02bee5dc66e5
+    text: Yzygiderli boşluklary bir boşluga öwürýär.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 902aa6273649
+    text: PowerShell şol bir zady setir (string) metodlary bilen edýär.

@@ -11,3 +11,36 @@ strings:
   description:
     src: b3fa6d082655
     text: Создаёт пустые файлы или обновляет время доступа/изменения.
+  flags/0/meaning:
+    src: 6baa1c344ec8
+    text: Не создавать файлы.
+  flags/1/meaning:
+    src: 2ead2f9cf255
+    text: Изменить только время доступа.
+  flags/2/meaning:
+    src: e1fb51018cec
+    text: Изменить только время изменения.
+  examples/0/title:
+    src: 036056935bbd
+    text: Пустой файл
+  examples/0/output_note:
+    src: 27aba4bd1a9d
+    text: 'Нет вывода: при успехе команда ничего не выводит. Если файла нет, создаётся пустой.'
+  examples/0/explanation:
+    src: c59aa01b46bd
+    text: Создаёт пустой README.md, если его нет.
+  examples/1/title:
+    src: f957ac743435
+    text: Обновить метку времени файла
+  examples/1/output_note:
+    src: 99a766b417bf
+    text: 'Нет вывода: при успехе команда ничего не выводит. Проверьте новое время через ls -l.'
+  examples/1/explanation:
+    src: a6eaa12c42bc
+    text: Устанавливает время изменения на текущее, не меняя содержимое.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 0bb4268993f6
+    text: Создаёт пустой файл.

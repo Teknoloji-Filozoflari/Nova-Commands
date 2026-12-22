@@ -12,3 +12,39 @@ strings:
     src: c6f73a95540b
     text: go buyrugʻi yigʻadi, test qiladi, modullarni boshqaradi va vositalarni ishga tushiradi. Formatlash
       go fmt (quyi buyruq) orqali amalga oshiriladi, bu yerda alohida bank id emas.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: f1303c5a1d53
+    text: Oʻrnatilgan Go versiyasi.
+  examples/1/title:
+    src: b7cb33243056
+    text: Muhit
+  examples/1/explanation:
+    src: 1b5abc26eda1
+    text: GOPATH ni chiqaradi.
+  examples/2/title:
+    src: ca02f933ff76
+    text: Modulni boshlash
+  examples/2/explanation:
+    src: e72380a0d2ee
+    text: Yangi modul yaratadi.
+  examples/3/title:
+    src: 035abc7d536f
+    text: Yigʻish
+  examples/3/explanation:
+    src: 4b6cf1007fa9
+    text: Paketni yigʻadi.
+  examples/4/title:
+    src: f908f9583012
+    text: Testlash
+  examples/4/explanation:
+    src: e275885d50fe
+    text: Paket testlarini ishga tushiradi.
+  examples/5/title:
+    src: 9e47cbe8414d
+    text: Formatlash
+  examples/5/explanation:
+    src: 4f450c6ba93f
+    text: Manba fayllarni formatlaydi.

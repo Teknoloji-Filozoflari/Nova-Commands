@@ -12,3 +12,39 @@ strings:
     src: c6f73a95540b
     text: go əmri qurur, test edir, modulları idarə edir və alətləri işə salır. Formatlama go fmt (alt
       əmr) ilə aparılır, burada ayrıca bank id-si deyil.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: f1303c5a1d53
+    text: Quraşdırılmış Go versiyası.
+  examples/1/title:
+    src: b7cb33243056
+    text: Mühit
+  examples/1/explanation:
+    src: 1b5abc26eda1
+    text: GOPATH-ı çap edir.
+  examples/2/title:
+    src: ca02f933ff76
+    text: Modul yarat
+  examples/2/explanation:
+    src: e72380a0d2ee
+    text: Yeni modul yaradır.
+  examples/3/title:
+    src: 035abc7d536f
+    text: Yığ
+  examples/3/explanation:
+    src: 4b6cf1007fa9
+    text: Paketi yığır.
+  examples/4/title:
+    src: f908f9583012
+    text: Test
+  examples/4/explanation:
+    src: e275885d50fe
+    text: Paket testlərini işlədir.
+  examples/5/title:
+    src: 9e47cbe8414d
+    text: Formatla
+  examples/5/explanation:
+    src: 4f450c6ba93f
+    text: Mənbə fayllarını formatlayır.

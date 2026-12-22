@@ -13,3 +13,21 @@ strings:
     text: FreeBSD Ports — /usr/ports ostidagi manbadan yigʻish daraxti. Binar pkg bilan adashtirmang.
       Bu yozuv Ports ish jarayonini hujjatlaydi; umumiy make alohida yozuv. Buzuvchi make install/deinstall
       misollari yoʻq — faqat qidirish/tavsif. OpenBSD ports va NetBSD pkgsrc alohida.
+  flags/0/meaning:
+    src: aa5ce359be0d
+    text: make search / portni qidirish.
+  flags/1/meaning:
+    src: 90179f479b74
+    text: Port tavsifi.
+  examples/0/title:
+    src: 0231d71d5a88
+    text: Nom boʻyicha qidirish
+  examples/0/explanation:
+    src: 63d13af3474b
+    text: Ports daraxtidan nom boʻyicha qidiradi (daraxt mavjud boʻlishi kerak).
+  examples/1/title:
+    src: 5b530e68b8c2
+    text: Port tavsifi
+  examples/1/explanation:
+    src: 12ddcf7c93d5
+    text: Port xulosasini chiqaradi; oʻrnatmaydi.

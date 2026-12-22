@@ -12,3 +12,30 @@ strings:
     src: 1c5340c9f7ef
     text: Disk obrazini /dev/loopN kabi blok qurilma sifatida taqdim etadi, shunda uning ichidagi boʻlimlarni
       mount qilishingiz mumkin.
+  flags/0/meaning:
+    src: 7bcdaffb76de
+    text: Boʻsh loop qurilmasini topish.
+  flags/1/meaning:
+    src: 4550f61903ef
+    text: Boʻlimlarni skanerlash.
+  flags/2/meaning:
+    src: e6193d0ee10a
+    text: Qurilmani ajratish.
+  examples/0/title:
+    src: 2d9bfd362412
+    text: Loop qurilmalari roʻyxati
+  examples/0/explanation:
+    src: 79f0a956fc1d
+    text: Ulangan obrazlarni koʻrsatadi.
+  examples/1/title:
+    src: ba4893e191b3
+    text: Obrazni ulash
+  examples/1/explanation:
+    src: 640cad64769b
+    text: Obrazni boʻsh loop qurilmasiga ulaydi va boʻlimlarni skanerlaydi.
+  examples/2/title:
+    src: 93e6b119e7ef
+    text: Ajratish
+  examples/2/explanation:
+    src: dd4a5ed10461
+    text: Loop qurilmasini boʻshatadi.

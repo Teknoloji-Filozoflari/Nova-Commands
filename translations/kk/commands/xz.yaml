@@ -11,3 +11,24 @@ strings:
   description:
     src: c631cb1ce21f
     text: Жоғары коэффициентті LZMA2 сығу; .tar.xz үшін жиі tar-мен бірге қолданылады.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Сығуды ашу.
+  flags/1/meaning:
+    src: 791de3c30cf5
+    text: Кіріс файлын сақтау.
+  flags/2/meaning:
+    src: 9d623290097f
+    text: Тұтастықты тексеру.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Сығу
+  examples/0/explanation:
+    src: 19bf51d3b41d
+    text: file.tar.xz жасайды; -k бастапқы файлды сақтайды.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Сығуды ашу
+  examples/1/explanation:
+    src: 94ee1ea142f4
+    text: Сығуды ашып, .xz файлын сақтайды.

@@ -12,3 +12,15 @@ strings:
     src: 916c5857dcf6
     text: Issue/PR/Actions amallari. `gh auth` tokenlarni xavfsiz saqlaydi; misollarda hech qachon haqiqiy
       tokenlar boʻlmaydi.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 57408680c7e6
+    text: gh versiyasi.
+  examples/1/title:
+    src: 7971466e7775
+    text: Autentifikatsiya holati
+  examples/1/explanation:
+    src: bf5ecfb0df75
+    text: Kirish holatini koʻrsatadi (tokenni chiqarmaydi).

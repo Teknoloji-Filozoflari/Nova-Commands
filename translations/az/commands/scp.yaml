@@ -12,3 +12,27 @@ strings:
     src: 223d9ac5f7bc
     text: Faylları OpenSSH üzərindən kopyalayır. Yeni quraşdırmalarda sftp/rsync-ə üstünlük verilə bilər;
       scp hələ də geniş yayılıb.
+  flags/0/meaning:
+    src: 1bed9e644cb7
+    text: Uzaq SSH portu.
+  flags/1/meaning:
+    src: 4379dadf645a
+    text: Identity faylı.
+  flags/2/meaning:
+    src: a474c1c4f44d
+    text: Rekursiv.
+  flags/3/meaning:
+    src: c92a56be6ad6
+    text: Sıxışdırma.
+  examples/0/title:
+    src: 7bc88cd08b5a
+    text: Yerlidən uzağa
+  examples/0/explanation:
+    src: e1f583810ca2
+    text: Bir faylı uzaq /tmp qovluğuna kopyalayır.
+  examples/1/title:
+    src: 064c24e9bcef
+    text: Qovluq
+  examples/1/explanation:
+    src: 53f5bff2c59b
+    text: Qovluğu rekursiv kopyalayır.

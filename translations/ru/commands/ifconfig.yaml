@@ -13,3 +13,21 @@ strings:
     text: ifconfig показывает и задаёт адреса интерфейсов в BSD userland. В Linux современный аналог ip
       — отдельная запись; ipconfig в Windows и Get-NetIPConfiguration в PowerShell — тоже отдельные. Запись
       (up/down/add address) может быть опасной — примеры только для чтения.
+  flags/0/meaning:
+    src: 32895ec2d02b
+    text: Все интерфейсы.
+  flags/1/meaning:
+    src: 94b6ec77dbe4
+    text: Только список имён.
+  examples/0/title:
+    src: 7e2dc7a0abd8
+    text: Все интерфейсы
+  examples/0/explanation:
+    src: dfebcde0161c
+    text: Выводит конфигурацию всех интерфейсов.
+  examples/1/title:
+    src: 1057918b3758
+    text: Список имён
+  examples/1/explanation:
+    src: f09a5eeb2707
+    text: Выводит имена интерфейсов.

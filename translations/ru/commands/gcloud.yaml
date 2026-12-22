@@ -11,3 +11,15 @@ strings:
   description:
     src: 9b0a9dafb5dd
     text: Командная строка Google Cloud SDK. В примерах нет ключей API и JSON сервисных аккаунтов.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 3b085c7a05c2
+    text: Версии компонентов gcloud.
+  examples/1/title:
+    src: ddbca971a2d6
+    text: Список настроек
+  examples/1/explanation:
+    src: 4aba79b22da4
+    text: Настройки активного проекта/региона (без секретов).

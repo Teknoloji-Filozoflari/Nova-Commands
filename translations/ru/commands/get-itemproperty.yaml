@@ -12,3 +12,9 @@ strings:
     src: bfeba8cd826a
     text: Get-ItemProperty читает свойства провайдера; в Windows часто используется для значений реестра.
       Для записи служит Set-ItemProperty — неверные ключи могут сломать систему.
+  examples/0/title:
+    src: 482855421e1a
+    text: Чтение значения реестра
+  examples/0/explanation:
+    src: e2404b2e35b7
+    text: Читает название продукта из реестра (только чтение).

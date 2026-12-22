@@ -12,3 +12,9 @@ strings:
     src: 4d69ca00d7e5
     text: log құралы біріңғай журналдау ағынын көрсетеді/жинайды. Бұл journalctl бүркеншік аты емес. log
       show ауыр болуы мүмкін; predicate сүзгілерін қолданыңыз.
+  examples/0/title:
+    src: 01a4153dd1cd
+    text: Соңғы жолдар (қысқа)
+  examples/0/explanation:
+    src: 0f011535f787
+    text: Соңғы 2 минуттағы ықшам журналдың соңын көрсетеді.

@@ -12,3 +12,9 @@ strings:
     src: fb69a09487a6
     text: security keychain elementlərini siyahılayır/idarə edir. Gizli açar əməliyyatları ehtiyat tələb
       edir; nümunələr yalnız siyahılamaya yönəlib.
+  examples/0/title:
+    src: 621f1a0b8d3d
+    text: Keychain-ləri siyahıla
+  examples/0/explanation:
+    src: 03ba25cb5458
+    text: Axtarış siyahısındakı keychain-ləri çap edir.

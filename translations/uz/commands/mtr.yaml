@@ -12,3 +12,27 @@ strings:
     src: 1882878ef950
     text: Yoʻl boʻylab paket yoʻqotilishi/kechikishni uzluksiz yangilab turadi. traceroute va ping ni
       birlashtiradi.
+  flags/0/meaning:
+    src: 6d5574e44445
+    text: Hisobot rejimi (bir martalik).
+  flags/1/meaning:
+    src: 11c23ff59c95
+    text: Sikllar soni.
+  flags/2/meaning:
+    src: a87fa372114e
+    text: DNS nomlarini aniqlamaslik.
+  examples/0/title:
+    src: 16610066d011
+    text: Hisobot
+  examples/0/explanation:
+    src: c7390a1038d3
+    text: 5 siklli matnli hisobot (DNS siz).
+  examples/1/title:
+    src: 19d7da224ab9
+    text: Uzluksiz kuzatish
+  examples/1/output_note:
+    src: 0481e0a7d5dc
+    text: Jonli toʻliq ekranli jadval ochiladi; chiqish uchun q ni bosing.
+  examples/1/explanation:
+    src: f22305108ae7
+    text: Har bir hop boʻyicha yoʻqotish va kechikishni interaktiv ekranda jonli koʻrsatadi; q chiqadi.

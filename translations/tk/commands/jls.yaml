@@ -12,3 +12,15 @@ strings:
     src: da3ba43119a2
     text: jls işleýän FreeBSD jail-lerini sanawlaýar. Linux konteýnerleri (Docker/Podman) ýa-da zonalar
       däl. jexec bilen bilelikde jail dolandyryşynyň okamaga gönükdirilen tarapydyr.
+  flags/0/meaning:
+    src: '274967598825'
+    text: Giňişleýin.
+  flags/1/meaning:
+    src: 2f93f38821c3
+    text: Atlary san görnüşinde görkez.
+  examples/0/title:
+    src: 279ea6b1978c
+    text: Jail-leri sanawla
+  examples/0/explanation:
+    src: 08ce11ab2290
+    text: Işleýän jail-leri tablisa görnüşinde görkezýär.

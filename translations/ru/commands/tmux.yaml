@@ -12,3 +12,30 @@ strings:
     src: 8a934f280f86
     text: Постоянные терминальные сессии, которые переживают обрыв SSH. Распространённая альтернатива
       screen для работы на серверах.
+  flags/0/meaning:
+    src: bfb028c5f226
+    text: Вывести версию.
+  flags/1/meaning:
+    src: 666b6e083af3
+    text: Имя сокета.
+  flags/2/meaning:
+    src: a96c2acd4f85
+    text: Файл конфигурации.
+  examples/0/title:
+    src: d3265eeb073b
+    text: Новая сессия
+  examples/0/explanation:
+    src: 9b2cae525e54
+    text: Создаёт сессию с именем ops.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Список
+  examples/1/explanation:
+    src: 5486061a91e4
+    text: Выводит список сессий.
+  examples/2/title:
+    src: 6b378cf02d34
+    text: Подключиться
+  examples/2/explanation:
+    src: 01319f506579
+    text: Подключается к сессии ops.

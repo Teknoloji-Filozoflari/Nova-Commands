@@ -12,3 +12,9 @@ strings:
     src: fb0630c71139
     text: defaults қолданба домендерінің баптауларын оқиды/жазады. Қате жазу қолданба баптауларын бұзады.
       plist тексеруге арналған plutil — бөлек жазба.
+  examples/0/title:
+    src: a23f12d5516c
+    text: Доменді оқу
+  examples/0/explanation:
+    src: 87f504e5ebcf
+    text: Dock белгішесінің өлшемін (бар болса) оқиды.

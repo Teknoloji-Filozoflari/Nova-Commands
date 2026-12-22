@@ -11,3 +11,27 @@ strings:
   description:
     src: a4d447a8b3c8
     text: Deslapky ýagdaýda soňky 10 setir. -f goşulýan maglumatlary yzarlaýar.
+  flags/0/meaning:
+    src: 0c7e3f8f9e56
+    text: Soňky N setir.
+  flags/1/meaning:
+    src: ab7c53ed00c5
+    text: Goşulýan çykyşy yzarla.
+  examples/0/title:
+    src: 975659df82b6
+    text: Logy yzarla
+  examples/0/explanation:
+    src: 86306fec0106
+    text: Täze setirleri peýda bolşy ýaly görkezip durýar.
+  examples/1/title:
+    src: 311be94cc2a4
+    text: Soňky 50 setir
+  examples/1/explanation:
+    src: 07ffad3108a2
+    text: Faýlyň soňuny yzarlamazdan bir gezek çykarýar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 55a5dd78150e
+    text: Soňky 20 setiri görkezýär we täzelerini yzarlaýar (tail -f ýaly).

@@ -12,3 +12,27 @@ strings:
     src: 6f486b3bfcd4
     text: Тұрақты ғаламдық орнатуды қажет етпей, пакетті жергілікті түрде немесе реестрден жүктеп алып,
       іске қосады — create-* қаңқалары мен құрал CLI-лері үшін кең таралған. npm-мен бірге жеткізіледі.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Анықтама
+  examples/0/explanation:
+    src: 5f948a95d131
+    text: npx қолданылуының қысқаша мазмұнын көрсетеді.
+  examples/1/title:
+    src: 6f1dc0f76e4c
+    text: Бір реттік пакет
+  examples/1/explanation:
+    src: 0020952f7c93
+    text: Пакетті сұрамай іске қосады (--yes); желі арқылы жүктейді.
+  examples/2/title:
+    src: b15aecf8709e
+    text: Жергілікті бинарлық файл
+  examples/2/explanation:
+    src: 667044670ba2
+    text: Орнатылған болса, жобаның node_modules ішіндегі eslint-ті іске қосады.
+  examples/3/title:
+    src: 1b90534210ac
+    text: Нұсқаны бекіту
+  examples/3/explanation:
+    src: d3b94a99778c
+    text: Бекітілген пакет нұсқасынан бинарлық файлды іске қосады.

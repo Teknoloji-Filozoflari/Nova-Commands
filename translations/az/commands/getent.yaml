@@ -11,3 +11,21 @@ strings:
   description:
     src: cbcdd8eea621
     text: NSS qeydlərini (passwd, group, hosts, …) əldə edir; LDAP/SSSD ilə də işləyir.
+  examples/0/title:
+    src: 44248b3c8c17
+    text: İstifadəçi
+  examples/0/explanation:
+    src: 256f8a084b63
+    text: alice üçün passwd sətri (lokal və ya uzaq NSS).
+  examples/1/title:
+    src: f4d04b270634
+    text: Qrup
+  examples/1/explanation:
+    src: e2e56adfbdff
+    text: wheel qrupunun üzvləri.
+  examples/2/title:
+    src: a8794e61abd0
+    text: Hostlar
+  examples/2/explanation:
+    src: 004217b22a24
+    text: NSS sırası ilə ad sorğusu.

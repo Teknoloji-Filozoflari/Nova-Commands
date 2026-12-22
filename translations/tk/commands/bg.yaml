@@ -11,3 +11,15 @@ strings:
   description:
     src: 1e45e6480535
     text: Ctrl+Z bilen togtadan işiňizi fonda dowam etdirýär we terminaly başga işler üçin boşadýar.
+  examples/0/title:
+    src: 7ef9af2d130e
+    text: Fonda dowam etdirmek
+  examples/0/explanation:
+    src: 9604d844c846
+    text: Iň soňky togtadylan işi fonda işledýär.
+  examples/1/title:
+    src: 61beab2f2fef
+    text: Belli bir iş
+  examples/1/explanation:
+    src: d3b564d6fc92
+    text: 1-nji işi fonda dowam etdirýär.

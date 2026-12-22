@@ -12,3 +12,33 @@ strings:
     src: 766deb2d3a15
     text: Салыстырмалы жолдарды, symlink-терді және .. бөліктерін нақты абсолютті жолға айналдырады. Скрипттерде
       файлдың қайда екенін табу үшін қолданылады.
+  flags/0/meaning:
+    src: 99b025138258
+    text: Символдық сілтемелерді шешпеу.
+  flags/1/meaning:
+    src: 3821c1c05982
+    text: Жоқ жолдарға рұқсат беру.
+  examples/0/title:
+    src: e9a5b6e7cb74
+    text: Толық жолды көрсету
+  examples/0/explanation:
+    src: f4b9c7bdd4c8
+    text: Файлдың абсолюттік жолын шығарады.
+  examples/1/title:
+    src: 08618ce233eb
+    text: Сілтеменің нысанасы
+  examples/1/explanation:
+    src: 840601eddf61
+    text: Символдық сілтеме көрсететін нақты файлды береді.
+  examples/2/title:
+    src: 200f53bab39c
+    text: Салыстырмалы жол
+  examples/2/explanation:
+    src: 200a99b19477
+    text: Жолды каталогқа қатысты шығарады.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: 11e1fbe6bdc7
+    text: Салыстырмалы жолды толық жолға айналдырады.

@@ -12,3 +12,15 @@ strings:
     src: 9709cea12866
     text: USB qurilmalar daraxtini roʻyxatlaydi; apparat inventarizatsiyasi va nosozliklarni tuzatish
       uchun foydali.
+  examples/0/title:
+    src: c862aa194bcd
+    text: USB roʻyxati
+  examples/0/explanation:
+    src: c37982c79cde
+    text: Ulangan USB qurilmalar.
+  examples/1/title:
+    src: 693d7771f60a
+    text: Daraxt koʻrinishida koʻrsatish
+  examples/1/explanation:
+    src: 5869a229f3d9
+    text: USB qurilmalarni ular ulangan portlar daraxti koʻrinishida koʻrsatadi.

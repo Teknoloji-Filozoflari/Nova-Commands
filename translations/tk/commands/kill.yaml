@@ -11,3 +11,30 @@ strings:
   description:
     src: 07030ea060d9
     text: PID-e signal iberýär. Deslapky SIGTERM; -9 bolsa SIGKILL.
+  flags/0/meaning:
+    src: 1987f2a70abd
+    text: Signal atlaryny sanawla.
+  flags/1/meaning:
+    src: 3d6598aa08ec
+    text: SIGKILL — mejbury öldür.
+  flags/2/meaning:
+    src: 8f686491dd86
+    text: SIGTERM — ýumşak (deslapky).
+  examples/0/title:
+    src: 0e506aa46821
+    text: Ýumşak saklamak
+  examples/0/explanation:
+    src: 0aae114fc371
+    text: PID 1234-e SIGTERM iberýär.
+  examples/1/title:
+    src: 47ef172267ae
+    text: Mejbury
+  examples/1/explanation:
+    src: 087e40a2fad9
+    text: SIGKILL; maglumat ýitmek howpy bar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 72f3b9d87fb9
+    text: PID 1234 prosesini saklaýar.

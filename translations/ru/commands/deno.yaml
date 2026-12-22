@@ -12,3 +12,33 @@ strings:
     src: 95b0c6d03144
     text: Альтернативная Node среда выполнения с флагами разрешений и встроенным набором инструментов.
       Совместимость с npm зависит от версии.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 57655a26edbe
+    text: Версия Deno.
+  examples/1/title:
+    src: 3f34ef8e01c0
+    text: Запуск
+  examples/1/explanation:
+    src: 62d948098af8
+    text: Запускает скрипт (может запросить разрешения).
+  examples/2/title:
+    src: 11ea047e8955
+    text: Запуск с разрешениями
+  examples/2/explanation:
+    src: bd23f8ff5cac
+    text: Запускает с разрешением на доступ к сети.
+  examples/3/title:
+    src: a8f88a25bd32
+    text: Форматирование
+  examples/3/explanation:
+    src: 7de0276f5ba3
+    text: Форматирует код.
+  examples/4/title:
+    src: f908f9583012
+    text: Тесты
+  examples/4/explanation:
+    src: a543c547ae2e
+    text: Запускает тесты.

@@ -11,3 +11,18 @@ strings:
   description:
     src: 8763d99df11f
     text: Maksatlary garaşlylyk graflaryna laýyklykda ýygnaýar.
+  examples/0/title:
+    src: c337f8134f39
+    text: Deslapky maksat
+  examples/0/output_note:
+    src: b4019e99a5fc
+    text: Makefile-daky ilkinji maksady işledýär we her buýrugy çykyşy bilen görkezýär.
+  examples/0/explanation:
+    src: bda0e37a9049
+    text: Deslapky maksady gurýar.
+  examples/1/title:
+    src: 13a2ce921fce
+    text: Belli bir maksady işlet
+  examples/1/explanation:
+    src: 7b60bd280dc3
+    text: Makefile-daky test maksadyny işledýär we işledýän her buýrugyny görkezýär.

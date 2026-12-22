@@ -12,3 +12,33 @@ strings:
     src: 8674c8146b61
     text: swift запускает код и управляет пакетами (SwiftPM). На платформах Apple — вместе с Xcode; в
       Linux — официальный тулчейн.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 579a3ac4ac99
+    text: Версия Swift.
+  examples/1/title:
+    src: 25f0e837af9a
+    text: REPL (интерактивный режим)
+  examples/1/explanation:
+    src: 397e67032e35
+    text: Интерактивный REPL.
+  examples/2/title:
+    src: 180000da4298
+    text: Сборка
+  examples/2/explanation:
+    src: 4b6cf1007fa9
+    text: Собирает пакет.
+  examples/3/title:
+    src: f908f9583012
+    text: Тесты
+  examples/3/explanation:
+    src: a543c547ae2e
+    text: Запускает тесты.
+  examples/4/title:
+    src: 3f34ef8e01c0
+    text: Запуск
+  examples/4/explanation:
+    src: 951ebb7c7cc9
+    text: Запускает пакет.

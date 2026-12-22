@@ -12,3 +12,21 @@ strings:
     src: 9e58efbc972c
     text: Hajm, ruxsatlar, vaqt belgilari va fayl turi kabi metamaʼlumotlarni chiqaradi. macOS/BSD stat
       format satrlari GNU `stat -c` bilan mos emas (`-f` va `-c`).
+  flags/0/meaning:
+    src: fd73856c0ec1
+    text: Maxsus format satridan foydalanish (GNU).
+  flags/1/meaning:
+    src: 9e2c388355fb
+    text: Havolalarni kuzatish.
+  examples/0/title:
+    src: dfa46ad14c48
+    text: Fayl maʼlumoti
+  examples/0/explanation:
+    src: f07fad20f1d5
+    text: /etc/passwd uchun metamaʼlumotlarni koʻrsatadi.
+  examples/1/title:
+    src: 819f8c4cc3d4
+    text: Faqat hajm va sana
+  examples/1/explanation:
+    src: 5fb0575c0133
+    text: Format satri bilan faqat siz soʻragan maydonlarni chiqaradi (GNU).

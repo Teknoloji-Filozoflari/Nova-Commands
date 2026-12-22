@@ -12,3 +12,27 @@ strings:
     src: 223d9ac5f7bc
     text: Копирует файлы через OpenSSH. В новых конфигурациях могут предпочитать sftp/rsync; scp по-прежнему
       распространён.
+  flags/0/meaning:
+    src: 1bed9e644cb7
+    text: Порт SSH на удалённой стороне.
+  flags/1/meaning:
+    src: 4379dadf645a
+    text: Файл ключа (identity).
+  flags/2/meaning:
+    src: a474c1c4f44d
+    text: Рекурсивно.
+  flags/3/meaning:
+    src: c92a56be6ad6
+    text: Сжатие.
+  examples/0/title:
+    src: 7bc88cd08b5a
+    text: С локального на удалённый
+  examples/0/explanation:
+    src: e1f583810ca2
+    text: Копирует один файл в удалённый /tmp.
+  examples/1/title:
+    src: 064c24e9bcef
+    text: Каталог
+  examples/1/explanation:
+    src: 53f5bff2c59b
+    text: Рекурсивно копирует каталог.

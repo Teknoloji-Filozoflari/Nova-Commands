@@ -12,3 +12,24 @@ strings:
     src: 0518860e97a2
     text: 'CRLF sətir sonlarını LF-ə çevirir; Windows-da yazılmış skriptlərin ''\r: command not found''
       xətasını aradan qaldırır. Faylı yerində redaktə edir.'
+  flags/0/meaning:
+    src: 5a149b5f9ab6
+    text: Nəticəni yeni fayla yaz.
+  examples/0/title:
+    src: 62b1b0b5fc40
+    text: Yerində çevir
+  examples/0/explanation:
+    src: 4a9316031eeb
+    text: Fayldakı CRLF sətir sonlarını LF-ə dəyişir.
+  examples/1/title:
+    src: 6fd6acc4cc24
+    text: Yeni fayl yaz
+  examples/1/explanation:
+    src: 2c5e2b65600e
+    text: Orijinala toxunmadan çevirir.
+  examples/2/title:
+    src: 14fd6de78f00
+    text: Əks istiqamət
+  examples/2/explanation:
+    src: 2756d29b3557
+    text: LF sətir sonlarını Windows formatına çevirir.

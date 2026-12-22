@@ -11,3 +11,27 @@ strings:
   description:
     src: 00a55400f338
     text: Удобный интерфейс apt для установки и обновления.
+  flags/0/meaning:
+    src: ce57655ea622
+    text: Обновить списки пакетов (подкоманда).
+  flags/1/meaning:
+    src: 149079164fa2
+    text: Обновить пакеты (подкоманда).
+  flags/2/meaning:
+    src: 18bc5d8bc239
+    text: Установить пакеты (подкоманда).
+  flags/3/meaning:
+    src: a41838cafb1f
+    text: Поиск (подкоманда).
+  examples/0/title:
+    src: ae62d963bb00
+    text: Обновление индексов и пакетов
+  examples/0/explanation:
+    src: 0dbe8dd9e266
+    text: Обновляет индексы и пакеты.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: e171a24a734a
+    text: Устанавливает curl.

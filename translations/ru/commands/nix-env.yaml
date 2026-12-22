@@ -13,3 +13,27 @@ strings:
     text: nix-env добавляет и удаляет пакеты в пользовательских профилях. В современном Nix лучше `nix
       profile`; в текущей документации это не основной путь. Не смешивайте старые руководства с современным
       CLI.
+  flags/0/meaning:
+    src: 083a8ef75f61
+    text: Установить по атрибуту (устаревший способ).
+  flags/1/meaning:
+    src: 2939ab8fc664
+    text: Удалить пакет.
+  flags/2/meaning:
+    src: b1c24311e730
+    text: Запросить установленные пакеты.
+  flags/3/meaning:
+    src: 54639b3d6556
+    text: Обновить.
+  examples/0/title:
+    src: 6456d296cdc2
+    text: Установка по атрибуту (устар.)
+  examples/0/explanation:
+    src: 850a0ddea776
+    text: Устаревший способ работы с профилем — по возможности используйте `nix profile install`.
+  examples/1/title:
+    src: 4ffa5cfb6a6d
+    text: Список установленных пакетов
+  examples/1/explanation:
+    src: fdd414e2a05b
+    text: Выводит пакеты nix в вашем профиле пользователя.

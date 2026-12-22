@@ -11,3 +11,30 @@ strings:
   description:
     src: f1df1d6ff959
     text: Выводит сеансы/рабочие места (seats)/пользователей; может блокировать или завершать сеансы.
+  flags/0/meaning:
+    src: 757b9850b626
+    text: Показать сеансы.
+  flags/1/meaning:
+    src: 7905f85d16cd
+    text: Состояние пользователя.
+  flags/2/meaning:
+    src: a8ba98d1d29d
+    text: Заблокировать сеанс.
+  examples/0/title:
+    src: 8afb24bdcc97
+    text: Сеансы
+  examples/0/explanation:
+    src: 40a38edda849
+    text: ID активных сеансов.
+  examples/1/title:
+    src: 7db2ddccfb22
+    text: Состояние пользователя
+  examples/1/explanation:
+    src: bba6651ce7f5
+    text: Сводка по сеансам текущего пользователя.
+  examples/2/title:
+    src: 481f3f63155e
+    text: Завершение
+  examples/2/explanation:
+    src: ac4166be1b13
+    text: Завершает сеанс — риск потери данных.

@@ -11,3 +11,27 @@ strings:
   description:
     src: 7279f9c93257
     text: Gemfile arkaly yzygiderli gem gurnamalary. Rails taslamalarynda standart.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: cda71be5beb3
+    text: Bundler wersiýasy.
+  examples/1/title:
+    src: c43b288401bc
+    text: Gurnamak
+  examples/1/explanation:
+    src: 36478a19ff5a
+    text: Gemfile-dan gurnaýar.
+  examples/2/title:
+    src: d05a1d94d972
+    text: Exec
+  examples/2/explanation:
+    src: 15d3d57eedfa
+    text: Gem toplumy bilen buýruk işletmek.
+  examples/3/title:
+    src: 991cd7b7753b
+    text: Täzelemek
+  examples/3/explanation:
+    src: 29c13be69a23
+    text: Gem-leri täzeleýär.

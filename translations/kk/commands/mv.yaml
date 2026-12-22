@@ -11,3 +11,36 @@ strings:
   description:
     src: bb9c18ff3f24
     text: Көзді мақсатқа жылжытады; бір файлдық жүйе ішінде бұл атын өзгерту болып табылады.
+  flags/0/meaning:
+    src: 4b4ed95ee655
+    text: Қайта жазу алдында сұрау.
+  flags/1/meaning:
+    src: bd537692aef3
+    text: Не істеліп жатқанын түсіндіру.
+  flags/2/meaning:
+    src: f5d7fcc113a7
+    text: Бар файлды қайта жазбау.
+  examples/0/title:
+    src: 3aef29d4034c
+    text: Атын өзгерту
+  examples/0/output_note:
+    src: 92f3541b8052
+    text: 'Шығыс жоқ: сәтті болғанда үнсіз қалады. Файлдың аты енді new.txt.'
+  examples/0/explanation:
+    src: 61b0d0767572
+    text: old.txt атын new.txt деп өзгертеді.
+  examples/1/title:
+    src: 108308afe043
+    text: Қалтаға жылжыту
+  examples/1/output_note:
+    src: 82191e134d63
+    text: 'Шығыс жоқ: сәтті болғанда үнсіз қалады. Файл Documents қалтасына жылжиды.'
+  examples/1/explanation:
+    src: ebaa334dba40
+    text: Файлды Documents қалтасына жылжытады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: 5525370804ec
+    text: Файлды жылжытады немесе атын өзгертеді.

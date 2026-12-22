@@ -11,3 +11,27 @@ strings:
   description:
     src: c206f083bc06
     text: stdin-i geçirip goýbermek bilen bir wagtda faýllara hem nusgalaýar.
+  flags/0/meaning:
+    src: 5af54037671f
+    text: Faýllaryň üstünden ýazmagyň ýerine olara goş.
+  examples/0/title:
+    src: cea42049078f
+    text: Ýatda sakla we görkez
+  examples/0/explanation:
+    src: 2b111176f568
+    text: Çykyşy görkezmegi dowam etdirip, ony ýatda saklaýar.
+  examples/1/title:
+    src: 6293be341d2b
+    text: Ekran we faýl, üstüne goşmak bilen
+  examples/1/output_note:
+    src: 0d560a209b87
+    text: Buýrugyň çykyşyny adatdakysy ýaly görýärsiňiz; şol tekst faýla goşulýar.
+  examples/1/explanation:
+    src: 5a467f5777c7
+    text: Ýygnaýyş çykyşyny görkezýär we ony build.log-a hem goşýar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 4f39200820e9
+    text: Çykyşy hem ekrana, hem faýla ýazýar.

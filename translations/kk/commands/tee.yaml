@@ -11,3 +11,27 @@ strings:
   description:
     src: c206f083bc06
     text: stdin-ді әрі қарай өткізе отырып, файлдарға көшірмесін жазады.
+  flags/0/meaning:
+    src: 5af54037671f
+    text: Файлдарды қайта жазудың орнына соңына қосу.
+  examples/0/title:
+    src: cea42049078f
+    text: Сақтау және көрсету
+  examples/0/explanation:
+    src: 2b111176f568
+    text: Шығысты экранға шығара отырып сақтайды.
+  examples/1/title:
+    src: 6293be341d2b
+    text: Экран және файл, соңына қосу
+  examples/1/output_note:
+    src: 0d560a209b87
+    text: Команданың шығысын әдеттегідей көресіз; сол мәтін файлдың соңына қосылады.
+  examples/1/explanation:
+    src: 5a467f5777c7
+    text: Құрастыру шығысын көрсетеді және оны build.log файлына да қосады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 4f39200820e9
+    text: Шығысты экранға да, файлға да жазады.

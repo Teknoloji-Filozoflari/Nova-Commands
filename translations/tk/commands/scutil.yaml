@@ -12,3 +12,9 @@ strings:
     src: a6ac8bd38609
     text: scutil dinamiki ammary we DNS konfigurasiýasyny barlaýar. networksetup has ýokary derejeli tor
       hyzmaty CLI-sidir — birmeňzeş däl, biri-birini doldurýar.
+  examples/0/title:
+    src: 67efda739b6c
+    text: DNS-i görkez
+  examples/0/explanation:
+    src: 32d2a6d92f5e
+    text: Çözüji konfigurasiýasynyň başyny görkezýär.

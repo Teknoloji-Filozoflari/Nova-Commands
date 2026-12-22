@@ -12,3 +12,30 @@ strings:
     src: 8951bf2f27c5
     text: xbps-query ýerli we uzakdaky XBPS paket maglumat bazalaryny barlaýar. Paket gurnamaýar; diňe
       okamak üçin soraglar howpsuz.
+  flags/0/meaning:
+    src: 721eb66b04e2
+    text: Gurnalan paketleri sanawla.
+  flags/1/meaning:
+    src: 138c8d2cc643
+    text: Repozitoriýlerde gözle.
+  flags/2/meaning:
+    src: e8329399d270
+    text: Paketdäki faýllary sanawla.
+  flags/3/meaning:
+    src: 620740d4ca87
+    text: Faýla eýelik edýän paketi tap.
+  flags/4/meaning:
+    src: 85db4af2a4cd
+    text: Paketiň gysgaça maglumatyny görkez.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Gözle
+  examples/0/explanation:
+    src: 1e164117cc8e
+    text: Repozitoriýlerde ripgrep-i gözleýär.
+  examples/1/title:
+    src: a9a392c328b2
+    text: Faýlyň eýesi
+  examples/1/explanation:
+    src: 60c1da23c84f
+    text: Faýla eýelik edýän paketi tapýar.

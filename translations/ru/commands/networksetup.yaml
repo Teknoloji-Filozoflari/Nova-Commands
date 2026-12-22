@@ -12,3 +12,15 @@ strings:
     src: 9d707871028d
     text: networksetup управляет сетевыми размещениями, DNS и прокси. Это не то же самое, что ip или ifconfig
       в Linux; BSD ifconfig тоже есть в macOS, но в другой модели. Запись требует прав администратора.
+  examples/0/title:
+    src: b0be3d2dd0f9
+    text: Аппаратные порты
+  examples/0/explanation:
+    src: 6d0db9d0c8d9
+    text: Выводит список аппаратных портов (только чтение).
+  examples/1/title:
+    src: 956ea668e12f
+    text: Сетевые службы
+  examples/1/explanation:
+    src: 2b2d4e664cf7
+    text: Выводит список настроенных сетевых служб.

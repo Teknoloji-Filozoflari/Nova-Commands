@@ -12,3 +12,27 @@ strings:
     src: 6f486b3bfcd4
     text: Doimiy global oʻrnatishni talab qilmasdan paketni mahalliy yoki registry dan yuklab oladi/ishga
       tushiradi — create-* karkaslari va vosita CLIlari uchun keng tarqalgan. npm bilan birga keladi.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Yordam
+  examples/0/explanation:
+    src: 5f948a95d131
+    text: npx dan foydalanishning qisqacha tavsifini koʻrsatadi.
+  examples/1/title:
+    src: 6f1dc0f76e4c
+    text: Bir martalik paket
+  examples/1/explanation:
+    src: 0020952f7c93
+    text: Paketni soʻramasdan ishga tushiradi (--yes); tarmoq orqali yuklab oladi.
+  examples/2/title:
+    src: b15aecf8709e
+    text: Mahalliy binar fayl
+  examples/2/explanation:
+    src: 667044670ba2
+    text: Oʻrnatilgan boʻlsa, loyihaning mahalliy eslint ini node_modules dan ishga tushiradi.
+  examples/3/title:
+    src: 1b90534210ac
+    text: Versiyani qotirish
+  examples/3/explanation:
+    src: d3b94a99778c
+    text: Qotirilgan paket versiyasidan binar faylni ishga tushiradi.

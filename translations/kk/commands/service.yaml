@@ -13,3 +13,24 @@ strings:
     text: service BSD rc.d скрипттерін іске қосады/тоқтатады/сұрайды. Ол Linux systemctl немесе OpenBSD
       rcctl-ге балама **емес**. service -e қосылған қызметтерді тізімдейді; start/stop жоғары құқық талап
       етеді және жұмысты үзуі мүмкін.
+  flags/0/meaning:
+    src: 01ecdcb67122
+    text: Қосылған қызметтерді тізімдеу.
+  flags/1/meaning:
+    src: 0de80e937f1d
+    text: Барлық rc.d скрипттерін тізімдеу.
+  flags/2/meaning:
+    src: 60a737bab6ea
+    text: Қызмет күйі (аргумент).
+  examples/0/title:
+    src: c1484b7895d1
+    text: Қосылған қызметтер
+  examples/0/explanation:
+    src: 5d3481bddb06
+    text: rc.conf арқылы қосылған қызметтерді тізімдейді.
+  examples/1/title:
+    src: e66e32f25cb0
+    text: sshd күйі
+  examples/1/explanation:
+    src: f83c60ccc942
+    text: sshd rc.d күйін сұрайды (systemd күйі емес).

@@ -11,3 +11,21 @@ strings:
   description:
     src: 018c1c777d27
     text: Windows-пен жиі алмасылатын ZIP мұрағаттарын жасайды.
+  examples/0/title:
+    src: b388cfbc1aac
+    text: Қалтаны zip-теу
+  examples/0/explanation:
+    src: 66201f534415
+    text: Жоба қалтасын zip-ке сығады.
+  examples/1/title:
+    src: 54fdf61d6c3f
+    text: Архивке файл қосу
+  examples/1/explanation:
+    src: 98c98c5959e8
+    text: notes.txt-ті бар архивке қосады немесе архивті жасайды.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 9f1d055882f4
+    text: Қалтаны zip-ке сығады.

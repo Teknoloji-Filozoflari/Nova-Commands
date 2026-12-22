@@ -12,3 +12,21 @@ strings:
     src: d84d58043470
     text: Бақылау үшін команданы белгілі бір аралықпен қайта орындайды. Жанама әсері бар командалармен
       абай болыңыз.
+  flags/0/meaning:
+    src: cc9edc6f3e11
+    text: Аралық секундтары.
+  flags/1/meaning:
+    src: b869a4bb3efa
+    text: Айырмашылықтарды бөлектеу.
+  examples/0/title:
+    src: bfa6fb881430
+    text: Диск
+  examples/0/explanation:
+    src: 177166a2a03a
+    text: df-ті әр 2 секунд сайын жаңартады.
+  examples/1/title:
+    src: 066ee36f95cc
+    text: Pod-тар
+  examples/1/explanation:
+    src: 623c8b74202a
+    text: Тыңдап тұрған порттардың суреті (snapshot).

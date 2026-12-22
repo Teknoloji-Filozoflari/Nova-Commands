@@ -12,3 +12,9 @@ strings:
     src: edc7eeb2b639
     text: Stop-Service xidmətin vəziyyətini/xassələrini SCM vasitəsilə dəyişir. systemctl ləqəbi deyil.
       Kritik xidmətləri dayandırmaq sessiyaları və ya rolları poza bilər. UAC tələb olunur.
+  examples/0/title:
+    src: '216874580964'
+    text: Təhlükəsiz nümunə (adı dəyişin)
+  examples/0/explanation:
+    src: fc7ad7051760
+    text: -WhatIf ilə təsiri simulyasiya edir; real dəyişiklik etmir.

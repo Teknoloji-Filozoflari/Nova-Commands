@@ -12,3 +12,15 @@ strings:
     src: eac94a9e19d0
     text: CPU, xotira, disklar, tarmoq va jarayonlarni bitta ekranda grafiklar bilan koʻrsatadi; htop’ning
       yanada vizual muqobili. Sichqoncha bilan ishlaydi.
+  examples/0/title:
+    src: 9369ca8ff9c3
+    text: Ishga tushirish
+  examples/0/explanation:
+    src: 191503078a02
+    text: Monitorni ochadi; chiqish uchun q ni bosing.
+  examples/1/title:
+    src: 590f2576aac4
+    text: Kam rangli rejim
+  examples/1/explanation:
+    src: 2468972da826
+    text: Ranglari cheklangan terminallar uchun.

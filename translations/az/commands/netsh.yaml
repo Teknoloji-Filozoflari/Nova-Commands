@@ -12,3 +12,9 @@ strings:
     src: '948106245948'
     text: netsh interfeys, firewall, WLAN və digər şəbəkə kontekstlərini idarə edir. Yazma əmrləri Administrator
       (UAC) tələb edir. Yalnız oxuma nümunələrinə üstünlük verin; səhv kontekst bağlantını kəsə bilər.
+  examples/0/title:
+    src: 0e4e0e8b36f1
+    text: İnterfeysləri göstərmək
+  examples/0/explanation:
+    src: d6a3bd843a39
+    text: Şəbəkə interfeyslərini yalnız oxuma rejimində siyahılayır.

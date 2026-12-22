@@ -14,3 +14,39 @@ strings:
       yozuvi) manba daraxti — bu bir xil narsa emas. OpenBSD pkg_add, NetBSD pkgin/pkgsrc va DragonFly
       pkg alohida ekotizimlar; oʻxshash nomlar bir xillikni anglatmaydi. Arch xostlarida tizim paket menejeri
       sifatida pacman afzal.
+  flags/0/meaning:
+    src: 461cd6ea4d00
+    text: Paketni oʻrnatish.
+  flags/1/meaning:
+    src: fa506bda9b8e
+    text: Paketni oʻchirish.
+  flags/2/meaning:
+    src: d5a5d403b5ad
+    text: Oʻrnatilgan paketlarni yangilash.
+  flags/3/meaning:
+    src: 3edc09a4ec0a
+    text: Repozitoriyda qidirish.
+  flags/4/meaning:
+    src: b86af378f02f
+    text: Oʻrnatilgan/masofaviy paket maʼlumoti.
+  flags/5/meaning:
+    src: 616e9946cc92
+    text: Repozitoriy katalogini yangilash.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Qidirish
+  examples/0/explanation:
+    src: 893791fe67ab
+    text: Repozitoriydagi nginx ga mos paketlarni roʻyxatlaydi.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Maʼlumot
+  examples/1/explanation:
+    src: 819bb6a10e4e
+    text: nginx ga mos oʻrnatilgan paketlarni koʻrsatadi (faqat oʻqish).
+  examples/2/title:
+    src: 045f3514c333
+    text: Katalogni yangilash
+  examples/2/explanation:
+    src: 6f877fb9c800
+    text: Masofaviy paket indeksini yangilaydi (paketlarni yangilamaydi).

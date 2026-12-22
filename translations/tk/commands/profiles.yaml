@@ -12,3 +12,9 @@ strings:
     src: 619f0a2ca2a4
     text: profiles enjam/ulanyjy konfigurasiýa profillerini sanawlaýar/gurnaýar. Korporatiw MDM-de möhümdir;
       aýyrmak syýasata bagly.
+  examples/0/title:
+    src: 3934c3d98b2b
+    text: Profilleri sanawla
+  examples/0/explanation:
+    src: 554f263b65a9
+    text: Gurnalan konfigurasiýa profillerini sanawlaýar.

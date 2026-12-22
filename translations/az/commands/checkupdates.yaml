@@ -12,3 +12,12 @@ strings:
     src: 1785fdb0da5d
     text: Müvəqqəti verilənlər bazası nüsxəsindən istifadə edir, buna görə pacman -Sy-nin qismən yeniləmə
       riski olmadan yenilənə bilən paketləri siyahıya salır.
+  flags/0/meaning:
+    src: 8798b52be1bf
+    text: Paketləri həm də endir (quraşdırmadan).
+  examples/0/title:
+    src: 1df22ce52548
+    text: Gözləyənlər
+  examples/0/explanation:
+    src: 3c30fdfce0e6
+    text: 'Hər sətir: paket köhnə → yeni. Çıxış yoxdursa, sistem aktualdır.'

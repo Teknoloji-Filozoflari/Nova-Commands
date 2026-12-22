@@ -13,3 +13,45 @@ strings:
     text: emerge — Gentoo Portage жүйесінің негізгі CLI-і. Бастапқы кодтан құрастыру, USE жалаушалары
       және `@world` жаңартулары маңызды. `ebuild` — төменірек деңгейлі көмекші құрал; күнделікті жұмыста
       emerge қолданылады.
+  flags/0/meaning:
+    src: e3663e500e11
+    text: ebuild ағашын синхрондау.
+  flags/1/meaning:
+    src: 97f8e9bcb461
+    text: Әрекеттерді орындамас бұрын сұрау.
+  flags/2/meaning:
+    src: 5b69166e061f
+    text: Толық шығыс.
+  flags/3/meaning:
+    src: 37761771b4dc
+    text: Пакеттерді іздеу.
+  flags/4/meaning:
+    src: 47ac9ed9efa4
+    text: Unmerge/жою (абай болыңыз).
+  flags/5/meaning:
+    src: b496bb211597
+    text: '@world жаңарту (жиі қолданылатын тіркесім).'
+  examples/0/title:
+    src: 81a52681db60
+    text: Ағашты синхрондау
+  examples/0/explanation:
+    src: 77fca2495455
+    text: Portage ағашын жаңартады.
+  examples/1/title:
+    src: 6706fcec067b
+    text: Орнату (сұраумен)
+  examples/1/explanation:
+    src: b9a7afea8231
+    text: curl компиляциялау/орнату алдында сұрайды.
+  examples/2/title:
+    src: c4a45554fb10
+    text: World жаңарту
+  examples/2/explanation:
+    src: 735ad0b95718
+    text: Орнатылған @world жиынын жаңартады — ұзаққа созылуы мүмкін.
+  examples/3/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/3/explanation:
+    src: b92fed9d717d
+    text: Пакет атауы бойынша іздейді.

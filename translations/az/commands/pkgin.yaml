@@ -12,3 +12,30 @@ strings:
     src: 92a99d4f6838
     text: pkgin NetBSD pkgsrc binary paketlərini idarə edir. pkgsrc mənbə ağacı ayrıca qeyddir. FreeBSD
       pkg və ya OpenBSD pkg_add ilə qarışdırmayın.
+  flags/0/meaning:
+    src: 641a32e59674
+    text: Axtar.
+  flags/1/meaning:
+    src: b0863791c5a4
+    text: Mövcud uzaq paketlər.
+  flags/2/meaning:
+    src: 54ae1c8eb36e
+    text: Quraşdırılmışları siyahıla.
+  flags/3/meaning:
+    src: 168397e947dc
+    text: İndeksi yenilə.
+  flags/4/meaning:
+    src: 3e681c694a9a
+    text: Quraşdır.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Axtar
+  examples/0/explanation:
+    src: cf930fea0eb2
+    text: Binar repoda nginx axtarır.
+  examples/1/title:
+    src: b9f602557a32
+    text: Quraşdırılmışları siyahıla
+  examples/1/explanation:
+    src: 83b5a46f3da0
+    text: Quraşdırılmış pkgin paketlərini siyahılayır.

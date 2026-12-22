@@ -12,3 +12,27 @@ strings:
     src: adc430e8fc66
     text: Ishlayotgan konteyner yoki jarayonning tarmoq, mount yoki PID koʻrinishi ichida buyruq bajaradi.
       Konteynerda vositalar boʻlmaganda nosozliklarni tuzatish uchun qulay.
+  flags/0/meaning:
+    src: 685d60ff4a6a
+    text: Nomlar fazolari (namespace) olinadigan jarayon.
+  flags/1/meaning:
+    src: eefc4ea7d4ba
+    text: Tarmoq nomlar fazosiga kirish.
+  flags/2/meaning:
+    src: 9e01ed63adcd
+    text: Mount nomlar fazosiga kirish.
+  flags/3/meaning:
+    src: 883990deb87d
+    text: Barcha nomlar fazolariga kirish.
+  examples/0/title:
+    src: 92beb6e074e0
+    text: Konteyner tarmogʻini tekshirish
+  examples/0/explanation:
+    src: 3bef07fca8ff
+    text: Host vositalaridan foydalanib, PID 1234 koʻradigan interfeyslarni koʻrsatadi.
+  examples/1/title:
+    src: 7ef43873db31
+    text: Toʻliq kirish
+  examples/1/explanation:
+    src: 737c67228c0d
+    text: Jarayonning barcha nomlar fazolarida shell ochadi.

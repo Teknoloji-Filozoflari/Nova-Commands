@@ -13,3 +13,21 @@ strings:
     text: Get-Service SCM orqali Windows xizmatlari holatini koʻrsatadi. systemctl alias’i emas. Holatni
       oʻzgartirish uchun Start/Stop/Restart/Set-Service’dan foydalaning; koʻpchilik yozish amallari Administrator
       (UAC) huquqini talab qiladi.
+  flags/0/meaning:
+    src: b2024245c4fe
+    text: Xizmat nomi / wildcard.
+  flags/1/meaning:
+    src: bd3d253a4ee9
+    text: Koʻrsatiladigan nom.
+  examples/0/title:
+    src: 8bf4ea711f37
+    text: Barcha xizmatlar
+  examples/0/explanation:
+    src: a2a8844b7adf
+    text: Mahalliy xizmatlarni roʻyxatlaydi.
+  examples/1/title:
+    src: d4e177d28945
+    text: Nom boʻyicha
+  examples/1/explanation:
+    src: 2cb39735a287
+    text: Windows Update xizmati holatini koʻrsatadi.

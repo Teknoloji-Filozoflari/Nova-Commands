@@ -13,3 +13,27 @@ strings:
     text: npm bilen gabat gelýän ekoulgamda baglylyklary we skriptleri dolandyrmak. Classic (v1) we Berry
       (v2+) buýruklar/gurnama modeli boýunça tapawutlanýar; mysallar umumy bölegi öz içine alýar. Ulgam
       paket dolandyryjysy däl.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: c7c20ed13845
+    text: Yarn wersiýasyny çykarýar.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Gurna
+  examples/1/explanation:
+    src: a1d973802d68
+    text: Baglylyklary lockfile-a görä gurnaýar.
+  examples/2/title:
+    src: 6d324923a6bb
+    text: Paket goş
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Baglylyk goşýar.
+  examples/3/title:
+    src: d1dd82570a48
+    text: Skript işlet
+  examples/3/explanation:
+    src: a522d857de08
+    text: 'package.json skriptini işledýär (gysga görnüşi: yarn build).'

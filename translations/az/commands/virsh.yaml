@@ -12,3 +12,15 @@ strings:
     src: 3dd3aef95af8
     text: KVM/QEMU və digər libvirt hipervizorlarını idarə edir. Create/destroy dağıdıcı ola bilər; nümunələr
       list/status üzərində cəmlənib.
+  examples/0/title:
+    src: 862967ae0cc9
+    text: Domenləri sırala
+  examples/0/explanation:
+    src: 0c54d359cc19
+    text: Bütün VM-ləri sıralayır (libvirt girişi tələb olunur).
+  examples/1/title:
+    src: c237cf5a1f4a
+    text: Node məlumatı
+  examples/1/explanation:
+    src: 8c178f5a73a3
+    text: Hipervizor node xülasəsi.

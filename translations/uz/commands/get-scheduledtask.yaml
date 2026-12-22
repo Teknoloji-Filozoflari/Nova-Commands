@@ -13,3 +13,9 @@ strings:
     text: Get-ScheduledTask Windows Task Scheduler vazifalarini roʻyxatlaydi. schtasks.exe alohida bajariladigan
       fayl yozuvi. Vazifalarni yaratish/oʻchirish administrator huquqini talab qilishi mumkin; bu yozuv
       soʻrovlarga qaratilgan.
+  examples/0/title:
+    src: afaf40b4abbf
+    text: Vazifalar roʻyxati
+  examples/0/explanation:
+    src: 1b31acfcded7
+    text: Vazifa nomi va holatini roʻyxatlaydi.

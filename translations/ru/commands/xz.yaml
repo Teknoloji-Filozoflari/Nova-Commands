@@ -11,3 +11,24 @@ strings:
   description:
     src: c631cb1ce21f
     text: Сжатие LZMA2 с высокой степенью; часто используется вместе с tar для .tar.xz.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Распаковать.
+  flags/1/meaning:
+    src: 791de3c30cf5
+    text: Сохранить исходный файл.
+  flags/2/meaning:
+    src: 9d623290097f
+    text: Проверить целостность.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Сжать
+  examples/0/explanation:
+    src: 19bf51d3b41d
+    text: Создаёт file.tar.xz; -k сохраняет исходный файл.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Распаковать
+  examples/1/explanation:
+    src: 94ee1ea142f4
+    text: Распаковывает, сохраняя .xz.

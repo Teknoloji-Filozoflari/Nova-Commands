@@ -12,3 +12,18 @@ strings:
     src: 2e6c0cac6d22
     text: Get-Content setirleýin ýa-da çig mazmuny okaýar (cat/type aliaslary). Linux cat we CMD type
       aýratyn ýazgylardyr. Uly faýllar üçin -TotalCount / -Tail-i saýlaň.
+  flags/0/meaning:
+    src: 68d04dd6916e
+    text: Ilkinji N setir.
+  flags/1/meaning:
+    src: 0c7e3f8f9e56
+    text: Soňky N setir.
+  flags/2/meaning:
+    src: dded69ba4b7e
+    text: Bir setir (string) hökmünde oka.
+  examples/0/title:
+    src: b0a2988052fe
+    text: Soňky setirler
+  examples/0/explanation:
+    src: 7c65adddac42
+    text: Faýlyň soňky 50 setirini görkezýär.

@@ -11,3 +11,24 @@ strings:
   description:
     src: e6eed67aac1c
     text: Birikdirilen faýl ulgamlarynda giňişligiň ulanylyşyny görkezýär.
+  flags/0/meaning:
+    src: ff25edb46861
+    text: Adam okap biler ýaly ölçegler.
+  examples/0/title:
+    src: 41b6e7e9599a
+    text: Gysgaça
+  examples/0/explanation:
+    src: ac0e77727b29
+    text: Diskiň ulanylyşynyň gysgaça maglumaty.
+  examples/1/title:
+    src: 92ca0bd35fce
+    text: Bir bukjanyň diskini barlamak
+  examples/1/explanation:
+    src: 1bfa5071daf7
+    text: Diňe öý bukjaňyz ýerleşýän faýl ulgamyny görkezýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 5b0505c3b45d
+    text: Her disk üçin ulanylan we boş ýer.

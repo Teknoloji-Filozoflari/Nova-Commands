@@ -12,3 +12,27 @@ strings:
     src: 9849b4bc5e18
     text: Manba daraxtidan platformaga xos yigʻish fayllarini (Ninja/Make) yaratadi. Konfiguratsiya va
       yigʻish alohida bosqichlar.
+  flags/0/meaning:
+    src: 60260427ff81
+    text: Manba katalogi.
+  flags/1/meaning:
+    src: b5d2c573f296
+    text: Yigʻish katalogi.
+  flags/2/meaning:
+    src: ea292da40e9b
+    text: Sozlangan katalogni yigʻish.
+  flags/3/meaning:
+    src: e8c6bb26cc6b
+    text: Generator turi (Ninja, Unix Makefiles…).
+  examples/0/title:
+    src: bb19b513bee4
+    text: Sozlash
+  examples/0/explanation:
+    src: c7099e148f66
+    text: Manbani Ninja bilan build/ ichiga sozlaydi.
+  examples/1/title:
+    src: 035abc7d536f
+    text: Yigʻish
+  examples/1/explanation:
+    src: 6ebe360f3040
+    text: Sozlangan daraxtni parallel yigʻadi.

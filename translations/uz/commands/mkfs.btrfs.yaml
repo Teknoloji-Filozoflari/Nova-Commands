@@ -13,3 +13,28 @@ strings:
     text: btrfs-progs `mkfs.btrfs` bir yoki bir nechta qurilmada Btrfs yaratadi. Ustidan yozish uchun
       `-f` kerak. Koʻp diskli RAID profillarida (`-d`/`-m`) xato qilish oson — notoʻgʻri qurilmalar roʻyxati
       maʼlumotlarni yoʻq qiladi. Koʻrib chiqilgan, tasdiqlanmagan.
+  flags/0/meaning:
+    src: e638c820d8db
+    text: Fayl tizimi yorligʻini belgilash.
+  flags/1/meaning:
+    src: fe8c4b21f440
+    text: Mavjud fayl tizimini majburan qayta yozish.
+  flags/2/meaning:
+    src: 9b780b76c3c0
+    text: Metamaʼlumotlar profili (single, raid1, …).
+  examples/0/title:
+    src: c11eee1a2c19
+    text: Versiya / yordam
+  examples/0/explanation:
+    src: f34169654ea9
+    text: Parametrlarni roʻyxatlaydi; qurilmaga yozmaydi.
+  examples/1/title:
+    src: 8a607abb2b65
+    text: Bitta qurilmali Btrfs (XAVFLI)
+  examples/1/explanation:
+    src: 79634b9ddfc2
+    text: Namuna. Koʻp qurilmali retseptlarni koʻr-koʻrona nusxalamang; har bir aʼzoni lsblk bilan tekshiring.
+      `-f` qayta yozish xavfini qoʻshadi.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Notoʻgʻri qurilma maʼlumotlarni butunlay yoʻq qiladi; avval lsblk/diskutil bilan tekshiring.

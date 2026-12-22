@@ -12,3 +12,15 @@ strings:
     src: d010a888725c
     text: Get-NetTCPConnection ýerli TCP diňleýjilerini we birikmelerini görkezýär. Linux ss/netstat ýa-da
       CMD netstat bilen birmeňzeş buýruk däl. Windows NetTCPIP modulyny talap edýär.
+  flags/0/meaning:
+    src: f5c92eb5b03e
+    text: Ýerli port boýunça süz.
+  flags/1/meaning:
+    src: 37df311c034d
+    text: Ýagdaý boýunça süz.
+  examples/0/title:
+    src: 8083fcea0f31
+    text: Diňleýän portlar
+  examples/0/explanation:
+    src: dee53a8cffdf
+    text: Listen ýagdaýyndaky TCP soketlerini sanawlaýar.

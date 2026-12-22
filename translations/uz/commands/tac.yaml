@@ -12,3 +12,21 @@ strings:
     src: 65e00e5da9be
     text: 'cat ning teskarisi: oxirgi satrdan boshlab chiqaradi. Eng yangi log yozuvlarini birinchi koʻrish
       uchun qulay.'
+  examples/0/title:
+    src: 292b478db5f9
+    text: Teskari tartibda chiqarish
+  examples/0/explanation:
+    src: c9cb4259f473
+    text: Oxirgi qator birinchi chiqadi.
+  examples/1/title:
+    src: dd82149e28f4
+    text: Chiqishni teskari qilish
+  examples/1/explanation:
+    src: 16015756bfee
+    text: Eng soʻnggi buyruqlarni tepada koʻrsatadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: d0c6b3226048
+    text: Qatorlarni massivga oʻqiydi va uni teskari qiladi.

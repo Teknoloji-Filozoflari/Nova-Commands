@@ -11,3 +11,21 @@ strings:
   description:
     src: f9797c6cf107
     text: Klassik top bilan solishtirganda qulayroq TUI; jarayonlarni kill/renice qila oladi.
+  examples/0/title:
+    src: abc93e29da78
+    text: Ochish
+  examples/0/output_note:
+    src: b57a785d855e
+    text: Rangli, jonli, toʻliq ekranli jadval ochadi; F10 yoki q chiqadi.
+  examples/0/explanation:
+    src: b52a61706bf0
+    text: Interaktiv jarayonlar roʻyxati.
+  examples/1/title:
+    src: ba24c9609972
+    text: Faqat bitta foydalanuvchining jarayonlari
+  examples/1/output_note:
+    src: 0481e0a7d5dc
+    text: Jonli, toʻliq ekranli jadval ochadi; chiqish uchun q ni bosing.
+  examples/1/explanation:
+    src: 2693ab74c79e
+    text: Roʻyxatni bitta foydalanuvchi bilan cheklaydi; F9 tanlangan jarayonni tugatishi (kill) mumkin.

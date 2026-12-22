@@ -13,3 +13,31 @@ strings:
     text: util-linux `wipefs` diskdäki jadyly setirleri (magic strings) görkezýär; `-a` olaryň hemmesini
       öçürýär (SERES BOLUŇ). `-n` / `--no-act` hiç zat ýazman simulýasiýa edýär. Nyşanlary öçürmek faýl
       ulgamyny gizläp, dikeltmegi kynlaşdyryp biler. Gözden geçirildi.
+  flags/0/meaning:
+    src: b5973751c9c2
+    text: Ähli magic setirleri poz (SERESAP BOLUŇ!).
+  flags/1/meaning:
+    src: 3bfd58b8c34b
+    text: Hakyky ýazgydan başga hemme zady et (dry-run).
+  flags/2/meaning:
+    src: 4212ff02e1c1
+    text: Berlen baýt offset-indäki signaturany poz.
+  examples/0/title:
+    src: befd2e82e389
+    text: Signaturalary sanawla
+  examples/0/explanation:
+    src: 4b0e5376b395
+    text: Signaturalary pozmazdan çykarýar (pozma flaglary ýok). Şonda-da enjamy lsblk bilen tassyklaň;
+      ýer tutujyny şol durşuna ulanmaň.
+  examples/0/warnings/0:
+    src: 0fa67cd12a9f
+    text: Nädogry enjam maglumatlary hemişelik ýok edýär; ilki lsblk/diskutil bilen barlaň.
+  examples/1/title:
+    src: 0bedb669dacd
+    text: Pozmagyň dry-run-y
+  examples/1/explanation:
+    src: e98fd79757bc
+    text: -a-nyň näme pozjakdygyny ýazmazdan görkezýär (-n).
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Nädogry enjam maglumatlary hemişelik ýok edýär; ilki lsblk/diskutil bilen barlaň.

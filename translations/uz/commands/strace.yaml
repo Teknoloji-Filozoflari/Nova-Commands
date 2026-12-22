@@ -12,3 +12,27 @@ strings:
     src: 6ce615f4d780
     text: Jarayonning yadro bilan muloqotini (open, read, connect…) koʻrsatadi. “Nega ishlamadi?” degan
       savolga javob izlashda foydali.
+  flags/0/meaning:
+    src: c87f57f12d2d
+    text: Syscall filtri (masalan, open,network).
+  flags/1/meaning:
+    src: 3a461f58c5a6
+    text: Bola jarayonlarni kuzatish.
+  flags/2/meaning:
+    src: 76bca0803c73
+    text: Izni FILE ga yozish.
+  flags/3/meaning:
+    src: ea35919cf0c3
+    text: Ishlayotgan PID ga ulanish.
+  examples/0/title:
+    src: 1d265c27797c
+    text: Buyruqni kuzatish
+  examples/0/explanation:
+    src: ec2aac38d3f2
+    text: ls tomonidan qilingan openat chaqiruvlarini koʻrsatadi.
+  examples/1/title:
+    src: 0ba4b1745d1f
+    text: Tarmoq chaqiruvlari
+  examples/1/explanation:
+    src: 21294eff62fd
+    text: Tarmoqqa oid syscall lar.

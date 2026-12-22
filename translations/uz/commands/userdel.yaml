@@ -12,3 +12,24 @@ strings:
     src: fae7941c5e13
     text: Hisobni foydalanuvchilar bazasidan oʻchiradi; -r uy katalogini ham oʻchiradi — ortga qaytarish
       qiyin.
+  flags/0/meaning:
+    src: c45e618ce544
+    text: Uy katalogi va pochta spoolʼini oʻchirish.
+  flags/1/meaning:
+    src: 7982c0c57a77
+    text: Majburan (xavfli).
+  examples/0/title:
+    src: ed3127740286
+    text: Hisobni oʻchirish
+  examples/0/explanation:
+    src: 12b792fa5ab3
+    text: Hisobni oʻchiradi; uy katalogi qolishi mumkin.
+  examples/1/title:
+    src: 62376861f1df
+    text: Uy katalogi bilan oʻchirish
+  examples/1/explanation:
+    src: e1b240c5d227
+    text: Uy katalogini ham oʻchiradi — qaytarib boʻlmaydi.
+  examples/1/warnings/0:
+    src: 5d42eaf781f2
+    text: '"-r" uy katalogi va pochta spoolʼini ham oʻchiradi; zaxira nusxasiz maʼlumotlar butunlay yoʻqoladi.'

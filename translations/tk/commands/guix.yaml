@@ -13,3 +13,51 @@ strings:
     text: GNU Guix Nix-den ylham alan, ýöne GNU ekoulgamyna esaslanýan deklaratiw paket dolandyryjysydyr.
       Ulanyjy profilleri (`guix package` / `guix install`), `guix shell`, `guix pull`, `guix time-machine`
       we Guix System üçin `guix system` bir CLI-ny paýlaşýar.
+  flags/0/meaning:
+    src: d8b850a79c3f
+    text: Ulanyjy profiline gurna.
+  flags/1/meaning:
+    src: a6a0060203ec
+    text: Profilden aýyr.
+  flags/2/meaning:
+    src: 37761771b4dc
+    text: Paketleri gözle.
+  flags/3/meaning:
+    src: 52aeb01377ae
+    text: Wagtlaýyn gurşaw.
+  flags/4/meaning:
+    src: 67a3a1436dc1
+    text: Kanallary täzele.
+  flags/5/meaning:
+    src: ac6bd366e961
+    text: Guix System amallary.
+  flags/6/meaning:
+    src: 13af5305913e
+    text: Kanalyň öňki ýagdaýyna geç.
+  flags/7/meaning:
+    src: d0e18c67065f
+    text: Klassik profil dolandyryşy.
+  examples/0/title:
+    src: 2ca2b1544145
+    text: Gurnamak
+  examples/0/explanation:
+    src: 4f3197b1ae2b
+    text: curl-y ulanyjy profiline goşýar.
+  examples/1/title:
+    src: c7f3499a06ac
+    text: Gözleg
+  examples/1/explanation:
+    src: 77c2cf28824a
+    text: Paketleri gözleýär.
+  examples/2/title:
+    src: 5ea7fa07b1e5
+    text: Shell
+  examples/2/explanation:
+    src: ec335a83d7e4
+    text: Wagtlaýyn gurşaw açýar.
+  examples/3/title:
+    src: 8643bd2848d2
+    text: Kanallary çek (pull)
+  examples/3/explanation:
+    src: 6025c81af43c
+    text: Guix kanallaryny täzeleýär.

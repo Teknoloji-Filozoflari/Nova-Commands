@@ -12,3 +12,39 @@ strings:
     src: 24086ed87df8
     text: Автономные пакеты приложений с автообновлением. Предустановлен в Ubuntu; в других дистрибутивах
       нужен snapd.
+  flags/0/meaning:
+    src: 4742f4e70976
+    text: Поиск в магазине.
+  flags/1/meaning:
+    src: 3e681c694a9a
+    text: Установить.
+  flags/2/meaning:
+    src: 102072beba41
+    text: Установленные snap-пакеты.
+  flags/3/meaning:
+    src: 345c1cfae80e
+    text: Обновить.
+  flags/4/meaning:
+    src: 4c8432b972e2
+    text: Удалить.
+  flags/5/meaning:
+    src: f10315c98b3f
+    text: Установка в режиме classic (без ограничений).
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/0/explanation:
+    src: 38cb7e208fed
+    text: Ищет в магазине Snap.
+  examples/1/title:
+    src: e4d0216d4888
+    text: Установленные
+  examples/1/explanation:
+    src: 1ed4a7dac280
+    text: Выводит установленные snap-пакеты с версией и каналом.
+  examples/2/title:
+    src: 8b3255e6cf1d
+    text: Установка в режиме classic
+  examples/2/explanation:
+    src: c8e5523f65f3
+    text: Устанавливает VS Code без ограничений (редакторам нужен доступ к файлам).

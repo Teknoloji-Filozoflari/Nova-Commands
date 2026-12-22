@@ -13,3 +13,25 @@ strings:
     text: '`mkfs` из util-linux передаёт работу вспомогательным `mkfs.<type>`. Тип по умолчанию часто
       ext2; лучше напрямую вызывать `mkfs.ext4` / `mkfs.xfs` / `mkfs.btrfs`. Неверное устройство уничтожает
       все данные. Запись оставлена в статусе reviewed (не verified) только с жёсткими предупреждениями.'
+  flags/0/meaning:
+    src: c3e9fdc00a38
+    text: Тип файловой системы (например, ext4, xfs, btrfs, vfat).
+  flags/1/meaning:
+    src: 0d627faee53f
+    text: Подробный вывод; несколько -V могут дать пробный запуск без записи.
+  examples/0/title:
+    src: b16f78f34f3c
+    text: Справка (безопасно)
+  examples/0/explanation:
+    src: ffb45f265835
+    text: Показывает параметры; на диск не пишет.
+  examples/1/title:
+    src: 98fea0b8c310
+    text: Создать по типу (ОПАСНО)
+  examples/1/explanation:
+    src: 3445fb107788
+    text: Устройство-заглушка — никогда не запускайте как есть на реальном пути. Сначала проверьте раздел
+      через `lsblk -f` / `blkid`. Лучше напрямую использовать `mkfs.ext4`.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Неверное устройство безвозвратно уничтожит данные; сначала проверьте через lsblk/diskutil.

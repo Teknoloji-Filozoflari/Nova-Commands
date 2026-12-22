@@ -11,3 +11,24 @@ strings:
   description:
     src: 8ed7e5feae58
     text: Показывает в виде дерева, от чего зависит пакет, или с -r — что зависит от него.
+  flags/0/meaning:
+    src: 6d00c8b421fa
+    text: 'Обратно: кто от него зависит.'
+  flags/1/meaning:
+    src: 5d99c271344b
+    text: Ограничение глубины.
+  flags/2/meaning:
+    src: b78f01a4e761
+    text: Плоский список без повторов.
+  examples/0/title:
+    src: f3d1bc38054d
+    text: Зависимости
+  examples/0/explanation:
+    src: 236df9bf082a
+    text: Прямые зависимости git.
+  examples/1/title:
+    src: 32abc961de1d
+    text: Кто его использует?
+  examples/1/explanation:
+    src: 7a6c87fef505
+    text: Посмотрите, каким пакетам нужен openssl, прежде чем удалять его.

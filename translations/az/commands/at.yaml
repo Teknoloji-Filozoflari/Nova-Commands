@@ -11,3 +11,27 @@ strings:
   description:
     src: 9cfc1c013721
     text: Cron təkrarlanan işlər üçündür; at isə işi verilmiş vaxtda bir dəfə işə salır. atd xidməti işləməlidir.
+  flags/0/meaning:
+    src: 6f8fdbbc69bf
+    text: Gözləyən tapşırıqları siyahıla (atq).
+  flags/1/meaning:
+    src: 979a21567290
+    text: Tapşırığı sil (atrm).
+  examples/0/title:
+    src: 9a4d137e76f7
+    text: Müəyyən vaxtda işə sal
+  examples/0/explanation:
+    src: 08c6b0011f84
+    text: Skripti bu gecə saat 23:00-da bir dəfə işə salır.
+  examples/1/title:
+    src: 9074adf94fd9
+    text: Bir saatdan sonra
+  examples/1/explanation:
+    src: 144eee17f72e
+    text: Bir saatdan sonra bildiriş göstərir.
+  examples/2/title:
+    src: cf8c3bf3f1bc
+    text: Gözləyən tapşırıqlar
+  examples/2/explanation:
+    src: 087346402f49
+    text: Növbədəki tapşırıqları siyahılayır.

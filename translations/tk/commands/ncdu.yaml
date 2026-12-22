@@ -12,3 +12,27 @@ strings:
     src: f3f15d1d6ad0
     text: Bukjalary ölçegi boýunça tertipleýär; ok düwmeleri bilen göz aýlaň we d bilen pozuň. Diski nämäniň
       doldurýandygyny tapmagyň iň çalt ýoly.
+  flags/0/meaning:
+    src: a7b40fb78924
+    text: Bir faýl ulgamynyň çäginde gal.
+  flags/1/meaning:
+    src: edad0e9566d4
+    text: Diňe okamak (pozmagy öçürýär).
+  examples/0/title:
+    src: cf2a784b4781
+    text: Öý bukjasyny skanirle
+  examples/0/explanation:
+    src: cace4bfd433a
+    text: Öý bukjaňyzda näme ýer tutýandygyny görkezýär.
+  examples/1/title:
+    src: 10cd31cffbde
+    text: Ulgamy skanirle
+  examples/1/explanation:
+    src: 5443c718733b
+    text: Kök faýl ulgamyny birikdirme nokatlaryndan geçmezden skanirleýär.
+  examples/2/title:
+    src: f3f17989bb05
+    text: Diňe okamak
+  examples/2/explanation:
+    src: 8084e23da866
+    text: Pozmak öçürilen ýagdaýda skanirleýär.

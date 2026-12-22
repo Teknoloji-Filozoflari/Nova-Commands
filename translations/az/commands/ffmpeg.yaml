@@ -12,3 +12,27 @@ strings:
     src: ffd48e7b31c6
     text: Audio/video çevirir və təhlil edir. Oyun/media pipeline-larında geniş yayılıb; pygame kimi kitabxanalar
       CLI deyil — runtime/pip vasitəsilə quraşdırın.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 94aaae123543
+    text: Versiya/yığım konfiqurasiyası.
+  examples/1/title:
+    src: ee5753729173
+    text: Kömək
+  examples/1/explanation:
+    src: 487b731d5d19
+    text: Qısa kömək.
+  examples/2/title:
+    src: 7c615327ac23
+    text: Çevir
+  examples/2/explanation:
+    src: e2b9d1675492
+    text: Yenidən kodlayır.
+  examples/3/title:
+    src: e47c3f1adbb6
+    text: Səsi çıxar
+  examples/3/explanation:
+    src: 9575b79cd897
+    text: Səs axınını ayırır (demux).

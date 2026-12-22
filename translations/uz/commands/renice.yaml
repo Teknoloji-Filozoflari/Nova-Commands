@@ -12,3 +12,24 @@ strings:
     src: a1cf89b2af1a
     text: Ustuvorlikni sozlaydi; nice qanchalik yuqori boʻlsa, CPU ustuvorligi shunchalik past. Boshqalarning
       jarayonlarini oʻzgartirish odatda root talab qiladi.
+  flags/0/meaning:
+    src: b33e71eb5d61
+    text: Nice oshirmasi / mutlaq qiymat (versiyaga bogʻliq).
+  flags/1/meaning:
+    src: 4d088f461982
+    text: Nishon PID.
+  flags/2/meaning:
+    src: 3ca5d8e3e5b6
+    text: USER jarayonlari.
+  examples/0/title:
+    src: bac4bf4a9887
+    text: Ustuvorlikni pasaytirish
+  examples/0/explanation:
+    src: ff0919db30c8
+    text: PID 1234 ning nice qiymati oshadi (ustuvorligi pasayadi).
+  examples/1/title:
+    src: 44fd10d6504c
+    text: Oʻz jarayoni
+  examples/1/explanation:
+    src: 4e0344c6eb38
+    text: Joriy shell ning nice qiymatini oshiradi.

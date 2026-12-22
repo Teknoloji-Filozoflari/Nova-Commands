@@ -12,3 +12,18 @@ strings:
     src: 6ce9536e1296
     text: robocopy böyük həcmli/atributları nəzərə alan kopyalama üçün hazırlanıb. rsync ləqəbi deyil.
       Səhv /MIR hədəfləri faylları silə bilər — ehtiyatlı olun.
+  flags/0/meaning:
+    src: 995bf9ee9454
+    text: Boşlar daxil olmaqla alt qovluqlar.
+  flags/1/meaning:
+    src: 7ccd4dbd6e9e
+    text: Güzgü (artıqları silir — təhlükəli).
+  flags/2/meaning:
+    src: ba1387c7d53f
+    text: Yalnız siyahıla, kopyalama (sınaq icrası).
+  examples/0/title:
+    src: 9bfa8bd0cfb0
+    text: Sınaq icrası
+  examples/0/explanation:
+    src: dcf0917ecb07
+    text: Nəyin kopyalanacağını siyahılayır; heç nə yazmır.

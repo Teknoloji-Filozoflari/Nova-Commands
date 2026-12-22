@@ -11,3 +11,24 @@ strings:
   description:
     src: fae7941c5e13
     text: Тіркелгіні пайдаланушылар дерекқорынан жояды; -r үй каталогын да жояды — қайтару қиын.
+  flags/0/meaning:
+    src: c45e618ce544
+    text: Үй қалтасы мен пошта спулын жою.
+  flags/1/meaning:
+    src: 7982c0c57a77
+    text: Мәжбүрлеу (қауіпті).
+  examples/0/title:
+    src: ed3127740286
+    text: Тіркелгіні жою
+  examples/0/explanation:
+    src: 12b792fa5ab3
+    text: Тіркелгіні жояды; үй қалтасы қалуы мүмкін.
+  examples/1/title:
+    src: 62376861f1df
+    text: Үй қалтасымен бірге жою
+  examples/1/explanation:
+    src: e1b240c5d227
+    text: Үй қалтасын да жояды — қайтымсыз.
+  examples/1/warnings/0:
+    src: 5d42eaf781f2
+    text: '''-r'' үй қалтасы мен пошта спулын да жояды; сақтық көшірме болмаса, деректер біржола жоғалады.'

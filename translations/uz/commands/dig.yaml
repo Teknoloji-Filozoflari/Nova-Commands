@@ -12,3 +12,33 @@ strings:
     src: '884347748456'
     text: DNS yozuvlarini (A, AAAA, MX, TXT va h.k.) soʻraydi. Tarmoq nosozliklarini aniqlashning asosiy
       vositasi.
+  flags/0/meaning:
+    src: ffa085eb1fd6
+    text: Qisqa shakldagi javoblar.
+  flags/1/meaning:
+    src: 021a981bbf19
+    text: Soʻrov turi.
+  examples/0/title:
+    src: c541de2a910d
+    text: A yozuvi
+  examples/0/explanation:
+    src: 319c0cee8534
+    text: A javoblarini qisqa koʻrsatadi.
+  examples/1/title:
+    src: dbdc6cc80240
+    text: MX yozuvlari
+  examples/1/explanation:
+    src: 93f60673e2b4
+    text: Pochta almashinuvchi (MX) yozuvlari.
+  examples/2/title:
+    src: a873a9ceb8f2
+    text: Maxsus resolver
+  examples/2/explanation:
+    src: e64d37219f1e
+    text: Cloudflare DNS orqali soʻrov.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/3/explanation:
+    src: fe547abbd930
+    text: Domenning DNS yozuvlarini soʻraydi.

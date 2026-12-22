@@ -12,3 +12,27 @@ strings:
     src: 1764f92f6a1f
     text: 'Терминальный аналог двойного щелчка: открывает PDF в программе просмотра документов, ссылку
       — в браузере.'
+  examples/0/title:
+    src: 89d742b73584
+    text: Открыть файл
+  examples/0/explanation:
+    src: 7acce51d9bdf
+    text: Открывает PDF в просмотрщике по умолчанию.
+  examples/1/title:
+    src: 12fbd5e6cf4d
+    text: Открыть папку
+  examples/1/explanation:
+    src: f066e8401a03
+    text: Открывает текущую папку в файловом менеджере.
+  examples/2/title:
+    src: 6687c333c469
+    text: Открыть ссылку
+  examples/2/explanation:
+    src: 96c42f075b4e
+    text: Открывает ссылку в браузере по умолчанию.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 84637f7b99c4
+    text: Открывает файл приложением по умолчанию (start тоже работает).

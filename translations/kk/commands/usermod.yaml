@@ -11,3 +11,27 @@ strings:
   description:
     src: 1ff1cb58999e
     text: Shell, топтар, үй каталогы, құлыптау күйі және тіркелгінің басқа өрістерін жаңартады.
+  flags/0/meaning:
+    src: 738b3a10def4
+    text: Топтарға қосу.
+  flags/1/meaning:
+    src: 0b4399d7cea7
+    text: Shell-ді өзгерту.
+  flags/2/meaning:
+    src: c7c0bf1da080
+    text: Тіркелгіні бұғаттау.
+  flags/3/meaning:
+    src: 7e2f584f5a1f
+    text: Тіркелгіні бұғаттан шығару.
+  examples/0/title:
+    src: 3c79f444178c
+    text: Docker тобы
+  examples/0/explanation:
+    src: 3a124c227b1f
+    text: Топ күшіне енуі үшін әдетте қайта кіру қажет.
+  examples/1/title:
+    src: 5ea7fa07b1e5
+    text: Кіру shell-і
+  examples/1/explanation:
+    src: fe542f77b56e
+    text: Кіру shell-ін өзгертеді.

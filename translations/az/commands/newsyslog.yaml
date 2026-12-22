@@ -12,3 +12,18 @@ strings:
     src: 5eeb57d367cc
     text: newsyslog FreeBSD/OpenBSD/NetBSD-də jurnal fayllarını rotasiya edir. Linux logrotate ayrıca
       alətdir. -n/-v sınaq işlərinə üstünlük verin; real rotasiya yazma əməliyyatıdır.
+  flags/0/meaning:
+    src: e618cdd23b9f
+    text: Sınaq rejimi (rotasiya yoxdur).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Ətraflı çıxış.
+  flags/2/meaning:
+    src: 0b80fc5f6ecd
+    text: Root olmadan işə salma qeydi.
+  examples/0/title:
+    src: f2c96f6185c1
+    text: Sınaq rejimində rotasiya
+  examples/0/explanation:
+    src: 90fa4d60e481
+    text: Fayl yazmadan nəyin rotasiya olunacağını göstərir.

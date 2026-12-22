@@ -11,3 +11,27 @@ strings:
   description:
     src: c206f083bc06
     text: Дублирует stdin в файлы, одновременно передавая его дальше.
+  flags/0/meaning:
+    src: 5af54037671f
+    text: Дописывать в файлы, а не перезаписывать.
+  examples/0/title:
+    src: cea42049078f
+    text: Сохранить и показать
+  examples/0/explanation:
+    src: 2b111176f568
+    text: Сохраняет вывод, продолжая показывать его.
+  examples/1/title:
+    src: 6293be341d2b
+    text: На экран и в файл с дописыванием
+  examples/1/output_note:
+    src: 0d560a209b87
+    text: Вы видите вывод команды как обычно; тот же текст дописывается в файл.
+  examples/1/explanation:
+    src: 5a467f5777c7
+    text: Показывает вывод сборки и также дописывает его в build.log.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 4f39200820e9
+    text: Пишет вывод и на экран, и в файл.

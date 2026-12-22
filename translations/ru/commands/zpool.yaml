@@ -13,3 +13,24 @@ strings:
     text: zpool создаёт пулы ZFS и управляет ими. Обычен в базовой системе FreeBSD; в OpenBSD отсутствует.
       list/status только читают; destroy/replace деструктивны и не приводятся. OpenZFS в Linux нужно проверять
       отдельно.
+  flags/0/meaning:
+    src: b631ab22f6c8
+    text: Список пулов.
+  flags/1/meaning:
+    src: d1c1027ac28b
+    text: Состояние пула.
+  flags/2/meaning:
+    src: 28e3c8e6dfd9
+    text: Получить свойство.
+  examples/0/title:
+    src: 11a4067aa7c3
+    text: Список пулов
+  examples/0/explanation:
+    src: 6c2c0740fe74
+    text: Выводит пулы ZFS (пусто/ошибка, если их нет).
+  examples/1/title:
+    src: 726ab87adeef
+    text: Состояние
+  examples/1/explanation:
+    src: a42ccd69306d
+    text: Показывает исправность пула.

@@ -12,3 +12,27 @@ strings:
     src: 093be7a90de7
     text: Тыңдау, порттарды тексеру және деректерді тасымалдау. Іске асыруы (openbsd-netcat, gnu-netcat,
       nmap-ncat) әртүрлі; жалаушалар ерекшеленеді.
+  flags/0/meaning:
+    src: 802de8ec3d32
+    text: Тыңдау режимі.
+  flags/1/meaning:
+    src: 0b0824f3ed30
+    text: UDP қолдану.
+  flags/2/meaning:
+    src: 05118a67e038
+    text: Енгізу/шығарусыз сканерлеу (OpenBSD/ncat).
+  flags/3/meaning:
+    src: '274967598825'
+    text: Толық шығыс.
+  examples/0/title:
+    src: 55089d6f82d0
+    text: Порт ашық па?
+  examples/0/explanation:
+    src: 63c9b1e893b9
+    text: TCP 443 портын тексеріп көреді (жалаушалар netcat нұсқасына қарай әртүрлі).
+  examples/1/title:
+    src: a1c899df05dc
+    text: Қарапайым тыңдаушы
+  examples/1/explanation:
+    src: b7ae51f67443
+    text: 9999 портын тыңдайды; брандмауэр/құқықтар әсер етуі мүмкін.

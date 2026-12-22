@@ -12,3 +12,30 @@ strings:
     src: 5a50d6307a40
     text: Diskiň öz saglyk ýazgylaryny okaýar; täzeden bölünen sektorlar ýa-da ýalňyşlar diskiň bozulyp
       başlandygyny görkezip biler.
+  flags/0/meaning:
+    src: c173181e3756
+    text: Umumy saglyk netijesi.
+  flags/1/meaning:
+    src: 1595cd35717e
+    text: Ähli maglumatlar.
+  flags/2/meaning:
+    src: 0a357aef505f
+    text: Test başlat (short/long).
+  examples/0/title:
+    src: 6360f1655ada
+    text: Saglyk ýagdaýy
+  examples/0/explanation:
+    src: 9fa986c5ed72
+    text: Diskiň umumy saglyk netijesini görkezýär.
+  examples/1/title:
+    src: 9c82d0b12ee3
+    text: Ähli jikme-jiklikler
+  examples/1/explanation:
+    src: ba02fde1442c
+    text: Modeli, temperaturany, ýalňyşlyk sanlaryny we könelmäni görkezýär.
+  examples/2/title:
+    src: b265d9032747
+    text: Gysga test
+  examples/2/explanation:
+    src: 7e1516183b40
+    text: Birnäçe minutlyk testi fonda başladýar.

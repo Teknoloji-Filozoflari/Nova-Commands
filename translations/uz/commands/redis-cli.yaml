@@ -12,3 +12,15 @@ strings:
     src: 3eabba138ee6
     text: Redis serveriga buyruqlar yuboradi. AUTH misollariga hech qachon haqiqiy maxfiy maʼlumotlarni
       qoʻymang.
+  examples/0/title:
+    src: ba1788a437ee
+    text: Ping yuborish
+  examples/0/explanation:
+    src: dd62ae4277fe
+    text: Mahalliy Redis ga PING (ishlayotgan boʻlsa PONG).
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Maʼlumot
+  examples/1/explanation:
+    src: 1c9419810622
+    text: Server INFO boʻlimi (ulanish kerak).

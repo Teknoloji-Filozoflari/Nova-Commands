@@ -11,3 +11,42 @@ strings:
   description:
     src: 3df98153cb82
     text: Faýllary pozýar. Kataloglar üçin -r gerek. Zibil sebedi ýok — seresap boluň.
+  flags/0/meaning:
+    src: 7faf536308c4
+    text: Kataloglary we olaryň mazmunyny aýyr.
+  flags/1/meaning:
+    src: 21a657a8f46b
+    text: Hiç haçan soraşma; ýok faýllary äsgerme.
+  flags/2/meaning:
+    src: a3a106a3b146
+    text: Her aýyrmadan öň sora.
+  flags/3/meaning:
+    src: 7d6f5b4f0f2a
+    text: Köp faýl aýrylmazdan öň bir gezek sora.
+  examples/0/title:
+    src: 2d3d355b4aae
+    text: Faýly aýyr
+  examples/0/output_note:
+    src: 5db377871723
+    text: 'Çykyş ýok: üstünlikli bolanda dymýar. Faýl sebede düşmeýär we ýok bolýar.'
+  examples/0/explanation:
+    src: 6369d1abcfe3
+    text: Bir faýly aýyrýar.
+  examples/0/warnings/0:
+    src: 6b272ff54c6f
+    text: Sebet ýok; pozulan faýllary köplenç dikeldip bolmaýar.
+  examples/1/title:
+    src: 03d5b2a04a98
+    text: Katalogy aýyr (seresap boluň)
+  examples/1/explanation:
+    src: a6926e03976b
+    text: Soraglar bilen rekursiw aýyrýar. -rf-den öň iki gezek oýlanyň.
+  examples/1/warnings/0:
+    src: 5cff821a1658
+    text: Rekursiw pozmak hemişelikdir; `-rf` ulanmazdan öň ýoly iki gezek barlaň.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 0786817e9f02
+    text: -WhatIf näme pozuljakdygyny görkezýär; ynamly bolanyňyzda ony aýyryň.

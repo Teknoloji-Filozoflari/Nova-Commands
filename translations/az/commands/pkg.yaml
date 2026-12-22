@@ -13,3 +13,39 @@ strings:
     text: FreeBSD pkg uzaq repolardan binary paketləri quraşdırır/sorğulayır. FreeBSD Ports (ports qeydi)
       mənbə ağacıdır — eyni şey deyil. OpenBSD pkg_add, NetBSD pkgin/pkgsrc və DragonFly pkg ayrıca ekosistemlərdir;
       oxşar adlar eynilik demək deyil. Arch hostlarında sistem paket meneceri kimi pacman-a üstünlük verin.
+  flags/0/meaning:
+    src: 461cd6ea4d00
+    text: Paketi quraşdırır.
+  flags/1/meaning:
+    src: fa506bda9b8e
+    text: Paketi silir.
+  flags/2/meaning:
+    src: d5a5d403b5ad
+    text: Quraşdırılmış paketləri yeniləyir.
+  flags/3/meaning:
+    src: 3edc09a4ec0a
+    text: Repozitoridə axtarır.
+  flags/4/meaning:
+    src: b86af378f02f
+    text: Quraşdırılmış/uzaq paket məlumatı.
+  flags/5/meaning:
+    src: 616e9946cc92
+    text: Repozitori kataloqunu yeniləyir.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Axtarış
+  examples/0/explanation:
+    src: 893791fe67ab
+    text: Repozitoridə nginx-ə uyğun paketləri siyahılayır.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Məlumat
+  examples/1/explanation:
+    src: 819bb6a10e4e
+    text: nginx-ə uyğun quraşdırılmış paketləri göstərir (yalnız oxuma).
+  examples/2/title:
+    src: 045f3514c333
+    text: Kataloqu yeniləmək
+  examples/2/explanation:
+    src: 6f877fb9c800
+    text: Uzaq paket indeksini yeniləyir (paketləri yeniləmir).

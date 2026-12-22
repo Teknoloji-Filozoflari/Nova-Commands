@@ -11,3 +11,22 @@ strings:
   description:
     src: 335bec8b7373
     text: Задаёт владельца и/или группу; обычно требует прав root.
+  flags/0/meaning:
+    src: 8a39f1227071
+    text: Работать рекурсивно.
+  examples/0/title:
+    src: a9b5de302d18
+    text: Сменить владельца
+  examples/0/explanation:
+    src: 8d5d6df45eb7
+    text: Передаёт всё дерево пользователю.
+  examples/1/title:
+    src: b800eddfcd09
+    text: Сменить владельца одного файла
+  examples/1/output_note:
+    src: ecbf1a2fcd89
+    text: 'Вывода нет: при успехе команда ничего не печатает. Проверьте нового владельца с помощью ls
+      -l.'
+  examples/1/explanation:
+    src: 659b161d3a64
+    text: Меняет владельца только этого файла; без -R не действует рекурсивно.

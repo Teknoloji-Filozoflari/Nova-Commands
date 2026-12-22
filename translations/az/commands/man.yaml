@@ -11,3 +11,33 @@ strings:
   description:
     src: 0d2775986f42
     text: Əmrin rəsmi sənədlərini açır. İçində / ilə axtarın, n ilə növbəti uyğunluğa keçin, q ilə çıxın.
+  flags/0/meaning:
+    src: 191c2942df88
+    text: Təsvirlərdə axtarır (apropos ilə eyni).
+  flags/1/meaning:
+    src: 3f60a14fbc93
+    text: Qısa təsviri çap edir (whatis ilə eyni).
+  examples/0/title:
+    src: 4d1f02dfce34
+    text: Təlimatı açmaq
+  examples/0/explanation:
+    src: 99b32a5ffc4b
+    text: ls üçün təlimatı açır.
+  examples/1/title:
+    src: a9f057921a9f
+    text: Bölmə seçmək
+  examples/1/explanation:
+    src: 917c05f27449
+    text: Əmri deyil, /etc/passwd fayl formatı haqqında səhifəni açır.
+  examples/2/title:
+    src: f8da0201dbc7
+    text: Mövzuya görə axtarmaq
+  examples/2/explanation:
+    src: 9204b3e16a2c
+    text: Təsvirində həmin söz olan səhifələri siyahılayır.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 7a4effe66d9c
+    text: PowerShell əmrləri üçün yardımı açır.

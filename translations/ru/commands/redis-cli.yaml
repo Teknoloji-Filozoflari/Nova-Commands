@@ -11,3 +11,15 @@ strings:
   description:
     src: 3eabba138ee6
     text: Отправляет команды серверу Redis. Никогда не указывайте настоящие секреты в примерах AUTH.
+  examples/0/title:
+    src: ba1788a437ee
+    text: Проверка связи (ping)
+  examples/0/explanation:
+    src: dd62ae4277fe
+    text: PING локального Redis (PONG, если запущен).
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Сведения
+  examples/1/explanation:
+    src: 1c9419810622
+    text: Раздел INFO сервера (нужно подключение).

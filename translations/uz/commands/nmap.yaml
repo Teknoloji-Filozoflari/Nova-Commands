@@ -13,3 +13,24 @@ strings:
     text: Xost/port aniqlash va xizmatlarni barmoq izi (fingerprint) boʻyicha aniqlash. Faqat ruxsat berilgan
       nishonlarda ishlating; ruxsatsiz skanerlash noqonuniy boʻlishi mumkin. Misollar TEST-NET / localhost
       bilan cheklangan.
+  flags/0/meaning:
+    src: e5a329652d90
+    text: Ping skanerlash (port skanerlashsiz).
+  flags/1/meaning:
+    src: bb0ca9285093
+    text: Xizmat/versiyani aniqlash.
+  flags/2/meaning:
+    src: 82a13c222ead
+    text: Portlar diapazoni.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: d5b803f51f6d
+    text: Nmap versiyasini koʻrsatadi (tarmoqni skanerlamaydi).
+  examples/1/title:
+    src: 3f3808037b09
+    text: Localhost portlari
+  examples/1/explanation:
+    src: 4110a0a058eb
+    text: Faqat localhost da tanlangan portlarni skanerlaydi.

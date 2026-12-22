@@ -11,3 +11,21 @@ strings:
   description:
     src: de21c8133b40
     text: GPU va NIC kabi PCI qurilmalarni koʻrsatadi.
+  flags/0/meaning:
+    src: 37238887366e
+    text: Yadro drayverlarini koʻrsatish.
+  flags/1/meaning:
+    src: fb671e700028
+    text: Raqamli ID lar.
+  examples/0/title:
+    src: 1cae144e5a6c
+    text: PCI roʻyxati
+  examples/0/explanation:
+    src: 8a203f1d42f3
+    text: Qurilmalar + ID lar.
+  examples/1/title:
+    src: 9906206118aa
+    text: Qaysi drayver ishlatilmoqda
+  examples/1/explanation:
+    src: a7e69447108e
+    text: Grafik karta va u foydalanayotgan yadro drayverini koʻrsatadi.

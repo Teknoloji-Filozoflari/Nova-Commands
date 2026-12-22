@@ -11,3 +11,21 @@ strings:
   description:
     src: 7a68da37e6eb
     text: Создаёт, собирает и тестирует проекты Rust и управляет зависимостями через crates.io.
+  examples/0/title:
+    src: 035abc7d536f
+    text: Сборка
+  examples/0/explanation:
+    src: 95ed46ed5122
+    text: Собирает с профилем debug.
+  examples/1/title:
+    src: f908f9583012
+    text: Тесты
+  examples/1/explanation:
+    src: 5a21f46051c9
+    text: Запускает тесты проекта.
+  examples/2/title:
+    src: e834ec0b801d
+    text: Новый проект
+  examples/2/explanation:
+    src: 982eca5c1b52
+    text: Создаёт новый crate в hello/.

@@ -12,3 +12,18 @@ strings:
     src: eaa72ea1ad9f
     text: Get-WinEvent PowerShell-ден Event Viewer / Windows Event Log арналарын оқиды. journalctl бүркеншік
       аты емес. Өнімділік үшін FilterHashtable таңдаңыз. Кейбір арналар Administrator құқығын қажет етеді.
+  flags/0/meaning:
+    src: ab5b3a5fae18
+    text: Журнал арнасының атауы.
+  flags/1/meaning:
+    src: 22375d82fe5a
+    text: Оқиғалардың ең көп саны.
+  flags/2/meaning:
+    src: a990b157f71f
+    text: Сүзгі хэш-кестесі (hashtable).
+  examples/0/title:
+    src: 7b77bc4cb663
+    text: Соңғы System оқиғалары
+  examples/0/explanation:
+    src: 7992582ccdcf
+    text: System арнасының соңғы 20 оқиғасын алады.

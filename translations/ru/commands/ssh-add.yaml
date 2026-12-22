@@ -11,3 +11,24 @@ strings:
   description:
     src: fd85e69bcb4a
     text: Загружает ключи в запущенный ssh-agent. При необходимости сначала запустите агент.
+  flags/0/meaning:
+    src: b27afec2d035
+    text: Список отпечатков.
+  flags/1/meaning:
+    src: 82c1258ea39f
+    text: Удалить все ключи.
+  flags/2/meaning:
+    src: 0abb3412cfae
+    text: Время жизни в секундах.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Список
+  examples/0/explanation:
+    src: 1d500b0206bc
+    text: Ключи в агенте; ошибка, если ключей нет.
+  examples/1/title:
+    src: 148c145125c2
+    text: Добавить
+  examples/1/explanation:
+    src: d522b74a3406
+    text: Загружает закрытый ключ в агент (может запросить пароль).

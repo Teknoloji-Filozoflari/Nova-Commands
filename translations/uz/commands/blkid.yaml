@@ -11,3 +11,21 @@ strings:
   description:
     src: ce43a7750c92
     text: UUID, LABEL, TYPE ni koʻrsatadi; fstab va shifrlangan disk sozlamalari uchun muhim.
+  flags/0/meaning:
+    src: 66b0e68b448e
+    text: Chiqish formati.
+  flags/1/meaning:
+    src: 6b0c7efb2484
+    text: Belgilangan tegni koʻrsatish.
+  examples/0/title:
+    src: 1b889dcac37c
+    text: Hammasi
+  examples/0/explanation:
+    src: cefb3b214371
+    text: Maʼlum blok teglari (huquq talab qilishi mumkin).
+  examples/1/title:
+    src: ca7037bdf784
+    text: UUID qiymati
+  examples/1/explanation:
+    src: 3f634eb4228a
+    text: Bitta qurilmaning UUID qiymati.

@@ -11,3 +11,21 @@ strings:
   description:
     src: 018c1c777d27
     text: Windows bilen köplenç paýlaşylýan ZIP arhiwlerini döredýär.
+  examples/0/title:
+    src: b388cfbc1aac
+    text: Bukjany zip-le
+  examples/0/explanation:
+    src: 66201f534415
+    text: project bukjasyny zip-leýär.
+  examples/1/title:
+    src: 54fdf61d6c3f
+    text: Arhiwe faýl goş
+  examples/1/explanation:
+    src: 98c98c5959e8
+    text: notes.txt-i bar bolan arhiwe goşýar ýa-da arhiwi döredýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 9f1d055882f4
+    text: Bukjany zip arhiwine gysýar.

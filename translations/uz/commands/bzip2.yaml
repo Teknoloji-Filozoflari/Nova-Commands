@@ -12,3 +12,30 @@ strings:
     src: 2cd8bc759002
     text: gzip’dan yaxshiroq, lekin sekinroq siqadi. Standart holatda asl faylni .bz2 fayl bilan almashtiradi;
       -k aslini saqlab qoladi.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Siqilgan faylni ochish.
+  flags/1/meaning:
+    src: 2758c7e583d0
+    text: Asl faylni saqlash.
+  flags/2/meaning:
+    src: 4b3cc9a16207
+    text: Eng yaxshi siqish.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Siqish
+  examples/0/explanation:
+    src: 566b6705ba67
+    text: veriler.csv.bz2 ni yaratadi va asl faylni saqlaydi.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Siqilgan faylni ochish
+  examples/1/explanation:
+    src: 7f3c8448dd9a
+    text: .bz2 faylni ochadi.
+  examples/2/title:
+    src: bc9aee7f3c45
+    text: tar bilan
+  examples/2/explanation:
+    src: 729fffc3c5d0
+    text: tar.bz2 arxivini chiqaradi.

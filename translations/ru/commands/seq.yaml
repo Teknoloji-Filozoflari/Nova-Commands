@@ -11,3 +11,33 @@ strings:
   description:
     src: 78ac11baa343
     text: Выводит числа от начального до конечного; используется в циклах и для генерации имён файлов.
+  flags/0/meaning:
+    src: 4440fe5e3fd4
+    text: Дополнять нулями до одинаковой ширины.
+  flags/1/meaning:
+    src: 1eb85385a015
+    text: Разделитель.
+  examples/0/title:
+    src: 4a2041ae71c3
+    text: От 1 до 5
+  examples/0/explanation:
+    src: 582148f89943
+    text: Выводит числа от 1 до 5, по одному в строке.
+  examples/1/title:
+    src: f00c79e82ad3
+    text: С шагом
+  examples/1/explanation:
+    src: 63b29d0de656
+    text: Считает от 0 до 100 с шагом 10.
+  examples/2/title:
+    src: d9de66f5d9bf
+    text: С ведущими нулями
+  examples/2/explanation:
+    src: 21945ef21282
+    text: Создаёт dosya_01.txt … dosya_10.txt.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 9b168ab9648d
+    text: Создаёт диапазон чисел в PowerShell.

@@ -11,3 +11,27 @@ strings:
   description:
     src: 1882878ef950
     text: Marşrut boyunca itki/gecikməni davamlı yeniləyir. traceroute və ping-i birləşdirir.
+  flags/0/meaning:
+    src: 6d5574e44445
+    text: Hesabat rejimi (birdəfəlik).
+  flags/1/meaning:
+    src: 11c23ff59c95
+    text: Dövr sayı.
+  flags/2/meaning:
+    src: a87fa372114e
+    text: DNS həlli yoxdur.
+  examples/0/title:
+    src: 16610066d011
+    text: Hesabat
+  examples/0/explanation:
+    src: c7390a1038d3
+    text: 5 dövrlük mətn hesabatı (DNS-siz).
+  examples/1/title:
+    src: 19d7da224ab9
+    text: Davamlı izləmək
+  examples/1/output_note:
+    src: 0481e0a7d5dc
+    text: Canlı tam ekran cədvəl açır; çıxmaq üçün q basın.
+  examples/1/explanation:
+    src: f22305108ae7
+    text: Hər addım (hop) üzrə itki və gecikməni interaktiv ekranda canlı göstərir; q çıxır.

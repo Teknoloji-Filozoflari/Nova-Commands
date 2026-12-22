@@ -12,3 +12,24 @@ strings:
     src: a5c602e9d3a5
     text: Көптеген жүйелерде әлі бар; жаңа орнатуларда nft/firewalld қолданған жөн. Тізбектерді тазалау
       SSH-ты үзуі мүмкін.
+  flags/0/meaning:
+    src: 3a13e68d0465
+    text: Ережелерді тізімдеу.
+  flags/1/meaning:
+    src: 02725afcc1ab
+    text: Сандық мекенжайлар/порттар.
+  flags/2/meaning:
+    src: 1ab19a809179
+    text: Толық тізімдеу.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Тізім
+  examples/0/explanation:
+    src: fbfcd038f96d
+    text: filter кестесін сандық/толық түрде тізімдейді.
+  examples/1/title:
+    src: 974c60275e9a
+    text: Саясаттар
+  examples/1/explanation:
+    src: b145c1e58504
+    text: Ережелерді команда түрінде шығарады.

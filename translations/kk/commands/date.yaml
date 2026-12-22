@@ -12,3 +12,24 @@ strings:
     src: d86150064f5b
     text: Күн/уақыт шығысын пішімдейді; орнату үшін root қажет. macOS/BSD date GNU date-тен өзгеше (мысалы,
       -d жоқ; -v / -r қолданыңыз).
+  flags/0/meaning:
+    src: b39300560fb5
+    text: Үйлестірілген әмбебап уақытты (UTC) шығару.
+  examples/0/title:
+    src: ef3579c073b2
+    text: ISO тәрізді
+  examples/0/explanation:
+    src: a6a1422126a3
+    text: Секундтары бар ISO-8601 шығысы (GNU).
+  examples/1/title:
+    src: 8dc9b5e3a673
+    text: Файл атауына арналған күн
+  examples/1/explanation:
+    src: 4520a128ea76
+    text: Сақтық көшірмелерді атауға арналған қысқа, сұрыпталатын күн шығарады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: c7f676fa15c3
+    text: Күн мен уақытты берілген форматта шығарады.

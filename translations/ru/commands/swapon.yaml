@@ -12,3 +12,27 @@ strings:
     src: 145389e319ec
     text: Активирует файл или раздел подкачки; --show выводит активную подкачку. Для отключения используйте
       swapoff.
+  flags/0/meaning:
+    src: 0af44017fce0
+    text: Показать активные области подкачки.
+  flags/1/meaning:
+    src: 5fc0840db395
+    text: Включить всю подкачку из /etc/fstab.
+  examples/0/title:
+    src: 159213a74fa2
+    text: Показать подкачку
+  examples/0/explanation:
+    src: d08554c3d650
+    text: Выводит активную подкачку и её использование.
+  examples/1/title:
+    src: a84dd7dc5093
+    text: Включить подкачку
+  examples/1/explanation:
+    src: dd17d05fe9dd
+    text: Включает файл подкачки.
+  examples/2/title:
+    src: 0b9d650ac0b6
+    text: Отключить подкачку
+  examples/2/explanation:
+    src: f8b2da78479a
+    text: Отключает файл подкачки.

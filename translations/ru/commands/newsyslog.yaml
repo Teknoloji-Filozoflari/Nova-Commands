@@ -12,3 +12,18 @@ strings:
     src: 5eeb57d367cc
     text: newsyslog выполняет ротацию файлов журналов во FreeBSD/OpenBSD/NetBSD. logrotate в Linux — отдельный
       инструмент. Лучше пробные запуски с -n/-v; реальная ротация выполняет запись.
+  flags/0/meaning:
+    src: e618cdd23b9f
+    text: Пробный запуск (без ротации).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Подробный вывод.
+  flags/2/meaning:
+    src: 0b80fc5f6ecd
+    text: Примечание о запуске не от root.
+  examples/0/title:
+    src: f2c96f6185c1
+    text: Пробная ротация
+  examples/0/explanation:
+    src: 90fa4d60e481
+    text: Показывает, что будет ротировано, без записи файлов.

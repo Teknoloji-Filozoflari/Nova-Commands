@@ -12,3 +12,30 @@ strings:
     src: 6c2c78a6a02c
     text: Görnüşi/MIME-ni giňeltmä däl-de, mazmuna görä çaklaýar. Barlag wagtynda nädogry bellenen faýllary
       tapmaga kömek edýär.
+  flags/0/meaning:
+    src: bb0aa2fc56d0
+    text: Faýl atlaryny başyna goşma.
+  flags/1/meaning:
+    src: 183964cd39f3
+    text: MIME görnüşi setirlerini çykar.
+  flags/2/meaning:
+    src: 23add87605de
+    text: Gysylan faýllaryň içine seret.
+  examples/0/title:
+    src: dcc45b185ca2
+    text: Görnüş
+  examples/0/explanation:
+    src: eacf7191e4f6
+    text: ELF/ýerine ýetirilýän we ş.m. görkezýär.
+  examples/1/title:
+    src: 3df396cebf0e
+    text: MIME
+  examples/1/explanation:
+    src: 06649d4c6c59
+    text: MIME görnüşini görkezýär.
+  examples/2/title:
+    src: f3a82fe7e1db
+    text: Gysga
+  examples/2/explanation:
+    src: c75c6c67d5b2
+    text: Diňe görnüş setiri.

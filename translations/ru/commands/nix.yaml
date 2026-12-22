@@ -14,3 +14,48 @@ strings:
       дистрибутивах Linux и в macOS. Современные сценарии строятся вокруг `nix profile`, `nix develop`,
       `nix run`, `nix build`, `nix flake` и `nix shell`. Не смешивайте устаревшие `nix-env` / классический
       `nix-shell` с современным CLI.
+  flags/0/meaning:
+    src: d89be9d121ca
+    text: Управление профилем пользователя.
+  flags/1/meaning:
+    src: 060bd5255810
+    text: Оболочка разработки (flake).
+  flags/2/meaning:
+    src: ecc89a26ca68
+    text: Запустить пакет без постоянной установки.
+  flags/3/meaning:
+    src: a72ec4346207
+    text: Собрать derivation.
+  flags/4/meaning:
+    src: 2b10a9d1bfb6
+    text: Подкоманды для flake.
+  flags/5/meaning:
+    src: 99f49318cfd8
+    text: Оболочка с временным окружением.
+  flags/6/meaning:
+    src: 37761771b4dc
+    text: Поиск пакетов.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/0/explanation:
+    src: b6edf94f5243
+    text: Ищет ripgrep в nixpkgs.
+  examples/1/title:
+    src: 31e412aa3427
+    text: Запуск
+  examples/1/explanation:
+    src: deaf768b0955
+    text: Запускает пакет без постоянной установки.
+  examples/2/title:
+    src: 140e298473bc
+    text: Установка в профиль
+  examples/2/explanation:
+    src: 655638e6bfa6
+    text: Добавляет curl в профиль пользователя (современный способ).
+  examples/3/title:
+    src: e52b6a694839
+    text: Оболочка разработки
+  examples/3/explanation:
+    src: bb268de5fa90
+    text: Открывает окружение разработки на основе flake.

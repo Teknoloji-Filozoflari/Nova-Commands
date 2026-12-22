@@ -11,3 +11,36 @@ strings:
   description:
     src: aae54389083a
     text: eopkg — Solus пакет менеджері. Орнату, жаңарту, іздеу және жою операцияларын орындайды.
+  flags/0/meaning:
+    src: 9896dbcb55bf
+    text: Жүйе пакеттерін жаңарту.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Пакеттерді орнату.
+  flags/2/meaning:
+    src: e532aec02c2f
+    text: Пакеттерді жою.
+  flags/3/meaning:
+    src: bb5e5ee0b01e
+    text: Пакеттерді іздеу.
+  flags/4/meaning:
+    src: eb12f3cc1635
+    text: Пакет ақпаратын көрсету.
+  examples/0/title:
+    src: c2e82b4a469a
+    text: Жаңарту
+  examples/0/explanation:
+    src: 75a3ed508f0e
+    text: Жүйе пакеттерін жаңартады.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: e171a24a734a
+    text: curl орнатады.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/2/explanation:
+    src: 138c8d2cc643
+    text: Репозиторийлерден іздеу.

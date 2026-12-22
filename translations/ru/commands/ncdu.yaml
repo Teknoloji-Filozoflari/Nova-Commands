@@ -12,3 +12,27 @@ strings:
     src: f3f15d1d6ad0
     text: Сортирует папки по размеру; навигация стрелками, удаление клавишей d. Самый быстрый способ найти,
       что заполняет диск.
+  flags/0/meaning:
+    src: a7b40fb78924
+    text: Оставаться в пределах одной файловой системы.
+  flags/1/meaning:
+    src: edad0e9566d4
+    text: Только чтение (удаление отключено).
+  examples/0/title:
+    src: cf2a784b4781
+    text: Сканировать домашнюю папку
+  examples/0/explanation:
+    src: cace4bfd433a
+    text: Показывает, что занимает место в домашней папке.
+  examples/1/title:
+    src: 10cd31cffbde
+    text: Сканировать систему
+  examples/1/explanation:
+    src: 5443c718733b
+    text: Сканирует корневую файловую систему, не переходя на другие точки монтирования.
+  examples/2/title:
+    src: f3f17989bb05
+    text: Только чтение
+  examples/2/explanation:
+    src: 8084e23da866
+    text: Сканирует с отключённым удалением.

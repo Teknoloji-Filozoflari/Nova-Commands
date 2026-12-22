@@ -12,3 +12,30 @@ strings:
     src: 1c5340c9f7ef
     text: Disk obrazyny /dev/loopN ýaly blok enjamy hökmünde görkezýär, şeýlelikde onuň içindäki bölümleri
       birikdirip (mount) bilersiňiz.
+  flags/0/meaning:
+    src: 7bcdaffb76de
+    text: Boş loop enjamyny tap.
+  flags/1/meaning:
+    src: 4550f61903ef
+    text: Bölümleri skanirle.
+  flags/2/meaning:
+    src: e6193d0ee10a
+    text: Enjamy aýyr.
+  examples/0/title:
+    src: 2d9bfd362412
+    text: Loop enjamlaryny sanawla
+  examples/0/explanation:
+    src: 79f0a956fc1d
+    text: Birikdirilen obrazlary görkezýär.
+  examples/1/title:
+    src: ba4893e191b3
+    text: Obrazy birikdir
+  examples/1/explanation:
+    src: 640cad64769b
+    text: Obrazy boş loop enjamyna birikdirýär we bölümleri skanirleýär.
+  examples/2/title:
+    src: 93e6b119e7ef
+    text: Aýyr
+  examples/2/explanation:
+    src: dd4a5ed10461
+    text: Loop enjamyny boşadýar.

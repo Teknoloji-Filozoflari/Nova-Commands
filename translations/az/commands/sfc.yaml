@@ -12,3 +12,15 @@ strings:
     src: 84a4611f2f9d
     text: sfc.exe qorunan sistem fayllarını skan edir/bərpa edir. /scannow uzun çəkir və administrator
       hüquqları tələb edir. Çox vaxt DISM ilə birlikdə istifadə olunur; diskpart ilə qarışdırmayın.
+  flags/0/meaning:
+    src: 70ef1b390839
+    text: Skan et və bərpaya cəhd et.
+  flags/1/meaning:
+    src: 7d8e1f16f6a9
+    text: Bərpa etmədən yoxla.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Kömək
+  examples/0/explanation:
+    src: 4102fca09bed
+    text: Sintaksisi göstərir.

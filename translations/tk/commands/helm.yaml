@@ -12,3 +12,15 @@ strings:
     src: 1dd88d36e296
     text: Kubernetes programmalaryny chart-lar arkaly paketleýär/gurnaýar. Klasteri üýtgedýän amallar
       caution/dangerous derejesinde; mysallar wersiýa/sanawa gönükdirilen.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: c329b429356c
+    text: Helm müşderi wersiýasy.
+  examples/1/title:
+    src: bab6cd09b177
+    text: Release-leri sanawla
+  examples/1/explanation:
+    src: f1a0d21c56bc
+    text: Ähli namespace-lerdäki release-ler (klastere elýeterlilik gerek).

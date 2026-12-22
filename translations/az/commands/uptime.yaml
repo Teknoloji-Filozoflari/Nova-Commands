@@ -11,3 +11,15 @@ strings:
   description:
     src: 7755068352e6
     text: İş müddətini, istifadəçi sayını və orta yüklənmə dəyərlərini çap edir.
+  examples/0/title:
+    src: 9b94bcc286f5
+    text: İşləmə müddəti
+  examples/0/explanation:
+    src: 788dce50c000
+    text: Sistemin nə qədər müddətdir işlədiyi.
+  examples/1/title:
+    src: 5c82ec1ee5da
+    text: İnsan üçün oxunaqlı (Linux)
+  examples/1/explanation:
+    src: a0d320dcb50f
+    text: Maşının nə qədər müddətdir işlədiyini sadə sözlərlə deyir.

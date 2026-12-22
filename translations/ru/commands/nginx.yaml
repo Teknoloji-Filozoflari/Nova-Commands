@@ -12,3 +12,24 @@ strings:
     src: e0c34524948a
     text: Высокопроизводительный веб-сервер и обратный прокси. Проверка конфигурации (-t) безопасна; перезагрузка
       — через менеджер служб.
+  flags/0/meaning:
+    src: a9a58b397585
+    text: Проверить конфигурацию.
+  flags/1/meaning:
+    src: 8f62ec7a841d
+    text: Проверить и вывести конфигурацию.
+  flags/2/meaning:
+    src: 755d6580c59c
+    text: Сигнал (reload/stop).
+  examples/0/title:
+    src: 2dd7848a4163
+    text: Проверка конфигурации
+  examples/0/explanation:
+    src: c3a7218ba1f7
+    text: Проверяет синтаксис конфигурации (ничего не записывает).
+  examples/1/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/1/explanation:
+    src: 09e0b1df7f3f
+    text: Версия nginx.

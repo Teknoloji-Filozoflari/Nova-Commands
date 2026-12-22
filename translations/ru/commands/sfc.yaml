@@ -12,3 +12,15 @@ strings:
     src: 84a4611f2f9d
     text: sfc.exe сканирует и восстанавливает защищённые системные файлы. /scannow выполняется долго и
       требует прав администратора. Часто используется вместе с DISM; не путайте с diskpart.
+  flags/0/meaning:
+    src: 70ef1b390839
+    text: Проверить и попытаться исправить.
+  flags/1/meaning:
+    src: 7d8e1f16f6a9
+    text: Проверить без исправления.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Справка
+  examples/0/explanation:
+    src: 4102fca09bed
+    text: Показывает синтаксис.

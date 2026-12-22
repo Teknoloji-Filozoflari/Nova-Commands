@@ -13,3 +13,27 @@ strings:
     text: npm bilan mos ekotizimda bogʻliqliklar va skriptlarni boshqarish. Classic (v1) va Berry (v2+)
       buyruqlari/oʻrnatish modeli bilan farq qiladi; misollar umumiy qismni qamraydi. Tizim paket menejeri
       emas.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: c7c20ed13845
+    text: Yarn versiyasini chiqaradi.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: a1d973802d68
+    text: Bogʻliqliklarni lockfile boʻyicha oʻrnatadi.
+  examples/2/title:
+    src: 6d324923a6bb
+    text: Paket qoʻshish
+  examples/2/explanation:
+    src: 74b0a3502999
+    text: Bogʻliqlik qoʻshadi.
+  examples/3/title:
+    src: d1dd82570a48
+    text: Skriptni ishga tushirish
+  examples/3/explanation:
+    src: a522d857de08
+    text: 'package.json skriptini ishga tushiradi (qisqa shakli: yarn build).'

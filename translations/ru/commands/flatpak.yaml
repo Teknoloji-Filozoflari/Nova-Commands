@@ -12,3 +12,33 @@ strings:
     src: 4af6990c56a3
     text: Устанавливает и обновляет изолированные настольные приложения из удалённых репозиториев, например
       Flathub.
+  flags/0/meaning:
+    src: a4fc9789938c
+    text: Установить приложение (подкоманда).
+  flags/1/meaning:
+    src: 737eb7459d5c
+    text: Обновить (подкоманда).
+  flags/2/meaning:
+    src: a0c125ccd846
+    text: Список установленных приложений.
+  flags/3/meaning:
+    src: 641a32e59674
+    text: Поиск.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Список
+  examples/0/explanation:
+    src: 937673ff8a38
+    text: Установленные flatpak-пакеты.
+  examples/1/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/1/explanation:
+    src: 923229b3f418
+    text: Ищет GIMP в удалённых репозиториях.
+  examples/2/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/2/explanation:
+    src: 3df37fc99297
+    text: Устанавливает из Flathub (с запросом подтверждения).

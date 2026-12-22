@@ -12,3 +12,15 @@ strings:
     src: 6dce68a22697
     text: Yakka fayllar va crate paketlarini kompilyatsiya qiladi. Kundalik loyihalar uchun cargo afzal;
       rustc toolchain tarkibiy qismi.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 78c0908789ae
+    text: rustc versiyasi.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Kompilyatsiya qilish
+  examples/1/explanation:
+    src: a729c4195d28
+    text: main.rs ni kompilyatsiya qiladi.

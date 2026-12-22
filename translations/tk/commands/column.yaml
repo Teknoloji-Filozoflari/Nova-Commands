@@ -12,3 +12,27 @@ strings:
     src: dead45543a8e
     text: Boşluklar ýa-da berlen bölüji bilen bölünen teksti tablisa görnüşinde deňleýär. CSV faýllaryny
       ýa-da /etc/passwd-i okalýan edýär.
+  flags/0/meaning:
+    src: 10e7ff114e98
+    text: Tablisa görnüşinde deňlemek.
+  flags/1/meaning:
+    src: 483d32dddd39
+    text: Giriş bölüjisi.
+  examples/0/title:
+    src: 79809b43661f
+    text: Tablisa düzmek
+  examples/0/explanation:
+    src: 6c19fa16a72d
+    text: Çykyşy deňlenen sütünlere bölýär.
+  examples/1/title:
+    src: e1d949870425
+    text: CSV okamak
+  examples/1/explanation:
+    src: 05d0ebec3784
+    text: Otur bilen bölünen faýly tablisa görnüşinde görkezýär.
+  examples/2/title:
+    src: 24c6f0ebe04d
+    text: passwd-i deňlemek
+  examples/2/explanation:
+    src: c64b632f65d6
+    text: Iki nokat bilen bölünen meýdanlary deňleýär.

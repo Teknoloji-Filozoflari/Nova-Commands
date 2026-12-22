@@ -12,3 +12,12 @@ strings:
     src: 1785fdb0da5d
     text: Maglumatlar bazasynyň wagtlaýyn nusgasyny ulanýar, şonuň üçin pacman -Sy-yň bölekleýin täzeleme
       howpy bolmazdan täzelenip bilinjek paketleri sanap görkezýär.
+  flags/0/meaning:
+    src: 8798b52be1bf
+    text: Paketleri hem ýükläp almak (gurnamazdan).
+  examples/0/title:
+    src: 1df22ce52548
+    text: Garaşýanlar
+  examples/0/explanation:
+    src: 3c30fdfce0e6
+    text: 'Her setir: paket köne → täze. Çykyş ýok bolsa, hemme zat täze.'

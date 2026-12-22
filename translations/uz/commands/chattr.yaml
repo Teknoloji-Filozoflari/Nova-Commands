@@ -12,3 +12,24 @@ strings:
     src: ecf063a6a87e
     text: ext4 kabi fayl tizimlarida maxsus bayroqlarni oʻrnatadi. +i (immutable) belgilangan faylni -i
       qoʻyilmaguncha hatto root ham oʻchira olmaydi.
+  flags/0/meaning:
+    src: f8d7fbb2f8c4
+    text: Kataloglarga rekursiv qoʻllash.
+  examples/0/title:
+    src: c7e369485cee
+    text: Oʻzgarmas qilish
+  examples/0/explanation:
+    src: 088977c464c4
+    text: Faylni endi oʻzgartirib ham, oʻchirib ham boʻlmaydi.
+  examples/1/title:
+    src: af9c0e6315db
+    text: Qulfni olib tashlash
+  examples/1/explanation:
+    src: 8e437e3a7ac3
+    text: Oʻzgarmaslik (immutable) bayrogʻini olib tashlaydi.
+  examples/2/title:
+    src: f6416861ff2f
+    text: Faqat qoʻshish
+  examples/2/explanation:
+    src: b0723ec7dfd9
+    text: Faylga faqat maʼlumot qoʻshish mumkin.

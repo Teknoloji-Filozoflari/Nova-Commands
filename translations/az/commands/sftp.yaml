@@ -12,3 +12,24 @@ strings:
     src: 2d79f9bca5e6
     text: SFTP üzərindən interaktiv və ya paket rejimində fayl ötürülməsi. Klassik scp-dən daha çevik
       qovluq əməliyyatları.
+  flags/0/meaning:
+    src: f260f9d05ef3
+    text: Uzaq port (böyük P).
+  flags/1/meaning:
+    src: 4379dadf645a
+    text: Identity faylı.
+  flags/2/meaning:
+    src: f09303907e92
+    text: Batch faylı.
+  examples/0/title:
+    src: 3b624f6e1c9f
+    text: Sessiya
+  examples/0/explanation:
+    src: df104eada628
+    text: İnteraktiv SFTP shell-i.
+  examples/1/title:
+    src: ef9b5821a7f9
+    text: Tək put
+  examples/1/explanation:
+    src: b8d55968ab5d
+    text: Batch put nümunəsi (bash process substitution).

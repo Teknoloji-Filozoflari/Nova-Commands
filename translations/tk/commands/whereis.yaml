@@ -11,3 +11,15 @@ strings:
   description:
     src: a27a7af6cba9
     text: Standart iýerarhiýalarda ikilik/çeşme/gollanma ýollaryny görkezýär.
+  examples/0/title:
+    src: b10c4a8ccf60
+    text: ls ýerleşýän ýerleri
+  examples/0/explanation:
+    src: db2af5cc80d4
+    text: ls üçin belli ýollary sanawlaýar.
+  examples/1/title:
+    src: 5cf1d72f3668
+    text: Diňe gollanma sahypasy
+  examples/1/explanation:
+    src: f6f6a0e6193d
+    text: Buýrugyň man sahypasynyň nirededigini görkezýär.

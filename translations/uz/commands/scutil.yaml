@@ -12,3 +12,9 @@ strings:
     src: a6ac8bd38609
     text: scutil dinamik ombor (dynamic store) va DNS konfiguratsiyasini tekshiradi. networksetup — yuqoriroq
       darajadagi tarmoq xizmatlari CLI; ular bir-birini toʻldiradi, bir xil emas.
+  examples/0/title:
+    src: 67efda739b6c
+    text: DNS ni koʻrsatish
+  examples/0/explanation:
+    src: 32d2a6d92f5e
+    text: Resolver konfiguratsiyasining boshini chiqaradi.

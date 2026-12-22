@@ -12,3 +12,51 @@ strings:
     src: 38e592171803
     text: .NET layihələrini yaradır, qurur, işə salır və test edir. `dotnet tool` qlobal/lokal alətləri
       quraşdırır. Yalnız runtime quraşdırmalarında SDK alt əmrləri olmaya bilər.
+  examples/0/title:
+    src: 7026bb4e6e4a
+    text: Mühit məlumatı
+  examples/0/explanation:
+    src: 021238d58ea0
+    text: SDK/runtime və OS xülasəsini çap edir (diaqnostika).
+  examples/1/title:
+    src: b32728f2a6bf
+    text: SDK-ları siyahıla
+  examples/1/explanation:
+    src: 9b1641dd6e00
+    text: Quraşdırılmış SDK versiyalarını siyahılayır.
+  examples/2/title:
+    src: 0726e521b6e6
+    text: Yeni konsol
+  examples/2/explanation:
+    src: 7537f4f22719
+    text: HelloCli adlı konsol layihəsi yaradır.
+  examples/3/title:
+    src: 035abc7d536f
+    text: Yığ
+  examples/3/explanation:
+    src: 9c5e7d21601b
+    text: Cari layihəni/solution-u yığır.
+  examples/4/title:
+    src: 31e412aa3427
+    text: İşə sal
+  examples/4/explanation:
+    src: 3cdca80e55e7
+    text: Layihəni (lazım olarsa) yığır və işə salır.
+  examples/5/title:
+    src: f908f9583012
+    text: Test
+  examples/5/explanation:
+    src: dda4abda6c17
+    text: Test layihəsini işə salır.
+  examples/6/title:
+    src: 6d324923a6bb
+    text: Paket əlavə et
+  examples/6/explanation:
+    src: 8c6857ef8758
+    text: NuGet paket istinadı əlavə edir.
+  examples/7/title:
+    src: 53bbb2bd8832
+    text: Alətləri siyahıla
+  examples/7/explanation:
+    src: 7ed0de7e339a
+    text: Qlobal dotnet alətlərini siyahılayır.

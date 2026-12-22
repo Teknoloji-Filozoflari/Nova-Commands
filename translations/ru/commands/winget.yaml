@@ -13,3 +13,36 @@ strings:
     text: winget — пакетный менеджер Windows от Microsoft. Chocolatey/Scoop — отдельные записи (в банке
       их может ещё не быть). Необходимость повышения прав при установке/обновлении зависит от области
       (scope). Не связан с Arch/pacman.
+  flags/0/meaning:
+    src: aef74d9d3767
+    text: Поиск в репозитории (подкоманда).
+  flags/1/meaning:
+    src: b5cc2873c57d
+    text: Установить пакет (подкоманда).
+  flags/2/meaning:
+    src: 01428905eced
+    text: Обновить пакет.
+  flags/3/meaning:
+    src: 721eb66b04e2
+    text: Список установленных пакетов.
+  flags/4/meaning:
+    src: 6e268464db35
+    text: Показать сведения о пакете.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/0/explanation:
+    src: acc91662b934
+    text: Ищет пакеты, соответствующие vscode.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Список
+  examples/1/explanation:
+    src: 663d454b6dd9
+    text: Выводит установленные пакеты WinGet.
+  examples/2/title:
+    src: 1f761ae40d03
+    text: Показать
+  examples/2/explanation:
+    src: e32a3029cf66
+    text: Показывает сводку манифеста пакета PowerShell.

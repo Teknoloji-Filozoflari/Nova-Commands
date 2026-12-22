@@ -13,3 +13,51 @@ strings:
     text: GNU Guix — Nix-тен шабыт алған, бірақ GNU экожүйесіне негізделген декларативті пакет менеджері.
       Пайдаланушы профильдері (`guix package` / `guix install`), `guix shell`, `guix pull`, `guix time-machine`
       және Guix System үшін `guix system` бір CLI-ді ортақ пайдаланады.
+  flags/0/meaning:
+    src: d8b850a79c3f
+    text: Пайдаланушы профиліне орнату.
+  flags/1/meaning:
+    src: a6a0060203ec
+    text: Профильден жою.
+  flags/2/meaning:
+    src: 37761771b4dc
+    text: Пакеттерді іздеу.
+  flags/3/meaning:
+    src: 52aeb01377ae
+    text: Уақытша орта.
+  flags/4/meaning:
+    src: 67a3a1436dc1
+    text: Арналарды жаңарту.
+  flags/5/meaning:
+    src: ac6bd366e961
+    text: Guix System операциялары.
+  flags/6/meaning:
+    src: 13af5305913e
+    text: Арналардың өткен күйіне оралу.
+  flags/7/meaning:
+    src: d0e18c67065f
+    text: Классикалық профильді басқару.
+  examples/0/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/0/explanation:
+    src: 4f3197b1ae2b
+    text: curl-ды пайдаланушы профиліне қосады.
+  examples/1/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/1/explanation:
+    src: 77c2cf28824a
+    text: Пакеттерді іздейді.
+  examples/2/title:
+    src: 5ea7fa07b1e5
+    text: Уақытша shell
+  examples/2/explanation:
+    src: ec335a83d7e4
+    text: Уақытша орта ашады.
+  examples/3/title:
+    src: 8643bd2848d2
+    text: Арналарды тарту (pull)
+  examples/3/explanation:
+    src: 6025c81af43c
+    text: Guix арналарын жаңартады.

@@ -11,3 +11,30 @@ strings:
   description:
     src: 07030ea060d9
     text: Отправляет сигнал по PID. По умолчанию SIGTERM; -9 — это SIGKILL.
+  flags/0/meaning:
+    src: 1987f2a70abd
+    text: Показать имена сигналов.
+  flags/1/meaning:
+    src: 3d6598aa08ec
+    text: SIGKILL — принудительное завершение.
+  flags/2/meaning:
+    src: 8f686491dd86
+    text: SIGTERM — мягкое завершение (по умолчанию).
+  examples/0/title:
+    src: 0e506aa46821
+    text: Мягкая остановка
+  examples/0/explanation:
+    src: 0aae114fc371
+    text: Отправляет SIGTERM процессу PID 1234.
+  examples/1/title:
+    src: 47ef172267ae
+    text: Принудительно
+  examples/1/explanation:
+    src: 087e40a2fad9
+    text: SIGKILL; риск потери данных.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 72f3b9d87fb9
+    text: Останавливает процесс PID 1234.

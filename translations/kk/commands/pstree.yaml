@@ -12,3 +12,27 @@ strings:
     src: d9a23e62235b
     text: Қай процесті қай процесс іске қосқанын ағаш түрінде көрсетеді; қызметтің еншілес процестерін
       түсінуге ыңғайлы.
+  flags/0/meaning:
+    src: 5e49359481fa
+    text: PID-терді көрсету.
+  flags/1/meaning:
+    src: bf4b93d8600a
+    text: Пайдаланушы ауысуын көрсету.
+  examples/0/title:
+    src: a496b89ebeb8
+    text: Бүкіл ағаш
+  examples/0/explanation:
+    src: d30fe3979fb1
+    text: Бүкіл процестер ағашын салады.
+  examples/1/title:
+    src: c1a1b0aa1657
+    text: PID-термен
+  examples/1/explanation:
+    src: 8711e8cde439
+    text: sshd-ті және оның еншілес процестерін PID-термен көрсетеді.
+  examples/2/title:
+    src: 217fb2269210
+    text: Пайдаланушының процестері
+  examples/2/explanation:
+    src: ad64b26f25f2
+    text: Тек сіздің процестеріңізді көрсетеді.

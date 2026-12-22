@@ -12,3 +12,15 @@ strings:
     src: 93e5f60f847b
     text: launchctl macOS launchd agentlerini ýükleýär/başladýar/saklaýar. systemctl-iň lakamy däl. Nädogry
       ulanylan bootout/enable sessiýa agentlerini bozup biler; sorag mysallaryny ileri tutuň.
+  examples/0/title:
+    src: 290af6c16b88
+    text: Ulanyjy domenini sanawla
+  examples/0/explanation:
+    src: f93fb8f2605c
+    text: GUI domeniniň gysgaça maglumatyny görkezmäge synanyşýar (gurşawa görä üýtgeýär).
+  examples/1/title:
+    src: 6be22f49b913
+    text: Kömek
+  examples/1/explanation:
+    src: 328a9056256f
+    text: Subbuýruk kömegini görkezýär.

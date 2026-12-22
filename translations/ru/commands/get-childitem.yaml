@@ -13,3 +13,18 @@ strings:
     text: Get-ChildItem выводит файлы и папки; dir/ls — псевдонимы PowerShell. dir из CMD и ls из Linux
       — отдельные записи, флаги не совпадают один к одному. Для скрытых/системных элементов используйте
       -Force.
+  flags/0/meaning:
+    src: d19b5080727c
+    text: Рекурсивно обходить вложенные элементы.
+  flags/1/meaning:
+    src: 741ff241aca9
+    text: Включать скрытые элементы.
+  flags/2/meaning:
+    src: 606e8793a7f1
+    text: Фильтр провайдера.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Список
+  examples/0/explanation:
+    src: 30a96ea19aa3
+    text: Выводит подходящие exe-файлы по указанному пути.

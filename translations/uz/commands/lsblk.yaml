@@ -12,3 +12,24 @@ strings:
     src: 7ceb99ac0a27
     text: Blok qurilmalarni daraxt koʻrinishida roʻyxatlaydi; -f bilan mount nuqtalari va fayl tizimi
       turlarini ham koʻrsatadi.
+  flags/0/meaning:
+    src: d0a1e5ffb747
+    text: Fayl tizimi maʼlumotini qoʻshish.
+  flags/1/meaning:
+    src: 861db9f357fd
+    text: Chiqish ustunlari roʻyxati (NAME,SIZE,TYPE,MOUNTPOINTS,…).
+  flags/2/meaning:
+    src: ad6c28c852ac
+    text: JSON chiqishi.
+  examples/0/title:
+    src: 08efd260092f
+    text: Daraxt
+  examples/0/explanation:
+    src: 1ab287d15c31
+    text: Qurilmalar + fayl tizimlari; har qanday format/mkfs dan oldingi birinchi qadam.
+  examples/1/title:
+    src: b6ce842fe33f
+    text: JSON
+  examples/1/explanation:
+    src: ce56514be8ac
+    text: Skriptlar uchun qulay JSON xulosasi.

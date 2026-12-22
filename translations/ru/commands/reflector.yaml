@@ -12,3 +12,30 @@ strings:
     src: 51a62cb8a99c
     text: Получает состояние зеркал Arch, фильтрует их по стране, протоколу и скорости и может записать
       результат в mirrorlist.
+  flags/0/meaning:
+    src: 6ecae609002d
+    text: Фильтр по стране.
+  flags/1/meaning:
+    src: 0bd98a29078e
+    text: N зеркал, синхронизированных последними.
+  flags/2/meaning:
+    src: 04f6232cbc84
+    text: Только HTTPS.
+  flags/3/meaning:
+    src: 0a6ade0803c1
+    text: Сортировка по скорости загрузки.
+  flags/4/meaning:
+    src: 1c143632e2fb
+    text: Записать результат в файл.
+  examples/0/title:
+    src: 149f3429e914
+    text: Предпросмотр
+  examples/0/explanation:
+    src: 4a6b5d278038
+    text: Выводит выбранные зеркала; файлы не изменяет.
+  examples/1/title:
+    src: 81447755474b
+    text: Сохранить
+  examples/1/explanation:
+    src: 32241e10573e
+    text: Перезаписывает mirrorlist; сначала сделайте резервную копию.

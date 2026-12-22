@@ -11,3 +11,15 @@ strings:
   description:
     src: c4bf3a2e6c04
     text: Анықтамалық беттің қорытынды жолын шығарады; команданың не істейтінін тез білу тәсілі.
+  examples/0/title:
+    src: ff9282bdd886
+    text: Ол не істейді
+  examples/0/explanation:
+    src: d3eddbca267b
+    text: tar-дың қысқаша сипаттамасын шығарады.
+  examples/1/title:
+    src: 873556cb8b09
+    text: Бірнеше команда
+  examples/1/explanation:
+    src: ee5d15182e07
+    text: Әрқайсысы үшін бір жол шығарады.

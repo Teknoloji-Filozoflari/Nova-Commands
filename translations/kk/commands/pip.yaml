@@ -12,3 +12,33 @@ strings:
     src: fe4426288dd5
     text: PyPI-дан пакеттерді орнатады. venv ішінде қолданыңыз; жүйелік Python-ға sudo pip арқылы орнатудан
       аулақ болыңыз.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 496194c9a241
+    text: pip нұсқасы.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: 6e8def7be686
+    text: Пакетті venv ішіне орнатады.
+  examples/2/title:
+    src: 9bf8d0b9eab3
+    text: Талаптар
+  examples/2/explanation:
+    src: cc712bb49ab5
+    text: Файлдан жаппай орнату.
+  examples/3/title:
+    src: 73e757115fd2
+    text: Тізім
+  examples/3/explanation:
+    src: 6c7331d998d3
+    text: Орнатылған пакеттерді тізімдейді.
+  examples/4/title:
+    src: e65d55a6d6ad
+    text: Freeze (нұсқаларды бекіту)
+  examples/4/explanation:
+    src: 2cc2e8cb8e7d
+    text: Нұсқалары бекітілген тізім жасайды.

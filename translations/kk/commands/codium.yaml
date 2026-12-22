@@ -11,3 +11,21 @@ strings:
   description:
     src: f3017b399f59
     text: Телеметриясыз VS Code OSS құрастырылымының CLI-і. code-қа ұқсас; кеңейтулер маркетплейсі басқаша.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Нұсқа.
+  examples/1/title:
+    src: abc93e29da78
+    text: Ашу
+  examples/1/explanation:
+    src: a647cc22cb29
+    text: Қалтаны ашады.
+  examples/2/title:
+    src: 1f603a5a0fcf
+    text: Кеңейтімдер
+  examples/2/explanation:
+    src: 9667a77ebf41
+    text: Кеңейтімдер тізімі.

@@ -11,3 +11,34 @@ strings:
   description:
     src: f601c346f4f2
     text: Позволяет убедиться, что скачанный файл цел и не изменён, сравнив его с контрольной суммой издателя.
+  flags/0/meaning:
+    src: b7e1ceb627b8
+    text: Проверить суммы, перечисленные в файле.
+  examples/0/title:
+    src: 8f58ed2cdf2e
+    text: Вычислить контрольную сумму
+  examples/0/output_note:
+    src: 1bb8862dc8ee
+    text: Выводит 64-символьный шестнадцатеричный хеш и имя файла. Он должен совпадать с контрольной суммой
+      издателя.
+  examples/0/explanation:
+    src: 2f80d3133f9d
+    text: Выводит контрольную сумму SHA-256 файла.
+  examples/1/title:
+    src: b399ad2d772d
+    text: Проверить список
+  examples/1/explanation:
+    src: 85b1c5a01712
+    text: Выводит OK или FAILED для каждого файла из списка.
+  examples/2/title:
+    src: eac0d7116642
+    text: Создать список
+  examples/2/explanation:
+    src: d83dc42d372c
+    text: Сохраняет контрольные суммы нескольких файлов.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: c9421f6ab13f
+    text: Вычисляет хеш файла в Windows.

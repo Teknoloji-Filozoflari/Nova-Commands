@@ -12,3 +12,27 @@ strings:
     src: e001caab5ec5
     text: Применяет unified/context diff к дереву исходников. Неверный каталог или обратное применение
       могут повредить файлы.
+  flags/0/meaning:
+    src: 6a919ce2a6f5
+    text: Отбросить первый компонент пути.
+  flags/1/meaning:
+    src: 865a224f31fb
+    text: Применить патч в обратную сторону.
+  flags/2/meaning:
+    src: 13aeafb9c070
+    text: Читать патч из ФАЙЛА.
+  flags/3/meaning:
+    src: 1f6e0474b34e
+    text: Пробный запуск без записи.
+  examples/0/title:
+    src: 1ddb65e9573e
+    text: Пробный запуск
+  examples/0/explanation:
+    src: 71be5c48b142
+    text: Проверяет, применим ли патч, не изменяя файлы.
+  examples/1/title:
+    src: 385c094cf83f
+    text: Применить
+  examples/1/explanation:
+    src: 4c84e1142771
+    text: Записывает патч в дерево — сначала сделайте коммит или резервную копию.

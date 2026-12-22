@@ -12,3 +12,24 @@ strings:
     src: fa61dff26599
     text: 'Faýlyň MD5 barlag jemini çap edýär. Zaýalanmany tapmak üçin henizem ulanylýar, emma howpsuzlyk
       üçin gowşak: bilkastlaýyn üýtgetmelere garşy sha256sum-y ileri tutuň.'
+  flags/0/meaning:
+    src: b7e1ceb627b8
+    text: Faýlda sanawlanan barlag jemlerini barla.
+  examples/0/title:
+    src: 8f58ed2cdf2e
+    text: Barlag jemini hasapla
+  examples/0/explanation:
+    src: 65a61fe6333e
+    text: Faýlyň MD5 barlag jemini çap edýär.
+  examples/1/title:
+    src: b399ad2d772d
+    text: Sanawy barla
+  examples/1/explanation:
+    src: 403ef62b0834
+    text: Sanawdaky faýllary barlaýar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 43ca76f45e51
+    text: Windows-da MD5 hash hasaplaýar.

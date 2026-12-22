@@ -13,3 +13,33 @@ strings:
     text: Среда выполнения, совместимая с Node, плюс менеджер пакетов `bun install` и средство запуска
       `bunx`. Может работать с lock-файлами npm; устанавливается официальным бинарным файлом или через
       менеджеры пакетов.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 16ef12798102
+    text: Выводит версию Bun.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: 8b568290acfb
+    text: Устанавливает зависимости (учитывает lockfile, если он есть).
+  examples/2/title:
+    src: d4db44ec87ba
+    text: Запуск скрипта
+  examples/2/explanation:
+    src: 7a061241b443
+    text: Запускает TS/JS-файл в Bun.
+  examples/3/title:
+    src: 3334ed5bb70a
+    text: Запуск через bunx
+  examples/3/explanation:
+    src: c4f76cb78ca4
+    text: Разово запускает пакет (как npx).
+  examples/4/title:
+    src: f908f9583012
+    text: Тесты
+  examples/4/explanation:
+    src: 1e2f618d6b9d
+    text: Запускает встроенный тест-раннер.

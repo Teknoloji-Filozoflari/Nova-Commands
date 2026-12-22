@@ -11,3 +11,27 @@ strings:
   description:
     src: 1ff1cb58999e
     text: Shell-i, toparlary, öý katalogyny, gulp ýagdaýyny we degişli hasap meýdanlaryny täzeleýär.
+  flags/0/meaning:
+    src: 738b3a10def4
+    text: Toparlara goş.
+  flags/1/meaning:
+    src: 0b4399d7cea7
+    text: Shell-i üýtget.
+  flags/2/meaning:
+    src: c7c0bf1da080
+    text: Hasaby gulpla.
+  flags/3/meaning:
+    src: 7e2f584f5a1f
+    text: Hasabyň gulpuny aç.
+  examples/0/title:
+    src: 3c79f444178c
+    text: Docker topary
+  examples/0/explanation:
+    src: 3a124c227b1f
+    text: Topar güýje girer ýaly adatça täzeden girmek gerek.
+  examples/1/title:
+    src: 5ea7fa07b1e5
+    text: Shell
+  examples/1/explanation:
+    src: fe542f77b56e
+    text: Giriş shell-ini üýtgedýär.

@@ -12,3 +12,33 @@ strings:
     src: f601c346f4f2
     text: Yüklənmiş faylı nəşriyyatçının yoxlama cəmi ilə müqayisə edərək onun tam və dəyişdirilməmiş
       olduğunu təsdiqləməyə imkan verir.
+  flags/0/meaning:
+    src: b7e1ceb627b8
+    text: Faylda göstərilmiş yoxlama cəmlərini yoxla.
+  examples/0/title:
+    src: 8f58ed2cdf2e
+    text: Yoxlama cəmini hesabla
+  examples/0/output_note:
+    src: 1bb8862dc8ee
+    text: 64 simvolluq hex həzmi və fayl adını çap edir. Naşirin yoxlama cəmi ilə üst-üstə düşməlidir.
+  examples/0/explanation:
+    src: 2f80d3133f9d
+    text: Faylın SHA-256 yoxlama cəmini çap edir.
+  examples/1/title:
+    src: b399ad2d772d
+    text: Siyahını yoxla
+  examples/1/explanation:
+    src: 85b1c5a01712
+    text: Siyahıdakı hər fayl üçün OK və ya FAILED çap edir.
+  examples/2/title:
+    src: eac0d7116642
+    text: Siyahı yarat
+  examples/2/explanation:
+    src: d83dc42d372c
+    text: Bir neçə faylın yoxlama cəmlərini yadda saxlayır.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: c9421f6ab13f
+    text: Windows-da fayl hash-ını hesablayır.

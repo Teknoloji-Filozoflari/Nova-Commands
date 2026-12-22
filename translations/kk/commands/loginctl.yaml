@@ -11,3 +11,30 @@ strings:
   description:
     src: f1df1d6ff959
     text: Сеанстарды/орындарды (seat)/пайдаланушыларды тізімдейді; сеанстарды құлыптай немесе аяқтай алады.
+  flags/0/meaning:
+    src: 757b9850b626
+    text: Сессияларды тізімдеу.
+  flags/1/meaning:
+    src: 7905f85d16cd
+    text: Пайдаланушы күйі.
+  flags/2/meaning:
+    src: a8ba98d1d29d
+    text: Сессияны құлыптау.
+  examples/0/title:
+    src: 8afb24bdcc97
+    text: Сессиялар
+  examples/0/explanation:
+    src: 40a38edda849
+    text: Белсенді сессия ID-лері.
+  examples/1/title:
+    src: 7db2ddccfb22
+    text: Пайдаланушы күйі
+  examples/1/explanation:
+    src: bba6651ce7f5
+    text: Ағымдағы пайдаланушы сессиясының қорытындысы.
+  examples/2/title:
+    src: 481f3f63155e
+    text: Аяқтау
+  examples/2/explanation:
+    src: ac4166be1b13
+    text: Сессияны аяқтайды — деректер жоғалу қаупі бар.

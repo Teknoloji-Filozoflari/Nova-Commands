@@ -12,3 +12,21 @@ strings:
     src: 18e75f7f1f54
     text: Скрипттерде қадамдар арасына кідіріс қосады. Әдепкі бойынша секунд; m, h және d жұрнақтары жұмыс
       істейді.
+  examples/0/title:
+    src: 73e372f818f7
+    text: 5 секунд күту
+  examples/0/explanation:
+    src: 7b52be124817
+    text: 5 секунд күтеді.
+  examples/1/title:
+    src: dd7cd27c2d93
+    text: Күтіп, кейін іске қосу
+  examples/1/explanation:
+    src: bcc358e98ec7
+    text: 10 минуттан кейін хабарландыру көрсетеді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 7b52be124817
+    text: 5 секунд күтеді.

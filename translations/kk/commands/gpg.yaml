@@ -11,3 +11,15 @@ strings:
   description:
     src: 3325af68fa50
     text: Деректер мен кілттерді шифрлауға, қол қоюға және тексеруге арналған GNU Privacy Guard.
+  examples/0/title:
+    src: bfbcc71250ee
+    text: Кілттер тізімі
+  examples/0/explanation:
+    src: f380678b87f5
+    text: Ашық кілттерді тізімдейді.
+  examples/1/title:
+    src: 552e1d4edbfb
+    text: Файл қолтаңбасын тексеру
+  examples/1/explanation:
+    src: 24bb3f2d26d6
+    text: Жүктеп алынған файлға жариялаушы кілтімен қол қойылғанын тексереді.

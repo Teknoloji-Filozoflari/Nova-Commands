@@ -12,3 +12,34 @@ strings:
     src: f601c346f4f2
     text: Yuklab olingan faylni nashriyotchining nazorat yigʻindisi bilan solishtirib, uning butun va
       oʻzgarmaganini tasdiqlash imkonini beradi.
+  flags/0/meaning:
+    src: b7e1ceb627b8
+    text: Faylda keltirilgan yigʻindilarni tekshirish.
+  examples/0/title:
+    src: 8f58ed2cdf2e
+    text: Nazorat yigʻindisini hisoblash
+  examples/0/output_note:
+    src: 1bb8862dc8ee
+    text: 64 belgili hex dayjest va fayl nomini chiqaradi. U nashr etuvchining nazorat yigʻindisiga mos
+      kelishi kerak.
+  examples/0/explanation:
+    src: 2f80d3133f9d
+    text: Faylning SHA-256 nazorat yigʻindisini chiqaradi.
+  examples/1/title:
+    src: b399ad2d772d
+    text: Roʻyxatni tekshirish
+  examples/1/explanation:
+    src: 85b1c5a01712
+    text: Roʻyxatdagi har bir fayl uchun OK yoki FAILED chiqaradi.
+  examples/2/title:
+    src: eac0d7116642
+    text: Roʻyxat yaratish
+  examples/2/explanation:
+    src: d83dc42d372c
+    text: Bir nechta faylning nazorat yigʻindilarini saqlaydi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/3/explanation:
+    src: c9421f6ab13f
+    text: Windows da fayl xeshini hisoblaydi.

@@ -12,3 +12,36 @@ strings:
     src: 8e29c3c0a9a9
     text: gitignore qoidalarini hisobga oladigan, juda tez kontent qidiruvi. Klassik grep+find birikmalariga
       zamonaviy muqobil.
+  flags/0/meaning:
+    src: 7288e50583fd
+    text: Katta-kichik harfni farqlamaslik.
+  flags/1/meaning:
+    src: 4f447f5fe910
+    text: Qator raqamlarini koʻrsatish.
+  flags/2/meaning:
+    src: b763808e2a4e
+    text: Faqat moslik topilgan yoʻllar.
+  flags/3/meaning:
+    src: 64974afea9b7
+    text: Glob orqali qoʻshish/chiqarib tashlash.
+  flags/4/meaning:
+    src: 9c083d9c14e7
+    text: Aqlli registr (smart-case) boʻyicha moslash.
+  examples/0/title:
+    src: 678179201b07
+    text: Naqsh boʻyicha qidirish
+  examples/0/explanation:
+    src: 61fdbbf81d69
+    text: src/ ostida TODO ni qidirish.
+  examples/1/title:
+    src: 4f1cc1890eb9
+    text: YAML fayllar
+  examples/1/explanation:
+    src: e53fe8e7ea59
+    text: Faqat .yaml fayllarda qidirish.
+  examples/2/title:
+    src: 4c7e7f50aa8b
+    text: Fayllar roʻyxati
+  examples/2/explanation:
+    src: 548a89e82f87
+    text: Mos keluvchi fayl yoʻllarini roʻyxatlaydi.

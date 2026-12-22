@@ -12,3 +12,27 @@ strings:
     src: 286d8072ecbf
     text: Ubuntu-да кең таралған қарапайым файрвол интерфейсі. enable/default қате бапталса, қол жеткізусіз
       қалуыңыз мүмкін; алдымен status-ты тексеріңіз.
+  flags/0/meaning:
+    src: ab20b3771fbf
+    text: Күйі (ішкі команда).
+  flags/1/meaning:
+    src: 77be12214898
+    text: Брандмауэрді қосу.
+  flags/2/meaning:
+    src: 290c1b2fc754
+    text: Тыйым салу ережесі.
+  flags/3/meaning:
+    src: b4b9f08cc45f
+    text: Рұқсат ету ережесі.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Күйі
+  examples/0/explanation:
+    src: 0499f495d4cc
+    text: Белсенді ережелер мен әдепкі мәндерді көрсетеді.
+  examples/1/title:
+    src: 9622fcf584ae
+    text: Қолданба профильдері
+  examples/1/explanation:
+    src: d1a717f1351d
+    text: Белгілі қолданба профильдері.

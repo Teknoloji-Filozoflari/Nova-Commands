@@ -11,3 +11,15 @@ strings:
   description:
     src: 1486a20d5cf9
     text: Microsoft Azure басқаруға арналған CLI. Мысалдарда нақты tenant/subscription құпиялары жоқ.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 6b4089cf296b
+    text: Azure CLI нұсқасы, JSON түрінде.
+  examples/1/title:
+    src: b3ab806c80ce
+    text: Аккаунтты көрсету
+  examples/1/explanation:
+    src: 8a6f8540c708
+    text: Белсенді жазылымның қысқаша мәліметі (жүйеге кірген кезде).

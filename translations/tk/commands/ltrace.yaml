@@ -12,3 +12,27 @@ strings:
     src: e9c2c544b6a4
     text: 'strace-iň dogany: ulgam çagyryşlarynyň ýerine programmanyň libc ýaly umumy kitaphanalara edýän
       çagyryşlaryny (malloc, strlen…) görkezýär.'
+  flags/0/meaning:
+    src: fb319a71c485
+    text: Çagyryşlary sana we gysgaça tablisa görkez.
+  flags/1/meaning:
+    src: 19ffe5827b5b
+    text: Işleýän PID-e birikdir.
+  flags/2/meaning:
+    src: 8dc5bc5df107
+    text: Haýsy çagyryşlary yzarlamalydygyny saýla.
+  flags/3/meaning:
+    src: add3b8f54bfd
+    text: Çykyşy faýla ýaz.
+  examples/0/title:
+    src: 55030ba3dc87
+    text: Kitaphana çagyryşlaryny yzarla
+  examples/0/explanation:
+    src: 5554374d56f5
+    text: ls-iň edýän ähli kitaphana çagyryşlaryny argumentleri bilen görkezýär.
+  examples/1/title:
+    src: a3aa5dc7dbe8
+    text: Jemle
+  examples/1/explanation:
+    src: 26831be33166
+    text: Her funksiýanyň näçe gezek çagyrylandygyny we näçe wagt alandygyny tablisa görnüşinde görkezýär.

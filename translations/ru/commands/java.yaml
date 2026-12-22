@@ -11,3 +11,15 @@ strings:
   description:
     src: f77fbf9a822c
     text: Запускает классы/JAR на JVM. Компиляция — через javac; сборка обычно через mvn/gradle.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 835f280a207b
+    text: Выводит сведения о версии JVM в stderr.
+  examples/1/title:
+    src: 4fe92d7b2db7
+    text: Запуск JAR
+  examples/1/explanation:
+    src: ea064ad53f4d
+    text: Запускает исполняемый JAR.

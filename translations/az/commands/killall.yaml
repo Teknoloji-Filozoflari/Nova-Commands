@@ -12,3 +12,36 @@ strings:
     src: 2923c6013e05
     text: Verilən adlı hər prosesə siqnal göndərir. PID axtarmaq lazım deyil, amma həmin adlı hər şeyə
       təsir edir.
+  flags/0/meaning:
+    src: 8476796482ea
+    text: Hər prosesdən əvvəl soruş.
+  flags/1/meaning:
+    src: 2235b0461a58
+    text: Göndəriləcək siqnal.
+  flags/2/meaning:
+    src: 4b81753c0acb
+    text: Yalnız bu istifadəçinin prosesləri.
+  examples/0/title:
+    src: 5eb661f9a062
+    text: Ada görə bağla
+  examples/0/explanation:
+    src: 3a77e7c83f77
+    text: Bütün firefox proseslərinə dayandırma siqnalı göndərir.
+  examples/1/title:
+    src: 9e06811f683d
+    text: Əvvəlcə soruş
+  examples/1/explanation:
+    src: f8b2ecafcf70
+    text: Hər python3 prosesindən əvvəl soruşur.
+  examples/2/title:
+    src: 4514469086cc
+    text: Məcburi öldür
+  examples/2/explanation:
+    src: e7486ed55031
+    text: Cavab verməyən prosesi məcburi öldürür; saxlanmamış məlumat itir.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 7f27c2ab68cc
+    text: Prosesləri ada görə dayandırır.

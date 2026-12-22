@@ -12,3 +12,28 @@ strings:
     src: 18c722c273cd
     text: PKGBUILD-ті (AUR-дан немесе өзіңіздікін) оқып, .pkg.tar.zst құрастырады; -si тәуелділіктерді
       және пакетті орнатады.
+  flags/0/meaning:
+    src: bdc423572ba7
+    text: Жетіспейтін тәуелділіктерді pacman арқылы орнату.
+  flags/1/meaning:
+    src: 1da9f4888837
+    text: Құрастырғаннан кейін орнату.
+  flags/2/meaning:
+    src: 80f53466a2df
+    text: Құрастыру қалдықтарын тазалау.
+  flags/3/meaning:
+    src: 176a0479eba8
+    text: Тек бастапқы кодты жүктеп алу/ашу.
+  examples/0/title:
+    src: 101a2c4ec51c
+    text: AUR пакетін құрастыру және орнату
+  examples/0/explanation:
+    src: 3fd2886b2e52
+    text: Осы қалтадағы PKGBUILD файлын құрастырады, тәуелділіктер мен пакетті орнатады (қарапайым пайдаланушы
+      ретінде іске қосыңыз).
+  examples/1/title:
+    src: 44ad7d0dff89
+    text: Алдымен оқыңыз
+  examples/1/explanation:
+    src: ecf84203952a
+    text: Құрастыру алдында не жүктелетінін және не іске қосылатынын оқыңыз.

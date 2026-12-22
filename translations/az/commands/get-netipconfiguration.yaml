@@ -13,3 +13,9 @@ strings:
     text: PowerShell NetTCPIP cmdlet-i; Linux ip/ifconfig və ya CMD ipconfig ləqəbi deyil — ayrıca qeydlərdir.
       Adətən Windows-da Windows PowerShell 5.1 və PowerShell 7+ ilə istifadə olunur (NetTCPIP Windows-a
       xasdır).
+  examples/0/title:
+    src: 3bd2989a2b50
+    text: IP konfiqurasiyası
+  examples/0/explanation:
+    src: 7b47487523a3
+    text: Lokal interfeyslərin IP/DNS/şlüz xülasəsini siyahılayır.

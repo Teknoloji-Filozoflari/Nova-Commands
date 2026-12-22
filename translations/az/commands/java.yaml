@@ -12,3 +12,15 @@ strings:
     src: f77fbf9a822c
     text: JVM-də sinifləri/JAR-ları işə salır. javac ilə kompilyasiya edin; build-lər adətən mvn/gradle
       ilə aparılır.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 835f280a207b
+    text: JVM versiya məlumatını stderr-ə çap edir.
+  examples/1/title:
+    src: 4fe92d7b2db7
+    text: JAR işlət
+  examples/1/explanation:
+    src: ea064ad53f4d
+    text: İcra olunan JAR faylını işlədir.

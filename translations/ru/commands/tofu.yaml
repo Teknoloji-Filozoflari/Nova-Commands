@@ -11,3 +11,27 @@ strings:
   description:
     src: 21eda94aabad
     text: Форк Terraform. plan/apply изменяют инфраструктуру. Связан с записью terraform.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Версия.
+  examples/1/title:
+    src: 89bbff13bcb6
+    text: Инициализация
+  examples/1/explanation:
+    src: 0bc53d5a3145
+    text: Инициализация backend/провайдеров.
+  examples/2/title:
+    src: 30ada0d017f7
+    text: План
+  examples/2/explanation:
+    src: 9b9ac0d1a8d0
+    text: План изменений.
+  examples/3/title:
+    src: d8170ef4cf79
+    text: Проверка
+  examples/3/explanation:
+    src: d661f2d74c49
+    text: Проверка конфигурации.

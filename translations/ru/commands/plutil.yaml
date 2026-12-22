@@ -12,3 +12,9 @@ strings:
     src: 610b3670cc21
     text: plutil проверяет plist и преобразует между xml1/binary1/json. Для записи настроек служит defaults
       — не путайте их.
+  examples/0/title:
+    src: fe6672693616
+    text: Проверка
+  examples/0/explanation:
+    src: 50539ee3b638
+    text: Проверяет синтаксис plist.

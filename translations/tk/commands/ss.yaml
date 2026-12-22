@@ -11,3 +11,36 @@ strings:
   description:
     src: b8a3830a58d5
     text: netstat-yň köp ulanylyşy üçin mirasdüşer görnüşli çalşyryk; soketleri sanawlaýar.
+  flags/0/meaning:
+    src: d52eec36f118
+    text: TCP socket-lerini görkez.
+  flags/1/meaning:
+    src: bd19c9d7c0a7
+    text: UDP socket-lerini görkez.
+  flags/2/meaning:
+    src: 3e9ba3f0dbd2
+    text: Diňleýän socket-leri görkez.
+  flags/3/meaning:
+    src: c72ba4e60107
+    text: Hyzmat atlaryny çözme.
+  flags/4/meaning:
+    src: 752436634f4c
+    text: Socket-i ulanýan prosesi görkez.
+  examples/0/title:
+    src: e366b36ec9d3
+    text: Diňleýän TCP
+  examples/0/explanation:
+    src: 096f0f929499
+    text: Diňleýän TCP/UDP portlary we prosesler.
+  examples/1/title:
+    src: 941cb2d7c0a0
+    text: Gurlan TCP birikmeleri
+  examples/1/explanation:
+    src: 54c710ca7ff1
+    text: Häzirki wagtda açyk TCP birikmelerini sanly salgylar bilen sanawlaýar.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 6b4a6d1c4224
+    text: Diňleýän ýagdaýdaky TCP portlary.

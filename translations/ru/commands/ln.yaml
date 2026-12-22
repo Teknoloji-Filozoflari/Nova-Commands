@@ -11,3 +11,33 @@ strings:
   description:
     src: 9301df7b002a
     text: По умолчанию создаётся жёсткая ссылка; для символической используйте -s.
+  flags/0/meaning:
+    src: 26feeaf1af29
+    text: Создавать символические ссылки вместо жёстких.
+  flags/1/meaning:
+    src: 7d7ac23b3a6a
+    text: Удалять существующие целевые файлы.
+  flags/2/meaning:
+    src: f469b25d7417
+    text: Выводить имя каждого связанного файла.
+  examples/0/title:
+    src: 92ea6ada39a5
+    text: Символическая ссылка
+  examples/0/output_note:
+    src: ee6b79e88a58
+    text: 'Вывода нет: при успехе команда молчит. Создаётся ссылка ~/bin/python; проверьте через ls -l.'
+  examples/0/explanation:
+    src: 1a3e92612955
+    text: Создаёт символическую ссылку с именем python.
+  examples/1/title:
+    src: 322b3319eb6b
+    text: Куда указывает ссылка
+  examples/1/explanation:
+    src: 6dfa32e29f9b
+    text: Показывает цель символической ссылки после стрелки.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 9c9630d5f2e8
+    text: Создаёт символическую ссылку (нужны права администратора или режим разработчика).

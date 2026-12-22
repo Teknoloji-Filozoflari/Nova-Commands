@@ -12,3 +12,27 @@ strings:
     src: 2e90c60648e7
     text: Maşın image-ləri (AMI/qcow2/…) build edir. build şəbəkədən və bulud etimadnamələrindən istifadə
       edə bilər.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Versiya.
+  examples/1/title:
+    src: 89bbff13bcb6
+    text: Init (ilkin hazırlıq)
+  examples/1/explanation:
+    src: 60b9f58aacc6
+    text: Plaginlərin ilkin hazırlanması.
+  examples/2/title:
+    src: d8170ef4cf79
+    text: Yoxlamaq
+  examples/2/explanation:
+    src: 8577e37a3ba2
+    text: Şablonu yoxlayır.
+  examples/3/title:
+    src: 180000da4298
+    text: Yığım
+  examples/3/explanation:
+    src: 27819cb5108e
+    text: İmic yığımı (xərc yarada bilər).

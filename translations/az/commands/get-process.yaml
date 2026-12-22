@@ -12,3 +12,21 @@ strings:
     src: f7d5af659aa1
     text: Get-Process işləyən prosesləri obyekt kimi qaytarır. Linux ps ləqəbi deyil — ayrıca qeyddir.
       Məqsədi Windows-dakı Task Manager / tasklist-ə bənzəyir. PowerShell 7+ və Windows PowerShell 5.1.
+  flags/0/meaning:
+    src: 4cb900218023
+    text: Proses adı.
+  flags/1/meaning:
+    src: cacf44570838
+    text: Proses id-si.
+  examples/0/title:
+    src: d4e177d28945
+    text: Ada görə
+  examples/0/explanation:
+    src: 983b5ff1be06
+    text: explorer proseslərini siyahılayır.
+  examples/1/title:
+    src: 231a8b3b56da
+    text: CPU-ya görə sırala
+  examples/1/explanation:
+    src: 1c9f87282c7d
+    text: CPU-ya görə ilk 10 proses.

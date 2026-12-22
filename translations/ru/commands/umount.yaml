@@ -12,3 +12,21 @@ strings:
     src: 9eb0c7abe924
     text: Отсоединяет смонтированное устройство/каталог. Занятые файловые системы откажут в этом (см.
       lsof/fuser).
+  flags/0/meaning:
+    src: af1f44e09575
+    text: Ленивое отмонтирование.
+  flags/1/meaning:
+    src: 2043e7ff5fff
+    text: Принудительно (осторожно).
+  examples/0/title:
+    src: 39b2cb3cf211
+    text: Отмонтировать
+  examples/0/explanation:
+    src: d922b78a8972
+    text: Отмонтирует точку монтирования USB.
+  examples/1/title:
+    src: 21090e2c0b7e
+    text: Ленивое
+  examples/1/explanation:
+    src: 7f264747fd70
+    text: Ленивое отсоединение, если устройство занято.

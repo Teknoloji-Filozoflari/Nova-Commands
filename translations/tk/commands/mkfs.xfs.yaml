@@ -13,3 +13,31 @@ strings:
     text: xfsprogs `mkfs.xfs` enjamda XFS gurýar. Bar bolan signaturanyň üstünden ýazmak üçin adatça `-f`
       gerek — nädogry enjamda heläkçilikli. `-N` diňe maglumat çap edýär (ýazmaýar). XFS-i kiçeldip bolmaýar;
       gözden geçirildi, tassyklanmady.
+  flags/0/meaning:
+    src: 96ddbe67cc97
+    text: Faýl ulgamynyň belgisi (iň köp 12 nyşan).
+  flags/1/meaning:
+    src: 65af5e0a181e
+    text: Ýazmazdan konfigurasiýa maglumatyny çap et (no-op).
+  flags/2/meaning:
+    src: ec7f6733718b
+    text: Bar bolan faýl ulgamynyň üstünden mejbury ýaz (örän howply).
+  examples/0/title:
+    src: 3a2356d9590b
+    text: Maglumat / no-op
+  examples/0/explanation:
+    src: 1efe1fc7e7c0
+    text: Ýazmazdan XFS parametrlerini çap edýär; şonda-da enjamy barlaň.
+  examples/0/warnings/0:
+    src: 0fa67cd12a9f
+    text: Nädogry enjam maglumatlary hemişelik ýok edýär; ilki lsblk/diskutil bilen barlaň.
+  examples/1/title:
+    src: 2a67b939a73e
+    text: Belgili XFS (HOWP)
+  examples/1/explanation:
+    src: bf8d73516ccc
+    text: Ýer tutujy. Bar bolan FS ret edilmegine sebäp bolup biler; `-f` goşmak howpy artdyrýar — diňe
+      bilkastlaýyn saýlanan, ätiýaçlyk nusgasy alnan maksat enjamlarda.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Nädogry enjam maglumatlary hemişelik ýok edýär; ilki lsblk/diskutil bilen barlaň.

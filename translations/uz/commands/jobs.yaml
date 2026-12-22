@@ -12,3 +12,18 @@ strings:
     src: 8da415da2f8b
     text: Shu terminalda & bilan boshlagan yoki Ctrl+Z bilan toʻxtatib qoʻygan vazifalaringizni fg va
       bg da ishlatiladigan raqamlari bilan koʻrsatadi.
+  flags/0/meaning:
+    src: e4ad6466b3b8
+    text: PID larni ham koʻrsatish.
+  examples/0/title:
+    src: 2a0bb29ac6b8
+    text: Vazifalar roʻyxati
+  examples/0/explanation:
+    src: d56499a30ee2
+    text: Fondagi va toʻxtatilgan vazifalarni koʻrsatadi.
+  examples/1/title:
+    src: c1a1b0aa1657
+    text: PID lar bilan
+  examples/1/explanation:
+    src: 664ec020957d
+    text: Vazifalarni PID lari bilan roʻyxatlaydi.

@@ -12,3 +12,27 @@ strings:
     src: 82c6fd74cb72
     text: Barcha apparat qismlarini (CPU, xotira, disklar, tarmoq, grafika) batafsil roʻyxatlaydi; toʻliq
       maʼlumot uchun sudo bilan ishga tushiring.
+  flags/0/meaning:
+    src: cb320845a810
+    text: Qisqa jadval.
+  flags/1/meaning:
+    src: 68b0f7318812
+    text: Faqat shu sinf (network, disk, display…).
+  examples/0/title:
+    src: 4291d62ef907
+    text: Qisqa xulosa
+  examples/0/explanation:
+    src: 8e73288e731f
+    text: Uskunalarni har bir element uchun bir qatorli jadval sifatida roʻyxatlaydi.
+  examples/1/title:
+    src: 5dc7f18ea678
+    text: Tarmoq kartalari
+  examples/1/explanation:
+    src: 074fe30cdbe1
+    text: Tarmoq kartalari va ularning drayverlarini koʻrsatadi.
+  examples/2/title:
+    src: 1fee78ae19df
+    text: HTML hisobot
+  examples/2/explanation:
+    src: cd32da7c03d5
+    text: Ulashish mumkin boʻlgan HTML hisobot yaratadi.

@@ -12,3 +12,27 @@ strings:
     src: 8f587ab0b43b
     text: nix-env ulanyjy profillerine paket goşýar/aýyrýar. Häzirki zaman Nix-de `nix profile`-y ileri
       tutuň; häzirki resminamalarda ol esasy ýol däl. Köne gollanmalary häzirki zaman CLI bilen garyşdyrmaň.
+  flags/0/meaning:
+    src: 083a8ef75f61
+    text: Atribut boýunça gurna (köne usul).
+  flags/1/meaning:
+    src: 2939ab8fc664
+    text: Paketi aýyr.
+  flags/2/meaning:
+    src: b1c24311e730
+    text: Gurnalan paketleri sora.
+  flags/3/meaning:
+    src: 54639b3d6556
+    text: Kämilleşdir.
+  examples/0/title:
+    src: 6456d296cdc2
+    text: Atribut boýunça gurna (köne)
+  examples/0/explanation:
+    src: 850a0ddea776
+    text: Köne profil ýoly — mümkin bolsa `nix profile install` ulanyň.
+  examples/1/title:
+    src: 4ffa5cfb6a6d
+    text: Gurnalan paketleri sanawla
+  examples/1/explanation:
+    src: fdd414e2a05b
+    text: Ulanyjy profiliňizdäki nix paketlerini sanawlaýar.

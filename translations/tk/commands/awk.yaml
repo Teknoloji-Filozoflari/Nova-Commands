@@ -11,3 +11,39 @@ strings:
   description:
     src: a274801b5088
     text: Meýdanlara esaslanýan hasabatlar we özgertmeler üçin güýçli mini-dil.
+  flags/0/meaning:
+    src: 6c22303959ed
+    text: Meýdan bölüjisi.
+  flags/1/meaning:
+    src: a210d3731821
+    text: Programma faýly.
+  examples/0/title:
+    src: 36f6d47763ee
+    text: Birinji sütün
+  examples/0/explanation:
+    src: c385cf6a905f
+    text: Boşluk bilen bölünen birinji meýdan.
+  examples/1/title:
+    src: 605cec6de7a7
+    text: CSV görnüşli
+  examples/1/explanation:
+    src: c0c63587b4ff
+    text: Otur bilen bölünen 2-nji meýdan.
+  examples/2/title:
+    src: 8eef72ecbaf9
+    text: Sütüni jemlemek
+  examples/2/explanation:
+    src: c1fb95e5161a
+    text: Sözbaşyny geçýär (NR>1), 3-nji sütüni goşýar we jemi END-de çap edýär.
+  examples/3/title:
+    src: d0d5a43fbc38
+    text: Topar boýunça sanamak
+  examples/3/explanation:
+    src: 94be9a32bc7d
+    text: Her IP üçin talaplary massiwde sanaýar we iň köp talap edýänleri görkezýär.
+  examples/4/title:
+    src: 3795cbecf74f
+    text: Şert boýunça süzmek
+  examples/4/explanation:
+    src: 85128c2f9ea4
+    text: Ýagdaýy (9-njy meýdan) 500 ýa-da ondan ýokary bolan talaplary ýoly bilen sanawlaýar.

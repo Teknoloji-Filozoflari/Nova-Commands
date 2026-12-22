@@ -12,3 +12,18 @@ strings:
     src: 7fd2e83720a3
     text: Запускает процесс с изменённым приоритетом CPU (niceness). Отрицательное значение nice обычно
       требует root.
+  flags/0/meaning:
+    src: 1366ccaf24c3
+    text: Изменение значения niceness.
+  examples/0/title:
+    src: f1028414fc05
+    text: Понизить приоритет
+  examples/0/explanation:
+    src: 1af898ffd218
+    text: Щадящий приоритет для пакетных задач.
+  examples/1/title:
+    src: dac410b8f298
+    text: Повысить приоритет
+  examples/1/explanation:
+    src: cf6eaf31762f
+    text: Более высокий приоритет (root).

@@ -12,3 +12,33 @@ strings:
     src: f111b9bd07e9
     text: Yolun qovluq hissəsini atıb fayl adını saxlayır, istəyə görə şəkilçini də silir. Skriptlərdə
       geniş istifadə olunur.
+  flags/0/meaning:
+    src: de4ef6183853
+    text: Sondakı suffiksi sil.
+  flags/1/meaning:
+    src: 85357386f582
+    text: Bir neçə ad qəbul et.
+  examples/0/title:
+    src: 66ec7ac704ed
+    text: Fayl adını al
+  examples/0/explanation:
+    src: bf03aeefb288
+    text: Yolun son hissəsini çap edir.
+  examples/1/title:
+    src: 4248709312ba
+    text: Uzantını at
+  examples/1/explanation:
+    src: 1681d9359a2d
+    text: Adı uzantısız verir.
+  examples/2/title:
+    src: 7aca6a596558
+    text: Skriptdə istifadə
+  examples/2/explanation:
+    src: 4c481b3cef36
+    text: Hər şəkil adını uzantısız çap edir.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 6f6ac555bb29
+    text: Yolun son hissəsini verir.

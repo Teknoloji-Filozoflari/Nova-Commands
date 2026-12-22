@@ -13,3 +13,36 @@ strings:
     text: winget — Microsoftning Windows uchun paket menejeri. Chocolatey/Scoop alohida yozuvlar (hali
       bankda boʻlmasligi mumkin). Oʻrnatish/yangilashda huquqlarni oshirish koʻlamga (scope) bogʻliq.
       Arch/pacman bilan aloqasi yoʻq.
+  flags/0/meaning:
+    src: aef74d9d3767
+    text: Repozitoriyda qidirish (subbuyruq).
+  flags/1/meaning:
+    src: b5cc2873c57d
+    text: Paket oʻrnatish (subbuyruq).
+  flags/2/meaning:
+    src: 01428905eced
+    text: Paketni yangilash.
+  flags/3/meaning:
+    src: 721eb66b04e2
+    text: Oʻrnatilgan paketlarni roʻyxatlash.
+  flags/4/meaning:
+    src: 6e268464db35
+    text: Paket tafsilotlarini koʻrsatish.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Qidirish
+  examples/0/explanation:
+    src: acc91662b934
+    text: vscodeʼga mos paketlarni qidiradi.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Roʻyxat
+  examples/1/explanation:
+    src: 663d454b6dd9
+    text: Oʻrnatilgan WinGet paketlarini roʻyxatlaydi.
+  examples/2/title:
+    src: 1f761ae40d03
+    text: Koʻrsatish
+  examples/2/explanation:
+    src: e32a3029cf66
+    text: PowerShell paket manifestining qisqacha mazmunini koʻrsatadi.

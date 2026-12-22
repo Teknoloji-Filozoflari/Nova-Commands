@@ -12,3 +12,27 @@ strings:
     src: f3f15d1d6ad0
     text: Qovluqları ölçüyə görə sıralayır; ox düymələri ilə gəzin, d ilə silin. Diski nəyin doldurduğunu
       tapmağın ən sürətli yolu.
+  flags/0/meaning:
+    src: a7b40fb78924
+    text: Bir fayl sistemində qalır.
+  flags/1/meaning:
+    src: edad0e9566d4
+    text: Yalnız oxuma (silməni söndürür).
+  examples/0/title:
+    src: cf2a784b4781
+    text: Ev qovluğunu skan etmək
+  examples/0/explanation:
+    src: cace4bfd433a
+    text: Ev qovluğunuzda nəyin yer tutduğunu göstərir.
+  examples/1/title:
+    src: 10cd31cffbde
+    text: Sistemi skan etmək
+  examples/1/explanation:
+    src: 5443c718733b
+    text: Kök fayl sistemini montaj nöqtələrini keçmədən skan edir.
+  examples/2/title:
+    src: f3f17989bb05
+    text: Yalnız oxuma
+  examples/2/explanation:
+    src: 8084e23da866
+    text: Silmə söndürülmüş halda skan edir.

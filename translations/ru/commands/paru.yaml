@@ -12,3 +12,21 @@ strings:
     src: 8fcd6773ab48
     text: Собирает и устанавливает пакеты из AUR. Его нет в официальных репозиториях pacman; сторонний
       инструмент — используйте осторожно.
+  flags/0/meaning:
+    src: 0a5e5e856f56
+    text: Установка/синхронизация (как в pacman).
+  flags/1/meaning:
+    src: 5fb49327f5b3
+    text: Обновить систему + AUR.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Поиск
+  examples/0/explanation:
+    src: f23530182a83
+    text: Поиск в репозиториях и AUR (если установлен).
+  examples/1/title:
+    src: a5b5b22c2512
+    text: Установка из AUR
+  examples/1/explanation:
+    src: 380bf48189f4
+    text: Выполняет PKGBUILD — проверьте исходный код.

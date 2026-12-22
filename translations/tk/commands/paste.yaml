@@ -12,3 +12,27 @@ strings:
     src: df884b85be0b
     text: Her faýlyň degişli setirlerini tab bilen birleşdirýär; -s bilen bir faýlyň ähli setirlerini
       bir setire birleşdirýär.
+  flags/0/meaning:
+    src: 0f3b8a7a385a
+    text: Tab-yň ýerine berlen bölüjini ulan.
+  flags/1/meaning:
+    src: 0b2c2e42e64e
+    text: Bir faýlyň setirlerini bir setire birleşdir.
+  examples/0/title:
+    src: df0e4a1b3655
+    text: Iki faýl ýanaşyk
+  examples/0/explanation:
+    src: 254f95a3fe77
+    text: Gabat gelýän setirleri tab bilen birleşdirýär.
+  examples/1/title:
+    src: f59b9442ebc7
+    text: Setirleri otur bilen birleşdir
+  examples/1/explanation:
+    src: 0185d128859d
+    text: Ähli setirleri otur bilen bölünen bir setire öwürýär.
+  examples/2/title:
+    src: 0dcd577e51c6
+    text: CSV görnüşinde birleşdir
+  examples/2/explanation:
+    src: f13af793b036
+    text: Iki sütüni otur bilen birleşdirýär.

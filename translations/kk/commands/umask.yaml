@@ -12,3 +12,30 @@ strings:
     src: 80f071151e6b
     text: Жаңа файлдар/каталогтардың әдепкі режимдерінен алынып тасталатын биттерді орнатады немесе көрсетеді.
       Shell-дің кірістірілген командасы; PATH бойынша іздеуде табылмауы мүмкін.
+  flags/0/meaning:
+    src: 4c24d53edb8d
+    text: Символдық шығыс.
+  flags/1/meaning:
+    src: d882d950cca4
+    text: Қайта пайдалануға болатын шығыс пішімі.
+  examples/0/title:
+    src: 1f761ae40d03
+    text: Көрсету
+  examples/0/explanation:
+    src: f9bfb493e93f
+    text: Сегіздік маскаты шығарады.
+  examples/1/title:
+    src: 3296a4353c13
+    text: Символдық
+  examples/1/explanation:
+    src: be4e348bfd70
+    text: u=rwx,g=rx,o=rx сияқты символдық пішімді шығарады.
+  examples/2/title:
+    src: 3be99b6260ba
+    text: Қатаң маска
+  examples/2/explanation:
+    src: 47ec5409db8e
+    text: Жаңа файлдар group/other үшін жабық (сессия бойы).
+  examples/2/warnings/0:
+    src: dc028223877f
+    text: Тек осы shell сессиясына әсер етеді; тұрақты ету үшін shell профилін пайдаланыңыз.

@@ -11,3 +11,18 @@ strings:
   description:
     src: 36e0bafc55f1
     text: Ulgama giren ulanyjylary we olaryň häzirki buýrugyny işleýiş wagty we ýük bilen bile sanawlaýar.
+  flags/0/meaning:
+    src: 8c690c51e2d1
+    text: Sözbaşyny gizle.
+  examples/0/title:
+    src: 141248eed7bd
+    text: Sessiýalary görkez
+  examples/0/explanation:
+    src: e53dccaf22d4
+    text: Ulanyjylary, giriş wagtlaryny we buýruklary görkezýär.
+  examples/1/title:
+    src: e7a4bc0ba2bd
+    text: Bir ulanyjy
+  examples/1/explanation:
+    src: 879b2a72cddf
+    text: Diňe ayse-niň sessiýalaryny görkezýär.

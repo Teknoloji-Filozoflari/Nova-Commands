@@ -12,3 +12,27 @@ strings:
     src: adc430e8fc66
     text: Команданы іске қосылған контейнердің немесе процестің желі, mount немесе PID көрінісінде орындайды.
       Контейнерде құралдар болмағанда жөндеу үшін ыңғайлы.
+  flags/0/meaning:
+    src: 685d60ff4a6a
+    text: Аттар кеңістігі алынатын процесс.
+  flags/1/meaning:
+    src: eefc4ea7d4ba
+    text: Желі аттар кеңістігіне кіру.
+  flags/2/meaning:
+    src: 9e01ed63adcd
+    text: Монтаждау аттар кеңістігіне кіру.
+  flags/3/meaning:
+    src: 883990deb87d
+    text: Барлық аттар кеңістігіне кіру.
+  examples/0/title:
+    src: 92beb6e074e0
+    text: Контейнер желісін тексеру
+  examples/0/explanation:
+    src: 3bef07fca8ff
+    text: Хост құралдарын пайдаланып, PID 1234 көретін интерфейстерді көрсетеді.
+  examples/1/title:
+    src: 7ef43873db31
+    text: Толық кіру
+  examples/1/explanation:
+    src: 737c67228c0d
+    text: Процестің барлық аттар кеңістігінде shell ашады.

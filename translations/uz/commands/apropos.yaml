@@ -12,3 +12,15 @@ strings:
     src: 3aae5394e4f3
     text: Nomini bilmagan buyruqni uni tavsiflovchi soʻz orqali topishga yordam beradi. Hech narsa chiqmasa,
       indeksni sudo mandb bilan qayta yarating.
+  examples/0/title:
+    src: d05e2f115a3f
+    text: Soʻz boʻyicha topish
+  examples/0/explanation:
+    src: a50d0dda9505
+    text: Tavsifida "partition" soʻzi bor buyruqlarni roʻyxatlaydi.
+  examples/1/title:
+    src: b76bfb0fb75d
+    text: Aniq soʻz
+  examples/1/explanation:
+    src: 97fa08aaf79f
+    text: Faqat aynan "copy" soʻziga mos keladi.

@@ -13,3 +13,24 @@ strings:
     text: rc-status Alpine we Gentoo ýaly OpenRC hostlarynda runlevel-i we hyzmatlaryň ýagdaýyny görkezýär.
       Ol systemctl, Void sv/runit ýa-da BSD service/rcctl bilen **deňgüýçli däl**. Ýagdaý soraglary howpsuz;
       start/stop rc-service arkaly edilýär.
+  flags/0/meaning:
+    src: 096a65dc7906
+    text: Ähli runlevel-leri görkez.
+  flags/1/meaning:
+    src: 1a192e339dcd
+    text: Sanaw görnüşi / hyzmat sanawy.
+  flags/2/meaning:
+    src: e6d4a9c04838
+    text: Çöken hyzmatlary görkez.
+  examples/0/title:
+    src: f10c65eff5a4
+    text: Deslapky runlevel ýagdaýy
+  examples/0/explanation:
+    src: 16fa49874fd9
+    text: Häzirki runlevel üçin hyzmatlary we olaryň ýagdaýlaryny sanawlaýar.
+  examples/1/title:
+    src: 96e2de674c90
+    text: Ähli runlevel-ler
+  examples/1/explanation:
+    src: cf17bd45dd73
+    text: Ähli runlevel-ler boýunça gysgaça netijäni görkezýär.

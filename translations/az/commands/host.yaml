@@ -11,3 +11,21 @@ strings:
   description:
     src: da0de54472c2
     text: dig-dən daha sadə DNS sorğuları. Ad↔ünvan yoxlamalarını tez etmək üçün əlverişlidir.
+  flags/0/meaning:
+    src: 021a981bbf19
+    text: Sorğu tipi.
+  flags/1/meaning:
+    src: cae5a8e6d77b
+    text: Bütün qeydlərə ekvivalent.
+  examples/0/title:
+    src: 31e7d6df6995
+    text: Adı həll et
+  examples/0/explanation:
+    src: 018c1b6504dd
+    text: A/AAAA və poçt məlumatının xülasəsi.
+  examples/1/title:
+    src: 43c822159e28
+    text: Tərs DNS
+  examples/1/explanation:
+    src: 76624d81b30d
+    text: PTR qeydini sorğulayır.

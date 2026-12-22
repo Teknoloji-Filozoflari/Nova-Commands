@@ -12,3 +12,30 @@ strings:
     src: a41e58f0f82b
     text: Классический инструмент Nix для зависимостей путей хранилища, деревьев и сборки мусора. Современный
       CLI тоже предлагает подкоманды `nix store`.
+  flags/0/meaning:
+    src: 0d72f6f1be59
+    text: Удалить неиспользуемые пути.
+  flags/1/meaning:
+    src: d523f06416cb
+    text: Дерево зависимостей.
+  flags/2/meaning:
+    src: ffa0a3ca637a
+    text: Прямые ссылки.
+  flags/3/meaning:
+    src: ffe96526f3a2
+    text: Объединить одинаковые файлы жёсткими ссылками.
+  flags/4/meaning:
+    src: 8cb4e158c819
+    text: Проверить целостность хранилища.
+  examples/0/title:
+    src: 08efd260092f
+    text: Дерево
+  examples/0/explanation:
+    src: 7e240082bd43
+    text: Дерево зависимостей git в хранилище.
+  examples/1/title:
+    src: 0224cb8c6858
+    text: Освободить место
+  examples/1/explanation:
+    src: 0737a486b6f7
+    text: Удаляет пути, недостижимые ни из одного корня.

@@ -12,3 +12,21 @@ strings:
     src: f9797c6cf107
     text: Классикалық top-қа қарағанда ыңғайлырақ TUI; процестерді жоя (kill) немесе басымдығын өзгерте
       (renice) алады.
+  examples/0/title:
+    src: abc93e29da78
+    text: Ашу
+  examples/0/output_note:
+    src: b57a785d855e
+    text: Түрлі-түсті, толық экранды нақты уақыттағы кестені ашады; F10 немесе q арқылы шығасыз.
+  examples/0/explanation:
+    src: b52a61706bf0
+    text: Интерактивті процестер тізімі.
+  examples/1/title:
+    src: ba24c9609972
+    text: Тек бір пайдаланушының процестері
+  examples/1/output_note:
+    src: 0481e0a7d5dc
+    text: Толық экранды нақты уақыттағы кестені ашады; шығу үшін q басыңыз.
+  examples/1/explanation:
+    src: 2693ab74c79e
+    text: Тізімді бір пайдаланушымен шектейді; F9 таңдалған процесті тоқтата (kill) алады.

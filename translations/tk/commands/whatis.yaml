@@ -11,3 +11,15 @@ strings:
   description:
     src: c4bf3a2e6c04
     text: Gollanma sahypasynyň gysgaça setirini çykarýar; buýrugyň näme edýändigini çalt öwrenmegiň ýoly.
+  examples/0/title:
+    src: ff9282bdd886
+    text: Ol näme edýär
+  examples/0/explanation:
+    src: d3eddbca267b
+    text: tar-yň gysga beýanyny çykarýar.
+  examples/1/title:
+    src: 873556cb8b09
+    text: Birnäçe buýruk
+  examples/1/explanation:
+    src: ee5d15182e07
+    text: Her biri üçin bir setir çykarýar.

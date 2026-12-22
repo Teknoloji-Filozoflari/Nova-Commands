@@ -13,3 +13,9 @@ strings:
     text: sc.exe cmd.exe-den hyzmatlary barlaýar/dolandyrýar. PowerShell Get-Service / Start-Service aýry
       ýazgylardyr. PowerShell-de sc Set-Content-iň lakamydyr — hemişe sc.exe çagyryň. Ýazmak amallary
       Administrator (UAC) talap edýär.
+  examples/0/title:
+    src: d064bfbe23ca
+    text: Hyzmaty sora
+  examples/0/explanation:
+    src: 0e759ea9f3c4
+    text: Windows Update hyzmatynyň ýagdaýyny soraýar (diňe okamak).

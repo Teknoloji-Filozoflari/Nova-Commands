@@ -13,3 +13,15 @@ strings:
     text: pkgsrc NetBSD gelip çykyşly, göçürip bolýan çeşme paket agajydyr (bmake arkaly). Binar pkgin
       frontend aýry. FreeBSD Ports ýa-da OpenBSD ports bilen birmeňzeş däl. Weýran ediji gurnama mysallary
       ýok — diňe maglumat/gözlege gönükdirilen.
+  examples/0/title:
+    src: 83054245d6a4
+    text: Agajyň barlygyny barla
+  examples/0/explanation:
+    src: 2e061348a4b8
+    text: pkgsrc kök katalogynyň bardygyny barlaýar.
+  examples/1/title:
+    src: e8f6bd3d17b7
+    text: Kategoriýany sanawla
+  examples/1/explanation:
+    src: 319cbab75a38
+    text: Nusga kategoriýanyň başyny sanawlaýar (agaç ýok bolsa boş).

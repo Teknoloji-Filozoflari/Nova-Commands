@@ -13,3 +13,24 @@ strings:
     text: rc-status показывает уровень запуска и состояние сервисов на хостах с OpenRC, таких как Alpine
       и Gentoo. Это **не** эквивалент systemctl, Void sv/runit или BSD service/rcctl. Запросы состояния
       безопасны; start/stop выполняются через rc-service.
+  flags/0/meaning:
+    src: 096a65dc7906
+    text: Показать все уровни запуска.
+  flags/1/meaning:
+    src: 1a192e339dcd
+    text: Вид списка / список служб.
+  flags/2/meaning:
+    src: e6d4a9c04838
+    text: Показать аварийно завершившиеся службы.
+  examples/0/title:
+    src: f10c65eff5a4
+    text: Состояние уровня запуска по умолчанию
+  examples/0/explanation:
+    src: 16fa49874fd9
+    text: Выводит службы и их состояния для текущего уровня запуска.
+  examples/1/title:
+    src: 96e2de674c90
+    text: Все уровни запуска
+  examples/1/explanation:
+    src: cf17bd45dd73
+    text: Выводит сводку по всем уровням запуска.

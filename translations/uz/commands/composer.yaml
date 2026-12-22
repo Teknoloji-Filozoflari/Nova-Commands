@@ -11,3 +11,27 @@ strings:
   description:
     src: 8e50bea2770c
     text: Paketlarni composer.json orqali oʻrnatadi. Global composer.phar yoki distributiv paketi.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 4c259ae35d5d
+    text: Composer versiyasi.
+  examples/1/title:
+    src: c43b288401bc
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: 1f33b9d221d4
+    text: Lock fayldan oʻrnatadi.
+  examples/2/title:
+    src: c4908bf8679b
+    text: Paket talab qilish (require)
+  examples/2/explanation:
+    src: 274dbdf38edc
+    text: Paket qoʻshadi.
+  examples/3/title:
+    src: 991cd7b7753b
+    text: Yangilash
+  examples/3/explanation:
+    src: d04ebc4dff84
+    text: Bogʻliqliklarni yangilaydi.

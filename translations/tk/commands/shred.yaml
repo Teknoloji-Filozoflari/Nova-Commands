@@ -12,3 +12,30 @@ strings:
     src: 34414c5da326
     text: Faýlyň mazmunynyň üstünden birnäçe gezek tötänleýin maglumat ýazýar. SSD-lerde ýa-da journaling
       faýl ulgamlarynda (ext4, btrfs) doly kepil bermeýär.
+  flags/0/meaning:
+    src: dcff9484169a
+    text: Üstünden ýazandan soň faýly poz.
+  flags/1/meaning:
+    src: edce0d001385
+    text: Üstünden ýazmak geçişleriniň sany.
+  flags/2/meaning:
+    src: 87f6604cde56
+    text: Ahyrynda nollardan ybarat geçiş goş.
+  examples/0/title:
+    src: efc93c849a66
+    text: Faýly ýok et
+  examples/0/explanation:
+    src: cb384610650a
+    text: Mazmunyň üstünden ýazýar, soňra faýly pozýar.
+  examples/0/warnings/0:
+    src: 45c0feb40c35
+    text: 'Yzyna gaýtaryp bolmaýar: faýlyň mazmuny hemişelik ýitýär. Dogry faýly saýlandygyňyza göz ýetiriň.'
+  examples/1/title:
+    src: 38c16c669c95
+    text: Köpräk geçiş
+  examples/1/explanation:
+    src: dd9d15348044
+    text: Bäş gezek tötänleýin maglumat, soňra nollar ýazýar we pozýar.
+  examples/1/warnings/0:
+    src: 45c0feb40c35
+    text: 'Yzyna gaýtaryp bolmaýar: faýlyň mazmuny hemişelik ýitýär. Dogry faýly saýlandygyňyza göz ýetiriň.'

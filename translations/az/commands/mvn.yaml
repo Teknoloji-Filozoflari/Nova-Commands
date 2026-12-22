@@ -11,3 +11,33 @@ strings:
   description:
     src: 82154ba556b9
     text: pom.xml vasitəsilə Java layihələrini build edir, test edir və paketləyir. Gradle alternativdir.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: efd747ab321e
+    text: Maven/Java versiyaları.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Kompilyasiya
+  examples/1/explanation:
+    src: 96060ff43282
+    text: Mənbələri kompilyasiya edir.
+  examples/2/title:
+    src: f908f9583012
+    text: Test
+  examples/2/explanation:
+    src: d7ff086eba77
+    text: Vahid testlərini işə salır.
+  examples/3/title:
+    src: 94dd1ce3edab
+    text: Paketləmə
+  examples/3/explanation:
+    src: 0c86f779159a
+    text: JAR/WAR yaradır.
+  examples/4/title:
+    src: 885eb6ca1648
+    text: Təmizləmə
+  examples/4/explanation:
+    src: 053cc9e1c018
+    text: target/ qovluğunu təmizləyir.

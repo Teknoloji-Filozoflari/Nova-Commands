@@ -11,3 +11,36 @@ strings:
   description:
     src: c7f6930ed3a4
     text: Mahalliy apt keshidan qidiradi, versiyalar va bogʻliqliklarni koʻrsatadi. Hech narsani oʻzgartirmaydi.
+  flags/0/meaning:
+    src: bf34af732e2a
+    text: Nomlar va tavsiflarda qidirish.
+  flags/1/meaning:
+    src: 2bf19c15bfde
+    text: Paket tafsilotlari.
+  flags/2/meaning:
+    src: d0aa30c2d122
+    text: Oʻrnatilgan va nomzod versiya hamda manba repozitoriy.
+  flags/3/meaning:
+    src: d1697708bcc5
+    text: Bogʻliqliklar.
+  flags/4/meaning:
+    src: cfe225c2714c
+    text: Teskari bogʻliqliklar.
+  examples/0/title:
+    src: 41f5a75226b4
+    text: Qidiruv
+  examples/0/explanation:
+    src: 9c2e41be9df8
+    text: Nomi yoki tavsifida json bor paketlar.
+  examples/1/title:
+    src: 2932bcae8d41
+    text: Qaysi versiya?
+  examples/1/explanation:
+    src: f6e52eabcee1
+    text: Oʻrnatilgan versiya, nomzod versiya va repozitoriy ustuvorligi.
+  examples/2/title:
+    src: f3d1bc38054d
+    text: Bogʻliqliklar
+  examples/2/explanation:
+    src: e6da2112eefb
+    text: curl talab qiladigan paketlar.

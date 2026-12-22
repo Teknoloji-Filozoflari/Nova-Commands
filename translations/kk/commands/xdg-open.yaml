@@ -11,3 +11,27 @@ strings:
   description:
     src: 1764f92f6a1f
     text: 'Екі рет шертудің терминалдағы баламасы: PDF-ті құжат қарау құралында, сілтемені браузерде ашады.'
+  examples/0/title:
+    src: 89d742b73584
+    text: Файлды ашу
+  examples/0/explanation:
+    src: 7acce51d9bdf
+    text: PDF-ті әдепкі қарау құралында ашады.
+  examples/1/title:
+    src: 12fbd5e6cf4d
+    text: Қалтаны ашу
+  examples/1/explanation:
+    src: f066e8401a03
+    text: Ағымдағы қалтаны файл менеджерінде ашады.
+  examples/2/title:
+    src: 6687c333c469
+    text: Сілтемені ашу
+  examples/2/explanation:
+    src: 96c42f075b4e
+    text: Сілтемені әдепкі браузерде ашады.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: 84637f7b99c4
+    text: Файлды әдепкі қолданбасымен ашады (start та жұмыс істейді).

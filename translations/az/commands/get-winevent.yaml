@@ -13,3 +13,18 @@ strings:
     text: Get-WinEvent PowerShell-dən Event Viewer / Windows Event Log kanallarını oxuyur. journalctl
       ləqəbi deyil. Performans üçün FilterHashtable-a üstünlük verin. Bəzi kanallar Administrator tələb
       edir.
+  flags/0/meaning:
+    src: ab5b3a5fae18
+    text: Jurnal kanalının adı.
+  flags/1/meaning:
+    src: 22375d82fe5a
+    text: Maksimum hadisə sayı.
+  flags/2/meaning:
+    src: a990b157f71f
+    text: Filtr hashtable-ı.
+  examples/0/title:
+    src: 7b77bc4cb663
+    text: Son System hadisələri
+  examples/0/explanation:
+    src: 7992582ccdcf
+    text: System kanalının son 20 hadisəsini gətirir.

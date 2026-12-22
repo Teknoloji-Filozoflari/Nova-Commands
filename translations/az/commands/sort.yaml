@@ -12,3 +12,30 @@ strings:
     src: 9d548e0e860a
     text: Mətn fayllarının və ya stdin-in sətirlərini çeşidləyir; unikal, ədədi və açar əsaslı sıralamanı
       dəstəkləyir.
+  flags/0/meaning:
+    src: 35d8b4d885bb
+    text: Sətirin ədədi dəyərinə görə müqayisə et.
+  flags/1/meaning:
+    src: de758bb3cee7
+    text: Nəticəni tərsinə çevir.
+  flags/2/meaning:
+    src: 155866db892f
+    text: Unikal sətirlər.
+  examples/0/title:
+    src: b34fd1e97bfc
+    text: Ədədi sıralama
+  examples/0/explanation:
+    src: 357b062be2d1
+    text: Ədədi dəyərə görə sıralayır.
+  examples/1/title:
+    src: 0a24ea1af634
+    text: Ən böyük fayllar əvvəl
+  examples/1/explanation:
+    src: 9494d1e9077c
+    text: İnsan tərəfindən oxunaqlı ölçüləri (-h) böyükdən kiçiyə (-r) sıralayır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: b5728e2dfa3b
+    text: Sətirləri əlifba sırası ilə sıralayır.

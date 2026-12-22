@@ -13,3 +13,24 @@ strings:
     text: Get-Command показывает, какие команды доступны в сеансе PowerShell. Это не псевдоним which/type
       из Linux — отдельная запись. Работает в PowerShell 7+ (pwsh) и Windows PowerShell 5.1; некоторые
       модули есть только в Windows.
+  flags/0/meaning:
+    src: 6b5ead37d745
+    text: Имя команды / шаблон.
+  flags/1/meaning:
+    src: 8a0611a83e8d
+    text: Список из модуля.
+  flags/2/meaning:
+    src: f02e21e04cef
+    text: Фильтр по CommandType.
+  examples/0/title:
+    src: 8a8ef314ecd6
+    text: Найти cmdlet
+  examples/0/explanation:
+    src: 67e38d441d6f
+    text: Показывает метаданные Get-Process.
+  examples/1/title:
+    src: ed48ef704321
+    text: Шаблон
+  examples/1/explanation:
+    src: c1dbde8357b0
+    text: Выводит команды, подходящие под Get-Net*.

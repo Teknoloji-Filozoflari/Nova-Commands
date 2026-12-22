@@ -11,3 +11,24 @@ strings:
   description:
     src: 99a552c076ac
     text: Выводит первые строки файлов или stdin; во многих реализациях по умолчанию — 10 строк.
+  flags/0/meaning:
+    src: 68d04dd6916e
+    text: Первые N строк.
+  examples/0/title:
+    src: 17176396cc54
+    text: Первые 20 строк
+  examples/0/explanation:
+    src: 2f7bb7a26159
+    text: Показывает начало лога.
+  examples/1/title:
+    src: 601b2634a9f1
+    text: Отбросить последние строки
+  examples/1/explanation:
+    src: 917fb55c89d3
+    text: Выводит всё, кроме последних 2 строк (GNU).
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 93f06d5a6394
+    text: Первые 10 строк файла.

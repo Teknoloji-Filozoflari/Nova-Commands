@@ -11,3 +11,24 @@ strings:
   description:
     src: 2a37c9037749
     text: Elýeterliligi we gidiş-geliş wagtyny barlaýar.
+  flags/0/meaning:
+    src: 939e4b6143c1
+    text: count sany jogapdan soň duruz.
+  examples/0/title:
+    src: 22c501a0e12e
+    text: Dört paket
+  examples/0/explanation:
+    src: 8254f6cbef43
+    text: Cloudflare DNS-e dört ping.
+  examples/1/title:
+    src: 0439229fecdb
+    text: Asla baglanyşyk barmy? (Linux)
+  examples/1/explanation:
+    src: 747fb9063a2a
+    text: Bir paket iberýär we 2 sekuntdan soň synanyşmagy bes edýär. Skriptlerde amatly.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: b9158cf48028
+    text: Hosta 4 ping iberýär.

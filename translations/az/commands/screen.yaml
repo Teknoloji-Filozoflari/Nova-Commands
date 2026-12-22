@@ -12,3 +12,30 @@ strings:
     src: 8381519bc1e7
     text: SSH bağlantısı kəsilsə belə, içindəki proqramlar işləməyə davam edir və sonra yenidən qoşulursunuz.
       tmux daha yeni alternativdir.
+  flags/0/meaning:
+    src: 3d6f5ffac3c5
+    text: Sessiyaya ad ver.
+  flags/1/meaning:
+    src: 05b7c138cd44
+    text: Sessiyaya yenidən qoşul.
+  flags/2/meaning:
+    src: 757b9850b626
+    text: Sessiyaları siyahıla.
+  examples/0/title:
+    src: f34a5b561eec
+    text: Adlı sessiya başlat
+  examples/0/explanation:
+    src: a18c5e04e552
+    text: yedek adlı sessiya başladır. Ayrılmaq üçün Ctrl+A, sonra D.
+  examples/1/title:
+    src: 96f8b229614b
+    text: Sessiyaları siyahıla
+  examples/1/explanation:
+    src: c24c2032a24b
+    text: Açıq sessiyaları göstərir.
+  examples/2/title:
+    src: 0377a3aefa8d
+    text: Yenidən qoşul
+  examples/2/explanation:
+    src: 0cddd2607d88
+    text: yedek sessiyasına qayıdır.

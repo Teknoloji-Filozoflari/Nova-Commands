@@ -12,3 +12,15 @@ strings:
     src: ca213907de95
     text: Fayl yoki boʻlimni swap sifatida formatlaydi. Boʻlimda ishlatilsa, undagi maʼlumotlar oʻchadi;
       odatda swap fayl yetarli.
+  examples/0/title:
+    src: 2eed05a3bda6
+    text: Swap fayl yaratish
+  examples/0/explanation:
+    src: c02a8d58324c
+    text: 2 GB hajmli swap faylni tayyorlaydi.
+  examples/1/title:
+    src: 47b8660708d5
+    text: Uni yoqish
+  examples/1/explanation:
+    src: 5a490fb7c26b
+    text: Tayyorlangan swap fayldan foydalanishni boshlaydi.

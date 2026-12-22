@@ -12,3 +12,15 @@ strings:
     src: 726a09801f5c
     text: В реальном времени показывает, сколько скачивает и отдаёт каждая программа; помогает найти,
       что замедляет интернет.
+  examples/0/title:
+    src: 385eb15dad14
+    text: Наблюдать за программами
+  examples/0/explanation:
+    src: 6789fbbfa09a
+    text: Сортирует программы по использованию сети.
+  examples/1/title:
+    src: c77c818f5be2
+    text: Выбрать интерфейс
+  examples/1/explanation:
+    src: cf8c1dd52759
+    text: Показывает только трафик Wi-Fi.

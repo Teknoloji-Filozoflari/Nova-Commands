@@ -12,3 +12,27 @@ strings:
     src: e9b0a2bac10e
     text: nix-shell wagtlaýyn Nix gurşawlaryny açýar. Täze iş akymlary üçin `nix shell` / `nix develop`-y
       ileri tutuň; bu ýazgy klassiki buýrugy aýratyn saklaýar.
+  flags/0/meaning:
+    src: 70608902669b
+    text: Paketler bilen shell aç.
+  flags/1/meaning:
+    src: 40d048bc2bb0
+    text: Has arassa (pure) gurşaw.
+  flags/2/meaning:
+    src: 97926b0e2a02
+    text: Buýrugy shell-iň içinde işlet.
+  examples/0/title:
+    src: 608f18d95952
+    text: Paketler bilen shell
+  examples/0/output_note:
+    src: d13ceb10a659
+    text: Paketler ýüklenýär, soňra python3 bilen täze shell açylýar; exit ondan çykýar.
+  examples/0/explanation:
+    src: 2f3ec2ac77b3
+    text: python3 bilen wagtlaýyn shell (klassiki).
+  examples/1/title:
+    src: 27b446f42002
+    text: Bir buýrugy işlet we çyk
+  examples/1/explanation:
+    src: 1e002f3d6735
+    text: Paketi wagtlaýyn alýar, buýrugy işledýär we shell açmazdan çykýar.

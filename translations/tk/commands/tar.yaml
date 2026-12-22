@@ -12,3 +12,46 @@ strings:
     src: ad03c361d003
     text: Faýl agaçlaryny arhiwleýär; köplenç gzip/xz bilen utgaşdyrylýar. macOS/BSD tar opsiýalary GNU
       tar bilen 1:1 gabat gelmeýär (mysal üçin --selinux ýok; käbir uzyn opsiýalar tapawutlanýar).
+  flags/0/meaning:
+    src: 52be7a6ed1cf
+    text: Arhiwden çykar.
+  flags/1/meaning:
+    src: f9d72457711b
+    text: Döret.
+  flags/2/meaning:
+    src: 3708aa77a47b
+    text: Arhiw faýly.
+  flags/3/meaning:
+    src: 4fb7495d793d
+    text: gzip arkaly süz.
+  flags/4/meaning:
+    src: e17f52f824df
+    text: xz arkaly süz.
+  flags/5/meaning:
+    src: 1ab19a809179
+    text: Jikme-jik sanaw.
+  examples/0/title:
+    src: 1ea3da7b3029
+    text: gzip arhiwini aç
+  examples/0/output_note:
+    src: 13870d03f1dc
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. project/ bukjasy peýda bolýar.'
+  examples/0/explanation:
+    src: 1d96d350ed1a
+    text: tar.gz arhiwini açýar.
+  examples/1/title:
+    src: 79316d4567ef
+    text: Döret
+  examples/1/output_note:
+    src: e0a5ac6bbc24
+    text: 'Çykyş ýok: üstünlikli bolanda hiç zat ýazmaýar. backup.tar.gz döredilýär. Faýllary sanawlamak
+      üçin -v goşuň.'
+  examples/1/explanation:
+    src: ce547c2deed9
+    text: notes/ bukjasyndan gysylan arhiw döredýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: d3573e1828c2
+    text: Windows 10+ tar.exe bilen gelýär; şol bir flaglar işleýär.

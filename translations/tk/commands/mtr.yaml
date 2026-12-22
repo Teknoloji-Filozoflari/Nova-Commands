@@ -11,3 +11,27 @@ strings:
   description:
     src: 1882878ef950
     text: Ýol boýunça ýitgini/gijikmäni yzygiderli täzeleýär. traceroute we ping-i birleşdirýär.
+  flags/0/meaning:
+    src: 6d5574e44445
+    text: Hasabat rejesi (bir gezek).
+  flags/1/meaning:
+    src: 11c23ff59c95
+    text: Aýlaw sany.
+  flags/2/meaning:
+    src: a87fa372114e
+    text: DNS adlaryny çözme.
+  examples/0/title:
+    src: 16610066d011
+    text: Hasabat
+  examples/0/explanation:
+    src: c7390a1038d3
+    text: 5 aýlawly tekst hasabaty (DNS ýok).
+  examples/1/title:
+    src: 19d7da224ab9
+    text: Yzygiderli gözegçilik et
+  examples/1/output_note:
+    src: 0481e0a7d5dc
+    text: Janly doly ekranly tablisany açýar; çykmak üçin q basyň.
+  examples/1/explanation:
+    src: f22305108ae7
+    text: Her hop boýunça ýitgini we gijikmäni interaktiw ekranda janly görkezýär; q çykýar.

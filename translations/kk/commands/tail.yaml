@@ -11,3 +11,27 @@ strings:
   description:
     src: a4d447a8b3c8
     text: Әдепкі бойынша соңғы 10 жол. -f қосылған деректерді бақылайды.
+  flags/0/meaning:
+    src: 0c7e3f8f9e56
+    text: Соңғы N жол.
+  flags/1/meaning:
+    src: ab7c53ed00c5
+    text: Қосылған шығысты бақылау.
+  examples/0/title:
+    src: 975659df82b6
+    text: Журналды бақылау
+  examples/0/explanation:
+    src: 86306fec0106
+    text: Жаңа жолдарды пайда болған сайын шығарады.
+  examples/1/title:
+    src: 311be94cc2a4
+    text: Соңғы 50 жол
+  examples/1/explanation:
+    src: 07ffad3108a2
+    text: Файлдың соңын бақыламай, бір рет шығарады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 55a5dd78150e
+    text: Соңғы 20 жолды көрсетіп, жаңаларын бақылайды (tail -f сияқты).

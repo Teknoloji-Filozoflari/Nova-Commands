@@ -12,3 +12,24 @@ strings:
     src: 99a552c076ac
     text: Fayllar yoki stdin’ning birinchi qatorlarini chiqaradi; koʻp implementatsiyalarda standart qiymat
       10 qator.
+  flags/0/meaning:
+    src: 68d04dd6916e
+    text: Birinchi N qator.
+  examples/0/title:
+    src: 17176396cc54
+    text: Birinchi 20 qator
+  examples/0/explanation:
+    src: 2f7bb7a26159
+    text: Log boshini koʻrsatadi.
+  examples/1/title:
+    src: 601b2634a9f1
+    text: Oxirgi qatorlarni tashlab yuborish
+  examples/1/explanation:
+    src: 917fb55c89d3
+    text: Oxirgi 2 qatordan tashqari hammasini chiqaradi (GNU).
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: 93f06d5a6394
+    text: Faylning birinchi 10 qatori.

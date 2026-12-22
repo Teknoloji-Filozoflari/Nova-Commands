@@ -12,3 +12,18 @@ strings:
     src: 8da415da2f8b
     text: Осы терминалда & арқылы іске қосылған немесе Ctrl+Z арқылы тоқтатылған тапсырмаларды fg және
       bg-де қолданылатын нөмірлерімен көрсетеді.
+  flags/0/meaning:
+    src: e4ad6466b3b8
+    text: PID-лерді де көрсету.
+  examples/0/title:
+    src: 2a0bb29ac6b8
+    text: Жұмыстар тізімі
+  examples/0/explanation:
+    src: d56499a30ee2
+    text: Фондық және тоқтатылған жұмыстарды көрсетеді.
+  examples/1/title:
+    src: c1a1b0aa1657
+    text: PID-лермен
+  examples/1/explanation:
+    src: 664ec020957d
+    text: Жұмыстарды PID-лерімен тізімдейді.

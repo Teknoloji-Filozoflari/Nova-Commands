@@ -11,3 +11,27 @@ strings:
   description:
     src: 1bcd68843074
     text: Быстрый dev-сервер на ESM и сборка для продакшена. Часто через npx vite / npm create vite.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: ff9e2727f833
+    text: Версия Vite.
+  examples/1/title:
+    src: e9db1447d970
+    text: Режим разработки
+  examples/1/explanation:
+    src: 3389343099c8
+    text: Запускает dev-сервер.
+  examples/2/title:
+    src: 180000da4298
+    text: Сборка
+  examples/2/explanation:
+    src: 55a281eac310
+    text: Production-бандл.
+  examples/3/title:
+    src: 91e4c55f438d
+    text: Предпросмотр
+  examples/3/explanation:
+    src: 96233eca389d
+    text: Сервер предпросмотра для сборки.

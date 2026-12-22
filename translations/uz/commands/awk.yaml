@@ -11,3 +11,39 @@ strings:
   description:
     src: a274801b5088
     text: Maydonlarga asoslangan hisobotlar va oʻzgartirishlar uchun kuchli mini-til.
+  flags/0/meaning:
+    src: 6c22303959ed
+    text: Maydon ajratuvchisi.
+  flags/1/meaning:
+    src: a210d3731821
+    text: Dastur fayli.
+  examples/0/title:
+    src: 36f6d47763ee
+    text: Birinchi ustun
+  examples/0/explanation:
+    src: c385cf6a905f
+    text: Probel bilan ajratilgan birinchi maydon.
+  examples/1/title:
+    src: 605cec6de7a7
+    text: CSV ga oʻxshash
+  examples/1/explanation:
+    src: c0c63587b4ff
+    text: Vergul bilan ajratilgan 2-maydon.
+  examples/2/title:
+    src: 8eef72ecbaf9
+    text: Ustunni yigʻish
+  examples/2/explanation:
+    src: c1fb95e5161a
+    text: Sarlavhani oʻtkazib yuboradi (NR>1), 3-ustunni qoʻshib boradi va jami summani END da chiqaradi.
+  examples/3/title:
+    src: d0d5a43fbc38
+    text: Guruh boʻyicha sanash
+  examples/3/explanation:
+    src: 94be9a32bc7d
+    text: Har bir IP dan kelgan soʻrovlarni massivda sanaydi va eng faollarini koʻrsatadi.
+  examples/4/title:
+    src: 3795cbecf74f
+    text: Shart boʻyicha filtrlash
+  examples/4/explanation:
+    src: 85128c2f9ea4
+    text: Holati (9-maydon) 500 yoki undan yuqori boʻlgan soʻrovlarni yoʻli bilan birga roʻyxatlaydi.

@@ -12,3 +12,27 @@ strings:
     src: 8f587ab0b43b
     text: nix-env пайдаланушы профильдеріне пакеттерді қосады/алып тастайды. Заманауи Nix-те `nix profile`
       қолданған жөн; ағымдағы құжаттамада ол негізгі жол емес. Ескі нұсқаулықтарды заманауи CLI-мен араластырмаңыз.
+  flags/0/meaning:
+    src: 083a8ef75f61
+    text: Атрибут бойынша орнату (ескі әдіс).
+  flags/1/meaning:
+    src: 2939ab8fc664
+    text: Пакетті жою.
+  flags/2/meaning:
+    src: b1c24311e730
+    text: Орнатылған пакеттерді сұрау.
+  flags/3/meaning:
+    src: 54639b3d6556
+    text: Жаңарту.
+  examples/0/title:
+    src: 6456d296cdc2
+    text: Атрибут бойынша орнату (ескі әдіс)
+  examples/0/explanation:
+    src: 850a0ddea776
+    text: Ескі профиль жолы — мүмкін болса, `nix profile install` қолданған дұрыс.
+  examples/1/title:
+    src: 4ffa5cfb6a6d
+    text: Орнатылған пакеттерді тізімдеу
+  examples/1/explanation:
+    src: fdd414e2a05b
+    text: Пайдаланушы профиліңіздегі nix пакеттерін тізімдейді.

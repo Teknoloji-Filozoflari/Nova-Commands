@@ -13,3 +13,15 @@ strings:
     text: networksetup şəbəkə məkanlarını, DNS-i və proxy-ləri idarə edir. Linux ip və ya ifconfig ilə
       eyni deyil; macOS-da BSD ifconfig də fərqli modellə mövcuddur. Yazma əməliyyatları admin hüquqları
       tələb edir.
+  examples/0/title:
+    src: b0be3d2dd0f9
+    text: Aparat portları
+  examples/0/explanation:
+    src: 6d0db9d0c8d9
+    text: Aparat portlarını siyahılayır (yalnız oxuma).
+  examples/1/title:
+    src: 956ea668e12f
+    text: Şəbəkə xidmətləri
+  examples/1/explanation:
+    src: 2b2d4e664cf7
+    text: Konfiqurasiya edilmiş şəbəkə xidmətlərini siyahılayır.

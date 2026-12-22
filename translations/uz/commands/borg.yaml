@@ -12,3 +12,27 @@ strings:
     src: 52c053d85139
     text: Borg siqilgan/deduplikatsiyalangan arxivlar yaratadi. `borg create` maʼlumot yozadi; misollar
       info/list’ga qaratilgan.
+  flags/0/meaning:
+    src: bb78b52c003d
+    text: Arxivlar/repo roʻyxati (quyi buyruq).
+  flags/1/meaning:
+    src: a11025473c3f
+    text: Repo/arxiv maʼlumoti (quyi buyruq).
+  flags/2/meaning:
+    src: 6875c7376543
+    text: Yaxlitlikni tekshirish (quyi buyruq).
+  flags/3/meaning:
+    src: ec36f9e116b0
+    text: Arxiv yaratish (quyi buyruq).
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 0d9a42846e23
+    text: Borg versiyasi.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Yordam
+  examples/1/explanation:
+    src: 6915b8368897
+    text: Quyi buyruq yordami.

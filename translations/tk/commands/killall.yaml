@@ -12,3 +12,36 @@ strings:
     src: 2923c6013e05
     text: Berlen atly ähli proseslere signal iberýär. PID gözlemek gerek däl, emma şol atly hemme zada
       täsir edýär.
+  flags/0/meaning:
+    src: 8476796482ea
+    text: Her prosesden öň sora.
+  flags/1/meaning:
+    src: 2235b0461a58
+    text: Iberiljek signal.
+  flags/2/meaning:
+    src: 4b81753c0acb
+    text: Diňe şu ulanyjynyň prosesleri.
+  examples/0/title:
+    src: 5eb661f9a062
+    text: Ady boýunça ýap
+  examples/0/explanation:
+    src: 3a77e7c83f77
+    text: Ähli firefox proseslerine tamamlama signalyny iberýär.
+  examples/1/title:
+    src: 9e06811f683d
+    text: Ilki sora
+  examples/1/explanation:
+    src: f8b2ecafcf70
+    text: Her python3 prosesinden öň soraýar.
+  examples/2/title:
+    src: 4514469086cc
+    text: Mejbury öldür
+  examples/2/explanation:
+    src: e7486ed55031
+    text: Jogap bermeýän prosesi mejbury öldürýär; ýatda saklanmadyk maglumatlar ýitýär.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 7f27c2ab68cc
+    text: Prosesleri ady boýunça saklaýar.

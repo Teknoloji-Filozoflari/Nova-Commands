@@ -11,3 +11,24 @@ strings:
   description:
     src: afb64b89a6bd
     text: Файл мазмұнын стандартты шығысқа жазады.
+  flags/0/meaning:
+    src: 7d47390b9d47
+    text: Шығыс жолдарын нөмірлеу.
+  examples/0/title:
+    src: 105a3a0a385b
+    text: Файлды көрсету
+  examples/0/explanation:
+    src: 3727224ecffd
+    text: os-release мазмұнын шығарады.
+  examples/1/title:
+    src: 60916741e38c
+    text: Жол нөмірлерімен көрсету
+  examples/1/explanation:
+    src: 8ec7ddcf331a
+    text: Әр жолдың алдына нөмір қосады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: a8a835d651f8
+    text: Файл мазмұнын шығарады.

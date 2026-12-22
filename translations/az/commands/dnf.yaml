@@ -11,3 +11,24 @@ strings:
   description:
     src: 7fb82dcefaaa
     text: Fedora/RHEL ailələri üçün paket meneceri; quraşdırır, yeniləyir və repozitoriyaları sorğulayır.
+  flags/0/meaning:
+    src: 00318ea80928
+    text: Quraşdır (alt əmr).
+  flags/1/meaning:
+    src: 3ac3dff45d19
+    text: Yüksəlt (alt əmr).
+  flags/2/meaning:
+    src: a41838cafb1f
+    text: Axtar (alt əmr).
+  examples/0/title:
+    src: 2ca2b1544145
+    text: Quraşdır
+  examples/0/explanation:
+    src: e171a24a734a
+    text: curl-u quraşdırır.
+  examples/1/title:
+    src: c2e82b4a469a
+    text: Yüksəlt
+  examples/1/explanation:
+    src: 75a3ed508f0e
+    text: Sistem paketlərini yüksəldir.

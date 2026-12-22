@@ -12,3 +12,24 @@ strings:
     src: d86150064f5b
     text: Tarix/vaxt çıxışını formatlayır; təyin etmək root tələb edir. macOS/BSD date GNU date-dən fərqlənir
       (məs. -d yoxdur; -v / -r istifadə edin).
+  flags/0/meaning:
+    src: b39300560fb5
+    text: Koordinasiya edilmiş universal vaxtı çap et.
+  examples/0/title:
+    src: ef3579c073b2
+    text: ISO-ya bənzər
+  examples/0/explanation:
+    src: a6a1422126a3
+    text: Saniyələrlə ISO-8601 çıxışı (GNU).
+  examples/1/title:
+    src: 8dc9b5e3a673
+    text: Fayl adı üçün tarix
+  examples/1/explanation:
+    src: 4520a128ea76
+    text: Ehtiyat nüsxələri adlandırmaq üçün qısa, çeşidlənə bilən tarix yaradır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: c7f676fa15c3
+    text: Tarixi və vaxtı verilmiş formatda çap edir.

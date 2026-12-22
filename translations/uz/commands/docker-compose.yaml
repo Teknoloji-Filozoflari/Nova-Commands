@@ -12,3 +12,30 @@ strings:
     src: ea4f9e377e4d
     text: compose.yaml’dan xizmatlar stekini boshqaradi. Mustaqil binar fayl yoki `docker compose` plagini
       boʻlishi mumkin — distributivga qarab farq qiladi.
+  flags/0/meaning:
+    src: e499fa044afa
+    text: Xizmatlarni yaratish/ishga tushirish.
+  flags/1/meaning:
+    src: 912a953d4766
+    text: Xizmatlarni toʻxtatish/oʻchirish.
+  flags/2/meaning:
+    src: 90851cdd0ccf
+    text: Konteynerlar roʻyxati.
+  examples/0/title:
+    src: 9aaaed41d032
+    text: Ishga tushirish
+  examples/0/explanation:
+    src: 2850cc91eb85
+    text: Plagin sintaksisi; joriy katalogda compose.yaml boʻlishi kerak.
+  examples/1/title:
+    src: 726ab87adeef
+    text: Holat
+  examples/1/explanation:
+    src: e8935669b7b9
+    text: Loyiha konteynerlari.
+  examples/2/title:
+    src: 4a599dad4a06
+    text: Toʻxtatib oʻchirish
+  examples/2/explanation:
+    src: 2ec0733bdaf1
+    text: Konteynerlarni toʻxtatadi; tom (volume) siyosatiga eʼtibor bering.

@@ -13,3 +13,18 @@ strings:
     text: Get-ChildItem файлдар/қалталарды тізімдейді; dir/ls — PowerShell бүркеншік аттары. CMD dir және
       Linux ls — бөлек жазбалар, жалаушалары 1:1 сәйкес келмейді. Жасырын/жүйелік элементтер үшін -Force
       қолданыңыз.
+  flags/0/meaning:
+    src: d19b5080727c
+    text: Ішкі элементтерге рекурсивті кіру.
+  flags/1/meaning:
+    src: 741ff241aca9
+    text: Жасырын элементтерді қосу.
+  flags/2/meaning:
+    src: 606e8793a7f1
+    text: Провайдер сүзгісі.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Тізім
+  examples/0/explanation:
+    src: 30a96ea19aa3
+    text: Жол астындағы сәйкес exe файлдарын тізімдейді.

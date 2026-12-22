@@ -13,3 +13,24 @@ strings:
     text: OpenBSD pkg_add resmi paketleri gurnaýar. FreeBSD pkg ýa-da NetBSD pkgin bilen birmeňzeş däl.
       Sorag pkg_info, aýyrmak pkg_delete arkaly — aýry gurallar; bu ýazgy gurnamaga gönükdirilen. Diňe
       okaýan mysallary ileri tutuň.
+  flags/0/meaning:
+    src: c750d0934794
+    text: Synag işletmesi / görkezmek.
+  flags/1/meaning:
+    src: '274967598825'
+    text: Jikme-jik çykyş.
+  flags/2/meaning:
+    src: 345c1cfae80e
+    text: Täzelemek.
+  examples/0/title:
+    src: be9c5fdf341f
+    text: Paket maglumaty (pkg_info)
+  examples/0/explanation:
+    src: 359a22b9396d
+    text: nginx bilen gabat gelýän paket atlaryny soraýar (gurnamaýar).
+  examples/1/title:
+    src: 0f0a74bd736f
+    text: Synag gurnamasy
+  examples/1/explanation:
+    src: 9414fa2e28bc
+    text: Hiç zat ýazmazdan näme ediljekdigini görkezýär (gurşawa bagly).

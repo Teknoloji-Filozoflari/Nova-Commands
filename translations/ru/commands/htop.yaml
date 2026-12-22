@@ -12,3 +12,21 @@ strings:
     src: f9797c6cf107
     text: Более дружелюбный TUI, чем классический top; может завершать процессы и менять их приоритет
       (renice).
+  examples/0/title:
+    src: abc93e29da78
+    text: Открыть
+  examples/0/output_note:
+    src: b57a785d855e
+    text: Открывает цветную живую полноэкранную таблицу; F10 или q — выход.
+  examples/0/explanation:
+    src: b52a61706bf0
+    text: Интерактивный список процессов.
+  examples/1/title:
+    src: ba24c9609972
+    text: Процессы только одного пользователя
+  examples/1/output_note:
+    src: 0481e0a7d5dc
+    text: Открывает живую полноэкранную таблицу; нажмите q для выхода.
+  examples/1/explanation:
+    src: 2693ab74c79e
+    text: Сужает список до одного пользователя; F9 может завершить выбранный процесс.

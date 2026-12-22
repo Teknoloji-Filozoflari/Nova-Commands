@@ -12,3 +12,27 @@ strings:
     src: d3f40102ed72
     text: wtmp (yoki uning ekvivalenti) dan oʻtgan kirishlarni roʻyxatlaydi. Muvaffaqiyatsiz urinishlar
       alohida lastb bilan koʻriladi.
+  flags/0/meaning:
+    src: d45ab8e62acd
+    text: Qancha qator.
+  flags/1/meaning:
+    src: af54b3293f10
+    text: Xost nomini oxirgi ustunda koʻrsatish.
+  flags/2/meaning:
+    src: 5b4f7c5efe84
+    text: IP ni raqamli shaklda koʻrsatish.
+  flags/3/meaning:
+    src: 0fbf39d7b23c
+    text: Toʻliq kirish/chiqish vaqt belgilari.
+  examples/0/title:
+    src: fa2a734208ce
+    text: Oxirgi 20 ta
+  examples/0/explanation:
+    src: fb3b923a497f
+    text: Oxirgi 20 ta kirish yozuvi.
+  examples/1/title:
+    src: 44248b3c8c17
+    text: Foydalanuvchi
+  examples/1/explanation:
+    src: 8011a957541e
+    text: alice uchun kirishlar tarixi.

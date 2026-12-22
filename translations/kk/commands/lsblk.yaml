@@ -12,3 +12,24 @@ strings:
     src: 7ceb99ac0a27
     text: Блоктық құрылғыларды ағаш түрінде тізімдейді, -f арқылы тіркеу нүктелері мен файлдық жүйе түрлерін
       қоса.
+  flags/0/meaning:
+    src: d0a1e5ffb747
+    text: Файлдық жүйе ақпаратын қосу.
+  flags/1/meaning:
+    src: 861db9f357fd
+    text: Шығыс бағандарының тізімі (NAME,SIZE,TYPE,MOUNTPOINTS,…).
+  flags/2/meaning:
+    src: ad6c28c852ac
+    text: JSON шығысы.
+  examples/0/title:
+    src: 08efd260092f
+    text: Ағаш
+  examples/0/explanation:
+    src: 1ab287d15c31
+    text: Құрылғылар + файлдық жүйелер; кез келген format/mkfs алдындағы бірінші қадам.
+  examples/1/title:
+    src: b6ce842fe33f
+    text: JSON
+  examples/1/explanation:
+    src: ce56514be8ac
+    text: Скриптке ыңғайлы JSON қорытындысы.

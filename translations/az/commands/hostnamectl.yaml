@@ -11,3 +11,15 @@ strings:
   description:
     src: dd3e801c9888
     text: systemd-hostnamed vasitəsilə daimi hostname və şassi məlumatı.
+  examples/0/title:
+    src: 5b112848e263
+    text: Göstər
+  examples/0/explanation:
+    src: 2dd7a10e1d59
+    text: Host adı və OS xülasəsi.
+  examples/1/title:
+    src: 7a274fdb57a9
+    text: Adı təyin et
+  examples/1/explanation:
+    src: 95d5c27e4406
+    text: Daimi host adını təyin edir.

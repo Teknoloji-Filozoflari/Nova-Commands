@@ -12,3 +12,30 @@ strings:
     src: 9d548e0e860a
     text: Мәтін файлдарының немесе stdin жолдарын сұрыптайды; бірегей, сандық және кілт бойынша реттеуді
       қолдайды.
+  flags/0/meaning:
+    src: 35d8b4d885bb
+    text: Жолдың сандық мәні бойынша салыстыру.
+  flags/1/meaning:
+    src: de758bb3cee7
+    text: Нәтижені кері ретке келтіру.
+  flags/2/meaning:
+    src: 155866db892f
+    text: Бірегей жолдар.
+  examples/0/title:
+    src: b34fd1e97bfc
+    text: Сандық сұрыптау
+  examples/0/explanation:
+    src: 357b062be2d1
+    text: Сандық мән бойынша сұрыптайды.
+  examples/1/title:
+    src: 0a24ea1af634
+    text: Алдымен ең үлкен файлдар
+  examples/1/explanation:
+    src: 9494d1e9077c
+    text: Адамға оқылатын өлшемдерді (-h) үлкеннен кішіге қарай (-r) сұрыптайды.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: b5728e2dfa3b
+    text: Жолдарды әліпби бойынша сұрыптайды.

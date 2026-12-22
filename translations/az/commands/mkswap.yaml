@@ -12,3 +12,15 @@ strings:
     src: ca213907de95
     text: Faylı və ya bölməni swap kimi formatlayır. Bölmədə istifadə etmək onun məlumatlarını silir;
       adətən swap faylı kifayətdir.
+  examples/0/title:
+    src: 2eed05a3bda6
+    text: Swap faylı yaratmaq
+  examples/0/explanation:
+    src: c02a8d58324c
+    text: 2 GB-lıq swap faylı hazırlayır.
+  examples/1/title:
+    src: 47b8660708d5
+    text: Onu aktivləşdirmək
+  examples/1/explanation:
+    src: 5a490fb7c26b
+    text: Hazırlanmış swap faylından istifadəyə başlayır.

@@ -11,3 +11,15 @@ strings:
   description:
     src: 1e45e6480535
     text: Ctrl+Z арқылы кідіртілген тапсырманы фонда жалғастырып, терминалды басқа жұмысқа босатады.
+  examples/0/title:
+    src: 7ef9af2d130e
+    text: Фонда жалғастыру
+  examples/0/explanation:
+    src: 9604d844c846
+    text: Ең соңғы тоқтатылған тапсырманы фонда жалғастырады.
+  examples/1/title:
+    src: 61beab2f2fef
+    text: Нақты тапсырма
+  examples/1/explanation:
+    src: d3b564d6fc92
+    text: 1-тапсырманы фонда жалғастырады.

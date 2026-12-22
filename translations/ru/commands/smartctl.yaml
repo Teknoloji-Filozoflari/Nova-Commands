@@ -12,3 +12,30 @@ strings:
     src: 5a50d6307a40
     text: Считывает собственные записи диска о его состоянии; переназначенные секторы или ошибки могут
       указывать, что диск начинает выходить из строя.
+  flags/0/meaning:
+    src: c173181e3756
+    text: Общий результат проверки состояния.
+  flags/1/meaning:
+    src: 1595cd35717e
+    text: Вся информация.
+  flags/2/meaning:
+    src: 0a357aef505f
+    text: Запустить тест (short/long).
+  examples/0/title:
+    src: 6360f1655ada
+    text: Состояние диска
+  examples/0/explanation:
+    src: 9fa986c5ed72
+    text: Выводит общий результат проверки состояния диска.
+  examples/1/title:
+    src: 9c82d0b12ee3
+    text: Все подробности
+  examples/1/explanation:
+    src: ba02fde1442c
+    text: Показывает модель, температуру, счётчики ошибок и износ.
+  examples/2/title:
+    src: b265d9032747
+    text: Короткий тест
+  examples/2/explanation:
+    src: 7e1516183b40
+    text: Запускает в фоне тест на несколько минут.

@@ -12,3 +12,21 @@ strings:
     src: d9ab61724ade
     text: CLI для развёртывания приложений на Fly.io. Бинарный файл может называться fly или flyctl. Примеров
       с секретами нет.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Версия.
+  examples/1/title:
+    src: 8a09015f3a49
+    text: Статус
+  examples/1/explanation:
+    src: aa3b367e557e
+    text: Статус приложения (нужна авторизация).
+  examples/2/title:
+    src: faf999ca1037
+    text: Приложения
+  examples/2/explanation:
+    src: bd1550a31a14
+    text: Выводит список приложений.

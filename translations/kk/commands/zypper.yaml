@@ -14,3 +14,51 @@ strings:
       Күнделікті орнату/жаңарту үшін соны қолданыңыз; төмен деңгейлі сұраулар үшін rpm пайдалы болып қала
       береді. Tumbleweed-те дистрибутивті жаңарту `dup` арқылы жасалады — оны Leap-тегі `update` жолымен
       шатастырмаңыз.
+  flags/0/meaning:
+    src: ce67d7c08525
+    text: Репозиторий индекстерін жаңарту.
+  flags/1/meaning:
+    src: 18bc5d8bc239
+    text: Пакеттерді орнату (ішкі команда).
+  flags/2/meaning:
+    src: 80f578f4cc1a
+    text: Пакеттерді түзету/жаңарту (Leap).
+  flags/3/meaning:
+    src: 6a1bc4ad25a6
+    text: Дистрибутивті жаңарту (Tumbleweed).
+  flags/4/meaning:
+    src: e075628a0891
+    text: Репозиторийлерден іздеу.
+  flags/5/meaning:
+    src: e532aec02c2f
+    text: Пакеттерді жою.
+  examples/0/title:
+    src: 20bfc60484e1
+    text: Репозиторийлерді жаңарту
+  examples/0/explanation:
+    src: 2fa380e91b56
+    text: Репозиторий метадеректерін жаңартады.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: bc62113ab4e4
+    text: curl пакетін орнатады.
+  examples/2/title:
+    src: 0fc6f492b365
+    text: Leap жаңартуы
+  examples/2/explanation:
+    src: 9f92590ae5cd
+    text: Leap-те пакет жаңартулары (dup емес).
+  examples/3/title:
+    src: 3a59f2a8db62
+    text: Tumbleweed жаңартуы (dup)
+  examples/3/explanation:
+    src: 7836a21ae1c5
+    text: Tumbleweed дистрибутивін жаңарту — абайлап қолданыңыз.
+  examples/4/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/4/explanation:
+    src: 1e164117cc8e
+    text: Репозиторийлерден ripgrep-ті іздейді.

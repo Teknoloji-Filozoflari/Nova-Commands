@@ -12,3 +12,24 @@ strings:
     src: 7ceb99ac0a27
     text: Выводит блочные устройства в виде дерева; с -f — вместе с точками монтирования и типами файловых
       систем.
+  flags/0/meaning:
+    src: d0a1e5ffb747
+    text: Включать сведения о файловой системе.
+  flags/1/meaning:
+    src: 861db9f357fd
+    text: Список выводимых столбцов (NAME,SIZE,TYPE,MOUNTPOINTS,…).
+  flags/2/meaning:
+    src: ad6c28c852ac
+    text: Вывод в JSON.
+  examples/0/title:
+    src: 08efd260092f
+    text: Дерево
+  examples/0/explanation:
+    src: 1ab287d15c31
+    text: Устройства + файловые системы; первый шаг перед любым форматированием/mkfs.
+  examples/1/title:
+    src: b6ce842fe33f
+    text: JSON
+  examples/1/explanation:
+    src: ce56514be8ac
+    text: Сводка в JSON, удобная для скриптов.

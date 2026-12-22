@@ -12,3 +12,24 @@ strings:
     src: 9b05c4577c0a
     text: Əmri müəyyən müddətdən sonra dayandırır (defolt TERM). Donan şəbəkə/diaqnostika əmrləri üçün
       faydalı məhdudiyyətdir.
+  flags/0/meaning:
+    src: dfc0d87d2da3
+    text: Müddətdən sonra KILL də göndər.
+  flags/1/meaning:
+    src: b61081e7b944
+    text: Vaxt bitdikdə göndəriləcək siqnal.
+  flags/2/meaning:
+    src: 0adff6a7e4c1
+    text: Siqnalları stderr-ə diaqnoz et.
+  examples/0/title:
+    src: 78724f4a8027
+    text: 10 saniyəlik ping
+  examples/0/explanation:
+    src: a4fb31908971
+    text: ping-i 10 saniyədən sonra dayandırır.
+  examples/1/title:
+    src: bb6ccb96d0d7
+    text: KILL ardınca
+  examples/1/explanation:
+    src: 0a9ef068f8e0
+    text: 30 saniyədə TERM, sonra 5 saniyə sonra KILL.

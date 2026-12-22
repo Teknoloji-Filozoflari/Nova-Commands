@@ -11,3 +11,30 @@ strings:
   description:
     src: 98d2aa6c819c
     text: Yuklanish vaqtlari, kritik zanjir va unit-fayl muammolarini tekshiradi.
+  flags/0/meaning:
+    src: 353407006cbe
+    text: Har bir unitʼning yuklanish vaqti.
+  flags/1/meaning:
+    src: 81156a1ac6d3
+    text: Kritik zanjir.
+  flags/2/meaning:
+    src: 37b7f9bd3974
+    text: Unit faylini tekshirish.
+  examples/0/title:
+    src: b4fdbcdbf0f9
+    text: Yuklanish vaqti
+  examples/0/explanation:
+    src: ca68e7bf86da
+    text: Umumiy firmware/kernel/userspace vaqtlari.
+  examples/1/title:
+    src: 215e68e9ae7f
+    text: Blame (sekin unitʼlar)
+  examples/1/explanation:
+    src: 413cefb812df
+    text: Yuklanishdagi eng sekin unitʼlar.
+  examples/2/title:
+    src: 80ff4533d75b
+    text: Kritik zanjir
+  examples/2/explanation:
+    src: b50bdf8fb12a
+    text: Yuklanishni kechiktirayotgan bogʻliqliklar zanjiri.

@@ -12,3 +12,27 @@ strings:
     src: ffd48e7b31c6
     text: Audio/wideo öwürmek we barlamak. Oýun/media akymlarynda giňden ýaýrandyr; pygame ýaly kitaphanalar
       CLI däl — runtime/pip arkaly gurnaň.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 94aaae123543
+    text: Wersiýa/ýygnama konfigurasiýasy.
+  examples/1/title:
+    src: ee5753729173
+    text: Kömek
+  examples/1/explanation:
+    src: 487b731d5d19
+    text: Gysga kömek.
+  examples/2/title:
+    src: 7c615327ac23
+    text: Öwürmek
+  examples/2/explanation:
+    src: e2b9d1675492
+    text: Täzeden kodlaýar.
+  examples/3/title:
+    src: e47c3f1adbb6
+    text: Sesi çykarmak
+  examples/3/explanation:
+    src: 9575b79cd897
+    text: Ses akymyny aýyrýar (demux).

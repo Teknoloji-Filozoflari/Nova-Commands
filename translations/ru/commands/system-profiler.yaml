@@ -12,3 +12,9 @@ strings:
     src: 2328715cd890
     text: system_profiler — CLI-аналог приложения «Информация о системе». Фильтрация по типам данных (SPHardwareDataType
       и т. д.). Не псевдоним lshw/lscpu.
+  examples/0/title:
+    src: 413ffbbe2d7c
+    text: Обзор оборудования
+  examples/0/explanation:
+    src: 0e4d1393e652
+    text: Выводит обзор модели, чипа и памяти.

@@ -12,3 +12,18 @@ strings:
     src: df254f5e4e78
     text: Simvolik havolada saqlangan manzilni koʻrsatadi; -f zanjirdagi barcha havolalarni kuzatib, toʻliq
       yoʻlni beradi.
+  flags/0/meaning:
+    src: 1cf61fa1d6c1
+    text: Har bir havolani kuzatib, toʻliq yoʻlni berish.
+  examples/0/title:
+    src: 2a85bdc4a411
+    text: Nishonni koʻrsatish
+  examples/0/explanation:
+    src: 47aeb62b57f0
+    text: Havolaning bevosita nishonini chiqaradi.
+  examples/1/title:
+    src: 3cf63901674d
+    text: Toʻliq aniqlash
+  examples/1/explanation:
+    src: 951a0169a212
+    text: Zanjirdagi oxirgi haqiqiy faylni beradi.

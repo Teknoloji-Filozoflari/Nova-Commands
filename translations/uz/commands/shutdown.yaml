@@ -12,3 +12,36 @@ strings:
     src: 66e9caf99cd9
     text: Mashinani hozir yoki jadval boʻyicha oʻchiradi va tizimga kirgan foydalanuvchilarni ogohlantiradi.
       Rejalashtirilgan oʻchirishni -c bilan bekor qiling.
+  flags/0/meaning:
+    src: 2af01200d525
+    text: Quvvatni oʻchirish.
+  flags/1/meaning:
+    src: d0ad694abc5e
+    text: Qayta yuklash.
+  flags/2/meaning:
+    src: e794f07abe02
+    text: Rejalashtirilgan oʻchirishni bekor qilish.
+  examples/0/title:
+    src: 95b36559b738
+    text: Hozir oʻchirish
+  examples/0/explanation:
+    src: a228f0e8d539
+    text: Darhol oʻchiradi.
+  examples/1/title:
+    src: 01f96f63018b
+    text: 10 daqiqadan keyin qayta yuklash
+  examples/1/explanation:
+    src: 2145d641975a
+    text: 10 daqiqadan keyin qayta yuklaydi va foydalanuvchilarni ogohlantiradi.
+  examples/2/title:
+    src: 8ce8c7f78363
+    text: Bekor qilish
+  examples/2/explanation:
+    src: 6bc5a126f6bf
+    text: Rejalashtirilgan oʻchirishni bekor qiladi.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/3/explanation:
+    src: 3ebbe1b23235
+    text: Windows ni oʻchiradi.

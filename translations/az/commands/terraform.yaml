@@ -13,3 +13,21 @@ strings:
     text: İnfrastrukturu deklarativ kod kimi idarə edir. `apply`/`destroy` dağıdıcı ola bilər; OpenTofu
       ayrı alətdir (hələ ayrıca qeydi yoxdur). Provayder kimlik məlumatı nümunələrində heç vaxt real sirlər
       olmur.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: b913d6c380e4
+    text: Terraform versiyası.
+  examples/1/title:
+    src: d8170ef4cf79
+    text: Yoxla
+  examples/1/explanation:
+    src: 0ea45b4ecb04
+    text: İş qovluğundakı konfiqurasiyanı yoxlayır (tətbiq etmir).
+  examples/2/title:
+    src: 30ada0d017f7
+    text: Plan
+  examples/2/explanation:
+    src: 061176e5e005
+    text: Dəyişiklik planı (tətbiq etmir). Provayder etimadnamələri tələb olunur.

@@ -13,3 +13,15 @@ strings:
     text: networksetup желі орналасуларын, DNS және проксилерді басқарады. Linux ip немесе ifconfig-пен
       бірдей емес; BSD ifconfig macOS-та да басқа модельмен бар. Жазу әрекеттері әкімші құқығын талап
       етеді.
+  examples/0/title:
+    src: b0be3d2dd0f9
+    text: Аппараттық порттар
+  examples/0/explanation:
+    src: 6d0db9d0c8d9
+    text: Аппараттық порттарды тізімдейді (тек оқу).
+  examples/1/title:
+    src: 956ea668e12f
+    text: Желі қызметтері
+  examples/1/explanation:
+    src: 2b2d4e664cf7
+    text: Бапталған желі қызметтерін тізімдейді.

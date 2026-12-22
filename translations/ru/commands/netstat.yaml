@@ -12,3 +12,27 @@ strings:
     src: 057f1b5b2fd0
     text: netstat.exe выводит статистику соединений. netstat/ss в Linux и Get-NetTCPConnection в PowerShell
       — отдельные записи. -b требует повышенных прав.
+  flags/0/meaning:
+    src: b6d9374850ab
+    text: Числовые адреса/порты, все соединения.
+  flags/1/meaning:
+    src: 1581f2a8fe79
+    text: Исполняемый файл-владелец (нужны права администратора).
+  examples/0/title:
+    src: 8083fcea0f31
+    text: Прослушиваемые порты
+  examples/0/explanation:
+    src: 7da809c64021
+    text: Отбирает сокеты в состоянии LISTENING (CMD).
+  examples/1/title:
+    src: 61dc8acacf03
+    text: Прослушиваемые порты (Linux/macOS)
+  examples/1/explanation:
+    src: ee9713af249b
+    text: Выводит порты, ожидающие соединений. В Linux современный выбор — ss.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 6b4a6d1c4224
+    text: TCP-порты в состоянии прослушивания.

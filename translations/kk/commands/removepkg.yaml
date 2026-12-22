@@ -11,3 +11,15 @@ strings:
   description:
     src: 10d9b336062c
     text: removepkg орнатылған Slackware пакетін жояды. Тәуелділіктерді талдамайды; абайлап қолданыңыз.
+  flags/0/meaning:
+    src: 0f73d69ea3df
+    text: Ескерту режимі.
+  flags/1/meaning:
+    src: 3b8069bac677
+    text: Қорғалған файлдарды сақтау.
+  examples/0/title:
+    src: 5eb67a87e881
+    text: Жою
+  examples/0/explanation:
+    src: 614f33c628bc
+    text: Орнатылған пакетті жояды.

@@ -12,3 +12,32 @@ strings:
     src: 34414c5da326
     text: Fayl mazmunini bir necha marta tasodifiy maʼlumotlar bilan ustidan yozadi. SSD yoki jurnalli
       fayl tizimlarida (ext4, btrfs) toʻliq kafolat bermaydi.
+  flags/0/meaning:
+    src: dcff9484169a
+    text: Ustidan yozgandan keyin faylni oʻchirish.
+  flags/1/meaning:
+    src: edce0d001385
+    text: Ustidan yozish oʻtishlari soni.
+  flags/2/meaning:
+    src: 87f6604cde56
+    text: Oxirida nollar bilan bitta oʻtish qoʻshish.
+  examples/0/title:
+    src: efc93c849a66
+    text: Faylni yoʻq qilish
+  examples/0/explanation:
+    src: cb384610650a
+    text: Tarkibini ustidan yozadi, soʻng faylni oʻchiradi.
+  examples/0/warnings/0:
+    src: 45c0feb40c35
+    text: 'Qaytarib boʻlmaydi: fayl tarkibi butunlay yoʻqoladi. Toʻgʻri faylni tanlaganingizga ishonch
+      hosil qiling.'
+  examples/1/title:
+    src: 38c16c669c95
+    text: Koʻproq oʻtishlar
+  examples/1/explanation:
+    src: dd9d15348044
+    text: Besh marta tasodifiy maʼlumot, soʻng nollar yozadi va oʻchiradi.
+  examples/1/warnings/0:
+    src: 45c0feb40c35
+    text: 'Qaytarib boʻlmaydi: fayl tarkibi butunlay yoʻqoladi. Toʻgʻri faylni tanlaganingizga ishonch
+      hosil qiling.'

@@ -11,3 +11,21 @@ strings:
   description:
     src: d21886b96df9
     text: Устанавливает gem-пакеты Ruby и выводит их список. Для зависимостей проекта предпочтителен bundle.
+  examples/0/title:
+    src: 73e757115fd2
+    text: Список
+  examples/0/explanation:
+    src: 4cc995128254
+    text: Установленные gem-пакеты.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Установка
+  examples/1/explanation:
+    src: 81af878a03a1
+    text: Устанавливает gem.
+  examples/2/title:
+    src: b7cb33243056
+    text: Окружение
+  examples/2/explanation:
+    src: dcc158451500
+    text: Окружение RubyGems.

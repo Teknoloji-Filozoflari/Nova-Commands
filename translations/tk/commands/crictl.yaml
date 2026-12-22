@@ -12,3 +12,15 @@ strings:
     src: e480e11d8ea5
     text: Kubernetes CRI (containerd/CRI-O) üçin pes derejeli diagnostika. Gündelik pod dolandyryşy üçin
       kubectl-i saýlaň.
+  examples/0/title:
+    src: 066ee36f95cc
+    text: Pod-lar
+  examples/0/explanation:
+    src: a0d293ecb951
+    text: CRI pod-laryny sanawlaýar (kubelet/runtime elýeterliligi gerek).
+  examples/1/title:
+    src: df4d656d11f0
+    text: Konteýnerler
+  examples/1/explanation:
+    src: 96e6c5ee4726
+    text: Işleýän CRI konteýnerleri.

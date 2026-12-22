@@ -12,3 +12,24 @@ strings:
     src: 531fe7e4f3f3
     text: Ондық бөлшекті есептеулер жасайды; скрипттерде қолданылады, себебі shell-дегі $(( )) арифметикасы
       тек бүтін сандарды біледі.
+  flags/0/meaning:
+    src: eba5deb3694e
+    text: Математика кітапханасы және ондық дәлдік.
+  examples/0/title:
+    src: 47a82a96e897
+    text: Есептеу
+  examples/0/explanation:
+    src: d4bc08c5f600
+    text: Ондық бөлшек сандарды көбейтеді.
+  examples/1/title:
+    src: fdafd1601ef0
+    text: Бөлу
+  examples/1/explanation:
+    src: 3adde1b8c9fd
+    text: Үтірден кейін екі таңбамен бөледі.
+  examples/2/title:
+    src: 4cdc0bbff463
+    text: Интерактивті
+  examples/2/explanation:
+    src: bfa105ef6762
+    text: Калькуляторды ашады; шығу үшін quit деп теріңіз.

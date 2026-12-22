@@ -12,3 +12,21 @@ strings:
     src: f50a88935322
     text: Выводит содержимое или распаковывает ZIP-архивы; обычно используется вместе с zip при работе
       с архивами.
+  examples/0/title:
+    src: e6e198e0d392
+    text: Распаковать
+  examples/0/explanation:
+    src: c31ae63cdbf6
+    text: Распаковывает в рабочий каталог.
+  examples/1/title:
+    src: 0732a5c5cda0
+    text: Список без распаковки
+  examples/1/explanation:
+    src: 0be190b6facf
+    text: Выводит файлы и их размеры в архиве, ничего не записывая.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 78ef024d6894
+    text: Распаковывает zip в папку.

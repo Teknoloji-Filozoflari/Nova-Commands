@@ -12,3 +12,21 @@ strings:
     src: 48e7d360b174
     text: Kutilayotgan blok yozuvlarini yakunlaydi; dd dan keyin yoki tashuvchini chiqarishdan oldin keng
       qoʻllaniladi.
+  examples/0/title:
+    src: e8b5691c405d
+    text: Hammasini sinxronlash
+  examples/0/output_note:
+    src: 7976d8f0c90c
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. Xotiradagi kutilayotgan yozuvlar diskka yoziladi.'
+  examples/0/explanation:
+    src: c82a42612347
+    text: Oʻzgargan (dirty) sahifalarni diskka yozadi.
+  examples/1/title:
+    src: 1b18d9390618
+    text: USB diskni ajratishdan oldin
+  examples/1/output_note:
+    src: a21cd3640047
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. Buyruq tugagach diskni ajratishingiz mumkin.'
+  examples/1/explanation:
+    src: b4e99dc40d31
+    text: Kutilayotgan yozuvlarni diskka yozadi, soʻng diskni xavfsiz unmount qiladi.

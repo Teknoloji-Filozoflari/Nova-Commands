@@ -11,3 +11,18 @@ strings:
   description:
     src: 8d6a1092885b
     text: Yükləmə/drayver mesajlarını göstərir; bəzi sistemlərdə imtiyaz tələb edə bilər.
+  flags/0/meaning:
+    src: 602be50e52a8
+    text: İnsan üçün oxunaqlı zaman damğaları.
+  examples/0/title:
+    src: c890c166b532
+    text: Son mesajlar
+  examples/0/explanation:
+    src: cad9bfaf4321
+    text: Son kernel mesajları.
+  examples/1/title:
+    src: 73e54eba877e
+    text: Yalnız xətaları göstər
+  examples/1/explanation:
+    src: 61b7e55727eb
+    text: Kernel mesajlarını yalnız xətalara və xəbərdarlıqlara qədər süzür.

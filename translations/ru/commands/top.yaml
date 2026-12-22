@@ -11,3 +11,25 @@ strings:
   description:
     src: 7936f12c97b8
     text: Интерактивно обновляет загрузку CPU/памяти. Для выхода нажмите q.
+  examples/0/title:
+    src: 580d3e86eb4c
+    text: Наблюдение
+  examples/0/output_note:
+    src: 0481e0a7d5dc
+    text: Открывает полноэкранную таблицу в реальном времени; нажмите q для выхода.
+  examples/0/explanation:
+    src: 415b4403a65e
+    text: Открывает просмотр процессов в реальном времени.
+  examples/1/title:
+    src: 718cead5827f
+    text: Разовый снимок
+  examples/1/explanation:
+    src: 48b4b3afbc46
+    text: Выводит один раз вместо живого экрана, чтобы результат можно было сохранить или передать по
+      конвейеру.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 4a2d2866c6ba
+    text: Разовый вид в стиле top; для живого просмотра используйте диспетчер задач.

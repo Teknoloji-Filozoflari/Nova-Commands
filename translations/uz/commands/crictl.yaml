@@ -12,3 +12,15 @@ strings:
     src: e480e11d8ea5
     text: Kubernetes CRI (containerd/CRI-O) uchun quyi darajadagi diagnostika. Kundalik pod boshqaruvi
       uchun kubectl’ni afzal koʻring.
+  examples/0/title:
+    src: 066ee36f95cc
+    text: Podlar
+  examples/0/explanation:
+    src: a0d293ecb951
+    text: CRI podlarini roʻyxatlaydi (kubelet/runtime ga kirish kerak).
+  examples/1/title:
+    src: df4d656d11f0
+    text: Konteynerlar
+  examples/1/explanation:
+    src: 96e6c5ee4726
+    text: Ishlayotgan CRI konteynerlari.

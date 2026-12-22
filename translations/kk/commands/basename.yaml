@@ -12,3 +12,33 @@ strings:
     src: f111b9bd07e9
     text: Жолдың каталог бөлігін алып тастап, файл атауын қалдырады, қаласаңыз суффиксті де жояды. Скрипттерде
       жиі қолданылады.
+  flags/0/meaning:
+    src: de4ef6183853
+    text: Соңындағы жұрнақты алып тастау.
+  flags/1/meaning:
+    src: 85357386f582
+    text: Бірнеше атауды қабылдау.
+  examples/0/title:
+    src: 66ec7ac704ed
+    text: Файл атауын алу
+  examples/0/explanation:
+    src: bf03aeefb288
+    text: Жолдың соңғы бөлігін шығарады.
+  examples/1/title:
+    src: 4248709312ba
+    text: Кеңейтімді алып тастау
+  examples/1/explanation:
+    src: 1681d9359a2d
+    text: Атауды кеңейтімсіз береді.
+  examples/2/title:
+    src: 7aca6a596558
+    text: Скриптте пайдалану
+  examples/2/explanation:
+    src: 4c481b3cef36
+    text: Әр сурет атауын кеңейтімсіз шығарады.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/3/explanation:
+    src: 6f6ac555bb29
+    text: Жолдың соңғы бөлігін береді.

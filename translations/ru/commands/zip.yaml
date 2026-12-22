@@ -11,3 +11,21 @@ strings:
   description:
     src: 018c1c777d27
     text: Создаёт ZIP-архивы, которыми часто обмениваются с Windows.
+  examples/0/title:
+    src: b388cfbc1aac
+    text: Упаковать папку в zip
+  examples/0/explanation:
+    src: 66201f534415
+    text: Упаковывает каталог project в zip.
+  examples/1/title:
+    src: 54fdf61d6c3f
+    text: Добавить файл в архив
+  examples/1/explanation:
+    src: 98c98c5959e8
+    text: Добавляет notes.txt в существующий архив или создаёт его.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 9f1d055882f4
+    text: Сжимает папку в zip.

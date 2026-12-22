@@ -12,3 +12,33 @@ strings:
     src: 6d6224760a8a
     text: 'Kross-platformali UI freymvorki CLI’si: create, run, build, doctor. Dart SDK’ni oʻz ichiga
       oladi/talab qiladi.'
+  examples/0/title:
+    src: 9a0eeddb7312
+    text: Tashxis (doctor)
+  examples/0/explanation:
+    src: 8d81e03237e8
+    text: Muhit diagnostikasi.
+  examples/1/title:
+    src: 8141441d03ec
+    text: Qurilmalar
+  examples/1/explanation:
+    src: 016500e700a0
+    text: Ulangan qurilmalar.
+  examples/2/title:
+    src: 786dd1838f9e
+    text: Yaratish
+  examples/2/explanation:
+    src: e5bb6bc3f5c9
+    text: Yangi loyiha.
+  examples/3/title:
+    src: 3f34ef8e01c0
+    text: Ishga tushirish
+  examples/3/explanation:
+    src: 07e84f347feb
+    text: Debug rejimida ishga tushirish.
+  examples/4/title:
+    src: e8a367b3fb50
+    text: APK yigʻish
+  examples/4/explanation:
+    src: fbd9a5820367
+    text: Android APK ni yigʻadi.

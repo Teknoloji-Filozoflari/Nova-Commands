@@ -11,3 +11,33 @@ strings:
   description:
     src: 1ce3feece1d4
     text: Локальные VM/окружения через Vagrantfile. Провайдер (VirtualBox/libvirt) нужен отдельно.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Версия.
+  examples/1/title:
+    src: 8a09015f3a49
+    text: Статус
+  examples/1/explanation:
+    src: d4093e8f0528
+    text: Статус VM.
+  examples/2/title:
+    src: 4a251ddc1b88
+    text: Запуск (up)
+  examples/2/explanation:
+    src: 6efc6952bbb4
+    text: Запускает VM.
+  examples/3/title:
+    src: e1ff22c371ef
+    text: Вход по SSH
+  examples/3/explanation:
+    src: 86b0302e1fcf
+    text: Подключение к VM по SSH.
+  examples/4/title:
+    src: 72e7b923c6db
+    text: Остановка (halt)
+  examples/4/explanation:
+    src: 5d13cda5a7fc
+    text: Останавливает VM.

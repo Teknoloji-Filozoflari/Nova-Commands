@@ -13,3 +13,21 @@ strings:
     text: ifconfig BSD userland muhitida interfeys manzillarini koʻrsatadi/oʻrnatadi. Linuxda zamonaviy
       muqobili ip alohida yozuv; Windows ipconfig / PowerShell Get-NetIPConfiguration ham alohida. Yozish
       amallari (up/down/add address) xavfli boʻlishi mumkin — misollar faqat oʻqish uchun.
+  flags/0/meaning:
+    src: 32895ec2d02b
+    text: Barcha interfeyslar.
+  flags/1/meaning:
+    src: 94b6ec77dbe4
+    text: Faqat nomlar roʻyxati.
+  examples/0/title:
+    src: 7e2dc7a0abd8
+    text: Barcha interfeyslar
+  examples/0/explanation:
+    src: dfebcde0161c
+    text: Barcha interfeyslar konfiguratsiyasini chiqaradi.
+  examples/1/title:
+    src: 1057918b3758
+    text: Nomlar roʻyxati
+  examples/1/explanation:
+    src: f09a5eeb2707
+    text: Interfeys nomlarini roʻyxatlaydi.

@@ -11,3 +11,24 @@ strings:
   description:
     src: 9354ae380ff5
     text: Bola jarayonlarga koʻrinadigan muhit oʻzgaruvchilarini belgilaydi.
+  examples/0/title:
+    src: 5863bfdbaabe
+    text: PATH ni kengaytirish
+  examples/0/output_note:
+    src: d52a7c25b8f9
+    text: 'Natija chiqmaydi: muvaffaqiyatli boʻlsa, jim turadi. Faqat shu terminal seansiga taalluqli.'
+  examples/0/explanation:
+    src: 6b7cb73e93cb
+    text: Foydalanuvchi bin katalogini PATH boshiga qoʻshadi.
+  examples/1/title:
+    src: 4585af7ef869
+    text: Eksport qilingan oʻzgaruvchilar roʻyxati
+  examples/1/explanation:
+    src: 9a4caf43e6b8
+    text: Bola jarayonlarga uzatiladigan oʻzgaruvchilarni bash sintaksisida koʻrsatadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/2/explanation:
+    src: 581bb84af0ff
+    text: Shu seans uchun muhit oʻzgaruvchisini oʻrnatadi.

@@ -12,3 +12,36 @@ strings:
     src: 66e9caf99cd9
     text: Maşyny häzir ýa-da meýilnama boýunça öçürýär we ulgama giren ulanyjylary duýduryp habar berýär.
       Meýilleşdirilen öçürmäni -c bilen ýatyryň.
+  flags/0/meaning:
+    src: 2af01200d525
+    text: Kompýuteri öçür.
+  flags/1/meaning:
+    src: d0ad694abc5e
+    text: Täzeden ýükle.
+  flags/2/meaning:
+    src: e794f07abe02
+    text: Meýilleşdirilen öçürmäni ýatyr.
+  examples/0/title:
+    src: 95b36559b738
+    text: Häzir öçür
+  examples/0/explanation:
+    src: a228f0e8d539
+    text: Derrew öçürýär.
+  examples/1/title:
+    src: 01f96f63018b
+    text: 10 minutdan täzeden ýükle
+  examples/1/explanation:
+    src: 2145d641975a
+    text: 10 minutdan täzeden ýükleýär we ulanyjylary duýdurýar.
+  examples/2/title:
+    src: 8ce8c7f78363
+    text: Ýatyr
+  examples/2/explanation:
+    src: 6bc5a126f6bf
+    text: Meýilleşdirilen öçürmäni ýatyrýar.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 3ebbe1b23235
+    text: Windows-y öçürýär.

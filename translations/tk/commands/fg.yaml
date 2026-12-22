@@ -11,3 +11,15 @@ strings:
   description:
     src: 6ff91c31f017
     text: Ctrl+Z bilen togtadylan ýa-da & bilen başladylan işi terminalyň öňüne gaýtaryp getirýär.
+  examples/0/title:
+    src: 2bbfdacdcb0c
+    text: Soňky işi dowam etdirmek
+  examples/0/explanation:
+    src: 267a68a4a962
+    text: Iň soňky togtadylan işi dowam etdirýär.
+  examples/1/title:
+    src: 61beab2f2fef
+    text: Belli bir iş
+  examples/1/explanation:
+    src: c61c36547af0
+    text: jobs sanawyndaky 2-nji işi öň plana getirýär.

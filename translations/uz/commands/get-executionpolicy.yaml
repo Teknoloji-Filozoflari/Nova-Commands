@@ -14,3 +14,12 @@ strings:
       uni oʻzgartiradi va administrator huquqini talab qilishi / Group Policy tomonidan bekor qilinishi
       mumkin — bu yozuv oʻqishga qaratilgan. PowerShell 7+ va Windows PowerShell 5.1 doiralari farq qilishi
       mumkin (CurrentUser va MachinePolicy).
+  flags/0/meaning:
+    src: da120adfdd9f
+    text: Barcha qamrovlarni (scope) roʻyxatlash.
+  examples/0/title:
+    src: cdfaedbea533
+    text: Siyosatlar roʻyxati
+  examples/0/explanation:
+    src: 73b56e2e609c
+    text: ExecutionPolicy qiymatlarini qamrov boʻyicha koʻrsatadi.

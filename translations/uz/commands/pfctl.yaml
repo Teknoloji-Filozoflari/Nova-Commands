@@ -13,3 +13,24 @@ strings:
     text: pfctl BSD Packet Filter qoidalarini yuklaydi/soʻraydi. Linux iptables/nft/ufw bilan ekvivalent
       **emas**. -s rules faqat oʻqish uchun; -f/-d yozish/oʻchirib qoʻyish xavfli — misollardan chiqarib
       tashlangan.
+  flags/0/meaning:
+    src: 484ced2cf644
+    text: Holatni koʻrsatish (qoidalar/maʼlumot/…).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Batafsil.
+  flags/2/meaning:
+    src: e23b9007b464
+    text: Sintaksisni tekshirish / sinov.
+  examples/0/title:
+    src: 1533826857ae
+    text: Qoidalarni koʻrsatish
+  examples/0/explanation:
+    src: 96b3bcc065c6
+    text: Yuklangan PF qoidalarining boshini chiqaradi (faqat oʻqish).
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Maʼlumot
+  examples/1/explanation:
+    src: b4d541eac7e8
+    text: PF holati xulosasini koʻrsatadi.

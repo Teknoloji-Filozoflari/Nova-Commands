@@ -12,3 +12,21 @@ strings:
     src: d84d58043470
     text: Gözegçilik üçin buýrugy belli aralykda gaýtadan işledýär. Täsir edýän buýruklar bilen seresap
       boluň.
+  flags/0/meaning:
+    src: cc9edc6f3e11
+    text: Aralyk, sekuntlarda.
+  flags/1/meaning:
+    src: b869a4bb3efa
+    text: Tapawutlary yşyklandyr.
+  examples/0/title:
+    src: bfa6fb881430
+    text: Disk
+  examples/0/explanation:
+    src: 177166a2a03a
+    text: df-i her 2 s-da täzeleýär.
+  examples/1/title:
+    src: 066ee36f95cc
+    text: Pod-lar
+  examples/1/explanation:
+    src: 623c8b74202a
+    text: Diňlenýän portlaryň pursatlyk görnüşi.

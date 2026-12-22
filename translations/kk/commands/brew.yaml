@@ -13,3 +13,39 @@ strings:
     text: Homebrew (brew) — macOS (және Linuxbrew) үшін пайдаланушы кеңістігіндегі пакет менеджері. MacPorts
       port — бөлек жазба. Formula мен cask айырмашылығына назар аударыңыз; softwareupdate арқылы ОЖ жаңартуларымен
       шатастырмаңыз. Arch хосттарында жүйелік пакет менеджері ретінде pacman-ды таңдаңыз.
+  flags/0/meaning:
+    src: a3d92ce9976c
+    text: Formula/cask орнату.
+  flags/1/meaning:
+    src: 7f250c0f3103
+    text: Жою.
+  flags/2/meaning:
+    src: 91b4cf314557
+    text: brew және formula индекстерін жаңарту.
+  flags/3/meaning:
+    src: 96694bfb3014
+    text: Орнатылған formula-ларды жаңарту.
+  flags/4/meaning:
+    src: 641a32e59674
+    text: Іздеу.
+  flags/5/meaning:
+    src: 4aeedf1e1234
+    text: Пакет ақпараты.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/0/explanation:
+    src: 812c80fdf958
+    text: ripgrep үшін formula/cask-тардан іздейді.
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Ақпарат
+  examples/1/explanation:
+    src: 5fb5cfee6182
+    text: git formula мәліметтерін көрсетеді.
+  examples/2/title:
+    src: 953c3451768b
+    text: Индекстерді жаңарту
+  examples/2/explanation:
+    src: 810a4dff8a99
+    text: Homebrew мен formula анықтамаларын жаңартады (пакеттерді жаңартпайды).

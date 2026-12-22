@@ -11,3 +11,24 @@ strings:
   description:
     src: afb64b89a6bd
     text: Fayl tarkibini standart chiqishga yozadi.
+  flags/0/meaning:
+    src: 7d47390b9d47
+    text: Chiqish qatorlarini raqamlash.
+  examples/0/title:
+    src: 105a3a0a385b
+    text: Faylni koʻrsatish
+  examples/0/explanation:
+    src: 3727224ecffd
+    text: os-release ni chiqaradi.
+  examples/1/title:
+    src: 60916741e38c
+    text: Qator raqamlari bilan koʻrsatish
+  examples/1/explanation:
+    src: 8ec7ddcf331a
+    text: Har bir qator oldiga raqam qoʻshadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/2/explanation:
+    src: a8a835d651f8
+    text: Fayl mazmunini chiqaradi.

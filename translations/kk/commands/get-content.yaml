@@ -12,3 +12,18 @@ strings:
     src: 2e6c0cac6d22
     text: Get-Content мазмұнды жол бойынша немесе шикі күйде оқиды (cat/type бүркеншік аттары). Linux
       cat және CMD type — бөлек жазбалар. Үлкен файлдар үшін -TotalCount / -Tail таңдаңыз.
+  flags/0/meaning:
+    src: 68d04dd6916e
+    text: Алғашқы N жол.
+  flags/1/meaning:
+    src: 0c7e3f8f9e56
+    text: Соңғы N жол.
+  flags/2/meaning:
+    src: dded69ba4b7e
+    text: Бір тұтас жол (string) ретінде оқу.
+  examples/0/title:
+    src: b0a2988052fe
+    text: Соңғы жолдар
+  examples/0/explanation:
+    src: 7c65adddac42
+    text: Файлдың соңғы 50 жолын шығарады.

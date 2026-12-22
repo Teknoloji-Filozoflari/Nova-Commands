@@ -11,3 +11,30 @@ strings:
   description:
     src: 9268ae0da93f
     text: Köne Windows-1254 ýa-da ISO-8859-9 faýllaryny (meselem, türkçe tekst) UTF-8-e öwürmek üçin ulanylýar.
+  flags/0/meaning:
+    src: 437f4efce494
+    text: Çeşme kodlamasy.
+  flags/1/meaning:
+    src: c6381b822d9b
+    text: Maksat kodlamasy.
+  flags/2/meaning:
+    src: 4f035052f74a
+    text: Goldanýan kodlamalary sanawla.
+  examples/0/title:
+    src: e1d6ae883b56
+    text: UTF-8-e öwür
+  examples/0/explanation:
+    src: 1bbe4a478341
+    text: Bozulan türk harplaryny düzedýär.
+  examples/1/title:
+    src: 0dd50caec39a
+    text: Kodlamalary sanawla
+  examples/1/explanation:
+    src: 035c8647a0c6
+    text: ISO-8859 maşgalasyny sanawlaýar.
+  examples/2/title:
+    src: 5a6ac0424437
+    text: Transliterasiýa
+  examples/2/explanation:
+    src: e11d301e9162
+    text: ASCII däl harplary ASCII-de takmynan aňladýar.

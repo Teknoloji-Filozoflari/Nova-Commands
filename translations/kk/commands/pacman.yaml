@@ -11,3 +11,42 @@ strings:
   description:
     src: 1d1267bfc8a8
     text: pacman арқылы орнату, жаңарту, жою және сұрау. Arch — Nova-ның басым хост мақсаты.
+  flags/0/meaning:
+    src: be189f35e7da
+    text: Репозиторийлерден синхрондау/орнату.
+  flags/1/meaning:
+    src: 00c8e2fab128
+    text: Дерекқорды жаңарту және жүйені жаңарту.
+  flags/2/meaning:
+    src: 06701ca6dc6f
+    text: Пакетті тәуелділіктерімен/конфигурациясымен жою (жиі қолданылатын тіркесім).
+  flags/3/meaning:
+    src: dc1a38137295
+    text: Жергілікті пакет дерекқорын сұрау.
+  flags/4/meaning:
+    src: 74f5a92932be
+    text: Синхрондау дерекқорынан іздеу.
+  examples/0/title:
+    src: afd136a199da
+    text: Жүйені жаңарту
+  examples/0/explanation:
+    src: 321b292568b2
+    text: Барлық пакеттерді жаңартады.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: 3f7feddfbfe1
+    text: curl пакетін орнатады.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/2/explanation:
+    src: 1e164117cc8e
+    text: Репозиторийлерден ripgrep іздейді.
+  examples/3/title:
+    src: a9a392c328b2
+    text: Файл иесі
+  examples/3/explanation:
+    src: 9bc3db2f43c0
+    text: Файл қай пакетке тиесілі.

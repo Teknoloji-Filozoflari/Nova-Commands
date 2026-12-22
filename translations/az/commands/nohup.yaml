@@ -12,3 +12,15 @@ strings:
     src: c26e4650e597
     text: SSH bağlantısı kəsilsə və ya terminal bağlansa belə əmrin işləməyə davam etməsini təmin edir.
       Çıxış standart olaraq nohup.out-a gedir.
+  examples/0/title:
+    src: 53ce4f3f11b5
+    text: Arxa planda işləməyə davam etmək
+  examples/0/explanation:
+    src: 27f57544bcba
+    text: Əmr arxa planda işləyir və sessiyadan çıxışdan sonra da davam edir.
+  examples/1/title:
+    src: fec3572d939a
+    text: Çıxışı yönləndirmək
+  examples/1/explanation:
+    src: 8a0335df9928
+    text: Bütün çıxışı sunucu.log faylına yazır.

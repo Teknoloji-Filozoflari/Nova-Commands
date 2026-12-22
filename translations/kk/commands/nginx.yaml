@@ -12,3 +12,24 @@ strings:
     src: e0c34524948a
     text: Жоғары өнімді веб-сервер және кері прокси. Конфигурацияны тексеру (-t) қауіпсіз; қайта жүктеу
       қызмет менеджері арқылы жасалады.
+  flags/0/meaning:
+    src: a9a58b397585
+    text: Конфигурацияны тексеру.
+  flags/1/meaning:
+    src: 8f62ec7a841d
+    text: Конфигурацияны тексеру және шығару.
+  flags/2/meaning:
+    src: 755d6580c59c
+    text: Сигнал (reload/stop).
+  examples/0/title:
+    src: 2dd7848a4163
+    text: Конфигурацияны тексеру
+  examples/0/explanation:
+    src: c3a7218ba1f7
+    text: Конфигурация синтаксисін тексереді (жазбайды).
+  examples/1/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/1/explanation:
+    src: 09e0b1df7f3f
+    text: nginx нұсқасы.

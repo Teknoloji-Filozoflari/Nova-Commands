@@ -12,3 +12,21 @@ strings:
     src: 60a793149746
     text: CPU, GPU və disklərdəki temperatur, ventilyator və gərginlik sensorlarını oxuyur. İlk dəfə sudo
       sensors-detect icra etməyiniz lazım ola bilər.
+  examples/0/title:
+    src: 9b79879f60ad
+    text: Temperaturları göstər
+  examples/0/explanation:
+    src: def016369558
+    text: Bütün sensor göstəricilərini çap edir.
+  examples/1/title:
+    src: ea53e84a5c25
+    text: Canlı izlə
+  examples/1/explanation:
+    src: 9c684c816d1f
+    text: Hər iki saniyədən bir yeniləyir.
+  examples/2/title:
+    src: 77fc4b042a3e
+    text: Sensorları aşkarla
+  examples/2/explanation:
+    src: 2a0a0877ee58
+    text: Çipləri skan edir və modullar təklif edir; standart cavablar uyğundur.

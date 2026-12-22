@@ -12,3 +12,9 @@ strings:
     src: af05fa486056
     text: Start-Service SCM arkaly hyzmatyň ýagdaýyny/häsiýetlerini üýtgedýär. systemctl-iň lakamy däl.
       Administrator (UAC) talap edýär. Ýagdaýy Get-Service bilen barlaň.
+  examples/0/title:
+    src: '216874580964'
+    text: Howpsuz mysal (ady üýtgediň)
+  examples/0/explanation:
+    src: fc7ad7051760
+    text: Täsiri -WhatIf bilen simulirleýär; hakyky üýtgeşme etmeýär.

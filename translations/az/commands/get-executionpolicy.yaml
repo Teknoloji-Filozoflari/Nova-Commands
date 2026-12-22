@@ -13,3 +13,12 @@ strings:
     text: Get-ExecutionPolicy skriptlərin necə işləyə biləcəyini bildirir. Set-ExecutionPolicy onu dəyişir
       və administrator tələb edə / Group Policy tərəfindən üstələnə bilər — bu qeyd oxumaya yönəlib. PowerShell
       7+ ilə Windows PowerShell 5.1-in əhatə dairələri fərqlənə bilər (CurrentUser və MachinePolicy).
+  flags/0/meaning:
+    src: da120adfdd9f
+    text: Bütün əhatə dairələrini (scope) siyahıla.
+  examples/0/title:
+    src: cdfaedbea533
+    text: Siyasətləri siyahıla
+  examples/0/explanation:
+    src: 73b56e2e609c
+    text: ExecutionPolicy dəyərlərini əhatə dairəsinə görə göstərir.

@@ -12,3 +12,27 @@ strings:
     src: 48db1c826d93
     text: Faylni qator raqamlari bilan chiqaradi. Standart holatda boʻsh qatorlar raqamlanmaydi; -ba har
       bir qatorni raqamlaydi.
+  flags/0/meaning:
+    src: fc23fc71ceb2
+    text: 'Qaysi qatorlarni raqamlash (a: hammasi, t: boʻsh boʻlmaganlar).'
+  flags/1/meaning:
+    src: 9160eae3712a
+    text: Raqam ustunining kengligi.
+  examples/0/title:
+    src: c4b2c95960a5
+    text: Qatorlarni raqamlash
+  examples/0/explanation:
+    src: 7772741f0d53
+    text: Boʻsh boʻlmagan qatorlarni raqamlaydi.
+  examples/1/title:
+    src: c94a96b63f35
+    text: Boʻsh qatorlarni ham raqamlash
+  examples/1/explanation:
+    src: d30814908872
+    text: Boʻshlari bilan birga har bir qatorni raqamlaydi.
+  examples/2/title:
+    src: b149be46a106
+    text: Buyruq chiqishini raqamlash
+  examples/2/explanation:
+    src: cd9d86fd8fe9
+    text: Roʻyxatga tartib raqamlarini qoʻshadi.

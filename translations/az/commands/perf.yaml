@@ -12,3 +12,30 @@ strings:
     src: 28f8f8937f1b
     text: 'CPU vaxtının hara getdiyini ölçür: sayğacları oxuyur (stat), nümunələr götürür (record) və
       ən qızğın funksiyaları canlı göstərir (top).'
+  flags/0/meaning:
+    src: f8f96650dad0
+    text: record ilə çağırış qraflarını toplayır.
+  flags/1/meaning:
+    src: 753509e69404
+    text: İşləyən PID-in profilini çıxarır.
+  flags/2/meaning:
+    src: 0f6559b8726c
+    text: record çıxış faylı (standart perf.data).
+  examples/0/title:
+    src: 1e8692164dd1
+    text: Hadisələri saymaq
+  examples/0/explanation:
+    src: 882ec5ba20fa
+    text: Əmr bitəndə dövrləri, instruksiyaları, keş buraxılmalarını və s. xülasə edir.
+  examples/1/title:
+    src: b9c9ca061958
+    text: Profili yazmaq və oxumaq
+  examples/1/explanation:
+    src: 6dca8f92af81
+    text: Nümunələri perf.data-ya yazır; report ən çox vaxt aparan funksiyaları siyahılayır.
+  examples/2/title:
+    src: 26ec59c7acb8
+    text: Canlı qaynar nöqtələr
+  examples/2/explanation:
+    src: aec16e08aa1e
+    text: Bütün sistem üzrə ən çox CPU istifadə edən funksiyaları canlı göstərir.

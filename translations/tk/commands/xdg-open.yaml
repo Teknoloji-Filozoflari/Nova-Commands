@@ -12,3 +12,27 @@ strings:
     src: 1764f92f6a1f
     text: 'Iki gezek basmagyň terminaldaky görnüşi: PDF-i resminama görkezijisinde, salgylanmany brauzerde
       açýar.'
+  examples/0/title:
+    src: 89d742b73584
+    text: Faýly aç
+  examples/0/explanation:
+    src: 7acce51d9bdf
+    text: PDF-i deslapky görüjide açýar.
+  examples/1/title:
+    src: 12fbd5e6cf4d
+    text: Bukjany aç
+  examples/1/explanation:
+    src: f066e8401a03
+    text: Häzirki bukjany faýl dolandyryjysynda açýar.
+  examples/2/title:
+    src: 6687c333c469
+    text: Baglanyşygy aç
+  examples/2/explanation:
+    src: 96c42f075b4e
+    text: Baglanyşygy deslapky brauzerde açýar.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 84637f7b99c4
+    text: Faýly deslapky programmasy bilen açýar (start hem işleýär).

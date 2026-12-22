@@ -11,3 +11,27 @@ strings:
   description:
     src: a4d447a8b3c8
     text: По умолчанию последние 10 строк. -f отслеживает добавляемые данные.
+  flags/0/meaning:
+    src: 0c7e3f8f9e56
+    text: Последние N строк.
+  flags/1/meaning:
+    src: ab7c53ed00c5
+    text: Следить за дописываемым выводом.
+  examples/0/title:
+    src: 975659df82b6
+    text: Следить за логом
+  examples/0/explanation:
+    src: 86306fec0106
+    text: Выводит новые строки по мере их появления.
+  examples/1/title:
+    src: 311be94cc2a4
+    text: Последние 50 строк
+  examples/1/explanation:
+    src: 07ffad3108a2
+    text: Выводит конец файла один раз, без слежения.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 55a5dd78150e
+    text: Показывает последние 20 строк и следит за новыми (как tail -f).

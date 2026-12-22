@@ -11,3 +11,24 @@ strings:
   description:
     src: bc3bda37e2ae
     text: RAM we swap ulanylyşyny jemleýär; -h adam okap biler ýaly birliklerde çykarýar.
+  flags/0/meaning:
+    src: 2a4ec18e889e
+    text: Adam okap biljek görnüşde.
+  examples/0/title:
+    src: 4ce4f2a3549b
+    text: Ýat
+  examples/0/explanation:
+    src: 9fc57a0172d1
+    text: RAM/swap gysgaça maglumaty.
+  examples/1/title:
+    src: 8ab682b9ccc4
+    text: Megabaýtda, her 2 sekuntda
+  examples/1/explanation:
+    src: 4396f2553f9a
+    text: Ýady MiB-de görkezýär we Ctrl+C basylýança her 2 sekuntda täzeleýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 6acdb5e45e44
+    text: Boş we jemi ýat (KB).

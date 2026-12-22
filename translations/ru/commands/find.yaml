@@ -12,3 +12,51 @@ strings:
     src: a9aeb179b2f4
     text: Находит файлы по имени, типу, времени и другим признакам; может выполнять действия. find в macOS/BSD
       отличается от GNU findutils (например, нет -printf; проверьте завершение -exec).
+  flags/0/meaning:
+    src: 397366476ca9
+    text: Шаблон имени файла (basename).
+  flags/1/meaning:
+    src: afa7a8d6d002
+    text: 'Тип: f — файл, d — каталог.'
+  flags/2/meaning:
+    src: 4f89e6730753
+    text: Удалить найденные файлы (осторожно).
+  examples/0/title:
+    src: 95fa5a22a1a7
+    text: Поиск по имени
+  examples/0/explanation:
+    src: ca015b0e686f
+    text: Находит PDF-файлы в домашнем каталоге.
+  examples/1/title:
+    src: '492660942634'
+    text: Пустые каталоги
+  examples/1/explanation:
+    src: 5d735d50776c
+    text: Выводит пустые каталоги.
+  examples/2/title:
+    src: 46ec668a56d1
+    text: Выполнить команду для каждого найденного
+  examples/2/output_note:
+    src: fa95ffa6218c
+    text: 'Вывода нет: при успехе команда молчит. Скрипты становятся исполняемыми; ls -l покажет бит x.'
+  examples/2/explanation:
+    src: fd7b94b3ed0f
+    text: Передаёт все .sh-файлы в chmod за один раз ({} + передаёт их пачками).
+  examples/3/title:
+    src: 7fcb3420f8bc
+    text: Большие старые файлы
+  examples/3/explanation:
+    src: 4571db75f3a7
+    text: Выводит файлы больше 500 МБ и старше 90 дней с их размерами.
+  examples/4/title:
+    src: 3af58bc3175b
+    text: Подсчитать перед удалением
+  examples/4/explanation:
+    src: a7f2b4f8edf7
+    text: Покажет, сколько файлов будет затронуто, прежде чем вы добавите -delete.
+  examples/5/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/5/explanation:
+    src: 30f9b93711e7
+    text: Находит все .txt-файлы, включая подпапки.

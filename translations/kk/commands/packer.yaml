@@ -12,3 +12,27 @@ strings:
     src: 2e90c60648e7
     text: Машина образдарын (AMI/qcow2/…) құрастырады. build желіні және бұлттық тіркелгі деректерін пайдалануы
       мүмкін.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Нұсқа.
+  examples/1/title:
+    src: 89bbff13bcb6
+    text: Инициализация
+  examples/1/explanation:
+    src: 60b9f58aacc6
+    text: Плагиндерді инициализациялау.
+  examples/2/title:
+    src: d8170ef4cf79
+    text: Тексеру
+  examples/2/explanation:
+    src: 8577e37a3ba2
+    text: Үлгіні тексеру.
+  examples/3/title:
+    src: 180000da4298
+    text: Құрастыру
+  examples/3/explanation:
+    src: 27819cb5108e
+    text: Образ құрастыру (шығын туғызуы мүмкін).

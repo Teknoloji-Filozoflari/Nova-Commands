@@ -11,3 +11,24 @@ strings:
   description:
     src: e6eed67aac1c
     text: Показывает занятое место в смонтированных файловых системах.
+  flags/0/meaning:
+    src: ff25edb46861
+    text: Размеры в удобочитаемом виде.
+  examples/0/title:
+    src: 41b6e7e9599a
+    text: Сводка
+  examples/0/explanation:
+    src: ac0e77727b29
+    text: Сводка по использованию дисков.
+  examples/1/title:
+    src: 92ca0bd35fce
+    text: Проверить диск одной папки
+  examples/1/explanation:
+    src: 1bfa5071daf7
+    text: Показывает только файловую систему, на которой находится домашняя папка.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 5b0505c3b45d
+    text: Занятое и свободное место на каждом диске.

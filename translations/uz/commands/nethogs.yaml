@@ -12,3 +12,15 @@ strings:
     src: 726a09801f5c
     text: Har bir dastur qancha yuklab olayotgani va yuklayotganini jonli koʻrsatadi; internetni nima
       sekinlashtirayotganini topish uchun ishlatiladi.
+  examples/0/title:
+    src: 385eb15dad14
+    text: Dasturlarni kuzatish
+  examples/0/explanation:
+    src: 6789fbbfa09a
+    text: Dasturlarni tarmoqdan foydalanish boʻyicha saralaydi.
+  examples/1/title:
+    src: c77c818f5be2
+    text: Interfeysni tanlash
+  examples/1/explanation:
+    src: cf8c1dd52759
+    text: Faqat Wi-Fi trafigini koʻrsatadi.

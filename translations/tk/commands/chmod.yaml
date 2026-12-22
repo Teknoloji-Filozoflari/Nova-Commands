@@ -11,3 +11,36 @@ strings:
   description:
     src: 2339c613d160
     text: Rugsatlary simwoliki ýa-da sekizlik görnüşde belleýär. Ýalňyşlyklar elýeterliligi bozup biler.
+  flags/0/meaning:
+    src: e44752071ccb
+    text: Rekursiw ulanmak.
+  examples/0/title:
+    src: 8118d6246167
+    text: Ýerine ýetiriji etmek
+  examples/0/explanation:
+    src: d67e63b0ba05
+    text: Eýesi üçin ýerine ýetirmek rugsadyny goşýar.
+  examples/1/title:
+    src: 2a92dd681f33
+    text: Oktal
+  examples/1/explanation:
+    src: de5b4c99d17f
+    text: Diňe eýesi okap/ýazyp bilýär (SSH açarlary üçin adaty).
+  examples/2/title:
+    src: f074d5d7252c
+    text: 755 skript/bukja
+  examples/2/explanation:
+    src: e22dd15bf51f
+    text: rwxr-xr-x — eýesi ýazýar; beýlekiler okaýar/ýerine ýetirýär.
+  examples/3/title:
+    src: 6fa7f0086631
+    text: go-w
+  examples/3/explanation:
+    src: 1ea152dbb164
+    text: Topardan we beýlekilerden ýazmak rugsadyny aýyrýar.
+  examples/4/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/4/explanation:
+    src: 851611b1c167
+    text: 'Windows ACL ulanýar: ayse ulanyja okamak rugsadyny berýär.'

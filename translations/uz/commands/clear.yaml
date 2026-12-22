@@ -11,3 +11,21 @@ strings:
   description:
     src: ed6fd83cb2f9
     text: Ekrandagi matnni tozalaydi. Tezkor tugmasi Ctrl+L.
+  examples/0/title:
+    src: 3c3d09135b8b
+    text: Ekranni tozalash
+  examples/0/explanation:
+    src: 5b8b1c1ea042
+    text: Terminalni tozalaydi.
+  examples/1/title:
+    src: 209a5e1240c5
+    text: Aylantirish tarixini saqlash
+  examples/1/explanation:
+    src: 57cad22c0f45
+    text: Aylantirish tarixini saqlab qoladi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows tizimida (PowerShell)
+  examples/2/explanation:
+    src: 5c37de9991eb
+    text: PowerShell ekranini tozalaydi (cls ham ishlaydi).

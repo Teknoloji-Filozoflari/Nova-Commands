@@ -12,3 +12,27 @@ strings:
     src: 060866b69b95
     text: PostgreSQL серверіне қосылады; SQL және мета-командаларды (.\dt) орындайды. Клиент пакетінің
       атауы дистрибутивке қарай өзгереді.
+  flags/0/meaning:
+    src: 8deb89342c5f
+    text: Сервер хосты.
+  flags/1/meaning:
+    src: 13adef5065fc
+    text: Дерекқор пайдаланушысы.
+  flags/2/meaning:
+    src: c00c91c0e8e4
+    text: Дерекқор атауы.
+  flags/3/meaning:
+    src: e63b5883a25b
+    text: Бір команданы орындап, шығу.
+  examples/0/title:
+    src: f6ea9acc2d3f
+    text: Жергілікті қосылу
+  examples/0/explanation:
+    src: 952aa36be198
+    text: mydb-ні жергілікті socket/peer арқылы ашады (баптауға тәуелді).
+  examples/1/title:
+    src: 135c3badc48e
+    text: Бір сұрау
+  examples/1/explanation:
+    src: c439c1c0506a
+    text: Нұсқаны шығарып, шығады.

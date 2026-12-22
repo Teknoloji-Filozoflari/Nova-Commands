@@ -11,3 +11,21 @@ strings:
   description:
     src: fdbced0f4a53
     text: updatedb maglumat bazasy arkaly çalt at gözlegi; netijeler köne bolup biler.
+  flags/0/meaning:
+    src: 0e71ba845d81
+    text: Baş/setir harplaryny hasaba almazdan.
+  flags/1/meaning:
+    src: 1de50a16af53
+    text: Netijeleri çäklendir.
+  examples/0/title:
+    src: e8141316cb4b
+    text: Ady gözle
+  examples/0/explanation:
+    src: 89eab58cb3b2
+    text: passwd saklaýan ýollar.
+  examples/1/title:
+    src: 0a467d6e7b1e
+    text: Baş/setir harpsyz, ilkinji 5
+  examples/1/explanation:
+    src: 9fba1bf351d1
+    text: Maglumat bazasynda baş/setir harplaryny hasaba almazdan gözleýär we ilkinji 5 netijäni görkezýär.

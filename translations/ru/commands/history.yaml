@@ -11,3 +11,21 @@ strings:
   description:
     src: d382773409f2
     text: Показывает историю shell; поведение зависит от shell.
+  examples/0/title:
+    src: d0778b37641b
+    text: История
+  examples/0/explanation:
+    src: aea99582c611
+    text: Последние 20 команд.
+  examples/1/title:
+    src: 116b16091054
+    text: Поиск по истории
+  examples/1/explanation:
+    src: bedfaef2f5b9
+    text: Находит ранее введённые команды ssh; повторите нужную через !номер.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 57e84bb45c91
+    text: Команды, введённые в этом сеансе.

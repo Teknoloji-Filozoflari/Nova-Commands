@@ -11,3 +11,24 @@ strings:
   description:
     src: 88416cd4607c
     text: Выводит текст в stdout; может быть встроенной командой или /bin/echo.
+  flags/0/meaning:
+    src: 22e6cee2969f
+    text: Не выводить завершающий перевод строки.
+  examples/0/title:
+    src: 756a15860ab2
+    text: Вывести
+  examples/0/explanation:
+    src: e3774122744b
+    text: Выводит hello.
+  examples/1/title:
+    src: d17dec255864
+    text: Посмотреть значение переменной
+  examples/1/explanation:
+    src: d04d16ddfb88
+    text: Выводит содержимое переменной окружения.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 28bd4179c324
+    text: Выводит текст; echo — это алиас Write-Output.

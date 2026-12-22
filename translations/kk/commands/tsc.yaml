@@ -11,3 +11,27 @@ strings:
   description:
     src: e078fe7e62b9
     text: typescript npm пакетінің CLI-і. Жобаның ішінде npx tsc арқылы іске қосу кең таралған.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 8bd0637064c7
+    text: tsc нұсқасы.
+  examples/1/title:
+    src: 035abc7d536f
+    text: Құрастыру
+  examples/1/explanation:
+    src: e8f84ac00613
+    text: tsconfig бойынша компиляциялайды.
+  examples/2/title:
+    src: 8dfce6088711
+    text: Шығыссыз (no emit)
+  examples/2/explanation:
+    src: 287f9af5d61c
+    text: Тек типтерді тексеру.
+  examples/3/title:
+    src: 89bbff13bcb6
+    text: Инициализация
+  examples/3/explanation:
+    src: 6bb84552fb6c
+    text: tsconfig.json жасайды.

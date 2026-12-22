@@ -13,3 +13,33 @@ strings:
     text: Node-пен үйлесімді орындау ортасы, сонымен қатар `bun install` пакет менеджері және `bunx` іске
       қосқышы. npm lockfile-дарымен жұмыс істей алады; ресми бинарлық файл немесе пакет менеджерлері арқылы
       орнатыңыз.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 16ef12798102
+    text: Bun нұсқасын шығарады.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Орнату
+  examples/1/explanation:
+    src: 8b568290acfb
+    text: Тәуелділіктерді орнатады (lockfile болса, соны ұстанады).
+  examples/2/title:
+    src: d4db44ec87ba
+    text: Скриптті іске қосу
+  examples/2/explanation:
+    src: 7a061241b443
+    text: TS/JS файлын Bun арқылы іске қосады.
+  examples/3/title:
+    src: 3334ed5bb70a
+    text: bunx
+  examples/3/explanation:
+    src: c4f76cb78ca4
+    text: Бір реттік пакетті іске қосады (npx сияқты).
+  examples/4/title:
+    src: f908f9583012
+    text: Тест
+  examples/4/explanation:
+    src: 1e2f618d6b9d
+    text: Кірістірілген тест жүргізушісін іске қосады.

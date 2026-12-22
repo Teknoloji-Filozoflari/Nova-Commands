@@ -12,3 +12,15 @@ strings:
     src: ad617d4212b4
     text: Masofaviy xotiraga (S3/Drive/SFTP/…) nusxalaydi/sinxronlaydi. Hisob maʼlumotlari rclone.conf
       faylida saqlanadi — misollarda haqiqiy kalitlar yoʻq.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: bfa1b3c3b4ea
+    text: rclone versiyasi.
+  examples/1/title:
+    src: df6670ce9880
+    text: Remote lar roʻyxati
+  examples/1/explanation:
+    src: 0271e3b39348
+    text: Sozlangan remote nomlari (maxfiy maʼlumotlarni koʻrsatmaydi).

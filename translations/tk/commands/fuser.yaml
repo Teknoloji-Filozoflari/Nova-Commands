@@ -12,3 +12,30 @@ strings:
     src: e05caacfaa51
     text: '''device is busy'' ýa-da ''address already in use'' ýalňyşlygy çykanda haýsy prosesiň faýly,
       birikdiriş nokadyny ýa-da porty saklaýandygyny görkezýär.'
+  flags/0/meaning:
+    src: 7f6a625dd9c6
+    text: Giňişleýin tablisa.
+  flags/1/meaning:
+    src: 54fe9c247fa4
+    text: Mount nokadyndaky ähli faýllar.
+  flags/2/meaning:
+    src: f98279038714
+    text: Tapylan prosesleri öldür.
+  examples/0/title:
+    src: 216a63c0d50e
+    text: Porty kim ulanýar
+  examples/0/explanation:
+    src: 5a5ce19e017b
+    text: TCP 8080 portuny saklaýan prosesi görkezýär.
+  examples/1/title:
+    src: 2bf0c645ff6a
+    text: Disk näme üçin band
+  examples/1/explanation:
+    src: ec70a80d8bc4
+    text: Mount nokadyny ulanýan prosesleri sanawlaýar.
+  examples/2/title:
+    src: c83552ed8697
+    text: Porty boşat
+  examples/2/explanation:
+    src: 9c7ea357da50
+    text: Porty saklaýan prosesi öldürýär.

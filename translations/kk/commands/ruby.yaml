@@ -11,3 +11,21 @@ strings:
   description:
     src: 1f782a602877
     text: Ruby скрипттерін орындайды. Gem-дер gem/bundle арқылы басқарылады.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: a7f8171e71b2
+    text: Ruby нұсқасы.
+  examples/1/title:
+    src: dbc3ff955723
+    text: Бір жолдық
+  examples/1/explanation:
+    src: 93b4a35f638c
+    text: Қысқа өрнек.
+  examples/2/title:
+    src: 22d09d9195e4
+    text: Скрипт
+  examples/2/explanation:
+    src: aa1700c600de
+    text: Скриптті іске қосады.

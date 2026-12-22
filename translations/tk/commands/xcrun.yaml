@@ -12,3 +12,9 @@ strings:
     src: c23ad8146795
     text: xcrun saýlanan Developer bukjasynyň içindäki gurallary tapýar ýa-da işledýär (mysal üçin xcrun
       simctl). xcode-select bilen bilelikde ulanylýar.
+  examples/0/title:
+    src: 640757fc5e81
+    text: clang ýoluny tap
+  examples/0/explanation:
+    src: 847b5a7f94bb
+    text: Işjeň toolchain-den clang ýoluny çykarýar.

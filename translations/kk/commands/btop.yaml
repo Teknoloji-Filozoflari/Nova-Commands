@@ -12,3 +12,15 @@ strings:
     src: eac94a9e19d0
     text: CPU, жад, дискілер, желі және процестерді бір экранда графиктермен көрсетеді; htop-тың көрнекірек
       баламасы. Тышқанмен жұмыс істейді.
+  examples/0/title:
+    src: 9369ca8ff9c3
+    text: Іске қосу
+  examples/0/explanation:
+    src: 191503078a02
+    text: Мониторды ашады; шығу үшін q басыңыз.
+  examples/1/title:
+    src: 590f2576aac4
+    text: Аз түсті режим
+  examples/1/explanation:
+    src: 2468972da826
+    text: Түстері шектеулі терминалдар үшін.

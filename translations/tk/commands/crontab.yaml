@@ -12,3 +12,39 @@ strings:
     src: f7e54fc5d540
     text: Buýruklary bellenen wagtlarda (her gün 03:00-da, her 5 minutdan…) awtomatik işletmek üçin cron
       tablisaňyzy redaktirleýär.
+  flags/0/meaning:
+    src: 1dbdd8980ea4
+    text: Häzirki tablisany görkezmek.
+  flags/1/meaning:
+    src: 502d474a0f08
+    text: Tablisany redaktoryňyzda üýtgetmek.
+  flags/2/meaning:
+    src: c24b2baf7d85
+    text: Bütin tablisany aýyrmak.
+  flags/3/meaning:
+    src: ca0c655a5084
+    text: Başga ulanyjynyň tablisasy (root gerek).
+  examples/0/title:
+    src: ff67b0046917
+    text: Işleriň sanawy
+  examples/0/explanation:
+    src: 356daa8cf267
+    text: Meýilleşdirilen işleriňizi görkezýär.
+  examples/1/title:
+    src: d1eafab5cd07
+    text: Iş goşmak
+  examples/1/explanation:
+    src: 27143d964a65
+    text: Redaktor açýar; meselem, `0 3 * * * ~/yedek.sh` setiri her gije sagat 03:00-da işleýär.
+  examples/2/title:
+    src: 24e3f26f7762
+    text: Tablisanyň ätiýaçlyk nusgasyny almak
+  examples/2/explanation:
+    src: 8ee2cf070e2f
+    text: -r ulanmazdan öň gowy endik.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 642c93fc4cd2
+    text: Meýilleşdirilen ýumuşlary sanawlaýar (crontab -l ýaly).

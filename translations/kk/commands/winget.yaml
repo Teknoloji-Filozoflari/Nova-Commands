@@ -13,3 +13,36 @@ strings:
     text: winget — Microsoft-тың Windows пакет менеджері. Chocolatey/Scoop — бөлек жазбалар (банкте әлі
       болмауы мүмкін). Орнату/жаңарту кезінде әкімші құқықтарының қажеттілігі қамту аясына (scope) байланысты.
       Arch/pacman-ға қатысы жоқ.
+  flags/0/meaning:
+    src: aef74d9d3767
+    text: Репозиторийден іздеу (ішкі команда).
+  flags/1/meaning:
+    src: b5cc2873c57d
+    text: Пакетті орнату (ішкі команда).
+  flags/2/meaning:
+    src: 01428905eced
+    text: Пакетті жаңарту.
+  flags/3/meaning:
+    src: 721eb66b04e2
+    text: Орнатылған пакеттерді тізімдеу.
+  flags/4/meaning:
+    src: 6e268464db35
+    text: Пакет мәліметтерін көрсету.
+  examples/0/title:
+    src: c7f3499a06ac
+    text: Іздеу
+  examples/0/explanation:
+    src: acc91662b934
+    text: vscode-қа сәйкес пакеттерді іздейді.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Тізім
+  examples/1/explanation:
+    src: 663d454b6dd9
+    text: Орнатылған WinGet пакеттерін тізімдейді.
+  examples/2/title:
+    src: 1f761ae40d03
+    text: Көрсету
+  examples/2/explanation:
+    src: e32a3029cf66
+    text: PowerShell пакеті манифестінің қысқаша мазмұнын көрсетеді.

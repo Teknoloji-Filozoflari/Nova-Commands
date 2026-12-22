@@ -11,3 +11,27 @@ strings:
   description:
     src: 2e90c60648e7
     text: Собирает образы машин (AMI/qcow2/…). build может использовать сеть и облачные учётные данные.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Версия.
+  examples/1/title:
+    src: 89bbff13bcb6
+    text: Инициализация
+  examples/1/explanation:
+    src: 60b9f58aacc6
+    text: Инициализация плагинов.
+  examples/2/title:
+    src: d8170ef4cf79
+    text: Проверка
+  examples/2/explanation:
+    src: 8577e37a3ba2
+    text: Проверить шаблон.
+  examples/3/title:
+    src: 180000da4298
+    text: Сборка
+  examples/3/explanation:
+    src: 27819cb5108e
+    text: Сборка образа (может повлечь расходы).

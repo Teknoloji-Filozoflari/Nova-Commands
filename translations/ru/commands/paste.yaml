@@ -12,3 +12,27 @@ strings:
     src: df884b85be0b
     text: Соединяет соответствующие строки каждого файла через табуляцию; с -s объединяет все строки одного
       файла в одну.
+  flags/0/meaning:
+    src: 0f3b8a7a385a
+    text: Использовать заданный разделитель вместо табуляции.
+  flags/1/meaning:
+    src: 0b2c2e42e64e
+    text: Объединить строки одного файла в одну строку.
+  examples/0/title:
+    src: df0e4a1b3655
+    text: Два файла рядом
+  examples/0/explanation:
+    src: 254f95a3fe77
+    text: Соединяет соответствующие строки через табуляцию.
+  examples/1/title:
+    src: f59b9442ebc7
+    text: Объединить строки через запятую
+  examples/1/explanation:
+    src: 0185d128859d
+    text: Превращает все строки в одну строку через запятую.
+  examples/2/title:
+    src: 0dcd577e51c6
+    text: Объединить как CSV
+  examples/2/explanation:
+    src: f13af793b036
+    text: Соединяет два столбца через запятую.

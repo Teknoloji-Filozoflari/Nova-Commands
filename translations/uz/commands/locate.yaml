@@ -11,3 +11,21 @@ strings:
   description:
     src: fdbced0f4a53
     text: updatedb bazasi orqali tezkor nom qidiruvi; natijalar eskirgan boʻlishi mumkin.
+  flags/0/meaning:
+    src: 0e71ba845d81
+    text: Katta-kichik harfni farqlamaslik.
+  flags/1/meaning:
+    src: 1de50a16af53
+    text: Natijalarni cheklash.
+  examples/0/title:
+    src: e8141316cb4b
+    text: Nom boʻyicha qidirish
+  examples/0/explanation:
+    src: 89eab58cb3b2
+    text: passwd ni oʻz ichiga olgan yoʻllar.
+  examples/1/title:
+    src: 0a467d6e7b1e
+    text: Katta-kichik harfsiz, birinchi 5 ta
+  examples/1/explanation:
+    src: 9fba1bf351d1
+    text: Maʼlumotlar bazasidan katta-kichik harfni hisobga olmay qidiradi va birinchi 5 ta natijani koʻrsatadi.

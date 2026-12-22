@@ -12,3 +12,30 @@ strings:
     src: ad73779d26e1
     text: /tmp астында қақтығыспайтын уақытша файл жасап, оның атын шығарады. Скрипттерде /tmp атауын
       қолмен ойлап табудан қауіпсізірек.
+  flags/0/meaning:
+    src: f585b302cc3a
+    text: Файлдың орнына қалта жасау.
+  examples/0/title:
+    src: 980430b8b71d
+    text: Уақытша файл
+  examples/0/explanation:
+    src: 2ae965dddc6f
+    text: Уақытша файл жасап, оның жолын шығарады.
+  examples/1/title:
+    src: 04eaf27644f2
+    text: Уақытша қалта
+  examples/1/explanation:
+    src: 8f8f78c9dec2
+    text: Уақытша қалта жасайды.
+  examples/2/title:
+    src: 7aca6a596558
+    text: Скриптте қолдану
+  examples/2/explanation:
+    src: 46fbdd5eeb73
+    text: Уақытша файл жасайды және скрипт аяқталғанда оны жояды.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/3/explanation:
+    src: c2cecc9dbe3b
+    text: Уақытша файл жасайды.

@@ -11,3 +11,42 @@ strings:
   description:
     src: c011d384b452
     text: find/grep шығысын басқа командаларға бөліктермен береді. NUL бөлгіштерімен -0 қолданған жөн.
+  flags/0/meaning:
+    src: cc86d30c2c9d
+    text: NUL бөлгіші.
+  flags/1/meaning:
+    src: 2fc587ee4e48
+    text: Әр командаға ең көп аргумент саны.
+  flags/2/meaning:
+    src: dc3fe9e714fb
+    text: Орындау алдында сұрау.
+  examples/0/title:
+    src: 36190434828b
+    text: Табу + жою (абайлаңыз)
+  examples/0/output_note:
+    src: b4c38d34ba10
+    text: 'Шығыс жоқ: сәтті болғанда ештеңе шығармайды. Сәйкес .tmp файлдары жойылады.'
+  examples/0/explanation:
+    src: 118970e8a0c4
+    text: NUL-қауіпсіз жою; алдымен -print арқылы сынап көріңіз (dry-run).
+  examples/1/title:
+    src: d18926448e96
+    text: Жолдарды echo ету
+  examples/1/explanation:
+    src: ac193f31d92b
+    text: Әр шақыруға бір аргумент.
+  examples/2/title:
+    src: deabec0b2ae4
+    text: Параллель іске қосу
+  examples/2/output_note:
+    src: a2d6497088a4
+    text: 'Шығыс жоқ: сәтті болғанда ештеңе шығармайды. Кішірейтілген көшірмелер small/ ішіне жазылады.'
+  examples/2/explanation:
+    src: f77eb3ee1309
+    text: Әр файлды жеке convert-ке береді, бір уақытта 4-еуден. {} — атау қойылатын орын.
+  examples/3/title:
+    src: c4bfb758c374
+    text: Нені іске қосатынын көрсету
+  examples/3/explanation:
+    src: 52c716572071
+    text: -t әр команданы алдымен шығарады; echo оны сынақ іске қосуға (dry run) айналдырады, ештеңе жойылмайды.

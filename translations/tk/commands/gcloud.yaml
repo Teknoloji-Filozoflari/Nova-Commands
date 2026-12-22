@@ -11,3 +11,15 @@ strings:
   description:
     src: 9b0a9dafb5dd
     text: Google Cloud SDK buýruk setiri. Mysallarda API açarlary ýa-da service-account JSON ýok.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 3b085c7a05c2
+    text: gcloud komponent wersiýalary.
+  examples/1/title:
+    src: ddbca971a2d6
+    text: Konfigurasiýa sanawy
+  examples/1/explanation:
+    src: 4aba79b22da4
+    text: Işjeň taslama/sebit sazlamalary (gizlin maglumatlar däl).

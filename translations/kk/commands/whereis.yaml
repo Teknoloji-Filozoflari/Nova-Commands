@@ -11,3 +11,15 @@ strings:
   description:
     src: a27a7af6cba9
     text: Стандартты иерархиялардағы бинарлық/бастапқы код/анықтамалық жолдарын көрсетеді.
+  examples/0/title:
+    src: b10c4a8ccf60
+    text: ls орындары
+  examples/0/explanation:
+    src: db2af5cc80d4
+    text: ls үшін белгілі жолдарды тізімдейді.
+  examples/1/title:
+    src: 5cf1d72f3668
+    text: Тек анықтама беті (man)
+  examples/1/explanation:
+    src: f6f6a0e6193d
+    text: Команданың man беті қай жерде екенін көрсетеді.

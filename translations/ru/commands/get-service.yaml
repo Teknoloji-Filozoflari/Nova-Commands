@@ -13,3 +13,21 @@ strings:
     text: Get-Service сообщает состояние служб Windows через SCM. Это не псевдоним systemctl. Для изменения
       состояния используйте Start/Stop/Restart/Set-Service; большинство операций записи требуют прав администратора
       (UAC).
+  flags/0/meaning:
+    src: b2024245c4fe
+    text: Имя службы / шаблон.
+  flags/1/meaning:
+    src: bd3d253a4ee9
+    text: Отображаемое имя.
+  examples/0/title:
+    src: 8bf4ea711f37
+    text: Все службы
+  examples/0/explanation:
+    src: a2a8844b7adf
+    text: Выводит локальные службы.
+  examples/1/title:
+    src: d4e177d28945
+    text: По имени
+  examples/1/explanation:
+    src: 2cb39735a287
+    text: Показывает состояние службы Windows Update.

@@ -12,3 +12,21 @@ strings:
     src: f9797c6cf107
     text: Klassik top-dan daha rahat TUI; prosesləri dayandıra (kill) və onların prioritetini (renice)
       dəyişə bilir.
+  examples/0/title:
+    src: abc93e29da78
+    text: Aç
+  examples/0/output_note:
+    src: b57a785d855e
+    text: Rəngli canlı tam ekran cədvəl açır; F10 və ya q çıxır.
+  examples/0/explanation:
+    src: b52a61706bf0
+    text: İnteraktiv proses siyahısı.
+  examples/1/title:
+    src: ba24c9609972
+    text: Yalnız bir istifadəçinin prosesləri
+  examples/1/output_note:
+    src: 0481e0a7d5dc
+    text: Canlı tam ekran cədvəl açır; çıxmaq üçün q basın.
+  examples/1/explanation:
+    src: 2693ab74c79e
+    text: Siyahını bir istifadəçiyə daraldır; F9 seçilmiş prosesi öldürə bilər.

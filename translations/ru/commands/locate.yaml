@@ -11,3 +11,21 @@ strings:
   description:
     src: fdbced0f4a53
     text: Быстрый поиск по имени через базу updatedb; результаты могут быть устаревшими.
+  flags/0/meaning:
+    src: 0e71ba845d81
+    text: Без учёта регистра.
+  flags/1/meaning:
+    src: 1de50a16af53
+    text: Ограничить число результатов.
+  examples/0/title:
+    src: e8141316cb4b
+    text: Поиск по имени
+  examples/0/explanation:
+    src: 89eab58cb3b2
+    text: Пути, содержащие passwd.
+  examples/1/title:
+    src: 0a467d6e7b1e
+    text: Без учёта регистра, первые 5
+  examples/1/explanation:
+    src: 9fba1bf351d1
+    text: Ищет в базе без учёта регистра и показывает первые 5 совпадений.

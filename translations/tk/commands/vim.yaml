@@ -11,3 +11,21 @@ strings:
   description:
     src: bf08b16db965
     text: Nusgawy gowulandyrylan vi. Köp Unix ulgamlarynda bar; Neovim aýry ýazgydyr.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: b97da23f7c89
+    text: Vim wersiýasy.
+  examples/1/title:
+    src: 160fa3962966
+    text: Faýl
+  examples/1/explanation:
+    src: a6a935c0b57a
+    text: Faýly açýar.
+  examples/2/title:
+    src: c7c61b6dac10
+    text: Ex tertibi
+  examples/2/explanation:
+    src: 0fc04f52171f
+    text: Buýruk arkaly aç/çyk (smoke synagy).

@@ -13,3 +13,15 @@ strings:
     text: pkgsrc — NetBSD-ден шыққан портативті бастапқы код пакеттер ағашы (bmake арқылы). Бинарлық pkgin
       фронтенді — бөлек. FreeBSD Ports немесе OpenBSD ports-пен бірдей емес. Деструктивті орнату мысалдары
       жоқ — тек ақпарат/іздеуге бағытталған.
+  examples/0/title:
+    src: 83054245d6a4
+    text: Ағаштың барын тексеру
+  examples/0/explanation:
+    src: 2e061348a4b8
+    text: pkgsrc түбір каталогының бар-жоғын тексереді.
+  examples/1/title:
+    src: e8f6bd3d17b7
+    text: Санатты тізімдеу
+  examples/1/explanation:
+    src: 319cbab75a38
+    text: Үлгі санаттың басын тізімдейді (ағаш болмаса бос).

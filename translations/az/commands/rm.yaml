@@ -11,3 +11,42 @@ strings:
   description:
     src: 3df98153cb82
     text: Faylları silir. Qovluqlar üçün -r lazımdır. Zibil qutusu yoxdur — ehtiyatlı olun.
+  flags/0/meaning:
+    src: 7faf536308c4
+    text: Qovluqları və onların məzmununu sil.
+  flags/1/meaning:
+    src: 21a657a8f46b
+    text: Heç vaxt soruşma; mövcud olmayan faylları nəzərə alma.
+  flags/2/meaning:
+    src: a3a106a3b146
+    text: Hər silmədən əvvəl soruş.
+  flags/3/meaning:
+    src: 7d6f5b4f0f2a
+    text: Çoxlu fayl silməzdən əvvəl bir dəfə soruş.
+  examples/0/title:
+    src: 2d3d355b4aae
+    text: Faylı sil
+  examples/0/output_note:
+    src: 5db377871723
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Fayl zibil qutusuna düşmür və birdəfəlik yox olur.'
+  examples/0/explanation:
+    src: 6369d1abcfe3
+    text: Tək bir faylı silir.
+  examples/0/warnings/0:
+    src: 6b272ff54c6f
+    text: Zibil qutusu yoxdur; silinmiş fayllar adətən bərpa olunmur.
+  examples/1/title:
+    src: 03d5b2a04a98
+    text: Qovluğu sil (ehtiyatla)
+  examples/1/explanation:
+    src: a6926e03976b
+    text: Soruşaraq rekursiv silir. -rf-dən əvvəl iki dəfə düşünün.
+  examples/1/warnings/0:
+    src: 5cff821a1658
+    text: Rekursiv silmə daimidir; `-rf` istifadə etməzdən əvvəl yolu iki dəfə yoxlayın.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 0786817e9f02
+    text: -WhatIf nəyin silinəcəyini göstərir; əmin olduqda onu çıxarın.

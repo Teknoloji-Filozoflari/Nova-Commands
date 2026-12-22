@@ -12,3 +12,24 @@ strings:
     src: e2aa456d91ca
     text: 'Система альтернатив Debian: управляет тем, на какую программу указывает общее имя вроде editor
       или java, когда установлено несколько.'
+  flags/0/meaning:
+    src: 9722d4935bd7
+    text: Показать варианты и выбрать один.
+  flags/1/meaning:
+    src: f4b8b9ebac8a
+    text: Показать текущий выбор.
+  flags/2/meaning:
+    src: f5bc8801887a
+    text: Список альтернативных путей.
+  examples/0/title:
+    src: e8e84b09bbdc
+    text: Редактор по умолчанию
+  examples/0/explanation:
+    src: f24830f263cf
+    text: Выводит установленные редакторы с номерами; выбранный становится редактором по умолчанию.
+  examples/1/title:
+    src: a14f683f593f
+    text: Версия Java
+  examples/1/explanation:
+    src: 586c1d89dbb9
+    text: Показывает, на какой JDK указывает имя java.

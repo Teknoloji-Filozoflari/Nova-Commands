@@ -12,3 +12,33 @@ strings:
     src: 297cd178a405
     text: 'Екілік деректерді мәтін ретінде тасымалдауға болатындай Base64 мәтініне кодтайды; -d декодтайды.
       Бұл шифрлау емес: оны кез келген адам декодтай алады.'
+  flags/0/meaning:
+    src: 26d41493051e
+    text: Декодтау.
+  flags/1/meaning:
+    src: 6c75189c1359
+    text: 'Жолдарды N таңбадан тасымалдау (0: тасымалдамау).'
+  examples/0/title:
+    src: d0cca1bab702
+    text: Мәтінді кодтау
+  examples/0/explanation:
+    src: c6721f52f4d6
+    text: Мәтінді Base64 форматына түрлендіреді.
+  examples/1/title:
+    src: cc2f0c3aa451
+    text: Декодтау
+  examples/1/explanation:
+    src: c6bb13f51674
+    text: Base64-ті кері декодтайды.
+  examples/2/title:
+    src: 6a89ae223706
+    text: Файлды бір жолға кодтау
+  examples/2/explanation:
+    src: adc2cb511b10
+    text: Файлды жол тасымалдарынсыз кодтайды.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/3/explanation:
+    src: 4736c691ea5b
+    text: .NET әдістерімен Base64 кодтайды.

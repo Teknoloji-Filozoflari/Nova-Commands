@@ -12,3 +12,18 @@ strings:
     src: 8ea536c8bf20
     text: route.exe marshrutlash jadvalini koʻrsatadi yoki oʻzgartiradi. route print faqat oʻqiydi; add/delete
       administrator huquqlarini talab qiladi. Linux ip route alohida yozuv.
+  flags/0/meaning:
+    src: 2434978b3763
+    text: Jadvalni chiqarish (quyi buyruq).
+  flags/1/meaning:
+    src: d8cc297f66d7
+    text: Marshrut qoʻshish (admin).
+  flags/2/meaning:
+    src: 79810f8ab041
+    text: Marshrutni oʻchirish (admin).
+  examples/0/title:
+    src: a246291962a3
+    text: Jadvalni chiqarish
+  examples/0/explanation:
+    src: 8b5b107896d2
+    text: IPv4/IPv6 marshrutlash jadvalini chiqaradi.

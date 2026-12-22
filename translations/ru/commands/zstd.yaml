@@ -12,3 +12,30 @@ strings:
     src: aef588559a79
     text: Сжимает лучше gzip при сопоставимой скорости; его используют пакеты Arch и многие инструменты
       резервного копирования. По умолчанию сохраняет исходный файл.
+  flags/0/meaning:
+    src: 599d9ba06b64
+    text: Распаковать.
+  flags/1/meaning:
+    src: 13f193f7ed51
+    text: Использовать все ядра CPU.
+  flags/2/meaning:
+    src: e1def35a267e
+    text: Удалить оригинал после сжатия.
+  examples/0/title:
+    src: b93c29cd5f2e
+    text: Сжать
+  examples/0/explanation:
+    src: 106c6139cbe7
+    text: Создаёт kayit.log.zst.
+  examples/1/title:
+    src: b3eada4a15a6
+    text: Распаковать
+  examples/1/explanation:
+    src: efd045adcd20
+    text: Распаковывает файл .zst.
+  examples/2/title:
+    src: 58b11739ed9b
+    text: Архивировать папку
+  examples/2/explanation:
+    src: 596c79ae7cbc
+    text: Создаёт архив tar.zst, используя все ядра.

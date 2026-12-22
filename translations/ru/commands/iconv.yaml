@@ -12,3 +12,30 @@ strings:
     src: 9268ae0da93f
     text: Используется для преобразования старых файлов в Windows-1254 или ISO-8859-9 (например, турецкого
       текста) в UTF-8.
+  flags/0/meaning:
+    src: 437f4efce494
+    text: Исходная кодировка.
+  flags/1/meaning:
+    src: c6381b822d9b
+    text: Целевая кодировка.
+  flags/2/meaning:
+    src: 4f035052f74a
+    text: Показать поддерживаемые кодировки.
+  examples/0/title:
+    src: e1d6ae883b56
+    text: Преобразовать в UTF-8
+  examples/0/explanation:
+    src: 1bbe4a478341
+    text: Исправляет искажённые турецкие символы.
+  examples/1/title:
+    src: 0dd50caec39a
+    text: Список кодировок
+  examples/1/explanation:
+    src: 035c8647a0c6
+    text: Выводит семейство ISO-8859.
+  examples/2/title:
+    src: 5a6ac0424437
+    text: Транслитерация
+  examples/2/explanation:
+    src: e11d301e9162
+    text: Приближённо передаёт не-ASCII буквы символами ASCII.

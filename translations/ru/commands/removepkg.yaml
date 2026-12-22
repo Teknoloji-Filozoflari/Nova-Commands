@@ -11,3 +11,15 @@ strings:
   description:
     src: 10d9b336062c
     text: removepkg удаляет установленный пакет Slackware. Зависимости не анализирует; используйте осторожно.
+  flags/0/meaning:
+    src: 0f73d69ea3df
+    text: Режим предупреждения.
+  flags/1/meaning:
+    src: 3b8069bac677
+    text: Сохранять защищённые файлы.
+  examples/0/title:
+    src: 5eb67a87e881
+    text: Удаление
+  examples/0/explanation:
+    src: 614f33c628bc
+    text: Удаляет установленный пакет.

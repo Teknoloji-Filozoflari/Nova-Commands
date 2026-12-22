@@ -11,3 +11,15 @@ strings:
   description:
     src: 1486a20d5cf9
     text: Microsoft Azure dolandyryş CLI-y. Mysallarda hakyky tenant/abuna gizlin maglumatlary ýok.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 6b4089cf296b
+    text: Azure CLI wersiýasy JSON görnüşinde.
+  examples/1/title:
+    src: b3ab806c80ce
+    text: Hasaby görkezmek
+  examples/1/explanation:
+    src: 8a6f8540c708
+    text: Işjeň abunanyň gysgaça maglumaty (ulgama girlen bolsa).

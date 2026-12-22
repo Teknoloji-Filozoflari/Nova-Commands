@@ -11,3 +11,27 @@ strings:
   description:
     src: 923f5ee996d7
     text: Xarici binar fayl deyil; shell-in daxili əmridir. PATH kəşfində görünməyə bilər.
+  examples/0/title:
+    src: 5721f70c71e8
+    text: Ev qovluğuna get
+  examples/0/output_note:
+    src: 3dce2fc5b900
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Ev qovluğunuza keçir; pwd ilə yoxlayın.'
+  examples/0/explanation:
+    src: 4132d8813545
+    text: Ev qovluğuna keçir.
+  examples/1/title:
+    src: ab8ed51ddc82
+    text: Üst qovluq
+  examples/1/output_note:
+    src: c0c2c523ff8e
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Bir qovluq yuxarı keçir.'
+  examples/1/explanation:
+    src: c7b6e5001b08
+    text: Bir səviyyə yuxarı qalxır.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 9c6b1041afbb
+    text: Qovluğu dəyişir; cd PowerShell-də də işləyir.

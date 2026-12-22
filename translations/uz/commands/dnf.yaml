@@ -11,3 +11,24 @@ strings:
   description:
     src: 7fb82dcefaaa
     text: Fedora/RHEL oilasi uchun paket menejeri; oʻrnatadi, yangilaydi va repozitoriylarni soʻraydi.
+  flags/0/meaning:
+    src: 00318ea80928
+    text: Oʻrnatish (quyi buyruq).
+  flags/1/meaning:
+    src: 3ac3dff45d19
+    text: Yangilash (quyi buyruq).
+  flags/2/meaning:
+    src: a41838cafb1f
+    text: Qidiruv (quyi buyruq).
+  examples/0/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/0/explanation:
+    src: e171a24a734a
+    text: curl ni oʻrnatadi.
+  examples/1/title:
+    src: c2e82b4a469a
+    text: Yangilash
+  examples/1/explanation:
+    src: 75a3ed508f0e
+    text: Tizim paketlarini yangilaydi.

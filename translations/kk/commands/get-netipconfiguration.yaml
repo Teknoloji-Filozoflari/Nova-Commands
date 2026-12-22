@@ -13,3 +13,9 @@ strings:
     text: PowerShell NetTCPIP cmdlet-і; Linux ip/ifconfig немесе CMD ipconfig бүркеншік аты емес — бөлек
       жазбалар. Әдетте Windows-та Windows PowerShell 5.1 және PowerShell 7+ арқылы қолданылады (NetTCPIP
       тек Windows-қа тән).
+  examples/0/title:
+    src: 3bd2989a2b50
+    text: IP конфигурациясы
+  examples/0/explanation:
+    src: 7b47487523a3
+    text: Жергілікті интерфейстердің IP/DNS/шлюз қорытындысын тізімдейді.

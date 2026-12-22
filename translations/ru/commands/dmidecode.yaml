@@ -12,3 +12,33 @@ strings:
     src: fe625a4b8bc2
     text: Считывает из таблиц BIOS модель материнской платы, версию BIOS, серийный номер и установленные
       модули RAM.
+  flags/0/meaning:
+    src: 27ed26c9a498
+    text: Показать только этот тип (memory, bios, system…).
+  flags/1/meaning:
+    src: 812ff01a347e
+    text: Вывести одно значение.
+  examples/0/title:
+    src: 64a4183c7b91
+    text: Модули RAM
+  examples/0/explanation:
+    src: 7e02ea923b7a
+    text: Выводит установленные модули памяти с объёмом и частотой.
+  examples/1/title:
+    src: e4682b97b4c6
+    text: Версия BIOS
+  examples/1/explanation:
+    src: 5a9a5632ec7c
+    text: Выводит версию BIOS.
+  examples/2/title:
+    src: c61e9ba16183
+    text: Модель
+  examples/2/explanation:
+    src: a03faad19ac5
+    text: Выводит модель компьютера.
+  examples/3/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/3/explanation:
+    src: 548848630e7f
+    text: Показывает сведения о BIOS в Windows.

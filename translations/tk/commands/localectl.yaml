@@ -11,3 +11,27 @@ strings:
   description:
     src: 7be418f9b8d4
     text: systemd ulgamlarynda ulgam dilini hem-de konsol we X11 klawiatura ýerleşişini görkezýär we üýtgedýär.
+  examples/0/title:
+    src: 75ca5ebed142
+    text: Ýagdaýy görkez
+  examples/0/explanation:
+    src: 206cf23d560e
+    text: Häzirki dil we klawiatura sazlamalaryny görkezýär.
+  examples/1/title:
+    src: 055f330362a4
+    text: Dili belle
+  examples/1/explanation:
+    src: a343ad26ada4
+    text: Ulgam dilini türk diline belleýär.
+  examples/2/title:
+    src: a30d0dbcd36b
+    text: Türk Q klawiaturasy
+  examples/2/explanation:
+    src: a914774857bd
+    text: Konsol klawiaturasyny türk Q-a belleýär.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 87b1c1b1ae65
+    text: Windows ulgam lokalyny görkezýär.

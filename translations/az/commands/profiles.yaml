@@ -12,3 +12,9 @@ strings:
     src: 619f0a2ca2a4
     text: profiles cihaz/istifadəçi konfiqurasiya profillərini siyahılayır/quraşdırır. Korporativ MDM-də
       kritikdir; silinmə siyasətdən asılıdır.
+  examples/0/title:
+    src: 3934c3d98b2b
+    text: Profilləri siyahıla
+  examples/0/explanation:
+    src: 554f263b65a9
+    text: Quraşdırılmış konfiqurasiya profillərini siyahılayır.

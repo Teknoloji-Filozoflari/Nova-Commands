@@ -12,3 +12,15 @@ strings:
     src: b177f5f3b96a
     text: nerdctl containerd-те Docker-ге ұқсас командаларды ұсынады. Docker Engine-мен бірдей демон емес;
       Kubernetes түйіндерінде кең таралған.
+  examples/0/title:
+    src: 5c873d4a43cb
+    text: Іске қосылғандар
+  examples/0/explanation:
+    src: a54131723663
+    text: containerd арқылы іске қосылған контейнерлер.
+  examples/1/title:
+    src: ff300a035814
+    text: Образдар
+  examples/1/explanation:
+    src: ec4a9a9161cd
+    text: Жергілікті образдар тізімі.

@@ -11,3 +11,21 @@ strings:
   description:
     src: d53362b3f3e8
     text: Koʻp tilli, qatʼiy qoidali formatlagich. Loyiha ichida npx prettier orqali ishlatish keng tarqalgan.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 2ed8db6ddf98
+    text: Prettier versiyasi.
+  examples/1/title:
+    src: 07eafc69a982
+    text: Tekshirish
+  examples/1/explanation:
+    src: e20eed262189
+    text: Formatlashni tekshiradi.
+  examples/2/title:
+    src: 2f67dd949e3c
+    text: Yozish
+  examples/2/explanation:
+    src: 45bc41a0d834
+    text: Fayllarni formatlaydi.

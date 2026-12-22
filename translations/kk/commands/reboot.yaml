@@ -12,3 +12,21 @@ strings:
     src: 51ba3024a7df
     text: Машинаны бірден қайта іске қосады. Қашықтағы серверде алдымен орындалып жатқан тапсырмалар мен
       SSH қолжетімділігін ойластырыңыз.
+  examples/0/title:
+    src: c0e25167ab34
+    text: Қайта жүктеу
+  examples/0/explanation:
+    src: 81bee1afc586
+    text: Бірден қайта жүктейді.
+  examples/1/title:
+    src: 58e4ba80e587
+    text: systemd арқылы
+  examples/1/explanation:
+    src: 07e6b543f86e
+    text: Дәл соны systemctl арқылы істейді.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: a7f9eff6bfb3
+    text: Windows-ты қайта іске қосады.

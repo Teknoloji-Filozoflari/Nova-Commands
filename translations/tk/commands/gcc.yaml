@@ -12,3 +12,27 @@ strings:
     src: 1c1a8044d58c
     text: C/C++ çeşmelerini obýekt faýllaryna ýa-da binar faýllara kompilirleýär. Baýdaklar ABI-a we duýduryş
       derejelerine täsir edýär.
+  flags/0/meaning:
+    src: 38446eeffa29
+    text: Çykyş faýlynyň ady.
+  flags/1/meaning:
+    src: 0dd0e8457b8f
+    text: Adaty duýduryşlary işjeňleşdir.
+  flags/2/meaning:
+    src: 59f64b104d4d
+    text: Optimizasiýa derejesi 2.
+  flags/3/meaning:
+    src: 34feb012b074
+    text: Diňe kompilýasiýa; baglama (link) etme.
+  examples/0/title:
+    src: 454ee29d8c05
+    text: Ýönekeý kompilýasiýa
+  examples/0/explanation:
+    src: d569b2cede6d
+    text: hello.c → hello binar faýly.
+  examples/1/title:
+    src: b7d25b19243b
+    text: Obýekt faýly
+  examples/1/explanation:
+    src: 7da0dc609a42
+    text: Baglamazdan (link) obýekt faýlyny döredýär.

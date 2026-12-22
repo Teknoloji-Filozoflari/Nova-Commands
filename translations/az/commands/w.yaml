@@ -12,3 +12,18 @@ strings:
     src: 36e0bafc55f1
     text: Sistemə daxil olmuş istifadəçiləri və onların cari əmrini, iş müddəti və yüklənmə ilə birlikdə
       siyahılayır.
+  flags/0/meaning:
+    src: 8c690c51e2d1
+    text: Başlığı gizlət.
+  examples/0/title:
+    src: 141248eed7bd
+    text: Sessiyaları göstər
+  examples/0/explanation:
+    src: e53dccaf22d4
+    text: İstifadəçiləri, giriş vaxtlarını və əmrləri göstərir.
+  examples/1/title:
+    src: e7a4bc0ba2bd
+    text: Bir istifadəçi
+  examples/1/explanation:
+    src: 879b2a72cddf
+    text: Yalnız ayse-nin sessiyalarını göstərir.

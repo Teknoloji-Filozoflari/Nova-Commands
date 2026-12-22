@@ -11,3 +11,36 @@ strings:
   description:
     src: b3fa6d082655
     text: Boʻsh fayllar yaratadi yoki kirish/oʻzgartirish vaqtlarini yangilaydi.
+  flags/0/meaning:
+    src: 6baa1c344ec8
+    text: Hech qanday fayl yaratmaslik.
+  flags/1/meaning:
+    src: 2ead2f9cf255
+    text: Faqat murojaat (access) vaqtini oʻzgartirish.
+  flags/2/meaning:
+    src: e1fb51018cec
+    text: Faqat oʻzgartirish vaqtini oʻzgartirish.
+  examples/0/title:
+    src: 036056935bbd
+    text: Boʻsh fayl
+  examples/0/output_note:
+    src: 27aba4bd1a9d
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. Fayl yoʻq boʻlsa, boʻsh fayl yaratiladi.'
+  examples/0/explanation:
+    src: c59aa01b46bd
+    text: README.md yoʻq boʻlsa, boʻsh holda yaratadi.
+  examples/1/title:
+    src: f957ac743435
+    text: Fayl vaqt tamgʻasini yangilash
+  examples/1/output_note:
+    src: 99a766b417bf
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. Yangi vaqtni ls -l bilan tekshiring.'
+  examples/1/explanation:
+    src: a6eaa12c42bc
+    text: Mazmunini oʻzgartirmasdan oʻzgartirish vaqtini hozirgi vaqtga oʻrnatadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: 0bb4268993f6
+    text: Boʻsh fayl yaratadi.

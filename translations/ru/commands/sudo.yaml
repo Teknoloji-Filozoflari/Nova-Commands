@@ -11,3 +11,24 @@ strings:
   description:
     src: 1f72e668f7f0
     text: Выполняет привилегированные команды согласно политике sudoers. Используйте осторожно.
+  flags/0/meaning:
+    src: 098379597812
+    text: Запуск от имени целевого пользователя.
+  flags/1/meaning:
+    src: 70c1a1882a11
+    text: Имитация первичного входа в систему.
+  flags/2/meaning:
+    src: 6081cc54f003
+    text: Список разрешённых команд.
+  examples/0/title:
+    src: 743d3baadf8f
+    text: Команда от root
+  examples/0/explanation:
+    src: 12b8ea68a0a8
+    text: Обновление системы в Arch.
+  examples/1/title:
+    src: c20eb08c4684
+    text: Мои привилегии
+  examples/1/explanation:
+    src: 5ecf69a4b4e1
+    text: Показывает, что разрешает sudo.

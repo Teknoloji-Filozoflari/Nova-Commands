@@ -11,3 +11,15 @@ strings:
   description:
     src: 1e45e6480535
     text: Ctrl+Z ilə dayandırdığınız işi fonda davam etdirir və terminalı başqa işlər üçün azad edir.
+  examples/0/title:
+    src: 7ef9af2d130e
+    text: Fonda davam et
+  examples/0/explanation:
+    src: 9604d844c846
+    text: Ən son dayandırılmış tapşırığı fonda işə salır.
+  examples/1/title:
+    src: 61beab2f2fef
+    text: Konkret tapşırıq
+  examples/1/explanation:
+    src: d3b564d6fc92
+    text: 1 nömrəli tapşırığı fonda davam etdirir.

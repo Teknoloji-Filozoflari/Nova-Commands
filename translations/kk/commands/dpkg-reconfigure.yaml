@@ -12,3 +12,21 @@ strings:
     src: 0fd5967ca570
     text: 'Орнату кезінде қойылған debconf сұрақтарын қайта ашады: уақыт белдеуі, locale, пернетақта және
       ұқсас баптаулар үшін қолданылады.'
+  flags/0/meaning:
+    src: 933aac9cc2e2
+    text: Барлық сұрақтарды көрсету (төмен басымдық).
+  flags/1/meaning:
+    src: dd5159f11055
+    text: Сұрамай әдепкі мәндерді пайдалану.
+  examples/0/title:
+    src: 2d6bb2974bbe
+    text: Уақыт белдеуі
+  examples/0/explanation:
+    src: bfe07c6fc4b0
+    text: Аймақ пен қаланы сұрап, уақыт белдеуін орнатады.
+  examples/1/title:
+    src: 226fc8aa5b90
+    text: Локальдар
+  examples/1/explanation:
+    src: 9e101198c5b5
+    text: Локальдарды генерациялап, әдепкісін сұрайды.

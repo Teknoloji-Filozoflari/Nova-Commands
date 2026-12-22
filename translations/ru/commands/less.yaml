@@ -11,3 +11,30 @@ strings:
   description:
     src: 503d3c71203a
     text: Позволяет читать большой вывод в прокручиваемом окне. Для выхода нажмите q.
+  flags/0/meaning:
+    src: 4f447f5fe910
+    text: Показывать номера строк.
+  examples/0/title:
+    src: b9d9dad2f64a
+    text: Чтение лога
+  examples/0/output_note:
+    src: d7ad63d6f8ef
+    text: Открывает полноэкранный просмотрщик; пробел — следующая страница, q — выход.
+  examples/0/explanation:
+    src: ec49d8dc81b3
+    text: Постранично показывает syslog.
+  examples/1/title:
+    src: c165259f54cb
+    text: Чтение с номерами строк
+  examples/1/output_note:
+    src: f10206bb1fc2
+    text: Открывает полноэкранный просмотрщик; нажмите q для выхода.
+  examples/1/explanation:
+    src: bb32dc2ace57
+    text: Открывает файл постранично с номерами строк; / — поиск, q — выход.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: fe8817a118c7
+    text: Показывает длинный вывод постранично.

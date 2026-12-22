@@ -12,3 +12,27 @@ strings:
     src: 2724423f6747
     text: Täsirli UID/GID-i üýtgedýär. Häzirki zaman ulgamlarynda interaktiw root üçin sudo-ny saýlaň;
       su - giriş gurşawyny gurýar. Root shell-lerini biperwaý açmaň.
+  flags/0/meaning:
+    src: de0688318f22
+    text: Shell-i login shell et.
+  flags/1/meaning:
+    src: 1ae0313c8058
+    text: Gurşawy sakla.
+  flags/2/meaning:
+    src: a939ea9ec11a
+    text: Esasy topary görkez.
+  examples/0/title:
+    src: 22df2f04ef1c
+    text: root hökmünde gir
+  examples/0/explanation:
+    src: a82abb22fee5
+    text: root login shell (parol soraýar).
+  examples/0/warnings/0:
+    src: c6844ba921a8
+    text: Root sessiýasy bütin ulgama täsir edip biler; işiňiz gutaranda çykyň.
+  examples/1/title:
+    src: 44248b3c8c17
+    text: Ulanyjy
+  examples/1/explanation:
+    src: f6668242a730
+    text: alice-iň login gurşawy.

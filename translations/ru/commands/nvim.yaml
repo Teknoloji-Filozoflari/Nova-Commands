@@ -12,3 +12,21 @@ strings:
     src: 39508af6a79e
     text: Современный редактор на основе Vim. Работает в терминале или с GUI; распространён в разработке
       ПО.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 0b048c9489e6
+    text: Версия Neovim.
+  examples/1/title:
+    src: 132d7bc05d3f
+    text: Открыть файл
+  examples/1/explanation:
+    src: 79b10d8a2853
+    text: Открывает файл.
+  examples/2/title:
+    src: 72a9bec9e6a8
+    text: Checkhealth
+  examples/2/explanation:
+    src: 58c9ed788e7a
+    text: Состояние окружения.

@@ -11,3 +11,21 @@ strings:
   description:
     src: d9ab61724ade
     text: Fly.io tətbiq yerləşdirmə CLI-ı. Binar fayl fly və ya flyctl ola bilər. Sirr nümunələri yoxdur.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 90427c0b2c26
+    text: Versiya.
+  examples/1/title:
+    src: 8a09015f3a49
+    text: Vəziyyət
+  examples/1/explanation:
+    src: aa3b367e557e
+    text: Tətbiq vəziyyəti (giriş tələb edir).
+  examples/2/title:
+    src: faf999ca1037
+    text: Tətbiqlər
+  examples/2/explanation:
+    src: bd1550a31a14
+    text: Tətbiqləri siyahılayır.

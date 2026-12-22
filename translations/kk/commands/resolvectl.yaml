@@ -12,3 +12,30 @@ strings:
     src: c0b21db1c392
     text: systemd-resolved арқылы DNS-ті тексеру және басқару, соның ішінде әр интерфейске (link) арналған
       баптаулар.
+  flags/0/meaning:
+    src: 98d37a0466f4
+    text: Резолвер күйі (ішкі команда).
+  flags/1/meaning:
+    src: 5551e961efb6
+    text: DNS сұрауы (ішкі команда).
+  flags/2/meaning:
+    src: 09279bfdaaa2
+    text: Байланыс (link) DNS серверлері (ішкі команда).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Күй
+  examples/0/explanation:
+    src: 81a0fc9e71ca
+    text: Резолвер және әр link бойынша DNS қорытындысы.
+  examples/1/title:
+    src: 6d82f203a0c4
+    text: Сұрау
+  examples/1/explanation:
+    src: 1733be66caef
+    text: systemd-resolved арқылы шешеді.
+  examples/2/title:
+    src: 42e43415e92c
+    text: Кэшті тазарту
+  examples/2/explanation:
+    src: 6d4e44b6a953
+    text: DNS кэштерін тазартады.

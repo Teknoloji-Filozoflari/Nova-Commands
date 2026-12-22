@@ -12,3 +12,30 @@ strings:
     src: 8a934f280f86
     text: SSH uzilishidan keyin ham saqlanib qoladigan doimiy terminal seanslari. Server ishlarida screen
       ning keng tarqalgan muqobili.
+  flags/0/meaning:
+    src: bfb028c5f226
+    text: Versiyani chiqarish.
+  flags/1/meaning:
+    src: 666b6e083af3
+    text: Soket nomi.
+  flags/2/meaning:
+    src: a96c2acd4f85
+    text: Konfiguratsiya fayli.
+  examples/0/title:
+    src: d3265eeb073b
+    text: Yangi sessiya
+  examples/0/explanation:
+    src: 9b2cae525e54
+    text: ops nomli sessiya yaratadi.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Roʻyxat
+  examples/1/explanation:
+    src: 5486061a91e4
+    text: Sessiyalarni roʻyxatlaydi.
+  examples/2/title:
+    src: 6b378cf02d34
+    text: Ulanish
+  examples/2/explanation:
+    src: 01319f506579
+    text: ops sessiyasiga ulanadi.

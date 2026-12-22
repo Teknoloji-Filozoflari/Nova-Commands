@@ -12,3 +12,21 @@ strings:
     src: d53362b3f3e8
     text: Көп тілді, өз стилін қатаң ұстанатын форматтаушы. Жобаның ішінде npx prettier арқылы іске қосу
       кең таралған.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 2ed8db6ddf98
+    text: Prettier нұсқасы.
+  examples/1/title:
+    src: 07eafc69a982
+    text: Тексеру
+  examples/1/explanation:
+    src: e20eed262189
+    text: Пішімдеуді тексереді.
+  examples/2/title:
+    src: 2f67dd949e3c
+    text: Жазу
+  examples/2/explanation:
+    src: 45bc41a0d834
+    text: Файлдарды пішімдейді.

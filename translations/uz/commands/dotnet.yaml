@@ -12,3 +12,51 @@ strings:
     src: 38e592171803
     text: .NET loyihalarini yaratadi, yigʻadi, ishga tushiradi va test qiladi. `dotnet tool` global/mahalliy
       vositalarni oʻrnatadi. Faqat runtime oʻrnatilgan boʻlsa, SDK quyi buyruqlari boʻlmasligi mumkin.
+  examples/0/title:
+    src: 7026bb4e6e4a
+    text: Muhit maʼlumoti
+  examples/0/explanation:
+    src: 021238d58ea0
+    text: SDK/runtime va OS xulosasini chiqaradi (diagnostika).
+  examples/1/title:
+    src: b32728f2a6bf
+    text: SDK lar roʻyxati
+  examples/1/explanation:
+    src: 9b1641dd6e00
+    text: Oʻrnatilgan SDK versiyalarini roʻyxatlaydi.
+  examples/2/title:
+    src: 0726e521b6e6
+    text: Yangi konsol loyihasi
+  examples/2/explanation:
+    src: 7537f4f22719
+    text: HelloCli nomli konsol loyihasini yaratadi.
+  examples/3/title:
+    src: 035abc7d536f
+    text: Yigʻish
+  examples/3/explanation:
+    src: 9c5e7d21601b
+    text: Joriy loyiha/solution ni yigʻadi.
+  examples/4/title:
+    src: 31e412aa3427
+    text: Ishga tushirish
+  examples/4/explanation:
+    src: 3cdca80e55e7
+    text: Loyihani (kerak boʻlsa) yigʻadi va ishga tushiradi.
+  examples/5/title:
+    src: f908f9583012
+    text: Testlash
+  examples/5/explanation:
+    src: dda4abda6c17
+    text: Test loyihasini ishga tushiradi.
+  examples/6/title:
+    src: 6d324923a6bb
+    text: Paket qoʻshish
+  examples/6/explanation:
+    src: 8c6857ef8758
+    text: NuGet paketiga havola qoʻshadi.
+  examples/7/title:
+    src: 53bbb2bd8832
+    text: Vositalar roʻyxati
+  examples/7/explanation:
+    src: 7ed0de7e339a
+    text: Global dotnet vositalarini roʻyxatlaydi.

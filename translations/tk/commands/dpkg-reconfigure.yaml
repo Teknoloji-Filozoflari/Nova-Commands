@@ -12,3 +12,21 @@ strings:
     src: 0fd5967ca570
     text: 'Gurnama wagtynda berlen debconf soraglaryny gaýtadan açýar: sagat guşagy, locale, klawiatura
       we şuňa meňzeş sazlamalar üçin ulanylýar.'
+  flags/0/meaning:
+    src: 933aac9cc2e2
+    text: Ähli soraglary görkezmek (pes ileriligi).
+  flags/1/meaning:
+    src: dd5159f11055
+    text: Soramazdan deslapky bahalary ulanmak.
+  examples/0/title:
+    src: 2d6bb2974bbe
+    text: Wagt guşagy
+  examples/0/explanation:
+    src: bfe07c6fc4b0
+    text: Sebiti we şäheri soraýar, wagt guşagyny belleýär.
+  examples/1/title:
+    src: 226fc8aa5b90
+    text: Lokallar
+  examples/1/explanation:
+    src: 9e101198c5b5
+    text: Lokallary döredýär we deslapkysyny soraýar.

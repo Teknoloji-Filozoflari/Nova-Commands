@@ -12,3 +12,28 @@ strings:
     src: 3f2a3cd1641a
     text: Girişin bağlanmasının qarşısını almaq üçün sudoers-i kilidləmə və sintaksis yoxlaması ilə redaktə
       edir. Yalnız yoxlama üçün -c istifadə edin. NOPASSWD/ALL-u düşünmədən əlavə etməyin.
+  flags/0/meaning:
+    src: 1657a5292072
+    text: Yalnız yoxlama rejimi.
+  flags/1/meaning:
+    src: 3f5ba246df69
+    text: sudoers faylını göstər.
+  flags/2/meaning:
+    src: abd0ed23a6ab
+    text: Sərt sintaksis yoxlaması.
+  examples/0/title:
+    src: 5e0cee8779c8
+    text: Yoxla
+  examples/0/explanation:
+    src: dcfd7cbb2b92
+    text: sudoers sintaksisini yoxlayır (yazmır).
+  examples/1/title:
+    src: abab10a3949e
+    text: Redaktə et
+  examples/1/explanation:
+    src: 7ebd893007b6
+    text: sudoers-i standart redaktorda açır.
+  examples/1/warnings/0:
+    src: 1c895e280a36
+    text: Ehtiyat nüsxə/ikinci sessiya olmadan dəyişikliklərlə risk etməyin; sintaksis xətaları sizi sistemdən
+      kənarda qoya bilər.

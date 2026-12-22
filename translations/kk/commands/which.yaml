@@ -11,3 +11,21 @@ strings:
   description:
     src: ef5696552a7c
     text: Іске қосылатын орындалатын файлдың жолын шығарады.
+  examples/0/title:
+    src: c117ee347173
+    text: Ол қайда?
+  examples/0/explanation:
+    src: 6f91d0529f1d
+    text: python3 бинарлы файлының жолын шығарады.
+  examples/1/title:
+    src: 3b123f46028b
+    text: Әр сәйкестікті көрсету
+  examples/1/explanation:
+    src: 343a93ffc255
+    text: PATH ішіндегі осы атаудағы әр бағдарламаны тізімдейді; біріншісі қолданылады.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: a33278756125
+    text: git командасы қайдан келетінін көрсетеді.

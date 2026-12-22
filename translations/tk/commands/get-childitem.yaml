@@ -12,3 +12,18 @@ strings:
     src: 8a1a0734dce9
     text: Get-ChildItem faýllary/bukjalary sanaýar; dir/ls PowerShell aliaslarydyr. CMD dir we Linux ls
       aýratyn ýazgylardyr — baýdaklar 1:1 gabat gelmeýär. Gizlin/ulgam elementleri üçin -Force ulanyň.
+  flags/0/meaning:
+    src: d19b5080727c
+    text: Içki elementlere rekursiw gir.
+  flags/1/meaning:
+    src: 741ff241aca9
+    text: Gizlin elementleri hem goş.
+  flags/2/meaning:
+    src: 606e8793a7f1
+    text: Provider süzgüji.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Sanaw
+  examples/0/explanation:
+    src: 30a96ea19aa3
+    text: Ýoluň aşagyndaky gabat gelýän exe faýllaryny sanawlaýar.

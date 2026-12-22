@@ -12,3 +12,15 @@ strings:
     src: 2538e89d0967
     text: Amazon Web Services API klienti. Nümunələrdə heç vaxt real giriş açarları, sirlər və ya sessiya
       tokenləri olmur. Autentifikasiya `aws configure` və ya mühit dəyişənləri ilə.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: b50abda75eba
+    text: AWS CLI versiyası.
+  examples/1/title:
+    src: c9b9b6b8e29d
+    text: Çağıranın kimliyi
+  examples/1/explanation:
+    src: cc9c01d33f06
+    text: Konfiqurasiya olunmuş kimlik üçün ARN/Account göstərir (gizli məlumatları çap etmir).

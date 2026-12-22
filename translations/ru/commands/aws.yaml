@@ -12,3 +12,15 @@ strings:
     src: 2538e89d0967
     text: Клиент API Amazon Web Services. Примеры никогда не содержат реальных ключей доступа, секретов
       или токенов сеанса. Аутентификация через `aws configure` или переменные окружения.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: b50abda75eba
+    text: Версия AWS CLI.
+  examples/1/title:
+    src: c9b9b6b8e29d
+    text: Текущая идентичность
+  examples/1/explanation:
+    src: cc9c01d33f06
+    text: Показывает ARN/Account настроенной идентичности (секреты не выводит).

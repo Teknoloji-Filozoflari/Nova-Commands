@@ -13,3 +13,27 @@ strings:
     text: 'BSD netstat soket/marshrutlash statistikasini koʻrsatadi. Windows netstat yozuvi (id: netstat)
       alohida — bu yozuv BSD oilasi uchun. Linuxdagi ss zamonaviy muqobil hisoblanadi. -an / -r faqat
       oʻqish uchun.'
+  flags/0/meaning:
+    src: '136827837596'
+    text: Barcha soketlar.
+  flags/1/meaning:
+    src: 02725afcc1ab
+    text: Raqamli manzillar/portlar.
+  flags/2/meaning:
+    src: ca0d1df93e84
+    text: Marshrutlash jadvali.
+  flags/3/meaning:
+    src: 71284bf368c2
+    text: Statistika.
+  examples/0/title:
+    src: 669b39cb718b
+    text: Tinglayotgan soketlar
+  examples/0/explanation:
+    src: c40502a70637
+    text: Soketlar jadvalining boshini chiqaradi.
+  examples/1/title:
+    src: 068e80a07d88
+    text: Marshrutlash jadvali
+  examples/1/explanation:
+    src: ea729163e21d
+    text: Raqamli marshrutlash jadvalini koʻrsatadi.

@@ -12,3 +12,30 @@ strings:
     src: 58be48055fb6
     text: Oddiy mount’ga qaraganda aniqroq daraxt/JSON koʻrinishi; maqsad yoki manba boʻyicha filtrlay
       oladi.
+  flags/0/meaning:
+    src: 40cb8afd191b
+    text: FS turi boʻyicha filtrlash.
+  flags/1/meaning:
+    src: ad6c28c852ac
+    text: JSON chiqishi.
+  flags/2/meaning:
+    src: e8dd928105b7
+    text: fstab dan.
+  examples/0/title:
+    src: 08efd260092f
+    text: Daraxt
+  examples/0/explanation:
+    src: bcfdc5f12e16
+    text: Ulangan FS daraxti.
+  examples/1/title:
+    src: 071e2f005c3a
+    text: Nishon
+  examples/1/explanation:
+    src: 17df63529105
+    text: Ildiz FS tafsilotlari.
+  examples/2/title:
+    src: 0150aa602381
+    text: fstab
+  examples/2/explanation:
+    src: 9a7e603a5d43
+    text: fstab yozuvlari.

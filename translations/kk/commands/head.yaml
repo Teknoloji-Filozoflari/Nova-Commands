@@ -12,3 +12,24 @@ strings:
     src: 99a552c076ac
     text: Файлдардың немесе stdin-нің алғашқы жолдарын шығарады; көптеген іске асыруларда әдепкі бойынша
       10 жол.
+  flags/0/meaning:
+    src: 68d04dd6916e
+    text: Алғашқы N жол.
+  examples/0/title:
+    src: 17176396cc54
+    text: Алғашқы 20 жол
+  examples/0/explanation:
+    src: 2f7bb7a26159
+    text: Журналдың басын көрсетеді.
+  examples/1/title:
+    src: 601b2634a9f1
+    text: Соңғы жолдарды тастау
+  examples/1/explanation:
+    src: 917fb55c89d3
+    text: Соңғы 2 жолдан басқасының бәрін шығарады (GNU).
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/2/explanation:
+    src: 93f06d5a6394
+    text: Файлдың алғашқы 10 жолы.

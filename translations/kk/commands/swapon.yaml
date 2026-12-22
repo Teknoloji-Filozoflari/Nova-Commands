@@ -12,3 +12,27 @@ strings:
     src: 145389e319ec
     text: Swap файлын немесе бөлімін іске қосады; --show белсенді swap-ты тізімдейді. Өшіру үшін swapoff
       қолданыңыз.
+  flags/0/meaning:
+    src: 0af44017fce0
+    text: Белсенді swap аймақтарын көрсету.
+  flags/1/meaning:
+    src: 5fc0840db395
+    text: /etc/fstab ішіндегі барлық swap-ты қосу.
+  examples/0/title:
+    src: 159213a74fa2
+    text: Swap-ты көрсету
+  examples/0/explanation:
+    src: d08554c3d650
+    text: Белсенді swap пен оның пайдаланылуын тізімдейді.
+  examples/1/title:
+    src: a84dd7dc5093
+    text: Swap-ты қосу
+  examples/1/explanation:
+    src: dd17d05fe9dd
+    text: Swap файлын қосады.
+  examples/2/title:
+    src: 0b9d650ac0b6
+    text: Swap-ты өшіру
+  examples/2/explanation:
+    src: f8b2da78479a
+    text: Swap файлын өшіреді.

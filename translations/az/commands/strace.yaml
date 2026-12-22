@@ -12,3 +12,27 @@ strings:
     src: 6ce615f4d780
     text: Prosesin nüvə ilə necə danışdığını göstərir (open, read, connect…). “Niyə uğursuz oldu?” sualını
       araşdırmaq üçün faydalıdır.
+  flags/0/meaning:
+    src: c87f57f12d2d
+    text: Syscall süzgəci (məs. open,network).
+  flags/1/meaning:
+    src: 3a461f58c5a6
+    text: Alt prosesləri izlə.
+  flags/2/meaning:
+    src: 76bca0803c73
+    text: İzləməni FILE-a yaz.
+  flags/3/meaning:
+    src: ea35919cf0c3
+    text: İşləyən PID-ə qoşul.
+  examples/0/title:
+    src: 1d265c27797c
+    text: Əmri izlə
+  examples/0/explanation:
+    src: ec2aac38d3f2
+    text: ls-in etdiyi openat çağırışlarını göstərir.
+  examples/1/title:
+    src: 0ba4b1745d1f
+    text: Şəbəkə çağırışları
+  examples/1/explanation:
+    src: 21294eff62fd
+    text: Şəbəkə ilə bağlı syscall-lar.

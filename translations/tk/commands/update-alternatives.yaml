@@ -12,3 +12,24 @@ strings:
     src: e2aa456d91ca
     text: 'Debian alternatiwalar ulgamy: birnäçe programma gurnalan bolsa, editor ýa-da java ýaly umumy
       adyň haýsy programma görkezýändigini dolandyrýar.'
+  flags/0/meaning:
+    src: 9722d4935bd7
+    text: Wariantlary sanawla we birini saýla.
+  flags/1/meaning:
+    src: f4b8b9ebac8a
+    text: Häzirki saýlawy görkez.
+  flags/2/meaning:
+    src: f5bc8801887a
+    text: Alternatiw ýollary sanawla.
+  examples/0/title:
+    src: e8e84b09bbdc
+    text: Deslapky redaktor
+  examples/0/explanation:
+    src: f24830f263cf
+    text: Gurnalan redaktorlary belgi boýunça sanawlaýar; saýlanyňyz deslapky bolýar.
+  examples/1/title:
+    src: a14f683f593f
+    text: Java wersiýasy
+  examples/1/explanation:
+    src: 586c1d89dbb9
+    text: java adynyň haýsy JDK-ny görkezýändigini görkezýär.

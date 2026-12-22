@@ -12,3 +12,9 @@ strings:
     src: bfeba8cd826a
     text: Get-ItemProperty provayder xassələrini oxuyur; Windows-da çox vaxt reyestr dəyərləri üçün istifadə
       olunur. Yazma Set-ItemProperty ilə edilir — səhv açarlar sistemi poza bilər.
+  examples/0/title:
+    src: 482855421e1a
+    text: Reyestr dəyərini oxu
+  examples/0/explanation:
+    src: e2404b2e35b7
+    text: Reyestrdən məhsul adını oxuyur (yalnız oxuma).

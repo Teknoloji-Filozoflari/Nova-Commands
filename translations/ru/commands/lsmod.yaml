@@ -11,3 +11,15 @@ strings:
   description:
     src: 2dddd7b79358
     text: 'Показывает /proc/modules в читаемом виде: имя модуля, размер и использующие его модули.'
+  examples/0/title:
+    src: 328b2952a774
+    text: Список модулей
+  examples/0/explanation:
+    src: 53201ab7ab8c
+    text: Показывает все загруженные модули.
+  examples/1/title:
+    src: c811cc8249aa
+    text: Загружен ли драйвер
+  examples/1/explanation:
+    src: 7304296743fa
+    text: Показывает, загружены ли модули NVIDIA.

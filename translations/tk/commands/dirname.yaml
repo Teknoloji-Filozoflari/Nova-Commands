@@ -12,3 +12,21 @@ strings:
     src: 02b9e33d9af6
     text: Ýoluň soňky bölegini aýyrýar we onuň bukjasyny çykarýar. Köplenç skriptiň öz bukjasyny tapmak
       üçin ulanylýar.
+  examples/0/title:
+    src: fa413f3d4b2c
+    text: Bukjany almak
+  examples/0/explanation:
+    src: 6c61f6c75293
+    text: Faýly saklaýan bukjany çap edýär.
+  examples/1/title:
+    src: 82ba8fcfb996
+    text: Skriptiň öz bukjasy
+  examples/1/explanation:
+    src: 975c4697f00c
+    text: Nireden çagyrylandygyna garamazdan, skriptiň öz bukjasyna geçýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 133675fcbd96
+    text: Ýoluň bukja bölegini berýär.

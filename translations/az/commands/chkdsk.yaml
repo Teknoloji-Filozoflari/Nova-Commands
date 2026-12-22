@@ -12,3 +12,9 @@ strings:
     src: 2dc14294e282
     text: chkdsk fayl sistemi xətalarını skan edir; /f təmir edir və həcmi kilidləyə bilər. fsck-nin ləqəbi
       deyil. Production-da ehtiyat nüsxələrdən və texniki xidmət pəncərəsindən istifadə edin.
+  examples/0/title:
+    src: 1806438bff18
+    text: Yalnız oxuma skanı
+  examples/0/explanation:
+    src: 6c35e957dbd3
+    text: 'C: diskini düzəltmədən skan edir (yenə də I/O yükü ağırdır).'

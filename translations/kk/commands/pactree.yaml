@@ -11,3 +11,24 @@ strings:
   description:
     src: 8ed7e5feae58
     text: Пакет неге тәуелді екенін немесе -r арқылы оған не тәуелді екенін ағаш түрінде көрсетеді.
+  flags/0/meaning:
+    src: 6d00c8b421fa
+    text: 'Кері бағыт: оған кім тәуелді.'
+  flags/1/meaning:
+    src: 5d99c271344b
+    text: Тереңдік шегі.
+  flags/2/meaning:
+    src: b78f01a4e761
+    text: Қайталанбайтын жазық тізім.
+  examples/0/title:
+    src: f3d1bc38054d
+    text: Тәуелділіктер
+  examples/0/explanation:
+    src: 236df9bf082a
+    text: git пакетінің тікелей тәуелділіктері.
+  examples/1/title:
+    src: 32abc961de1d
+    text: Оны кім пайдаланады?
+  examples/1/explanation:
+    src: 7a6c87fef505
+    text: openssl жоймас бұрын оны қажет ететін пакеттерді қараңыз.

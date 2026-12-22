@@ -12,3 +12,42 @@ strings:
     src: 1d1267bfc8a8
     text: pacman bilan oʻrnatish, yangilash, oʻchirish va soʻrov qilish. Arch — Nova uchun afzal koʻrilgan
       xost platformasi.
+  flags/0/meaning:
+    src: be189f35e7da
+    text: Repozitoriylardan sinxronlash/oʻrnatish.
+  flags/1/meaning:
+    src: 00c8e2fab128
+    text: Bazani yangilab, tizimni yangilash.
+  flags/2/meaning:
+    src: 06701ca6dc6f
+    text: Paketni bogʻliqliklari/konfiguratsiyasi bilan oʻchirish (keng tarqalgan kombinatsiya).
+  flags/3/meaning:
+    src: dc1a38137295
+    text: Mahalliy paketlar bazasini soʻrash.
+  flags/4/meaning:
+    src: 74f5a92932be
+    text: Sinxronlash bazasida qidirish.
+  examples/0/title:
+    src: afd136a199da
+    text: Tizimni yangilash
+  examples/0/explanation:
+    src: 321b292568b2
+    text: Barcha paketlarni yangilaydi.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Oʻrnatish
+  examples/1/explanation:
+    src: 3f7feddfbfe1
+    text: curl ni oʻrnatadi.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Qidirish
+  examples/2/explanation:
+    src: 1e164117cc8e
+    text: Repozitoriylardan ripgrep ni qidiradi.
+  examples/3/title:
+    src: a9a392c328b2
+    text: Fayl egasi
+  examples/3/explanation:
+    src: 9bc3db2f43c0
+    text: Fayl qaysi paketga tegishli ekanini koʻrsatadi.

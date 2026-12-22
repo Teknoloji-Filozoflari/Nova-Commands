@@ -12,3 +12,15 @@ strings:
     src: eac94a9e19d0
     text: Показывает CPU, память, диски, сеть и процессы с графиками на одном экране; более наглядная
       альтернатива htop. Поддерживает мышь.
+  examples/0/title:
+    src: 9369ca8ff9c3
+    text: Запуск
+  examples/0/explanation:
+    src: 191503078a02
+    text: Открывает монитор; для выхода нажмите q.
+  examples/1/title:
+    src: 590f2576aac4
+    text: Мало цветов
+  examples/1/explanation:
+    src: 2468972da826
+    text: Для терминалов с ограниченной палитрой.

@@ -11,3 +11,21 @@ strings:
   description:
     src: eff91ac602c6
     text: Häzirki iş katalogynyň absolýut ýoluny çap edýär.
+  examples/0/title:
+    src: de9c25513060
+    text: Men nirede?
+  examples/0/explanation:
+    src: 0ef5e7b6f8c5
+    text: Häzirki katalogyňyzy görkezýär.
+  examples/1/title:
+    src: 978bef8c9eba
+    text: Hakyky ýoly görkez
+  examples/1/explanation:
+    src: 94e0237d9768
+    text: Simwoliki baglanyşyklar çözülen fiziki ýoly görkezýär.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: e8245505a015
+    text: Häzirki bukjanyň ýoluny görkezýär.

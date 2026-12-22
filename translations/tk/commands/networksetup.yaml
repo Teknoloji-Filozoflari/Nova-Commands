@@ -13,3 +13,15 @@ strings:
     text: networksetup tor ýerleşişlerini (location), DNS-i we proksileri dolandyrýar. Linux ip ýa-da
       ifconfig bilen birmeňzeş däl; macOS-da BSD ifconfig hem bar, ýöne başga modelde. Ýazmak üçin admin
       hukugy gerek.
+  examples/0/title:
+    src: b0be3d2dd0f9
+    text: Apparat portlary
+  examples/0/explanation:
+    src: 6d0db9d0c8d9
+    text: Apparat portlaryny sanawlaýar (diňe okamak).
+  examples/1/title:
+    src: 956ea668e12f
+    text: Tor hyzmatlary
+  examples/1/explanation:
+    src: 2b2d4e664cf7
+    text: Sazlanan tor hyzmatlaryny sanawlaýar.

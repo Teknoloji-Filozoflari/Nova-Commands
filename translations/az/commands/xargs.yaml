@@ -12,3 +12,42 @@ strings:
     src: c011d384b452
     text: find/grep çıxışını hissə-hissə digər əmrlərə ötürür. NUL ayırıcıları ilə -0 seçimindən istifadə
       etmək üstündür.
+  flags/0/meaning:
+    src: cc86d30c2c9d
+    text: NUL ayırıcı.
+  flags/1/meaning:
+    src: 2fc587ee4e48
+    text: Hər əmr üçün maksimum arqument.
+  flags/2/meaning:
+    src: dc3fe9e714fb
+    text: İşlətməzdən əvvəl soruş.
+  examples/0/title:
+    src: 36190434828b
+    text: Tap + sil (ehtiyatla)
+  examples/0/output_note:
+    src: b4c38d34ba10
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Uyğun .tmp faylları silinir.'
+  examples/0/explanation:
+    src: 118970e8a0c4
+    text: NUL-təhlükəsiz silmə; əvvəlcə -print ilə dry-run edin.
+  examples/1/title:
+    src: d18926448e96
+    text: Sətirləri echo et
+  examples/1/explanation:
+    src: ac193f31d92b
+    text: Hər çağırışa bir arqument.
+  examples/2/title:
+    src: deabec0b2ae4
+    text: Paralel işlət
+  examples/2/output_note:
+    src: a2d6497088a4
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. Kiçik nüsxələr small/ qovluğuna yazılır.'
+  examples/2/explanation:
+    src: f77eb3ee1309
+    text: Hər faylı öz convert-inə ötürür, eyni anda 4 ədəd. {} adın qoyulduğu yerdir.
+  examples/3/title:
+    src: c4bfb758c374
+    text: Nəyi işlədəcəyini göstər
+  examples/3/explanation:
+    src: 52c716572071
+    text: -t hər əmri əvvəlcə çap edir; echo onu dry-run edir, heç nə silinmir.

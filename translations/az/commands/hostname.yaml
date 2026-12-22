@@ -11,3 +11,15 @@ strings:
   description:
     src: 088f6a160ae8
     text: Göstərmək üçün arqumentsiz işə salın; təyin etmək adətən root tələb edir.
+  examples/0/title:
+    src: 5a1d134072fd
+    text: Adı göstər
+  examples/0/explanation:
+    src: ecfe1db81b68
+    text: Cari host adı.
+  examples/1/title:
+    src: 5f3a59280de3
+    text: IP ünvanlarını göstər (Linux)
+  examples/1/explanation:
+    src: 78ad678c7617
+    text: Bu maşının bütün IP ünvanlarını bir sətirdə çap edir.

@@ -12,3 +12,21 @@ strings:
     src: f7d5af659aa1
     text: Get-Process işleýän prosesleri obýekt hökmünde gaýtarýar. Linux ps aliasy däl — aýratyn ýazgy.
       Maksady Windows-daky Task Manager / tasklist-e meňzeş. PowerShell 7+ we Windows PowerShell 5.1.
+  flags/0/meaning:
+    src: 4cb900218023
+    text: Prosesiň ady.
+  flags/1/meaning:
+    src: cacf44570838
+    text: Prosesiň id-si.
+  examples/0/title:
+    src: d4e177d28945
+    text: Ady boýunça
+  examples/0/explanation:
+    src: 983b5ff1be06
+    text: explorer proseslerini sanawlaýar.
+  examples/1/title:
+    src: 231a8b3b56da
+    text: CPU boýunça tertiple
+  examples/1/explanation:
+    src: 1c9f87282c7d
+    text: CPU boýunça iň ýokary 10 proses.

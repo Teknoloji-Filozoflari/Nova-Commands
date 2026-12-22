@@ -11,3 +11,21 @@ strings:
   description:
     src: d5f012557b3a
     text: Kod uslubi/xato qoidalarini tekshiradi. Loyihaga mahalliy oʻrnatish + npx eslint keng tarqalgan.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 3e0febc11bad
+    text: ESLint versiyasi.
+  examples/1/title:
+    src: e8f6b78cd8dd
+    text: Katalogni lint qilish
+  examples/1/explanation:
+    src: 56ad166b3919
+    text: Katalogni lint tekshiruvidan oʻtkazadi.
+  examples/2/title:
+    src: 494948027d35
+    text: Tuzatish
+  examples/2/explanation:
+    src: 0ff3f0db3b38
+    text: Avtomatik tuzatiladigan muammolarni tuzatadi.

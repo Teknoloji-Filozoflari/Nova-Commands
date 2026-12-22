@@ -11,3 +11,30 @@ strings:
   description:
     src: 1b713c454d02
     text: Диск бейнесін жазу, нөлдеу, шикі көшіру. Қате if/of деректерді жояды — деструктивті.
+  flags/0/meaning:
+    src: 47f6312b19aa
+    text: Кіріс файлы/құрылғысы.
+  flags/1/meaning:
+    src: da3afc7669dc
+    text: Шығыс файлы/құрылғысы.
+  flags/2/meaning:
+    src: eb704bd7b98b
+    text: Блок өлшемі.
+  flags/3/meaning:
+    src: 4aea2e2e322d
+    text: Барыс деңгейі.
+  examples/0/title:
+    src: 46e3993a478b
+    text: Барысы көрсетілетін файл
+  examples/0/explanation:
+    src: 0c10b1a3c078
+    text: 10 MiB нөлдік файл; /tmp қауіпсіз мақсат.
+  examples/1/title:
+    src: 08d9465ba02c
+    text: ISO жазу (ҚАУІПТІ)
+  examples/1/explanation:
+    src: 1bf9ab64a357
+    text: Қате of= дискіні өшіреді; lsblk арқылы тексеріңіз.
+  examples/1/warnings/0:
+    src: 0fa67cd12a9f
+    text: Қате құрылғы деректерді біржола жояды; алдымен lsblk/diskutil арқылы тексеріңіз.

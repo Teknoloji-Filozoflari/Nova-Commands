@@ -12,3 +12,9 @@ strings:
     src: fb0630c71139
     text: defaults читает и записывает настройки доменов приложений. Ошибочная запись ломает настройки
       приложений. plutil для проверки plist — отдельная запись.
+  examples/0/title:
+    src: a23f12d5516c
+    text: Прочитать домен
+  examples/0/explanation:
+    src: 87f504e5ebcf
+    text: Читает размер значков Dock, если он задан.

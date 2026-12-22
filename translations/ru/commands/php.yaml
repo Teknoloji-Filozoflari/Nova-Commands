@@ -11,3 +11,21 @@ strings:
   description:
     src: b53ee19edbae
     text: Запускает скрипты, встроенный сервер, показывает версию. Веб-SAPI — отдельно.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: b77befa643bc
+    text: Версия PHP.
+  examples/1/title:
+    src: 22d09d9195e4
+    text: Скрипт
+  examples/1/explanation:
+    src: aa1700c600de
+    text: Запускает скрипт.
+  examples/2/title:
+    src: bfad468dd4db
+    text: Сервер разработки
+  examples/2/explanation:
+    src: 85fcb99d18a4
+    text: Встроенный HTTP-сервер.

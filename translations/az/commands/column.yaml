@@ -12,3 +12,27 @@ strings:
     src: dead45543a8e
     text: Boşluqlarla və ya verilmiş ayırıcı ilə bölünmüş mətni cədvəl şəklində düzür. CSV fayllarını
       və ya /etc/passwd-i oxunaqlı edir.
+  flags/0/meaning:
+    src: 10e7ff114e98
+    text: Cədvəl kimi düzləndir.
+  flags/1/meaning:
+    src: 483d32dddd39
+    text: Giriş ayırıcısı.
+  examples/0/title:
+    src: 79809b43661f
+    text: Cədvəl qur
+  examples/0/explanation:
+    src: 6c19fa16a72d
+    text: Çıxışı düzlənmiş sütunlara bölür.
+  examples/1/title:
+    src: e1d949870425
+    text: CSV oxu
+  examples/1/explanation:
+    src: 05d0ebec3784
+    text: Vergüllə ayrılmış faylı cədvəl kimi göstərir.
+  examples/2/title:
+    src: 24c6f0ebe04d
+    text: passwd-ı düzləndir
+  examples/2/explanation:
+    src: c64b632f65d6
+    text: İki nöqtə ilə ayrılmış sahələri düzləndirir.

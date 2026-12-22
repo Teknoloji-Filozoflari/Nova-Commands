@@ -13,3 +13,15 @@ strings:
     text: launchctl macOS launchd агенттерін жүктейді/іске қосады/тоқтатады. Бұл systemctl бүркеншік аты
       емес. bootout/enable-ді дұрыс қолданбау сеанс агенттерін бұзуы мүмкін; сұрау мысалдарын қолданған
       жөн.
+  examples/0/title:
+    src: 290af6c16b88
+    text: Пайдаланушы доменін тізімдеу
+  examples/0/explanation:
+    src: f93fb8f2605c
+    text: GUI доменінің қорытындысын шығаруға тырысады (ортаға байланысты өзгереді).
+  examples/1/title:
+    src: 6be22f49b913
+    text: Анықтама
+  examples/1/explanation:
+    src: 328a9056256f
+    text: Ішкі командалар анықтамасын көрсетеді.

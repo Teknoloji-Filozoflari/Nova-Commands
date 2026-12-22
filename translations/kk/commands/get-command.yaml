@@ -13,3 +13,24 @@ strings:
     text: Get-Command PowerShell сеансында қандай командалар қолжетімді екенін тізімдейді. Бұл Linux which/type
       бүркеншік аты емес — бөлек жазба. PowerShell 7+ (pwsh) және Windows PowerShell 5.1-де жұмыс істейді;
       кейбір модульдер тек Windows-қа арналған.
+  flags/0/meaning:
+    src: 6b5ead37d745
+    text: Команда атауы / шаблон (wildcard).
+  flags/1/meaning:
+    src: 8a0611a83e8d
+    text: Модульдегі командаларды тізімдеу.
+  flags/2/meaning:
+    src: f02e21e04cef
+    text: CommandType бойынша сүзу.
+  examples/0/title:
+    src: 8a8ef314ecd6
+    text: Cmdlet табу
+  examples/0/explanation:
+    src: 67e38d441d6f
+    text: Get-Process туралы метадеректерді көрсетеді.
+  examples/1/title:
+    src: ed48ef704321
+    text: Шаблон (wildcard)
+  examples/1/explanation:
+    src: c1dbde8357b0
+    text: Get-Net* шаблонына сәйкес командаларды тізімдейді.

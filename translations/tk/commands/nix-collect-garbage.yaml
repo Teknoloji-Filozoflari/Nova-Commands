@@ -12,3 +12,21 @@ strings:
     src: c8441bd9aea0
     text: nix-collect-garbage elýeterliksiz Nix store ýollaryny pozýar. `-d` köne nesilleri hem pozýar;
       yzyna gaýtarmak kyn bolan ýer boşadýar.
+  flags/0/meaning:
+    src: 35f82781ef2e
+    text: Köne nesilleri hem poz.
+  flags/1/meaning:
+    src: 9626de73c449
+    text: Görkezilen möhletden köne bolanlary poz.
+  examples/0/title:
+    src: 189a98f0daac
+    text: Zibili ýygna
+  examples/0/explanation:
+    src: 5f8aa69ff94c
+    text: Ýetip bolmaýan store ýollaryny pozýar.
+  examples/1/title:
+    src: 5de00544ed2d
+    text: Köne nesilleri poz
+  examples/1/explanation:
+    src: 8c6aa04392e6
+    text: Köne nesilleri hem pozýar — yzyna gaýtarmak mümkinçilikleri azalýar.

@@ -12,3 +12,33 @@ strings:
     src: a524a70ba4ac
     text: Выводит файлы и каталоги. Версия из GNU coreutils поддерживает длинный формат, удобочитаемые
       размеры и цвет.
+  flags/0/meaning:
+    src: 5910f2875dc4
+    text: Показывать все записи, включая скрытые.
+  flags/1/meaning:
+    src: c35a06905d79
+    text: Подробный формат списка.
+  flags/2/meaning:
+    src: ebcce8185afc
+    text: Удобочитаемые размеры вместе с -l.
+  flags/3/meaning:
+    src: d4d8dab93fc6
+    text: Рекурсивно выводить подкаталоги.
+  examples/0/title:
+    src: a7da09c40744
+    text: Подробный список
+  examples/0/explanation:
+    src: 85ead2816fcf
+    text: Скрытые файлы, удобочитаемые размеры, подробный формат.
+  examples/1/title:
+    src: 6bea83310afa
+    text: Один каталог
+  examples/1/explanation:
+    src: 5d44a3a5b7d2
+    text: Выводит содержимое указанного пути.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 19932a907403
+    text: 'Выводит содержимое папки, включая скрытые файлы. Короткие имена: ls, dir.'

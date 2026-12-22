@@ -12,3 +12,15 @@ strings:
     src: 6dce68a22697
     text: Aýry faýllary/crate-leri kompilýasiýa edýär. Gündelik taslamalar üçin cargo-ny saýlaň; rustc
       toolchain-iň bir bölegidir.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 78c0908789ae
+    text: rustc wersiýasy.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Kompilýasiýa
+  examples/1/explanation:
+    src: a729c4195d28
+    text: main.rs-i kompilýasiýa edýär.

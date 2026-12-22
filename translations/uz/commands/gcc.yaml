@@ -12,3 +12,27 @@ strings:
     src: 1c1a8044d58c
     text: C/C++ manbalarini obyekt yoki binar fayllarga kompilyatsiya qiladi. Bayroqlar ABI va ogohlantirish
       darajalariga taʼsir qiladi.
+  flags/0/meaning:
+    src: 38446eeffa29
+    text: Chiqish fayli nomi.
+  flags/1/meaning:
+    src: 0dd0e8457b8f
+    text: Keng tarqalgan ogohlantirishlarni yoqish.
+  flags/2/meaning:
+    src: 59f64b104d4d
+    text: Optimallashtirish darajasi 2.
+  flags/3/meaning:
+    src: 34feb012b074
+    text: Faqat kompilyatsiya; bogʻlamaslik (link).
+  examples/0/title:
+    src: 454ee29d8c05
+    text: Oddiy kompilyatsiya
+  examples/0/explanation:
+    src: d569b2cede6d
+    text: hello.c → hello binar fayli.
+  examples/1/title:
+    src: b7d25b19243b
+    text: Obyekt fayl
+  examples/1/explanation:
+    src: 7da0dc609a42
+    text: Bogʻlamasdan obyekt fayl hosil qiladi.

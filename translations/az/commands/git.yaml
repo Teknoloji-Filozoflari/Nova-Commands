@@ -12,3 +12,51 @@ strings:
     src: 40df72b6f0ff
     text: Paylanmış versiya nəzarəti. Alt əmrlərin (status, log, clone, diff, add, commit, push, pull)
       öz təlimatları var. force-push və reset --hard işi silə bilər.
+  flags/0/meaning:
+    src: 91dac857d857
+    text: Versiya məlumatı.
+  flags/1/meaning:
+    src: 84d7b8da678e
+    text: Başqa qovluqda başladılmış kimi işlət.
+  flags/2/meaning:
+    src: 9ee2763c66f7
+    text: İşçi ağacın vəziyyəti (alt əmr).
+  flags/3/meaning:
+    src: 5b75d0b51960
+    text: Commit tarixçəsi (alt əmr).
+  flags/4/meaning:
+    src: b6becf9f65a1
+    text: Repozitoriyanı klonla (alt əmr).
+  flags/5/meaning:
+    src: 6ec07d7bba81
+    text: Dəyişiklikləri göstər (alt əmr).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Vəziyyət
+  examples/0/explanation:
+    src: 75e8ce5d1634
+    text: İzlənən/izlənməyən dəyişikliklər.
+  examples/1/title:
+    src: ba0024a8ce79
+    text: Bir sətirlik log
+  examples/1/explanation:
+    src: b7c312cb2519
+    text: Son 10 commit-in xülasəsi.
+  examples/2/title:
+    src: b8a3637e1df4
+    text: Diff
+  examples/2/explanation:
+    src: 10ea64341751
+    text: Stage edilməmiş fərqlər.
+  examples/3/title:
+    src: 0c9d1310f12f
+    text: Klonla
+  examples/3/explanation:
+    src: f50b57847ddf
+    text: Repozitoriyanı yeni qovluğa klonlayır (şəbəkə).
+  examples/4/title:
+    src: 106f5920adb6
+    text: Branch-ları siyahıla
+  examples/4/explanation:
+    src: 16561d04d920
+    text: İzləmə məlumatı ilə lokal branch-lar.

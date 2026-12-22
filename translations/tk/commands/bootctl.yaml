@@ -12,3 +12,21 @@ strings:
     src: 76ec7fd23319
     text: ESP-ni, ýükleýjiniň ýagdaýyny we systemd-boot ýazgylaryny dolandyrýar. GRUB esasly ulgamlarda
       çäklidir.
+  flags/0/meaning:
+    src: 839febe175df
+    text: Ýükleýjiniň ýagdaýy.
+  flags/1/meaning:
+    src: 84935e07e0cd
+    text: Ýükleme ýazgylaryny sanawlamak.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Ýagdaý
+  examples/0/explanation:
+    src: 4ebe761117f9
+    text: ESP/ýükleýjiniň gysgaça maglumaty (hukuk gerek bolup biler).
+  examples/1/title:
+    src: bd0fc9738d34
+    text: Ýazgylar
+  examples/1/explanation:
+    src: 72e72b75a60d
+    text: Ýükleme menýusynyň ýazgylary.

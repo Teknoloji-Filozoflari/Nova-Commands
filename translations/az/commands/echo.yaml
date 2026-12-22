@@ -11,3 +11,24 @@ strings:
   description:
     src: 88416cd4607c
     text: Mətni stdout-a çap edir; daxili əmr və ya /bin/echo ola bilər.
+  flags/0/meaning:
+    src: 22e6cee2969f
+    text: Sonda yeni sətir çıxarma.
+  examples/0/title:
+    src: 756a15860ab2
+    text: Çap et
+  examples/0/explanation:
+    src: e3774122744b
+    text: hello çap edir.
+  examples/1/title:
+    src: d17dec255864
+    text: Dəyişənin dəyərinə bax
+  examples/1/explanation:
+    src: d04d16ddfb88
+    text: Mühit dəyişəninin məzmununu çap edir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 28bd4179c324
+    text: Mətni çap edir; echo Write-Output-un alias-ıdır.

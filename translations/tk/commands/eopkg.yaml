@@ -12,3 +12,36 @@ strings:
     src: aae54389083a
     text: eopkg Solus-yň paket dolandyryjysydyr. Gurnamak, täzelemek, gözlemek we aýyrmak amallaryny ýerine
       ýetirýär.
+  flags/0/meaning:
+    src: 9896dbcb55bf
+    text: Ulgam paketlerini täze wersiýa geçirmek.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Paketleri gurnamak.
+  flags/2/meaning:
+    src: e532aec02c2f
+    text: Paketleri aýyrmak.
+  flags/3/meaning:
+    src: bb5e5ee0b01e
+    text: Paketleri gözlemek.
+  flags/4/meaning:
+    src: eb12f3cc1635
+    text: Paket maglumatyny görkezmek.
+  examples/0/title:
+    src: c2e82b4a469a
+    text: Täze wersiýa geçirmek
+  examples/0/explanation:
+    src: 75a3ed508f0e
+    text: Ulgam paketlerini täze wersiýa geçirýär.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Gurnamak
+  examples/1/explanation:
+    src: e171a24a734a
+    text: curl-y gurnaýar.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Gözleg
+  examples/2/explanation:
+    src: 138c8d2cc643
+    text: Repozitoriýalarda gözlemek.

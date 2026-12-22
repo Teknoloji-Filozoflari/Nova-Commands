@@ -12,3 +12,45 @@ strings:
     src: e6ae17109ff0
     text: apk (Alpine Package Keeper) Alpine Linux-yň ulgam paket dolandyryjysydyr. Ol minimal konteýner
       obrazlarynda hem giňden ýaýrandyr. Ony Android APK programma paketleri bilen garyşdyrmaň.
+  flags/0/meaning:
+    src: 4f25c4d257d8
+    text: Paket indekslerini täzelemek.
+  flags/1/meaning:
+    src: d5a5d403b5ad
+    text: Gurnalan paketleri täze wersiýa geçirmek.
+  flags/2/meaning:
+    src: ca567813e898
+    text: Paketleri gurnamak.
+  flags/3/meaning:
+    src: e532aec02c2f
+    text: Paketleri aýyrmak.
+  flags/4/meaning:
+    src: bb5e5ee0b01e
+    text: Paketleri gözlemek.
+  flags/5/meaning:
+    src: 8571d9a02f37
+    text: Paket maglumatyny görkezmek.
+  examples/0/title:
+    src: ae62d963bb00
+    text: Indeksleri we paketleri täzelemek
+  examples/0/explanation:
+    src: 2e838d567d9f
+    text: Indeksleri täzeleýär we paketleri täze wersiýa geçirýär.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Gurnamak
+  examples/1/explanation:
+    src: e171a24a734a
+    text: curl-y gurnaýar.
+  examples/2/title:
+    src: c7f3499a06ac
+    text: Gözleg
+  examples/2/explanation:
+    src: 138c8d2cc643
+    text: Repozitoriýalarda gözlemek.
+  examples/3/title:
+    src: 0f8f6679b5f5
+    text: Maglumat
+  examples/3/explanation:
+    src: 26eb01a0ea7f
+    text: curl-yň gurnalandygyny barlaýar.

@@ -11,3 +11,15 @@ strings:
   description:
     src: 9709cea12866
     text: USB cihaz ağacını siyahılayır; aparat inventarı və sazlama üçün faydalıdır.
+  examples/0/title:
+    src: c862aa194bcd
+    text: USB siyahısı
+  examples/0/explanation:
+    src: c37982c79cde
+    text: Qoşulmuş USB cihazları.
+  examples/1/title:
+    src: 693d7771f60a
+    text: Ağac kimi göstər
+  examples/1/explanation:
+    src: 5869a229f3d9
+    text: USB cihazlarını qoşulduqları portların ağacı kimi göstərir.

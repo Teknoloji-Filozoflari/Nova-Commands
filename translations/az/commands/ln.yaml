@@ -11,3 +11,33 @@ strings:
   description:
     src: 9301df7b002a
     text: Standart olaraq sərt keçid yaradır; simvolik keçid üçün -s istifadə edin.
+  flags/0/meaning:
+    src: 26feeaf1af29
+    text: Sərt linklər əvəzinə simvolik linklər yarat.
+  flags/1/meaning:
+    src: 7d7ac23b3a6a
+    text: Mövcud hədəf faylları sil.
+  flags/2/meaning:
+    src: f469b25d7417
+    text: Hər linklənmiş faylın adını çap et.
+  examples/0/title:
+    src: 92ea6ada39a5
+    text: Simvolik link
+  examples/0/output_note:
+    src: ee6b79e88a58
+    text: 'Çıxış yoxdur: uğurlu olduqda səssiz qalır. ~/bin/python linki yaradılır; ls -l ilə yoxlayın.'
+  examples/0/explanation:
+    src: 1a3e92612955
+    text: python adlı simvolik link yaradır.
+  examples/1/title:
+    src: 322b3319eb6b
+    text: Linkin hara göstərdiyinə bax
+  examples/1/explanation:
+    src: 6dfa32e29f9b
+    text: Simvolik linkin hədəfini oxdan sonra göstərir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 9c9630d5f2e8
+    text: Simvolik link yaradır (admin və ya Developer Mode tələb edir).

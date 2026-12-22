@@ -12,3 +12,33 @@ strings:
     src: 89a0867a1d0c
     text: Node bilen gabat gelýän runtime, üstesine `bun install` paket dolandyryjysy we `bunx` işledijisi.
       npm lockfile-lary bilen işläp biler; resmi binar faýl ýa-da paket dolandyryjylary arkaly gurnaň.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 16ef12798102
+    text: Bun wersiýasyny çap edýär.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Gurnamak
+  examples/1/explanation:
+    src: 8b568290acfb
+    text: Baglylyklary gurnaýar (bar bolsa lockfile-a eýerýär).
+  examples/2/title:
+    src: d4db44ec87ba
+    text: Skripti işletmek
+  examples/2/explanation:
+    src: 7a061241b443
+    text: TS/JS faýlyny Bun bilen işledýär.
+  examples/3/title:
+    src: 3334ed5bb70a
+    text: bunx
+  examples/3/explanation:
+    src: c4f76cb78ca4
+    text: Bir gezeklik paketi işledýär (npx ýaly).
+  examples/4/title:
+    src: f908f9583012
+    text: Test
+  examples/4/explanation:
+    src: 1e2f618d6b9d
+    text: Içine gurlan test işledijini işledýär.

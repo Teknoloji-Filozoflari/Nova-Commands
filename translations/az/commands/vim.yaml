@@ -11,3 +11,21 @@ strings:
   description:
     src: bf08b16db965
     text: Klassik təkmilləşdirilmiş vi. Bir çox Unix sistemlərində mövcuddur; Neovim ayrıca qeyddir.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: b97da23f7c89
+    text: Vim versiyası.
+  examples/1/title:
+    src: 160fa3962966
+    text: Fayl
+  examples/1/explanation:
+    src: a6a935c0b57a
+    text: Fayl açır.
+  examples/2/title:
+    src: c7c61b6dac10
+    text: Ex rejimi
+  examples/2/explanation:
+    src: 0fc04f52171f
+    text: Əmr vasitəsilə aç/çıx (smoke test).

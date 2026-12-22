@@ -12,3 +12,15 @@ strings:
     src: 8cb94507d63c
     text: MySQL протокол клиенті (көбінесе MariaDB `mariadb` клиентімен үйлесімді). Құпиясөздерді argv-ге
       жазбаңыз — интерактивті режимді немесе конфигурация файлдарын қолданыңыз.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 533b3f5888f8
+    text: Клиент нұсқасы.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Анықтама
+  examples/1/explanation:
+    src: af94098f893f
+    text: Жалаушалар қысқаша мазмұны (байланыс ашпайды).

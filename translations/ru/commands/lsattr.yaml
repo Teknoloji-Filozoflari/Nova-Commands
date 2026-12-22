@@ -12,3 +12,21 @@ strings:
     src: 035011894f2c
     text: Показывает флаги, установленные через chattr (i, a, e…). Помогает понять, почему даже root не
       может удалить файл.
+  flags/0/meaning:
+    src: 581e45c72931
+    text: Показывать сам каталог, а не его содержимое.
+  flags/1/meaning:
+    src: 881cd6302d8a
+    text: Включать скрытые файлы.
+  examples/0/title:
+    src: 2d64b8fe0d31
+    text: Показать атрибуты
+  examples/0/explanation:
+    src: 531b42331f1f
+    text: Выводит флаги файла.
+  examples/1/title:
+    src: 3c7199766e1f
+    text: Файлы в папке
+  examples/1/explanation:
+    src: 694ac55b0e41
+    text: Выводит атрибуты, включая скрытые файлы.

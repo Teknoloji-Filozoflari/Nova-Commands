@@ -11,3 +11,33 @@ strings:
   description:
     src: 72063cad1e53
     text: Ищет в файлах или stdin регулярные выражения или фиксированные строки.
+  flags/0/meaning:
+    src: e0eecda8b8a3
+    text: Без учёта регистра.
+  flags/1/meaning:
+    src: d1cc8e7f90b5
+    text: Читать все файлы в каталогах.
+  flags/2/meaning:
+    src: aa67218467eb
+    text: Выводить номера строк.
+  flags/3/meaning:
+    src: e8ea0c5266ac
+    text: Расширенные регулярные выражения.
+  examples/0/title:
+    src: a7ecfcbaa87b
+    text: Поиск в файле
+  examples/0/explanation:
+    src: 5b2a61341104
+    text: Показывает строки с TODO и их номерами.
+  examples/1/title:
+    src: a86ff0d973f9
+    text: Поиск по дереву
+  examples/1/explanation:
+    src: 5cf3058cf1be
+    text: Рекурсивно ищет в src/.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: 8b488f88ce18
+    text: Находит строки с ERROR в лог-файлах.

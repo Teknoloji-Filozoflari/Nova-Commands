@@ -12,3 +12,24 @@ strings:
     src: ecf063a6a87e
     text: ext4 ýaly faýl ulgamlarynda ýörite baýdaklary goýýar. +i (immutable) bolan faýly -i goýulýança
       hatda root hem pozup bilmeýär.
+  flags/0/meaning:
+    src: f8d7fbb2f8c4
+    text: Bukjalara rekursiw ulanmak.
+  examples/0/title:
+    src: c7e369485cee
+    text: Üýtgewsiz etmek
+  examples/0/explanation:
+    src: 088977c464c4
+    text: Faýly indi üýtgedip ýa-da pozup bolmaýar.
+  examples/1/title:
+    src: af9c0e6315db
+    text: Gulpy aýyrmak
+  examples/1/explanation:
+    src: 8e437e3a7ac3
+    text: Üýtgewsizlik baýdagyny aýyrýar.
+  examples/2/title:
+    src: f6416861ff2f
+    text: Diňe goşmak
+  examples/2/explanation:
+    src: b0723ec7dfd9
+    text: Faýlyň diňe soňuna goşup bolýar.

@@ -12,3 +12,36 @@ strings:
     src: 5e403e390c6e
     text: opkg OpenWrt router/proşiwka gurşawlarynda ipk paketlerini dolandyrýar. Ol desktop apt/pacman-yň
       deňeçeri däl; flaş ýeriniň we arhitektura çäklendirmelerine üns beriň.
+  flags/0/meaning:
+    src: 662fc34b51bc
+    text: Paket sanawlaryny täzele.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Paketleri gurna.
+  flags/2/meaning:
+    src: e532aec02c2f
+    text: Paketleri aýyr.
+  flags/3/meaning:
+    src: 01eb5afb6464
+    text: Paketleri sanawla.
+  flags/4/meaning:
+    src: 290daecee166
+    text: Paketleri tap/gözle.
+  examples/0/title:
+    src: cf310bced7d5
+    text: Sanawlary täzele
+  examples/0/explanation:
+    src: 351a03e2b65b
+    text: Repo indekslerini täzeleýär (enjamda root gerek bolup biler).
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Gurna
+  examples/1/explanation:
+    src: cf19406987b3
+    text: Mysal paketi gurnaýar — flash ýadyndaky boş ýeri barlaň.
+  examples/2/title:
+    src: 401d5164d803
+    text: Tap
+  examples/2/explanation:
+    src: 2a51fde79aef
+    text: At nusgasy boýunça gözleýär.

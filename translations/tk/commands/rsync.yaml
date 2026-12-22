@@ -12,3 +12,36 @@ strings:
     src: 1ad50665c1ad
     text: Ýerli ýa-da uzakdaky (köplenç SSH arkaly) agaçlary sinhronlaýar. Ätiýaçlyk nusgalar üçin giňden
       ýaýran; nädogry baýdaklar maglumatlary pozup biler.
+  flags/0/meaning:
+    src: dd01e2bb3623
+    text: Arhiw tertibi (atributlaryň köpüsi).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Jikme-jik çykyş.
+  flags/2/meaning:
+    src: 7371b008a199
+    text: Geçiriş wagtynda gys.
+  flags/3/meaning:
+    src: 88b8afe48cf1
+    text: Synag işletmesi.
+  flags/4/meaning:
+    src: 7681bb730d3b
+    text: Barýan ýerdäki artykmaç faýllary poz.
+  examples/0/title:
+    src: 9bfa8bd0cfb0
+    text: Synag işletmesi
+  examples/0/explanation:
+    src: 39f30edf0535
+    text: Hiç zat ýazmazdan näme göçüriljekdigini görkezýär.
+  examples/1/title:
+    src: fc70420c2ab6
+    text: Ýerli göçürme
+  examples/1/explanation:
+    src: 6399048e4bf1
+    text: Katalogyň mazmunyny arhiw tertibinde sinhronlaýar.
+  examples/2/title:
+    src: 926bfbdece14
+    text: SSH arkaly
+  examples/2/explanation:
+    src: 40d25d6d173d
+    text: Uzakdaky ätiýaçlyk nusga; --delete-den öň synag işletmesini geçiriň.

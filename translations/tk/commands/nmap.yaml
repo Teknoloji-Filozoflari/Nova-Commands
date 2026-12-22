@@ -12,3 +12,24 @@ strings:
     src: bc995045f2d1
     text: Host/port açyşy we hyzmatlary kesgitlemek (fingerprinting). Diňe rugsat berlen maksatlarda ulanyň;
       rugsatsyz skanirlemek kanuna garşy bolup biler. Mysallar TEST-NET / localhost bilen çäklendirilen.
+  flags/0/meaning:
+    src: e5a329652d90
+    text: Ping skanirleme (port skanirlemesiz).
+  flags/1/meaning:
+    src: bb0ca9285093
+    text: Hyzmaty/wersiýany kesgitlemek.
+  flags/2/meaning:
+    src: 82a13c222ead
+    text: Port aralygy.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: d5b803f51f6d
+    text: Nmap wersiýasyny görkezýär (tor skanirlemesi ýok).
+  examples/1/title:
+    src: 3f3808037b09
+    text: Localhost portlary
+  examples/1/explanation:
+    src: 4110a0a058eb
+    text: Diňe localhost-da saýlanan portlary skanirleýär.

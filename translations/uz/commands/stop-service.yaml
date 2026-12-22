@@ -12,3 +12,9 @@ strings:
     src: edc7eeb2b639
     text: Stop-Service xizmat holati/xususiyatlarini SCM orqali oʻzgartiradi. systemctl taxallusi emas.
       Muhim xizmatlarni toʻxtatish seanslar yoki rollarni buzishi mumkin. UAC talab qilinadi.
+  examples/0/title:
+    src: '216874580964'
+    text: Xavfsiz misol (nomni oʻzgartiring)
+  examples/0/explanation:
+    src: fc7ad7051760
+    text: -WhatIf bilan natijani taqlid qiladi; haqiqiy oʻzgarish kiritmaydi.

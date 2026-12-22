@@ -12,3 +12,15 @@ strings:
     src: 2dddd7b79358
     text: '/proc/modules мазмұнын оқылатын түрде көрсетеді: модуль атауы, өлшемі және оны пайдаланатын
       модульдер.'
+  examples/0/title:
+    src: 328b2952a774
+    text: Модульдер тізімі
+  examples/0/explanation:
+    src: 53201ab7ab8c
+    text: Жүктелген барлық модульдерді көрсетеді.
+  examples/1/title:
+    src: c811cc8249aa
+    text: Драйвер жүктелген бе
+  examples/1/explanation:
+    src: 7304296743fa
+    text: NVIDIA модульдерінің жүктелгенін-жүктелмегенін көрсетеді.

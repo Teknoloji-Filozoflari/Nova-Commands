@@ -11,3 +11,30 @@ strings:
   description:
     src: c0b21db1c392
     text: systemd-resolved vasitəsilə DNS-i, o cümlədən hər link üzrə parametrləri yoxlayın və idarə edin.
+  flags/0/meaning:
+    src: 98d37a0466f4
+    text: Resolver statusu (alt əmr).
+  flags/1/meaning:
+    src: 5551e961efb6
+    text: DNS sorğusu (alt əmr).
+  flags/2/meaning:
+    src: 09279bfdaaa2
+    text: Link DNS serverləri (alt əmr).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Vəziyyət
+  examples/0/explanation:
+    src: 81a0fc9e71ca
+    text: Resolver və hər link üzrə DNS xülasəsi.
+  examples/1/title:
+    src: 6d82f203a0c4
+    text: Sorğu
+  examples/1/explanation:
+    src: 1733be66caef
+    text: systemd-resolved vasitəsilə həll edir.
+  examples/2/title:
+    src: 42e43415e92c
+    text: Keşi təmizlə
+  examples/2/explanation:
+    src: 6d4e44b6a953
+    text: DNS keşlərini təmizləyir.

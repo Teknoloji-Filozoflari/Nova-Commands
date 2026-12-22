@@ -12,3 +12,30 @@ strings:
     src: 8ff082c412f6
     text: 'Строительный блок контейнеров: запускает команду со своим представлением сети, PID или точек
       монтирования. Отлично подходит для изучения устройства контейнеров.'
+  flags/0/meaning:
+    src: 583a3a831f4b
+    text: Отобразить текущего пользователя в root внутри.
+  flags/1/meaning:
+    src: 811201581e01
+    text: Новое сетевое пространство имён.
+  flags/2/meaning:
+    src: 29cca4a31448
+    text: Новое пространство имён PID.
+  flags/3/meaning:
+    src: f27255a10b0e
+    text: Сделать fork перед запуском программы (нужно с -p).
+  flags/4/meaning:
+    src: 807faa32c075
+    text: Новое пространство имён монтирования.
+  examples/0/title:
+    src: 9a34cbf25b4b
+    text: Shell без сети
+  examples/0/explanation:
+    src: 2a891ad5e19c
+    text: В этом shell есть только интерфейс lo; интернета нет.
+  examples/1/title:
+    src: 9ab9d5b6b23b
+    text: Собственный мир PID
+  examples/1/explanation:
+    src: cd4858599485
+    text: Внутри ps показывает bash как PID 1.

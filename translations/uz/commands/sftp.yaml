@@ -12,3 +12,24 @@ strings:
     src: 2d79f9bca5e6
     text: SFTP orqali interaktiv yoki paketli (batch) fayl uzatish. Kataloglar bilan klassik scp ga qaraganda
       moslashuvchanroq ishlaydi.
+  flags/0/meaning:
+    src: f260f9d05ef3
+    text: Masofaviy port (katta P).
+  flags/1/meaning:
+    src: 4379dadf645a
+    text: Identifikatsiya fayli.
+  flags/2/meaning:
+    src: f09303907e92
+    text: Batch fayl.
+  examples/0/title:
+    src: 3b624f6e1c9f
+    text: Seans
+  examples/0/explanation:
+    src: df104eada628
+    text: Interaktiv SFTP shell.
+  examples/1/title:
+    src: ef9b5821a7f9
+    text: Bitta put
+  examples/1/explanation:
+    src: b8d55968ab5d
+    text: Batch rejimida put misoli (bash process substitution).

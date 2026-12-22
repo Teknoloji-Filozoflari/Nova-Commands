@@ -12,3 +12,18 @@ strings:
     src: 6ce9536e1296
     text: robocopy uly we atributlary hasaba alýan göçürmeler üçin döredildi. rsync-iň lakamy däl. Nädogry
       /MIR maksatlary faýllary pozup biler — seresap boluň.
+  flags/0/meaning:
+    src: 995bf9ee9454
+    text: Kiçi kataloglar, boşlary hem goşmak bilen.
+  flags/1/meaning:
+    src: 7ccd4dbd6e9e
+    text: Aýna (artykmaçlary pozýar — howply).
+  flags/2/meaning:
+    src: ba1387c7d53f
+    text: Diňe sanawla, göçürme (synag işletmesi).
+  examples/0/title:
+    src: 9bfa8bd0cfb0
+    text: Synag işletmesi
+  examples/0/explanation:
+    src: dcf0917ecb07
+    text: Näme göçüriljekdigini sanawlaýar; hiç zat ýazmaýar.

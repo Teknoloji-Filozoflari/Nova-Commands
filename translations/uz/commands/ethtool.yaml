@@ -12,3 +12,15 @@ strings:
     src: 99b9f6de2644
     text: Linux tarmoq kartasi tezligi/duplex/offload maʼlumotlari. Koʻpchilik yozish amallari yuqori
       huquq talab qiladi; misollar faqat oʻqish uchun.
+  examples/0/title:
+    src: 593f7ee0726e
+    text: Ulanish holati
+  examples/0/explanation:
+    src: f28712215003
+    text: eth0 uchun ulanish tezligi/dupleks (interfeys nomi farq qilishi mumkin).
+  examples/1/title:
+    src: 03099cbc8d5b
+    text: Ulanish tezligini tekshirish
+  examples/1/explanation:
+    src: 428bb6e6d008
+    text: Kabel aniqlanganini va kelishilgan tezlikni koʻrsatadi.

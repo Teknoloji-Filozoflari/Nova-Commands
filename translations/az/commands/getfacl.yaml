@@ -12,3 +12,27 @@ strings:
     src: 4a63b7642091
     text: ls -l-də + göstərən faylların əlavə icazələrini siyahıya salır. Çıxışı setfacl ilə bərpa oluna
       bilər.
+  flags/0/meaning:
+    src: 4dfd430386e6
+    text: Rekursiv siyahıla.
+  flags/1/meaning:
+    src: d9b6fecc5c30
+    text: Başdakı / işarəsini silmə.
+  examples/0/title:
+    src: 00908b77d39a
+    text: İcazələri göstər
+  examples/0/explanation:
+    src: 4912bc891315
+    text: Sahibi, qrupu və əlavə istifadəçi/qrup icazələrini siyahılayır.
+  examples/1/title:
+    src: 5b80ed05edb6
+    text: Ehtiyat nüsxə və bərpa
+  examples/1/explanation:
+    src: de991a4cfd86
+    text: İcazələri fayla saxlayır, sonra onları geri tətbiq edir.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/2/explanation:
+    src: 0a5bc76dde0f
+    text: Faylın sahibi və giriş siyahısı.

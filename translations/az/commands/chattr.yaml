@@ -12,3 +12,24 @@ strings:
     src: ecf063a6a87e
     text: ext4 kimi fayl sistemlərində xüsusi bayraqlar təyin edir. +i (dəyişilməz) olan fayl -i qoyulana
       qədər hətta root tərəfindən də silinə bilməz.
+  flags/0/meaning:
+    src: f8d7fbb2f8c4
+    text: Kataloqlara rekursiv tətbiq et.
+  examples/0/title:
+    src: c7e369485cee
+    text: Dəyişməz et
+  examples/0/explanation:
+    src: 088977c464c4
+    text: Fayl artıq dəyişdirilə və silinə bilməz.
+  examples/1/title:
+    src: af9c0e6315db
+    text: Kilidi götür
+  examples/1/explanation:
+    src: 8e437e3a7ac3
+    text: Dəyişməzlik (immutable) bayrağını təmizləyir.
+  examples/2/title:
+    src: f6416861ff2f
+    text: Yalnız əlavə
+  examples/2/explanation:
+    src: b0723ec7dfd9
+    text: Fayla yalnız əlavə etmək olar.

@@ -12,3 +12,21 @@ strings:
     src: 9e58efbc972c
     text: Ölçü, icazələr, vaxt damğaları və fayl növü kimi metaməlumatları çap edir. macOS/BSD stat format
       sətirləri GNU `stat -c` ilə uyğun deyil (`-f` və `-c`).
+  flags/0/meaning:
+    src: fd73856c0ec1
+    text: Xüsusi format sətirindən istifadə et (GNU).
+  flags/1/meaning:
+    src: 9e2c388355fb
+    text: Keçidləri izlə.
+  examples/0/title:
+    src: dfa46ad14c48
+    text: Fayl məlumatı
+  examples/0/explanation:
+    src: f07fad20f1d5
+    text: /etc/passwd üçün metaməlumatı göstərir.
+  examples/1/title:
+    src: 819f8c4cc3d4
+    text: Yalnız ölçü və tarix
+  examples/1/explanation:
+    src: 5fb0575c0133
+    text: Format sətiri ilə yalnız istədiyiniz sahələri çap edir (GNU).

@@ -13,3 +13,21 @@ strings:
     text: Get-Service SCM arkaly Windows hyzmatlarynyň ýagdaýyny habar berýär. systemctl aliasy däl. Ýagdaýy
       üýtgetmek üçin Start/Stop/Restart/Set-Service ulanyň; ýazmak amallarynyň köpüsi Administrator (UAC)
       hukugyny talap edýär.
+  flags/0/meaning:
+    src: b2024245c4fe
+    text: Hyzmatyň ady / wildcard.
+  flags/1/meaning:
+    src: bd3d253a4ee9
+    text: Görkezilýän at.
+  examples/0/title:
+    src: 8bf4ea711f37
+    text: Ähli hyzmatlar
+  examples/0/explanation:
+    src: a2a8844b7adf
+    text: Ýerli hyzmatlary sanawlaýar.
+  examples/1/title:
+    src: d4e177d28945
+    text: Ady boýunça
+  examples/1/explanation:
+    src: 2cb39735a287
+    text: Windows Update hyzmatynyň ýagdaýyny görkezýär.

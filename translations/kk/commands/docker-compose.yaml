@@ -12,3 +12,30 @@ strings:
     src: ea4f9e377e4d
     text: compose.yaml негізінде қызметтер стектерін басқарады. Жеке бинарлық файл немесе `docker compose`
       плагині болуы мүмкін — дистрибутивке қарай өзгереді.
+  flags/0/meaning:
+    src: e499fa044afa
+    text: Сервистерді жасау/іске қосу.
+  flags/1/meaning:
+    src: 912a953d4766
+    text: Сервистерді тоқтату/жою.
+  flags/2/meaning:
+    src: 90851cdd0ccf
+    text: Контейнерлерді тізімдеу.
+  examples/0/title:
+    src: 9aaaed41d032
+    text: Көтеру
+  examples/0/explanation:
+    src: 2850cc91eb85
+    text: Плагин синтаксисі; ағымдағы каталогта compose.yaml қажет.
+  examples/1/title:
+    src: 726ab87adeef
+    text: Күй
+  examples/1/explanation:
+    src: e8935669b7b9
+    text: Жоба контейнерлері.
+  examples/2/title:
+    src: 4a599dad4a06
+    text: Түсіру
+  examples/2/explanation:
+    src: 2ec0733bdaf1
+    text: Контейнерлерді тоқтатады; томдар саясатына назар аударыңыз.

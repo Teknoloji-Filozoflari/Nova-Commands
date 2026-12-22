@@ -12,3 +12,27 @@ strings:
     src: 057f1b5b2fd0
     text: netstat.exe қосылым статистикасын тізімдейді. Linux netstat/ss және PowerShell Get-NetTCPConnection
       — жеке жазбалар. -b жоғары құқықтарды талап етеді.
+  flags/0/meaning:
+    src: b6d9374850ab
+    text: Сандық адрестер/порттар, барлық байланыстар.
+  flags/1/meaning:
+    src: 1581f2a8fe79
+    text: Иеленуші орындалатын файл (әкімші).
+  examples/0/title:
+    src: 8083fcea0f31
+    text: Тыңдап тұрған порттар
+  examples/0/explanation:
+    src: 7da809c64021
+    text: LISTENING күйіндегі сокеттерді сүзеді (CMD).
+  examples/1/title:
+    src: 61dc8acacf03
+    text: Тыңдап тұрған порттар (Linux/macOS)
+  examples/1/explanation:
+    src: ee9713af249b
+    text: Байланыс күтіп тұрған порттарды тізімдейді. Linux жүйесінде заманауи таңдау — ss.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/2/explanation:
+    src: 6b4a6d1c4224
+    text: Тыңдау күйіндегі TCP порттары.

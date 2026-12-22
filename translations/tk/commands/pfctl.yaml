@@ -12,3 +12,24 @@ strings:
     src: b34e50be9aad
     text: pfctl BSD Packet Filter düzgünlerini ýükleýär/soraýar. Linux iptables/nft/ufw-a **deň däl**.
       -s rules diňe okamak üçin; -f/-d ýazmak/öçürmek howply — mysallardan aýryldy.
+  flags/0/meaning:
+    src: 484ced2cf644
+    text: Ýagdaýy görkez (düzgünler/maglumat/…).
+  flags/1/meaning:
+    src: '274967598825'
+    text: Jikme-jik çykyş.
+  flags/2/meaning:
+    src: e23b9007b464
+    text: Sintaksis barlagy / dry.
+  examples/0/title:
+    src: 1533826857ae
+    text: Düzgünleri görkez
+  examples/0/explanation:
+    src: 96b3bcc065c6
+    text: Ýüklenen PF düzgünleriniň başyny çap edýär (diňe okamak).
+  examples/1/title:
+    src: 0f8f6679b5f5
+    text: Maglumat
+  examples/1/explanation:
+    src: b4d541eac7e8
+    text: PF ýagdaýynyň gysgaça mazmunyny görkezýär.

@@ -11,3 +11,27 @@ strings:
   description:
     src: 7be418f9b8d4
     text: systemd жүйелерінде жүйе тілін және консоль мен X11 пернетақта орналасуын көрсетеді және өзгертеді.
+  examples/0/title:
+    src: 75ca5ebed142
+    text: Күйді көрсету
+  examples/0/explanation:
+    src: 206cf23d560e
+    text: Ағымдағы тіл мен пернетақта баптауларын шығарады.
+  examples/1/title:
+    src: 055f330362a4
+    text: Тілді орнату
+  examples/1/explanation:
+    src: a343ad26ada4
+    text: Жүйе тілін түрік тіліне орнатады.
+  examples/2/title:
+    src: a30d0dbcd36b
+    text: Түрікше Q пернетақтасы
+  examples/2/explanation:
+    src: a914774857bd
+    text: Консоль пернетақтасын түрікше Q-ға орнатады.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-та (PowerShell)
+  examples/3/explanation:
+    src: 87b1c1b1ae65
+    text: Windows жүйелік локалін көрсетеді.

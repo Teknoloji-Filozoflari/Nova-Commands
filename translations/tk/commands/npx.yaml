@@ -12,3 +12,27 @@ strings:
     src: 6f486b3bfcd4
     text: Paketi hemişelik global gurnamany talap etmezden ýerli ýa-da registrden ýükläp işledýär — create-*
       karkaslary we gural CLI-leri üçin giňden ýaýran. npm bilen bile gelýär.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Kömek
+  examples/0/explanation:
+    src: 5f948a95d131
+    text: npx ulanylyşynyň gysgaça mazmunyny görkezýär.
+  examples/1/title:
+    src: 6f1dc0f76e4c
+    text: Bir gezeklik paket
+  examples/1/explanation:
+    src: 0020952f7c93
+    text: Paketi soramazdan işledýär (--yes); tor arkaly ýükleýär.
+  examples/2/title:
+    src: b15aecf8709e
+    text: Ýerli binar faýl
+  examples/2/explanation:
+    src: 667044670ba2
+    text: Gurnalan bolsa, taslamanyň node_modules-daky ýerli eslint-ini işledýär.
+  examples/3/title:
+    src: 1b90534210ac
+    text: Berkidilen wersiýa
+  examples/3/explanation:
+    src: d3b94a99778c
+    text: Berkidilen paket wersiýasyndan binar faýly işledýär.

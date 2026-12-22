@@ -13,3 +13,15 @@ strings:
     text: networksetup tarmoq joylashuvlari (locations), DNS va proksilarni boshqaradi. Linux ip yoki
       ifconfig bilan bir xil emas; macOS da BSD ifconfig ham boshqa model asosida mavjud. Yozish amallari
       admin huquqini talab qiladi.
+  examples/0/title:
+    src: b0be3d2dd0f9
+    text: Apparat portlari
+  examples/0/explanation:
+    src: 6d0db9d0c8d9
+    text: Apparat portlarini roʻyxatlaydi (faqat oʻqish).
+  examples/1/title:
+    src: 956ea668e12f
+    text: Tarmoq xizmatlari
+  examples/1/explanation:
+    src: 2b2d4e664cf7
+    text: Sozlangan tarmoq xizmatlarini roʻyxatlaydi.

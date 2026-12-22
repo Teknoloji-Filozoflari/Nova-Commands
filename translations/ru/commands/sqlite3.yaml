@@ -11,3 +11,33 @@ strings:
   description:
     src: 2633d6d41992
     text: Запросы к файловым SQL-базам данных и управление ими. Без серверного процесса; БД в одном файле.
+  flags/0/meaning:
+    src: 2ca35df178cd
+    text: Показывать заголовки столбцов.
+  flags/1/meaning:
+    src: 818f207cdea7
+    text: Режим вывода CSV.
+  flags/2/meaning:
+    src: c5b447adf187
+    text: Режим вывода JSON.
+  flags/3/meaning:
+    src: 62f80aa1f699
+    text: Открыть базу данных только для чтения.
+  examples/0/title:
+    src: 4c4df0b094b3
+    text: Запрос
+  examples/0/explanation:
+    src: e673071b6500
+    text: Выполняет одну SQL-инструкцию.
+  examples/1/title:
+    src: b3b74989285c
+    text: Вывод JSON
+  examples/1/explanation:
+    src: 596c3b8ac671
+    text: Выводит строки в виде JSON.
+  examples/2/title:
+    src: f3f17989bb05
+    text: Только чтение
+  examples/2/explanation:
+    src: 5cc654982fe4
+    text: Выводит список таблиц без права записи.

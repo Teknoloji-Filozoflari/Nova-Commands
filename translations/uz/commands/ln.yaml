@@ -11,3 +11,34 @@ strings:
   description:
     src: 9301df7b002a
     text: Standart holatda qattiq havola yaratiladi; ramziy havola uchun -s dan foydalaning.
+  flags/0/meaning:
+    src: 26feeaf1af29
+    text: Qattiq havolalar oʻrniga simvolik havolalar yaratish.
+  flags/1/meaning:
+    src: 7d7ac23b3a6a
+    text: Mavjud nishon fayllarni oʻchirish.
+  flags/2/meaning:
+    src: f469b25d7417
+    text: Har bir bogʻlangan fayl nomini chiqarish.
+  examples/0/title:
+    src: 92ea6ada39a5
+    text: Simvolik havola
+  examples/0/output_note:
+    src: ee6b79e88a58
+    text: 'Chiqish yoʻq: muvaffaqiyatli boʻlsa jim turadi. ~/bin/python havolasi yaratiladi; ls -l bilan
+      tekshiring.'
+  examples/0/explanation:
+    src: 1a3e92612955
+    text: python nomli simvolik havola yaratadi.
+  examples/1/title:
+    src: 322b3319eb6b
+    text: Havola qayerga ishora qilishini koʻrish
+  examples/1/explanation:
+    src: 6dfa32e29f9b
+    text: Simvolik havolaning nishonini strelkadan keyin koʻrsatadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: 9c9630d5f2e8
+    text: Simvolik havola yaratadi (administrator huquqi yoki Developer Mode kerak).

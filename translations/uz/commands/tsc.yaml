@@ -11,3 +11,27 @@ strings:
   description:
     src: e078fe7e62b9
     text: typescript npm paketidagi CLI. Loyiha ichida npx tsc orqali ishlatish keng tarqalgan.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 8bd0637064c7
+    text: tsc versiyasi.
+  examples/1/title:
+    src: 035abc7d536f
+    text: Build qilish
+  examples/1/explanation:
+    src: e8f84ac00613
+    text: tsconfig boʻyicha kompilyatsiya qiladi.
+  examples/2/title:
+    src: 8dfce6088711
+    text: Emitʼsiz
+  examples/2/explanation:
+    src: 287f9af5d61c
+    text: Faqat tiplarni tekshirish.
+  examples/3/title:
+    src: 89bbff13bcb6
+    text: Init (tayyorlash)
+  examples/3/explanation:
+    src: 6bb84552fb6c
+    text: tsconfig.json yaratadi.

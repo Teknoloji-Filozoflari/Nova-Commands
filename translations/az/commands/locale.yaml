@@ -11,3 +11,18 @@ strings:
   description:
     src: 4bfaf722f597
     text: LANG və LC_* dəyişənlərinin cari dəyərlərini və sistemdə quraşdırılmış locale-ləri siyahılayır.
+  flags/0/meaning:
+    src: 1a530f72cd65
+    text: Quraşdırılmış bütün lokalları siyahıla.
+  examples/0/title:
+    src: 0a109d8a858b
+    text: Cari parametrlər
+  examples/0/explanation:
+    src: a834e6af5d75
+    text: LANG və LC_* dəyərlərini çap edir.
+  examples/1/title:
+    src: 14957fbaf8f8
+    text: Quraşdırılmış lokallar
+  examples/1/explanation:
+    src: ecdab7635199
+    text: Türk lokalının quraşdırılıb-quraşdırılmadığını göstərir.

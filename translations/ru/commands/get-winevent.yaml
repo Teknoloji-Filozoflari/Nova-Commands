@@ -13,3 +13,18 @@ strings:
     text: Get-WinEvent читает из PowerShell каналы Просмотра событий / журнала событий Windows. Это не
       псевдоним journalctl. Для производительности предпочтителен FilterHashtable. Некоторые каналы требуют
       прав администратора.
+  flags/0/meaning:
+    src: ab5b3a5fae18
+    text: Имя канала журнала.
+  flags/1/meaning:
+    src: 22375d82fe5a
+    text: Максимум событий.
+  flags/2/meaning:
+    src: a990b157f71f
+    text: Хеш-таблица фильтра.
+  examples/0/title:
+    src: 7b77bc4cb663
+    text: Последние события System
+  examples/0/explanation:
+    src: 7992582ccdcf
+    text: Получает 20 последних событий из канала System.

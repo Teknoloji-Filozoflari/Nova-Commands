@@ -11,3 +11,21 @@ strings:
   description:
     src: ef5696552a7c
     text: Выводит путь к исполняемому файлу, который будет запущен.
+  examples/0/title:
+    src: c117ee347173
+    text: Где находится?
+  examples/0/explanation:
+    src: 6f91d0529f1d
+    text: Выводит путь к исполняемому файлу python3.
+  examples/1/title:
+    src: 3b123f46028b
+    text: Показать все совпадения
+  examples/1/explanation:
+    src: 343a93ffc255
+    text: Выводит все программы с этим именем в PATH; используется первая.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: a33278756125
+    text: Показывает, откуда берётся команда git.

@@ -12,3 +12,24 @@ strings:
     src: 7ceb99ac0a27
     text: Blok cihazlarını ağac şəklində siyahılayır; -f ilə mount nöqtələri və fayl sistemi tipləri də
       daxil olmaqla.
+  flags/0/meaning:
+    src: d0a1e5ffb747
+    text: Fayl sistemi məlumatını daxil et.
+  flags/1/meaning:
+    src: 861db9f357fd
+    text: Çıxış sütunlarının siyahısı (NAME,SIZE,TYPE,MOUNTPOINTS,…).
+  flags/2/meaning:
+    src: ad6c28c852ac
+    text: JSON çıxışı.
+  examples/0/title:
+    src: 08efd260092f
+    text: Ağac
+  examples/0/explanation:
+    src: 1ab287d15c31
+    text: Cihazlar + fayl sistemləri; hər hansı format/mkfs-dən əvvəl ilk addım.
+  examples/1/title:
+    src: b6ce842fe33f
+    text: JSON
+  examples/1/explanation:
+    src: ce56514be8ac
+    text: Skript üçün əlverişli JSON xülasəsi.

@@ -12,3 +12,27 @@ strings:
     src: 52c053d85139
     text: Borg sıxılmış/deduplikasiya olunmuş arxivlər yaradır. `borg create` məlumat yazır; nümunələr
       info/list üzərində cəmlənir.
+  flags/0/meaning:
+    src: bb78b52c003d
+    text: Arxivləri/repozitoriyanı siyahıla (alt əmr).
+  flags/1/meaning:
+    src: a11025473c3f
+    text: Repozitoriya/arxiv məlumatı (alt əmr).
+  flags/2/meaning:
+    src: 6875c7376543
+    text: Bütövlük yoxlaması (alt əmr).
+  flags/3/meaning:
+    src: ec36f9e116b0
+    text: Arxiv yarat (alt əmr).
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: 0d9a42846e23
+    text: Borg versiyası.
+  examples/1/title:
+    src: 6be22f49b913
+    text: Kömək
+  examples/1/explanation:
+    src: 6915b8368897
+    text: Alt əmr üzrə kömək.

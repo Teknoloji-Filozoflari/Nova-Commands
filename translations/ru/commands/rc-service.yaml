@@ -13,3 +13,27 @@ strings:
     text: rc-service управляет init-скриптами OpenRC через status/start/stop/restart. Распространён в
       Alpine и Gentoo. Это **не** синоним Linux systemctl, Void sv или BSD service/rcctl. status только
       читает; start/stop требуют повышенных прав и могут нарушить работу сервисов.
+  flags/0/meaning:
+    src: 58df5cf11aa4
+    text: Запросить состояние службы.
+  flags/1/meaning:
+    src: 43e90a28cdc8
+    text: Запустить службу.
+  flags/2/meaning:
+    src: dc92dcf7a200
+    text: Остановить службу.
+  flags/3/meaning:
+    src: 5da3e3b4331c
+    text: Перезапустить службу.
+  examples/0/title:
+    src: e66e32f25cb0
+    text: Состояние sshd
+  examples/0/explanation:
+    src: 39262a06c079
+    text: Запрашивает состояние init-скрипта sshd в OpenRC (не systemctl status).
+  examples/1/title:
+    src: df29282e929b
+    text: Запустить службу
+  examples/1/explanation:
+    src: b51154e487af
+    text: Запускает sshd через OpenRC — влияет на службу.

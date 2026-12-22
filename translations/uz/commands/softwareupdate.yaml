@@ -13,3 +13,18 @@ strings:
     text: softwareupdate Apple tizim va xavfsizlik yangilanishlarini roʻyxatlaydi/oʻrnatadi. Homebrew
       brew upgrade operatsion tizim yangilanishi emas. Oʻrnatish qayta ishga tushirishni talab qilishi
       mumkin; production muhitida texnik xizmat oynasidan foydalaning.
+  flags/0/meaning:
+    src: ca8566f5ef3c
+    text: Mavjud yangilanishlarni roʻyxatlash.
+  flags/1/meaning:
+    src: 64ea4c82e47c
+    text: Yangilanishlarni oʻrnatish.
+  flags/2/meaning:
+    src: 1d10ed9efac9
+    text: Barcha mos yangilanishlar.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Roʻyxat
+  examples/0/explanation:
+    src: 1ce3a68ea8af
+    text: Kutilayotgan yangilanishlarni roʻyxatlaydi (oʻrnatmaydi).

@@ -11,3 +11,15 @@ strings:
   description:
     src: 1486a20d5cf9
     text: CLI для управления Microsoft Azure. В примерах нет реальных секретов tenant/subscription.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: 6b4089cf296b
+    text: Версия Azure CLI в формате JSON.
+  examples/1/title:
+    src: b3ab806c80ce
+    text: Показать учётную запись
+  examples/1/explanation:
+    src: 8a6f8540c708
+    text: Сводка по активной подписке (после входа).

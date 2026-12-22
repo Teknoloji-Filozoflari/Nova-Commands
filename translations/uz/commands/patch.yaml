@@ -12,3 +12,27 @@ strings:
     src: e001caab5ec5
     text: unified/context difflarni manba daraxtiga qoʻllaydi. Notoʻgʻri katalog yoki teskari qoʻllash
       fayllarga zarar yetkazishi mumkin.
+  flags/0/meaning:
+    src: 6a919ce2a6f5
+    text: Yoʻlning birinchi komponentini olib tashlash.
+  flags/1/meaning:
+    src: 865a224f31fb
+    text: Patchni teskari qoʻllash.
+  flags/2/meaning:
+    src: 13aeafb9c070
+    text: Patchni FILE dan oʻqish.
+  flags/3/meaning:
+    src: 1f6e0474b34e
+    text: Yozmasdan sinov.
+  examples/0/title:
+    src: 1ddb65e9573e
+    text: Sinov rejimi (dry run)
+  examples/0/explanation:
+    src: 71be5c48b142
+    text: Fayllarni oʻzgartirmasdan qoʻllash mumkinligini tekshiradi.
+  examples/1/title:
+    src: 385c094cf83f
+    text: Qoʻllash
+  examples/1/explanation:
+    src: 4c84e1142771
+    text: Patchni daraxtga yozadi — avval commit/zaxira qiling.

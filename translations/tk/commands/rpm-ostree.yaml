@@ -13,3 +13,36 @@ strings:
     text: rpm-ostree Fedora Silverblue/Kinoite/IoT ýaly ostree esasly üýtgemeýän ulgamlarda paket gatlaklaryny
       we täzelemeleri dolandyrýar. Ol nusgawy `dnf install` bilen birmeňzeş model däl; üýtgeşmeler köplenç
       täzeden ýüklemegi talap edýär.
+  flags/0/meaning:
+    src: 10d46f8243eb
+    text: Ýerleşdirme/gatlak ýagdaýyny görkez.
+  flags/1/meaning:
+    src: 3826d7fdbccf
+    text: Ulgam obrazyny täzele.
+  flags/2/meaning:
+    src: d2e40f1400a7
+    text: Paketleri obrazyň üstüne gatlak edip goş.
+  flags/3/meaning:
+    src: 82714b1fa95b
+    text: Gatlak edilip goşulan paketi aýyr.
+  flags/4/meaning:
+    src: 640d55fb4a23
+    text: Başga obraza/ref-e geç (rebase).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Ýagdaý
+  examples/0/explanation:
+    src: 126d7cfddaa6
+    text: Işjeň/garaşýan ýerleşdirmeleri görkezýär.
+  examples/1/title:
+    src: c2e82b4a469a
+    text: Täzele
+  examples/1/explanation:
+    src: 569c771d1176
+    text: Täze obrazy ýükleýär; adatça täzeden ýüklemek gerek.
+  examples/2/title:
+    src: 42529419cfda
+    text: Gatlak edip gurnamak
+  examples/2/explanation:
+    src: eb3a3f44d3f9
+    text: Paketi ulgamyň üstüne gatlak edip goşýar — täzeden ýüklemegi meýilleşdiriň.

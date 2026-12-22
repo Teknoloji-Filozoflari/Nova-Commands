@@ -12,3 +12,39 @@ strings:
     src: c6f73a95540b
     text: Команда go собирает, тестирует, управляет модулями и запускает инструменты. Форматирование выполняется
       через go fmt (подкоманда), а не отдельным идентификатором в банке.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Версия
+  examples/0/explanation:
+    src: f1303c5a1d53
+    text: Установленная версия Go.
+  examples/1/title:
+    src: b7cb33243056
+    text: Окружение
+  examples/1/explanation:
+    src: 1b5abc26eda1
+    text: Выводит GOPATH.
+  examples/2/title:
+    src: ca02f933ff76
+    text: Инициализация модуля
+  examples/2/explanation:
+    src: e72380a0d2ee
+    text: Создаёт новый модуль.
+  examples/3/title:
+    src: 035abc7d536f
+    text: Сборка
+  examples/3/explanation:
+    src: 4b6cf1007fa9
+    text: Собирает пакет.
+  examples/4/title:
+    src: f908f9583012
+    text: Тесты
+  examples/4/explanation:
+    src: e275885d50fe
+    text: Запускает тесты пакета.
+  examples/5/title:
+    src: 9e47cbe8414d
+    text: Форматирование
+  examples/5/explanation:
+    src: 4f450c6ba93f
+    text: Форматирует исходники.

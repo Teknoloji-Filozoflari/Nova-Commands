@@ -12,3 +12,45 @@ strings:
     src: 1d1c07481cb6
     text: apt-get выполняет те же задачи, что и apt, со стабильным форматом вывода; используйте его вместо
       apt в скриптах и Dockerfile.
+  flags/0/meaning:
+    src: 318c17454f1a
+    text: Обновить списки пакетов.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Установить пакеты.
+  flags/2/meaning:
+    src: db872e204fa8
+    text: Отвечать «да» автоматически (для скриптов).
+  flags/3/meaning:
+    src: def8cbcb7135
+    text: Не ставить рекомендуемые пакеты (образ меньше).
+  flags/4/meaning:
+    src: 68439171a4d0
+    text: Удалить пакет, сохранив конфигурацию.
+  flags/5/meaning:
+    src: a5404a2b68fb
+    text: Удалить пакет вместе с конфигурацией.
+  flags/6/meaning:
+    src: 93c41420d3f1
+    text: Удалить больше не нужные зависимости.
+  flags/7/meaning:
+    src: e1b00ba3242f
+    text: Полное обновление с изменением зависимостей.
+  examples/0/title:
+    src: 57efc6a4ff97
+    text: Обновить списки
+  examples/0/explanation:
+    src: ff00f4ad27a8
+    text: Загружает индексы репозиториев; пакеты не меняет.
+  examples/1/title:
+    src: 2320da9e7026
+    text: Установка в скрипте
+  examples/1/explanation:
+    src: c4d87f8aaa42
+    text: Устанавливает curl без запросов и без рекомендуемых дополнений.
+  examples/2/title:
+    src: 8656d20d052e
+    text: Убрать остатки
+  examples/2/explanation:
+    src: be4bceb892eb
+    text: Удаляет ненужные зависимости вместе с их конфигурацией; прочитайте список перед подтверждением.

@@ -12,3 +12,9 @@ strings:
     src: a6ac8bd38609
     text: scutil dinamik anbarı və DNS konfiqurasiyasını yoxlayır. networksetup daha yüksək səviyyəli
       şəbəkə xidməti CLI-dır — bir-birini tamamlayır, eyni deyil.
+  examples/0/title:
+    src: 67efda739b6c
+    text: DNS-i göstər
+  examples/0/explanation:
+    src: 32d2a6d92f5e
+    text: Resolver konfiqurasiyasının başlanğıcını çap edir.

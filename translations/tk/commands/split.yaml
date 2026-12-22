@@ -12,3 +12,33 @@ strings:
     src: e63f1a195027
     text: Uly faýly setir sany ýa-da ölçegi boýunça xaa, xab… atly böleklere bölýär. Olary cat bilen gaýtadan
       birleşdiriň.
+  flags/0/meaning:
+    src: 3710be14e756
+    text: Her bölekdäki setirleriň sany.
+  flags/1/meaning:
+    src: 2311f035ee7a
+    text: Her bölegiň ölçegi (meselem, 100M).
+  flags/2/meaning:
+    src: eacaa6c2237f
+    text: N sany deň bölege böl.
+  examples/0/title:
+    src: 8d340a40163d
+    text: Setirler boýunça böl
+  examples/0/output_note:
+    src: e8d9eb58acae
+    text: 'Çykyş ýok: üstünlikli bolanda dymýar. Bölekleri ls bilen sanawlaň.'
+  examples/0/explanation:
+    src: 3ef23fdb52dc
+    text: Her biri 1000 setirden ybarat parca_aa, parca_ab… döredýär.
+  examples/1/title:
+    src: 6eb964a910a0
+    text: Ölçeg boýunça böl
+  examples/1/explanation:
+    src: 6696dc917197
+    text: 100 MB-lyk bölekleri döredýär.
+  examples/2/title:
+    src: c93675b49b37
+    text: Bölekleri birleşdir
+  examples/2/explanation:
+    src: 3c13d610d68d
+    text: Bölekleri tertibi boýunça yzyna birleşdirýär.

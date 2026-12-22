@@ -11,3 +11,30 @@ strings:
   description:
     src: 59f2671df8d1
     text: 'Настройки времени systemd: часовой пояс, синхронизация NTP и RTC.'
+  flags/0/meaning:
+    src: 003e1f37956a
+    text: Показать статус.
+  flags/1/meaning:
+    src: b2a0b4590a29
+    text: Задать часовой пояс.
+  flags/2/meaning:
+    src: b25d7f193aed
+    text: Включить/выключить NTP.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Статус
+  examples/0/explanation:
+    src: 024d0748135e
+    text: Часы, часовой пояс, состояние NTP.
+  examples/1/title:
+    src: 25821813d625
+    text: Часовой пояс
+  examples/1/explanation:
+    src: fa1e443b6ee9
+    text: Задаёт часовой пояс.
+  examples/2/title:
+    src: 5939610ca95e
+    text: Синхронизация NTP
+  examples/2/explanation:
+    src: 481638f3d5f7
+    text: Включает сетевую синхронизацию времени.

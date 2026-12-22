@@ -12,3 +12,30 @@ strings:
     src: 1c5340c9f7ef
     text: Диск образын /dev/loopN сияқты блоктық құрылғы ретінде ұсынады, сондықтан ішіндегі бөлімдерді
       тіркей (mount) аласыз.
+  flags/0/meaning:
+    src: 7bcdaffb76de
+    text: Бос loop құрылғысын табу.
+  flags/1/meaning:
+    src: 4550f61903ef
+    text: Бөлімдерді сканерлеу.
+  flags/2/meaning:
+    src: e6193d0ee10a
+    text: Құрылғыны ажырату.
+  examples/0/title:
+    src: 2d9bfd362412
+    text: Loop құрылғыларының тізімі
+  examples/0/explanation:
+    src: 79f0a956fc1d
+    text: Қосылған образдарды көрсетеді.
+  examples/1/title:
+    src: ba4893e191b3
+    text: Образды қосу
+  examples/1/explanation:
+    src: 640cad64769b
+    text: Образды бос loop құрылғысына қосады және бөлімдерді сканерлейді.
+  examples/2/title:
+    src: 93e6b119e7ef
+    text: Ажырату
+  examples/2/explanation:
+    src: dd4a5ed10461
+    text: Loop құрылғысын босатады.

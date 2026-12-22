@@ -12,3 +12,24 @@ strings:
     src: d86150064f5b
     text: Форматирует вывод даты/времени; для установки нужны права root. date в macOS/BSD отличается
       от GNU date (например, нет -d; используйте -v / -r).
+  flags/0/meaning:
+    src: b39300560fb5
+    text: Выводить всемирное координированное время (UTC).
+  examples/0/title:
+    src: ef3579c073b2
+    text: Почти ISO
+  examples/0/explanation:
+    src: a6a1422126a3
+    text: Вывод в формате ISO-8601 с секундами (GNU).
+  examples/1/title:
+    src: 8dc9b5e3a673
+    text: Дата для имени файла
+  examples/1/explanation:
+    src: 4520a128ea76
+    text: Даёт короткую сортируемую дату для именования резервных копий.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: c7f676fa15c3
+    text: Выводит дату и время в заданном формате.

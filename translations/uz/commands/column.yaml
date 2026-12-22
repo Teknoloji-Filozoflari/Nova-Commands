@@ -12,3 +12,27 @@ strings:
     src: dead45543a8e
     text: Boʻshliqlar yoki berilgan ajratgich bilan boʻlingan matnni jadval koʻrinishida tekislaydi. CSV
       fayllar yoki /etc/passwd’ni oʻqishga qulay qiladi.
+  flags/0/meaning:
+    src: 10e7ff114e98
+    text: Jadval koʻrinishida tekislash.
+  flags/1/meaning:
+    src: 483d32dddd39
+    text: Kirish ajratuvchisi.
+  examples/0/title:
+    src: 79809b43661f
+    text: Jadval yasash
+  examples/0/explanation:
+    src: 6c19fa16a72d
+    text: Natijani tekislangan ustunlarga boʻladi.
+  examples/1/title:
+    src: e1d949870425
+    text: CSV oʻqish
+  examples/1/explanation:
+    src: 05d0ebec3784
+    text: Vergul bilan ajratilgan faylni jadval koʻrinishida koʻrsatadi.
+  examples/2/title:
+    src: 24c6f0ebe04d
+    text: passwd ni tekislash
+  examples/2/explanation:
+    src: c64b632f65d6
+    text: Ikki nuqta bilan ajratilgan maydonlarni tekislaydi.

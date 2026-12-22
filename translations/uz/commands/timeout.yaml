@@ -12,3 +12,24 @@ strings:
     src: 9b05c4577c0a
     text: Buyruqni belgilangan vaqtdan soʻng toʻxtatadi (standart TERM). Osilib qoladigan tarmoq/diagnostika
       buyruqlarini cheklash uchun foydali.
+  flags/0/meaning:
+    src: dfc0d87d2da3
+    text: Muddatdan keyin KILL ham yuborish.
+  flags/1/meaning:
+    src: b61081e7b944
+    text: Vaqt tugaganda yuboriladigan signal.
+  flags/2/meaning:
+    src: 0adff6a7e4c1
+    text: Signallar diagnostikasini stderrʼga chiqarish.
+  examples/0/title:
+    src: 78724f4a8027
+    text: 10 soniyalik ping
+  examples/0/explanation:
+    src: a4fb31908971
+    text: pingʼni 10 soniyadan keyin toʻxtatadi.
+  examples/1/title:
+    src: bb6ccb96d0d7
+    text: Ketidan KILL
+  examples/1/explanation:
+    src: 0a9ef068f8e0
+    text: 30 s da TERM, soʻng yana 5 s dan keyin KILL.

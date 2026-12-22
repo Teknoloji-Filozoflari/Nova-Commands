@@ -12,3 +12,12 @@ strings:
     src: 1785fdb0da5d
     text: Maʼlumotlar bazasining vaqtinchalik nusxasidan foydalanadi, shuning uchun pacman -Sy’dagi qisman
       yangilanish xavfisiz yangilanadigan paketlarni roʻyxatlaydi.
+  flags/0/meaning:
+    src: 8798b52be1bf
+    text: Paketlarni ham yuklab olish (oʻrnatmasdan).
+  examples/0/title:
+    src: 1df22ce52548
+    text: Kutilayotganlar
+  examples/0/explanation:
+    src: 3c30fdfce0e6
+    text: 'Har bir qator: paket eski → yangi. Natija boʻlmasa, hammasi yangi.'

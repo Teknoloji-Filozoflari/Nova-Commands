@@ -12,3 +12,15 @@ strings:
     src: 726a09801f5c
     text: Her programmanyň näçe ýükleýändigini we iberýändigini janly görkezýär; interneti nämäniň haýalladýandygyny
       tapmak üçin ulanylýar.
+  examples/0/title:
+    src: 385eb15dad14
+    text: Programmalara gözegçilik et
+  examples/0/explanation:
+    src: 6789fbbfa09a
+    text: Programmalary tor ulanylyşy boýunça tertipleýär.
+  examples/1/title:
+    src: c77c818f5be2
+    text: Interfeýs saýla
+  examples/1/explanation:
+    src: cf8c1dd52759
+    text: Diňe Wi-Fi trafigini görkezýär.

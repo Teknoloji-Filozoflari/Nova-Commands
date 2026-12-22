@@ -12,3 +12,15 @@ strings:
     src: 6ff91c31f017
     text: Ctrl+Z bilan pauza qilingan yoki & bilan ishga tushirilgan vazifani terminalning oldingi planiga
       qaytaradi.
+  examples/0/title:
+    src: 2bbfdacdcb0c
+    text: Oxirgi vazifani davom ettirish
+  examples/0/explanation:
+    src: 267a68a4a962
+    text: Eng soʻnggi toʻxtatilgan vazifani davom ettiradi.
+  examples/1/title:
+    src: 61beab2f2fef
+    text: Muayyan vazifa
+  examples/1/explanation:
+    src: c61c36547af0
+    text: jobs roʻyxatidagi 2-vazifani oldingi planga chiqaradi.

@@ -13,3 +13,21 @@ strings:
     text: ifconfig BSD userland-da interfeys ünvanlarını göstərir/təyin edir. Linux-da müasir qarşılığı
       olan ip ayrıca qeyddir; Windows ipconfig / PowerShell Get-NetIPConfiguration da ayrıdır. Yazma əməliyyatları
       (up/down/ünvan əlavə etmə) təhlükəli ola bilər — nümunələr yalnız oxuma üçündür.
+  flags/0/meaning:
+    src: 32895ec2d02b
+    text: Bütün interfeyslər.
+  flags/1/meaning:
+    src: 94b6ec77dbe4
+    text: Yalnız ad siyahısı.
+  examples/0/title:
+    src: 7e2dc7a0abd8
+    text: Bütün interfeyslər
+  examples/0/explanation:
+    src: dfebcde0161c
+    text: Bütün interfeys konfiqurasiyasını çap edir.
+  examples/1/title:
+    src: 1057918b3758
+    text: Ad siyahısı
+  examples/1/explanation:
+    src: f09a5eeb2707
+    text: İnterfeys adlarını siyahılayır.

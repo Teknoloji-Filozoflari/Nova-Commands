@@ -11,3 +11,21 @@ strings:
   description:
     src: b53ee19edbae
     text: Skriptleri işledýär, içine gurlan serweri başladýar, wersiýany görkezýär. Web SAPI aýry.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: b77befa643bc
+    text: PHP wersiýasy.
+  examples/1/title:
+    src: 22d09d9195e4
+    text: Skript
+  examples/1/explanation:
+    src: aa1700c600de
+    text: Skripti işledýär.
+  examples/2/title:
+    src: bfad468dd4db
+    text: Işläp düzüş serweri
+  examples/2/explanation:
+    src: 85fcb99d18a4
+    text: Içine gurnalan HTTP serwer.

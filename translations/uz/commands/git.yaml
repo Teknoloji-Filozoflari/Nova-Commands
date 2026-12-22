@@ -12,3 +12,51 @@ strings:
     src: 40df72b6f0ff
     text: Taqsimlangan versiyalarni boshqarish. Quyi buyruqlar (status, log, clone, diff, add, commit,
       push, pull) oʻz qoʻllanmalariga ega. force-push va reset --hard ishni yoʻqotib yuborishi mumkin.
+  flags/0/meaning:
+    src: 91dac857d857
+    text: Versiya maʼlumoti.
+  flags/1/meaning:
+    src: 84d7b8da678e
+    text: Boshqa katalogda ishga tushirilgandek bajarish.
+  flags/2/meaning:
+    src: 9ee2763c66f7
+    text: Ishchi daraxt holati (quyi buyruq).
+  flags/3/meaning:
+    src: 5b75d0b51960
+    text: Commit tarixi (quyi buyruq).
+  flags/4/meaning:
+    src: b6becf9f65a1
+    text: Repozitoriyni klonlash (quyi buyruq).
+  flags/5/meaning:
+    src: 6ec07d7bba81
+    text: Oʻzgarishlarni koʻrsatish (quyi buyruq).
+  examples/0/title:
+    src: 726ab87adeef
+    text: Holat
+  examples/0/explanation:
+    src: 75e8ce5d1634
+    text: Kuzatilayotgan/kuzatilmayotgan oʻzgarishlar.
+  examples/1/title:
+    src: ba0024a8ce79
+    text: Bir qatorli log
+  examples/1/explanation:
+    src: b7c312cb2519
+    text: Oxirgi 10 ta commit xulosasi.
+  examples/2/title:
+    src: b8a3637e1df4
+    text: Farqlar (diff)
+  examples/2/explanation:
+    src: 10ea64341751
+    text: Stage qilinmagan farqlar.
+  examples/3/title:
+    src: 0c9d1310f12f
+    text: Klonlash
+  examples/3/explanation:
+    src: f50b57847ddf
+    text: Repozitoriyni yangi katalogga klonlaydi (tarmoq).
+  examples/4/title:
+    src: 106f5920adb6
+    text: Branchlar roʻyxati
+  examples/4/explanation:
+    src: 16561d04d920
+    text: Kuzatuv maʼlumoti bilan mahalliy branchlar.

@@ -13,3 +13,24 @@ strings:
     text: service BSD rc.d skriptlərini başladır/dayandırır/sorğulayır. Linux systemctl və ya OpenBSD
       rcctl ilə ekvivalent **deyil**. service -e aktiv xidmətləri siyahılayır; start/stop yüksəldilmiş
       hüquq tələb edir və fasiləyə səbəb ola bilər.
+  flags/0/meaning:
+    src: 01ecdcb67122
+    text: Aktivləşdirilmiş xidmətləri siyahıla.
+  flags/1/meaning:
+    src: 0de80e937f1d
+    text: Bütün rc.d skriptlərini siyahıla.
+  flags/2/meaning:
+    src: 60a737bab6ea
+    text: Xidmət statusu (arqument).
+  examples/0/title:
+    src: c1484b7895d1
+    text: Aktivləşdirilmiş xidmətlər
+  examples/0/explanation:
+    src: 5d3481bddb06
+    text: rc.conf vasitəsilə aktivləşdirilmiş xidmətləri siyahılayır.
+  examples/1/title:
+    src: e66e32f25cb0
+    text: sshd statusu
+  examples/1/explanation:
+    src: f83c60ccc942
+    text: sshd rc.d statusunu sorğulayır (systemd statusu deyil).

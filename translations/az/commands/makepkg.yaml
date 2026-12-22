@@ -12,3 +12,28 @@ strings:
     src: 18c722c273cd
     text: PKGBUILD-i (AUR-dan və ya özünüzünkünü) oxuyur və .pkg.tar.zst build edir; -si asılılıqları
       və paketi quraşdırır.
+  flags/0/meaning:
+    src: bdc423572ba7
+    text: Çatışmayan asılılıqları pacman ilə quraşdırır.
+  flags/1/meaning:
+    src: 1da9f4888837
+    text: Yığdıqdan sonra quraşdırır.
+  flags/2/meaning:
+    src: 80f53466a2df
+    text: Yığım qalıqlarını təmizləyir.
+  flags/3/meaning:
+    src: 176a0479eba8
+    text: Yalnız mənbələri endirir/açır.
+  examples/0/title:
+    src: 101a2c4ec51c
+    text: AUR paketini yığıb quraşdırmaq
+  examples/0/explanation:
+    src: 3fd2886b2e52
+    text: Bu qovluqdakı PKGBUILD faylını yığır, asılılıqları və paketi quraşdırır (adi istifadəçi kimi
+      işə salın).
+  examples/1/title:
+    src: 44ad7d0dff89
+    text: Əvvəlcə oxuyun
+  examples/1/explanation:
+    src: ecf84203952a
+    text: Yığmadan əvvəl nəyin endirilib işə salınacağını oxuyun.

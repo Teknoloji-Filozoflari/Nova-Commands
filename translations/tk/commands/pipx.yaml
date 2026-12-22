@@ -12,3 +12,21 @@ strings:
     src: d4673f7c12e5
     text: CLI gurallaryny izolirlenen venv-lerde gurnaýar (poetry, black, …). Kitaphana garaşlylyklary
       üçin pip/uv ulanyň.
+  examples/0/title:
+    src: 73e757115fd2
+    text: Sanaw
+  examples/0/explanation:
+    src: 91b5eaa0a24a
+    text: Gurnalan programmalar.
+  examples/1/title:
+    src: 2ca2b1544145
+    text: Gurna
+  examples/1/explanation:
+    src: 6a55f720bf06
+    text: CLI programmasyny izolirlenen görnüşde gurnaýar.
+  examples/2/title:
+    src: 31e412aa3427
+    text: Işlet
+  examples/2/explanation:
+    src: ed7ee4efd845
+    text: Wagtlaýyn işledýär.

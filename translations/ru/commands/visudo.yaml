@@ -12,3 +12,28 @@ strings:
     src: 3f2a3cd1641a
     text: Редактирует sudoers с блокировкой и проверкой синтаксиса, чтобы не потерять доступ. -c — только
       проверка. Не добавляйте NOPASSWD/ALL без необходимости.
+  flags/0/meaning:
+    src: 1657a5292072
+    text: Режим только проверки.
+  flags/1/meaning:
+    src: 3f5ba246df69
+    text: Указать файл sudoers.
+  flags/2/meaning:
+    src: abd0ed23a6ab
+    text: Строгая проверка синтаксиса.
+  examples/0/title:
+    src: 5e0cee8779c8
+    text: Проверка
+  examples/0/explanation:
+    src: dcfd7cbb2b92
+    text: Проверяет синтаксис sudoers (без записи).
+  examples/1/title:
+    src: abab10a3949e
+    text: Редактирование
+  examples/1/explanation:
+    src: 7ebd893007b6
+    text: Открывает sudoers в редакторе по умолчанию.
+  examples/1/warnings/0:
+    src: 1c895e280a36
+    text: Не рискуйте правками без резервной копии/второй сессии; синтаксические ошибки могут лишить вас
+      доступа.

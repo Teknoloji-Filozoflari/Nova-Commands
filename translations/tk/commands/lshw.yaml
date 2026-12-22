@@ -12,3 +12,27 @@ strings:
     src: 82c6fd74cb72
     text: Ähli enjamlary (CPU, ýat, diskler, tor, grafika) jikme-jik sanawlaýar; doly maglumat üçin sudo
       bilen işlediň.
+  flags/0/meaning:
+    src: cb320845a810
+    text: Gysga tablisa.
+  flags/1/meaning:
+    src: 68b0f7318812
+    text: Diňe şu klas (network, disk, display…).
+  examples/0/title:
+    src: 4291d62ef907
+    text: Gysga maglumat
+  examples/0/explanation:
+    src: 8e73288e731f
+    text: Enjamlary her elemente bir setir bolan tablisa görnüşinde sanawlaýar.
+  examples/1/title:
+    src: 5dc7f18ea678
+    text: Tor kartlary
+  examples/1/explanation:
+    src: 074fe30cdbe1
+    text: Tor kartlaryny we olaryň draýwerlerini görkezýär.
+  examples/2/title:
+    src: 1fee78ae19df
+    text: HTML hasabaty
+  examples/2/explanation:
+    src: cd32da7c03d5
+    text: Paýlaşyp bolýan HTML hasabatyny döredýär.

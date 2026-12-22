@@ -12,3 +12,36 @@ strings:
     src: 66e9caf99cd9
     text: Maşını dərhal və ya cədvəl üzrə söndürür və sistemə daxil olmuş istifadəçiləri xəbərdar edir.
       Planlaşdırılmış söndürməni -c ilə ləğv edin.
+  flags/0/meaning:
+    src: 2af01200d525
+    text: Söndür.
+  flags/1/meaning:
+    src: d0ad694abc5e
+    text: Yenidən başlat.
+  flags/2/meaning:
+    src: e794f07abe02
+    text: Planlaşdırılmış söndürməni ləğv et.
+  examples/0/title:
+    src: 95b36559b738
+    text: İndi söndür
+  examples/0/explanation:
+    src: a228f0e8d539
+    text: Dərhal söndürür.
+  examples/1/title:
+    src: 01f96f63018b
+    text: 10 dəqiqəyə yenidən başlat
+  examples/1/explanation:
+    src: 2145d641975a
+    text: 10 dəqiqə sonra yenidən başladır və istifadəçiləri xəbərdar edir.
+  examples/2/title:
+    src: 8ce8c7f78363
+    text: Ləğv et
+  examples/2/explanation:
+    src: 6bc5a126f6bf
+    text: Planlaşdırılmış söndürməni ləğv edir.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 3ebbe1b23235
+    text: Windows-u söndürür.

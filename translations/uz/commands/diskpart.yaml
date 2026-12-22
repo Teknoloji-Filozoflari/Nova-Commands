@@ -12,3 +12,9 @@ strings:
     src: b69fe39d704f
     text: diskpart.exe disklar/boʻlimlarni boshqaradi. clean / notoʻgʻri disk raqamlari maʼlumot yoʻqotilishiga
       olib keladi. PowerShell Get-Disk alohida. Bu yerda buzuvchi misollar yoʻq — faqat list.
+  examples/0/title:
+    src: 5eebf4836d40
+    text: Yordam (interaktiv boʻlmagan)
+  examples/0/explanation:
+    src: d5567855bc0e
+    text: Foydalanish yoʻriqnomasini koʻrsatadi; disklarga yozmaydi.

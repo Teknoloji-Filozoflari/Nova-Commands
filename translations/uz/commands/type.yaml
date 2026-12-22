@@ -12,3 +12,24 @@ strings:
     src: e00399bcb1de
     text: Nom alias, ichki buyruq (builtin), funksiya yoki fayl ekanini aytadi. which dan farqli oʻlaroq
       alias va ichki buyruqlarni ham biladi.
+  flags/0/meaning:
+    src: 5386918b0863
+    text: Har bir moslikni koʻrsatish.
+  examples/0/title:
+    src: 5ca0dabea4d6
+    text: Bu nima ekanini aniqlash
+  examples/0/explanation:
+    src: 7c96e367573a
+    text: ll alias ekanini va nimaga bogʻlanganini koʻrsatadi.
+  examples/1/title:
+    src: 3c042b454e75
+    text: Barcha joylashuvlar
+  examples/1/explanation:
+    src: 9a880403f157
+    text: PATHʼdagi har bir python3 ni koʻrsatadi.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsʼda (PowerShell)
+  examples/2/explanation:
+    src: d52d2cc6da00
+    text: PowerShellʼda nom nimaga bogʻlanganini koʻrsatadi.

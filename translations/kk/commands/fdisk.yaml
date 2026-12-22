@@ -11,3 +11,21 @@ strings:
   description:
     src: 4fc9a8f327ed
     text: GPT/MBR бөлімдерін тізімдейді/өңдейді. Қате құрылғыны таңдау деректерді жояды.
+  flags/0/meaning:
+    src: '207824128356'
+    text: Бөлімдерді тізімдеу.
+  examples/0/title:
+    src: 1dcab5c22d96
+    text: Тізім
+  examples/0/explanation:
+    src: 2794c0b31efe
+    text: Диск/бөлім қысқаша мәліметі (оқу).
+  examples/1/title:
+    src: 4cdc0bbff463
+    text: Интерактивті
+  examples/1/explanation:
+    src: 03c651c10f07
+    text: Қате құрылғы = деректердің жоғалуы; алдымен -l арқылы растаңыз.
+  examples/1/warnings/0:
+    src: 5dd0b25cc61b
+    text: Қате құрылғы деректерді біржола жояды; алдымен `fdisk -l` / `lsblk` арқылы растаңыз.

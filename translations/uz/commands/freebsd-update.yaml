@@ -13,3 +13,18 @@ strings:
     text: freebsd-update FreeBSD asosiy tizimi (yadro/userland) uchun binar yamoqlarni boshqaradi. pkg
       upgrade paketlarni yangilaydi — bu boshqa narsa. fetch/show deyarli faqat oʻqish uchun; install
       yangilanishlarni qoʻllaydi. systemd/apt emas.
+  flags/0/meaning:
+    src: ed2ee64427d2
+    text: Yangilanishlarni yuklab olish.
+  flags/1/meaning:
+    src: 30cc23593e93
+    text: Kutilayotgan yangilanishlarni koʻrsatish.
+  flags/2/meaning:
+    src: a449350d0ec6
+    text: Yuklab olingan yangilanishlarni oʻrnatish.
+  examples/0/title:
+    src: 9ff7bd421853
+    text: Kutilayotganlarni koʻrsatish
+  examples/0/explanation:
+    src: f66f9a067b13
+    text: Yangilanishlarni yuklab oladi va kutilayotgan oʻzgarishlarning boshini chiqarishga urinadi.

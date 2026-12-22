@@ -12,3 +12,27 @@ strings:
     src: 14fb58e2bfae
     text: Ұзын командаларға қысқа атаулар анықтайды. Сақтап қалу үшін анықтаманы ~/.bashrc немесе ~/.zshrc
       файлына қосыңыз.
+  examples/0/title:
+    src: fd64f01ae9d2
+    text: Қысқартпа анықтау
+  examples/0/explanation:
+    src: bffa5f0e2157
+    text: ll деп терсеңіз, ls -lah іске қосылады.
+  examples/1/title:
+    src: a5c4caf89458
+    text: Алиастар тізімі
+  examples/1/explanation:
+    src: f386f1376b55
+    text: Анықталған барлық алиастарды көрсетеді.
+  examples/2/title:
+    src: 19ee2ed932c9
+    text: Тұрақты ету
+  examples/2/explanation:
+    src: 48d676d29719
+    text: Алиасты кейінгі сеанстар үшін сақтайды.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/3/explanation:
+    src: 4b38d7edf7de
+    text: PowerShell-де қысқа атау анықтайды.

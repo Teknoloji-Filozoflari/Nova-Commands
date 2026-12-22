@@ -12,3 +12,30 @@ strings:
     src: 51a62cb8a99c
     text: Arch aýna serwerleriniň ýagdaýyny alýar, ýurt, protokol we tizlik boýunça süzýär we netijäni
       mirrorlist-e ýazyp bilýär.
+  flags/0/meaning:
+    src: 6ecae609002d
+    text: Ýurt boýunça süzgüçle.
+  flags/1/meaning:
+    src: 0bd98a29078e
+    text: Iň soňky sinhronlanan N aýna serweri.
+  flags/2/meaning:
+    src: 04f6232cbc84
+    text: Diňe HTTPS.
+  flags/3/meaning:
+    src: 0a6ade0803c1
+    text: Ýükleme tizligi boýunça tertiple.
+  flags/4/meaning:
+    src: 1c143632e2fb
+    text: Netijäni faýla ýaz.
+  examples/0/title:
+    src: 149f3429e914
+    text: Deslapky syn
+  examples/0/explanation:
+    src: 4a6b5d278038
+    text: Saýlanan aýna serwerlerini görkezýär; hiç bir faýly üýtgetmeýär.
+  examples/1/title:
+    src: 81447755474b
+    text: Ýatda sakla
+  examples/1/explanation:
+    src: 32241e10573e
+    text: mirrorlist faýlynyň üstünden ýazýar; ilki onuň ätiýaçlyk nusgasyny alyň.

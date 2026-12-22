@@ -12,3 +12,9 @@ strings:
     src: 4d69ca00d7e5
     text: log aləti unified logging axınını göstərir/toplayır. journalctl-in ləqəbi deyil. log show ağır
       ola bilər; predicate filtrlərindən istifadə edin.
+  examples/0/title:
+    src: 01a4153dd1cd
+    text: Son sətirlər (qısa)
+  examples/0/explanation:
+    src: 0f011535f787
+    text: Son 2 dəqiqənin kompakt logunu göstərir.

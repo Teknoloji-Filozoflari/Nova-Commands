@@ -12,3 +12,15 @@ strings:
     src: e480e11d8ea5
     text: Низкоуровневая диагностика Kubernetes CRI (containerd/CRI-O). Для повседневного управления подами
       предпочтителен kubectl.
+  examples/0/title:
+    src: 066ee36f95cc
+    text: Поды
+  examples/0/explanation:
+    src: a0d293ecb951
+    text: Выводит поды CRI (нужен доступ к kubelet/среде выполнения).
+  examples/1/title:
+    src: df4d656d11f0
+    text: Контейнеры
+  examples/1/explanation:
+    src: 96e6c5ee4726
+    text: Запущенные контейнеры CRI.

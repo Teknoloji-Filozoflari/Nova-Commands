@@ -13,3 +13,24 @@ strings:
     text: macOS-da (Catalina+) deslapky interaktiw shell. Linux-da pacman/apt/dnf arkaly gurnalyp bilner.
       Sintaksisi Bash-a meňzeş, ýöne awtomatik doldurma/konfigurasiýa tapawutly — skriptleri pikirlenmän
       garyşdyrmaň.
+  flags/0/meaning:
+    src: 8295b934a6c8
+    text: Giriş shell-i.
+  flags/1/meaning:
+    src: 60cbf2a235bf
+    text: Buýruklary setirden işlet.
+  flags/2/meaning:
+    src: 69acbd1defd3
+    text: Interaktiw shell-i mejbur et.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 29ccba160d2c
+    text: Gurnalan zsh wersiýasy.
+  examples/1/title:
+    src: 204d36c35627
+    text: Buýruk setiri
+  examples/1/explanation:
+    src: d902512ed391
+    text: Wersiýa üýtgeýänini çykarýar.

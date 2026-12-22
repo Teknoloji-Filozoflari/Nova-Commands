@@ -12,3 +12,27 @@ strings:
     src: 057f1b5b2fd0
     text: netstat.exe ulanish statistikasini roʻyxatlaydi. Linux netstat/ss va PowerShell Get-NetTCPConnection
       alohida yozuvlar. -b yuqori huquqlarni talab qiladi.
+  flags/0/meaning:
+    src: b6d9374850ab
+    text: Raqamli manzillar/portlar, barcha ulanishlar.
+  flags/1/meaning:
+    src: 1581f2a8fe79
+    text: Egasi boʻlgan bajariladigan fayl (admin).
+  examples/0/title:
+    src: 8083fcea0f31
+    text: Tinglayotgan portlar
+  examples/0/explanation:
+    src: 7da809c64021
+    text: LISTENING holatidagi soketlarni filtrlaydi (CMD).
+  examples/1/title:
+    src: 61dc8acacf03
+    text: Tinglayotgan portlar (Linux/macOS)
+  examples/1/explanation:
+    src: ee9713af249b
+    text: Ulanish kutayotgan portlarni roʻyxatlaydi. Linuxda zamonaviy tanlov — ss.
+  examples/2/title:
+    src: 8561449bcf61
+    text: Windowsda (PowerShell)
+  examples/2/explanation:
+    src: 6b4a6d1c4224
+    text: Tinglash holatidagi TCP portlar.

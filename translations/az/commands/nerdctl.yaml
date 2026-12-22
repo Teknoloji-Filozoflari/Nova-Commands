@@ -12,3 +12,15 @@ strings:
     src: b177f5f3b96a
     text: nerdctl containerd üzərində Docker-ə bənzər əmrlər təqdim edir. Docker Engine ilə eyni daemon
       deyil; Kubernetes node-larında geniş yayılmışdır.
+  examples/0/title:
+    src: 5c873d4a43cb
+    text: İşləyənlər
+  examples/0/explanation:
+    src: a54131723663
+    text: containerd vasitəsilə işləyən konteynerlər.
+  examples/1/title:
+    src: ff300a035814
+    text: İmiclər
+  examples/1/explanation:
+    src: ec4a9a9161cd
+    text: Lokal imic siyahısı.

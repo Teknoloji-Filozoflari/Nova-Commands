@@ -12,3 +12,33 @@ strings:
     src: 2633d6d41992
     text: Faylga asoslangan SQL maʼlumotlar bazalarini soʻraydi va boshqaradi. Server jarayoni yoʻq; maʼlumotlar
       bazasi bitta fayldan iborat.
+  flags/0/meaning:
+    src: 2ca35df178cd
+    text: Ustun sarlavhalarini koʻrsatish.
+  flags/1/meaning:
+    src: 818f207cdea7
+    text: CSV chiqish rejimi.
+  flags/2/meaning:
+    src: c5b447adf187
+    text: JSON chiqish rejimi.
+  flags/3/meaning:
+    src: 62f80aa1f699
+    text: Maʼlumotlar bazasini faqat oʻqish uchun ochish.
+  examples/0/title:
+    src: 4c4df0b094b3
+    text: Soʻrov
+  examples/0/explanation:
+    src: e673071b6500
+    text: Bitta SQL ifodasini bajaradi.
+  examples/1/title:
+    src: b3b74989285c
+    text: JSON chiqishi
+  examples/1/explanation:
+    src: 596c3b8ac671
+    text: Qatorlarni JSON koʻrinishida chiqaradi.
+  examples/2/title:
+    src: f3f17989bb05
+    text: Faqat oʻqish
+  examples/2/explanation:
+    src: 5cc654982fe4
+    text: Yozish huquqisiz jadvallarni roʻyxatlaydi.

@@ -11,3 +11,33 @@ strings:
   description:
     src: 78ac11baa343
     text: Başdan ahyra çenli sanlary çap edýär; aýlawlarda we faýl atlaryny döretmek üçin ulanylýar.
+  flags/0/meaning:
+    src: 4440fe5e3fd4
+    text: Deň ini üçin nollar bilen doldur.
+  flags/1/meaning:
+    src: 1eb85385a015
+    text: Aýyryjy.
+  examples/0/title:
+    src: 4a2041ae71c3
+    text: 1-den 5-e çenli
+  examples/0/explanation:
+    src: 582148f89943
+    text: 1-den 5-e çenli sanlary her setirde birini görkezýär.
+  examples/1/title:
+    src: f00c79e82ad3
+    text: Ädim bilen
+  examples/1/explanation:
+    src: 63b29d0de656
+    text: 0-dan 100-e çenli 10-luk ädim bilen sanaýar.
+  examples/2/title:
+    src: d9de66f5d9bf
+    text: Nollar bilen doldurylan
+  examples/2/explanation:
+    src: 21945ef21282
+    text: dosya_01.txt … dosya_10.txt döredýär.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: 9b168ab9648d
+    text: PowerShell-de san aralygyny döredýär.

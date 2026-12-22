@@ -12,3 +12,33 @@ strings:
     src: 129d2c51c0cb
     text: Dasturni qadamma-qadam bajaradi, toʻxtash nuqtalarini qoʻyadi va ishdan chiqqan dastur qayerda
       toʻxtaganini koʻrsatadi (backtrace).
+  flags/0/meaning:
+    src: a8ba4ba73710
+    text: Dasturdan keyingi argumentlarni unga uzatish.
+  flags/1/meaning:
+    src: 19ffe5827b5b
+    text: Ishlayotgan PID ga ulanish.
+  flags/2/meaning:
+    src: d0a3e15799f3
+    text: Ishga tushishda ushbu gdb buyrugʻini bajarish.
+  flags/3/meaning:
+    src: 3806c7c7f822
+    text: Buyruqlarni bajarib, chiqish.
+  examples/0/title:
+    src: 76f1cfbc05d7
+    text: Dasturni argumentlar bilan debug qilish
+  examples/0/explanation:
+    src: 846d1ed6c7f3
+    text: gdb ichida `run` deb yozilsa, dastur shu argumentlar bilan ishga tushadi.
+  examples/1/title:
+    src: 0c9f0c0bf94d
+    text: Qayerda qulaganini koʻrsatish
+  examples/1/explanation:
+    src: 6f9733d87206
+    text: Dasturni ishga tushiradi, qulasa chaqiruvlar stekini (bt) chiqaradi, soʻng chiqadi.
+  examples/2/title:
+    src: d4023b30147d
+    text: Ishlayotgan jarayonga ulanish
+  examples/2/explanation:
+    src: dbe0a35284d4
+    text: PID 1234 ni tekshirish uchun toʻxtatib turadi; chiqishdan oldin uni `detach` bilan qoʻyib yuboring.

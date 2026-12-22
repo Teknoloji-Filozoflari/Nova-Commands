@@ -11,3 +11,24 @@ strings:
   description:
     src: 2a37c9037749
     text: Проверяет доступность и время приёма-передачи (round-trip).
+  flags/0/meaning:
+    src: 939e4b6143c1
+    text: Остановиться после заданного числа ответов.
+  examples/0/title:
+    src: 22c501a0e12e
+    text: Четыре пакета
+  examples/0/explanation:
+    src: 8254f6cbef43
+    text: Четыре ping-запроса к DNS Cloudflare.
+  examples/1/title:
+    src: 0439229fecdb
+    text: Есть ли вообще соединение? (Linux)
+  examples/1/explanation:
+    src: 747fb9063a2a
+    text: Отправляет один пакет и прекращает попытку через 2 секунды. Удобно в скриптах.
+  examples/2/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/2/explanation:
+    src: b9158cf48028
+    text: Отправляет 4 ping-запроса узлу.

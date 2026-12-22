@@ -11,3 +11,24 @@ strings:
   description:
     src: e00d81d83146
     text: Açıq/gizli açar cütlərini yaradır və ya idarə edir.
+  flags/0/meaning:
+    src: fe136ece8f9d
+    text: Açar növü (məs. ed25519).
+  flags/1/meaning:
+    src: 4b624b9c3ff1
+    text: Şərh.
+  flags/2/meaning:
+    src: 6bfd63f2c7a5
+    text: Çıxış açar faylı.
+  examples/0/title:
+    src: 9ad466a461ba
+    text: ed25519 açarı
+  examples/0/explanation:
+    src: e1658540554e
+    text: Müasir tövsiyə olunan açar növü.
+  examples/1/title:
+    src: 5aff27c411e9
+    text: Açarın barmaq izini göstər
+  examples/1/explanation:
+    src: c01c6a240fff
+    text: Açarı serverdə tanıya bilməyiniz üçün barmaq izini göstərir.

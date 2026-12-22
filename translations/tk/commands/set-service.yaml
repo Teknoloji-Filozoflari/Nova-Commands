@@ -12,3 +12,9 @@ strings:
     src: fa97f37ca338
     text: Set-Service SCM arkaly hyzmatyň ýagdaýyny/häsiýetlerini üýtgedýär. systemctl-iň lakamy däl.
       Başlangyç görnüşini we ş.m. üýtgedýär; nädogry sazlama saklanyp galýar. UAC talap edilýär.
+  examples/0/title:
+    src: '216874580964'
+    text: Howpsuz mysal (ady üýtgediň)
+  examples/0/explanation:
+    src: fc7ad7051760
+    text: Täsiri -WhatIf bilen simulirleýär; hakyky üýtgeşme etmeýär.

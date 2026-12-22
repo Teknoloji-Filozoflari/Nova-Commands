@@ -11,3 +11,15 @@ strings:
   description:
     src: 6ff91c31f017
     text: Ctrl+Z ilə dayandırılmış və ya & ilə başladılmış işi yenidən terminalın ön planına gətirir.
+  examples/0/title:
+    src: 2bbfdacdcb0c
+    text: Son tapşırığı davam etdir
+  examples/0/explanation:
+    src: 267a68a4a962
+    text: Ən son dayandırılmış tapşırığı davam etdirir.
+  examples/1/title:
+    src: 61beab2f2fef
+    text: Konkret tapşırıq
+  examples/1/explanation:
+    src: c61c36547af0
+    text: jobs siyahısındakı 2 nömrəli tapşırığı ön plana gətirir.

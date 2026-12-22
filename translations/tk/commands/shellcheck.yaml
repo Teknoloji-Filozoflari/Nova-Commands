@@ -12,3 +12,27 @@ strings:
     src: 05987cf45bc0
     text: bash/sh skriptlerini işletmezden seljerýär we tirnaksyz üýtgeýänler ýa-da nädogry şertler ýaly
       ýygy ýalňyşlary düşündirýär.
+  flags/0/meaning:
+    src: 98c81333bc13
+    text: Shell dialekti (sh, bash, dash, ksh).
+  flags/1/meaning:
+    src: 5205a9332d4d
+    text: Bu duýduryş kodlaryny geç.
+  examples/0/title:
+    src: d67c9116e252
+    text: Skripti barla
+  examples/0/explanation:
+    src: 7889e68c598a
+    text: Meseleleri setir belgileri we SC kodlary bilen sanawlaýar.
+  examples/1/title:
+    src: 8a95fe9981fe
+    text: sh hökmünde barla
+  examples/1/explanation:
+    src: a7c3f809460d
+    text: POSIX sh bilen gabat gelijiligi barlaýar.
+  examples/2/title:
+    src: 2beccaf9db83
+    text: Ähli skriptler
+  examples/2/explanation:
+    src: b7cb66db553f
+    text: Bukjadaky ähli skriptleri barlaýar.

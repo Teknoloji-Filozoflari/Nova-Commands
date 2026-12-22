@@ -12,3 +12,15 @@ strings:
     src: 993855238a7f
     text: .java çeşme faýllaryny baýtkoda kompilýasiýa edýär. Köp modully taslamalar üçin mvn/gradle-y
       ileri tutuň.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Wersiýa
+  examples/0/explanation:
+    src: 35d47a901242
+    text: javac wersiýasy.
+  examples/1/title:
+    src: 15e79eef6ee9
+    text: Kompilýasiýa
+  examples/1/explanation:
+    src: e14ccae21b44
+    text: Hello.java-ny kompilýasiýa edýär.

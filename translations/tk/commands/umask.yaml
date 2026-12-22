@@ -12,3 +12,30 @@ strings:
     src: 80f071151e6b
     text: Täze faýllaryň/kataloglaryň deslapky režimlerinden aýrylýan bitleri belleýär ýa-da görkezýär.
       Shell-iň içki buýrugy; PATH arkaly tapylmazlygy mümkin.
+  flags/0/meaning:
+    src: 4c24d53edb8d
+    text: Simwoliki çykyş.
+  flags/1/meaning:
+    src: d882d950cca4
+    text: Gaýtadan ulanyp bolýan çykyş görnüşi.
+  examples/0/title:
+    src: 1f761ae40d03
+    text: Görkez
+  examples/0/explanation:
+    src: f9bfb493e93f
+    text: Sekizlik maskany çykarýar.
+  examples/1/title:
+    src: 3296a4353c13
+    text: Simwoliki
+  examples/1/explanation:
+    src: be4e348bfd70
+    text: u=rwx,g=rx,o=rx ýaly simwoliki görnüşi çykarýar.
+  examples/2/title:
+    src: 3be99b6260ba
+    text: Berk maska
+  examples/2/explanation:
+    src: 47ec5409db8e
+    text: Täze faýllar topar/beýlekiler üçin ýapyk (sessiýa).
+  examples/2/warnings/0:
+    src: dc028223877f
+    text: Diňe şu shell sessiýasyna täsir edýär; hemişelik etmek üçin shell profiline goşuň.

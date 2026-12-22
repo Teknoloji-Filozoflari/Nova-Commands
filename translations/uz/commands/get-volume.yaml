@@ -12,3 +12,9 @@ strings:
     src: 83f66da33d7c
     text: Get-Volume Windows tomlarini (NTFS/ReFS va h.k.) roʻyxatlaydi. df alias’i emas. Xotira qurilmalarini
       inventarizatsiya qilish uchun Get-Disk bilan birga ishlatiladi.
+  examples/0/title:
+    src: 64bf95c66581
+    text: Tomlar roʻyxati
+  examples/0/explanation:
+    src: 40043df2c40c
+    text: Disk harfi, fayl tizimi va boʻsh joyni roʻyxatlaydi.

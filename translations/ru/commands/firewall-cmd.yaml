@@ -12,3 +12,33 @@ strings:
     src: 864d061b3d02
     text: Управляет зонами, сервисами и портами firewalld. Для постоянных изменений нужны --permanent
       и перезагрузка конфигурации (reload).
+  flags/0/meaning:
+    src: 44a43e648b1d
+    text: Запущен ли firewalld.
+  flags/1/meaning:
+    src: 7f2df2d54d9d
+    text: Сводка по активной зоне.
+  flags/2/meaning:
+    src: 13368e3e1599
+    text: Постоянная конфигурация.
+  flags/3/meaning:
+    src: 1e1887f3e12a
+    text: Перезагрузить правила брандмауэра.
+  examples/0/title:
+    src: 2f1356751d17
+    text: Состояние
+  examples/0/explanation:
+    src: 350410948f23
+    text: Выводит running, если брандмауэр активен.
+  examples/1/title:
+    src: 1dcab5c22d96
+    text: Список
+  examples/1/explanation:
+    src: 13b1c2dbd841
+    text: Правила активной зоны.
+  examples/2/title:
+    src: 9c6249539b0a
+    text: Открыть порт (runtime)
+  examples/2/explanation:
+    src: ebc736594691
+    text: Только в runtime; может пропасть после reload/перезагрузки.

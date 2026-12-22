@@ -12,3 +12,9 @@ strings:
     src: 05d64b1ad6f5
     text: Restart-Service xizmat holati/xususiyatlarini SCM orqali oʻzgartiradi. systemctl taxallusi emas.
       Qisqa uzilishga sabab boʻladi. Administrator (UAC) talab qiladi.
+  examples/0/title:
+    src: '216874580964'
+    text: Xavfsiz misol (nomni oʻzgartiring)
+  examples/0/explanation:
+    src: fc7ad7051760
+    text: -WhatIf bilan natijani taqlid qiladi; haqiqiy oʻzgarish kiritmaydi.

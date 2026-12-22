@@ -12,3 +12,30 @@ strings:
     src: 610d63846fac
     text: nixos-rebuild deklaratiw NixOS ulgam konfigurasiýasyny boot/switch/test arkaly ýygnaýar we işe
       girizýär. Ol diňe NixOS hostlarynda esasy ulgam guralydyr.
+  flags/0/meaning:
+    src: 3655ff0d9097
+    text: Häzir ulan we ýükleniş ýazgylaryny täzele.
+  flags/1/meaning:
+    src: a6b3f8ae16ae
+    text: Indiki ýüklenişe taýýarla.
+  flags/2/meaning:
+    src: d2d8bd1a694c
+    text: Wagtlaýyn ulan (hemişelik ýükleniş ýazgysy ýok).
+  flags/3/meaning:
+    src: 49e29462f996
+    text: Diňe ýygna.
+  flags/4/meaning:
+    src: 2d6cf34f53fd
+    text: Flake esasly konfigurasiýa.
+  examples/0/title:
+    src: f1fca831ff18
+    text: Ulan (switch)
+  examples/0/explanation:
+    src: 4144f6000006
+    text: Konfigurasiýany ulanýar — işleýän ulgama täsir edýär.
+  examples/1/title:
+    src: a4a8cb35354b
+    text: Flake switch
+  examples/1/explanation:
+    src: 06065b7bd821
+    text: Ulgamy flake çykyşyndan ulanýar.

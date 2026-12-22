@@ -13,3 +13,63 @@ strings:
     text: 'Teksti setirme-setir süzýär/özgerdýär; ýerinde (-i) redaktirlemek seresaplyk talap edýär. macOS/BSD
       sed GNU sed-den tapawutlanýar (mysal üçin ýerinde: BSD `sed -i ''''` we GNU `sed -i`). Platforma
       mahsus opsiýalary aýratyn barlaň.'
+  flags/0/meaning:
+    src: dc19d53ba9dc
+    text: Awtomatik çykarmagy ýatyr.
+  flags/1/meaning:
+    src: e352713062f6
+    text: Faýllary ýerinde redaktirle.
+  flags/2/meaning:
+    src: bf7ced039e6e
+    text: Giňeldilen regex.
+  examples/0/title:
+    src: c0c506e66919
+    text: Çalyşmany görkez
+  examples/0/explanation:
+    src: 23fff00517cc
+    text: Ilkinji foo→bar; diňe stdout.
+  examples/1/title:
+    src: fe8c421e3381
+    text: Ýerinde
+  examples/1/output_note:
+    src: 90def4b01bc9
+    text: 'Çykyş ýok: üstünlikli bolanda dymýar. Faýl ýerinde üýtgeýär; yzyna gaýtarmak üçin ätiýaçlyk
+      nusga ýok.'
+  examples/1/explanation:
+    src: 4fd56b72fe31
+    text: Faýly üýtgedýär — ätiýaçlyk nusgasyny saklaň.
+  examples/2/title:
+    src: dc4438a0d69c
+    text: Ätiýaçlyk al, soň ýerinde redaktirle
+  examples/2/output_note:
+    src: cf7e646794ea
+    text: 'Çykyş ýok: üstünlikli bolanda dymýar. sshd_config.bak ätiýaçlyk nusgasy peýda bolýar; diff
+      bilen deňeşdiriň.'
+  examples/2/explanation:
+    src: 55a41bac4e3b
+    text: Faýly ýerinde redaktirleýär we köne wersiýany sshd_config.bak hökmünde saklaýar.
+  examples/3/title:
+    src: 297feb299919
+    text: Setirleriň aralygyny görkez
+  examples/3/explanation:
+    src: ff122a648747
+    text: Diňe 10-dan 15-e çenli setirleri görkezýär (-n galanlaryny dymdyrýar).
+  examples/4/title:
+    src: ba93612350fe
+    text: Teswirleri we boş setirleri aýyr
+  examples/4/explanation:
+    src: 78b72d401823
+    text: 'Diňe işjeň sazlamalary görkezmek üçin # bilen başlaýan setirleri we boş setirleri taşlaýar.
+      Faýla degilmeýär.'
+  examples/5/title:
+    src: a779b159bf57
+    text: Tutma toparlary bilen ýerini çalyş
+  examples/5/explanation:
+    src: 61f45b70678b
+    text: 'Tutulan bölekleri \1 \2 \3 bilen täzeden tertipleýär: 2026-12-05 → 05.12.2026.'
+  examples/6/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/6/explanation:
+    src: dbfce241db7a
+    text: Faýlda 'eski' sözüni 'yeni' bilen çalyşýar.

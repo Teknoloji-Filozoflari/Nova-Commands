@@ -12,3 +12,36 @@ strings:
     src: 9f2a2206de90
     text: apt-mark hold paketiň täzelenmegini saklaýar; manual/auto bellikleri autoremove-yň nämäni pozup
       biljekdigini kesgitleýär.
+  flags/0/meaning:
+    src: fb3aa293cab3
+    text: Täze wersiýa geçirilmeginiň öňüni almak.
+  flags/1/meaning:
+    src: 8923249a2b61
+    text: Saklamagy aýyrmak.
+  flags/2/meaning:
+    src: 36942ef2f1df
+    text: Saklanýan paketleriň sanawy.
+  flags/3/meaning:
+    src: 6e9354204ae6
+    text: El bilen gurnalan diýip bellemek (autoremove ony saklaýar).
+  flags/4/meaning:
+    src: bc3fdc33a726
+    text: El bilen gurnalan paketleriň sanawy.
+  examples/0/title:
+    src: 268fd2e31413
+    text: Saklamak
+  examples/0/explanation:
+    src: 86e03eb608df
+    text: docker-ce indiki täzelemede öz wersiýasynda galýar.
+  examples/1/title:
+    src: b212cf197537
+    text: Saklanýan paketler
+  examples/1/explanation:
+    src: fb22331e6017
+    text: Yzda saklanýan paketleriň sanawy.
+  examples/2/title:
+    src: 72c7507240d9
+    text: El bilen gurnalanlar
+  examples/2/explanation:
+    src: 35fd1e41bdeb
+    text: Siziň ýa-da gurnaýjynyň aýratyn gurnan paketleri.

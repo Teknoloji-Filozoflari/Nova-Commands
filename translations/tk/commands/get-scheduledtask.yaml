@@ -13,3 +13,9 @@ strings:
     text: Get-ScheduledTask Windows Task Scheduler tabşyryklaryny sanaýar. schtasks.exe aýratyn ýerine
       ýetirilýän faýl ýazgysydyr. Tabşyryklary döretmek/pozmak administrator hukugyny talap edip biler;
       bu ýazgy soraglara gönükdirilen.
+  examples/0/title:
+    src: afaf40b4abbf
+    text: Meseleleri sanawla
+  examples/0/explanation:
+    src: 1b31acfcded7
+    text: Meseleleriň adyny we ýagdaýyny sanawlaýar.

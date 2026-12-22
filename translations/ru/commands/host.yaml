@@ -11,3 +11,21 @@ strings:
   description:
     src: da0de54472c2
     text: DNS-запросы проще, чем в dig. Удобна для быстрой проверки имя↔адрес.
+  flags/0/meaning:
+    src: 021a981bbf19
+    text: Тип запроса.
+  flags/1/meaning:
+    src: cae5a8e6d77b
+    text: Эквивалент запроса всех записей.
+  examples/0/title:
+    src: 31e7d6df6995
+    text: Разрешить имя
+  examples/0/explanation:
+    src: 018c1b6504dd
+    text: Сводка по A/AAAA и почтовым записям.
+  examples/1/title:
+    src: 43c822159e28
+    text: Обратный DNS
+  examples/1/explanation:
+    src: 76624d81b30d
+    text: Ищет запись PTR.

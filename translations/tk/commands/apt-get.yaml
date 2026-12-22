@@ -12,3 +12,45 @@ strings:
     src: 1d1c07481cb6
     text: apt-get apt bilen birmeňzeş işleri durnukly çykyş formaty bilen ýerine ýetirýär; skriptlerde
       we Dockerfile-larda apt-yň ýerine şony ulanyň.
+  flags/0/meaning:
+    src: 318c17454f1a
+    text: Paket sanawlaryny täzelemek.
+  flags/1/meaning:
+    src: ca567813e898
+    text: Paketleri gurnamak.
+  flags/2/meaning:
+    src: db872e204fa8
+    text: Hemişe "hawa" diýip kabul etmek (skriptler üçin).
+  flags/3/meaning:
+    src: def8cbcb7135
+    text: Maslahat berilýän paketleri geçmek (has kiçi obraz).
+  flags/4/meaning:
+    src: 68439171a4d0
+    text: Paketi aýyrmak, konfigurasiýany saklamak.
+  flags/5/meaning:
+    src: a5404a2b68fb
+    text: Paketi we onuň konfigurasiýasyny aýyrmak.
+  flags/6/meaning:
+    src: 93c41420d3f1
+    text: Indi gerek bolmadyk baglylyklary aýyrmak.
+  flags/7/meaning:
+    src: e1b00ba3242f
+    text: Baglylyklaryň üýtgemegine rugsat berýän doly täzelemek.
+  examples/0/title:
+    src: 57efc6a4ff97
+    text: Sanawlary täzelemek
+  examples/0/explanation:
+    src: ff00f4ad27a8
+    text: Repozitoriýa indekslerini ýükläp alýar; paketleri üýtgetmeýär.
+  examples/1/title:
+    src: 2320da9e7026
+    text: Skriptde gurnamak
+  examples/1/explanation:
+    src: c4d87f8aaa42
+    text: curl-y soraglarsyz we maslahat berilýän goşmaçalarsyz gurnaýar.
+  examples/2/title:
+    src: 8656d20d052e
+    text: Galyndylary arassalamak
+  examples/2/explanation:
+    src: be4bceb892eb
+    text: Gerek däl baglylyklary konfigurasiýasy bilen bilelikde aýyrýar; tassyklamazdan öň sanawy okaň.

@@ -13,3 +13,36 @@ strings:
     text: rpm-ostree Fedora Silverblue/Kinoite/IoT kabi ostree asosidagi oʻzgarmas tizimlarda paket qatlamlari
       va yangilanishlarni boshqaradi. Bu klassik `dnf install` bilan bir xil model emas; oʻzgarishlar
       koʻpincha qayta ishga tushirishni talab qiladi.
+  flags/0/meaning:
+    src: 10d46f8243eb
+    text: Deployment/qatlam holatini koʻrsatish.
+  flags/1/meaning:
+    src: 3826d7fdbccf
+    text: Tizim obrazini yangilash.
+  flags/2/meaning:
+    src: d2e40f1400a7
+    text: Paketlarni obraz ustiga qatlam sifatida qoʻshish.
+  flags/3/meaning:
+    src: 82714b1fa95b
+    text: Qatlam sifatida qoʻshilgan paketni olib tashlash.
+  flags/4/meaning:
+    src: 640d55fb4a23
+    text: Boshqa obraz/ref ga rebase qilish.
+  examples/0/title:
+    src: 726ab87adeef
+    text: Holat
+  examples/0/explanation:
+    src: 126d7cfddaa6
+    text: Faol/kutilayotgan deployment larni koʻrsatadi.
+  examples/1/title:
+    src: c2e82b4a469a
+    text: Yangilash
+  examples/1/explanation:
+    src: 569c771d1176
+    text: Yangi obrazni yuklab oladi; odatda qayta yuklash talab qilinadi.
+  examples/2/title:
+    src: 42529419cfda
+    text: Qatlam sifatida oʻrnatish
+  examples/2/explanation:
+    src: eb3a3f44d3f9
+    text: Paketni tizim ustiga qatlam sifatida qoʻshadi — qayta yuklashni rejalashtiring.

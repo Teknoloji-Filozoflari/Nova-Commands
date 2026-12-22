@@ -13,3 +13,21 @@ strings:
     text: sysrc FreeBSD /etc/rc.conf bahalaryny okaýar/ýazýar. service bilen bilelikde rc esasly hyzmat
       modeliniň bir bölegidir — **systemd däl**. Nädogry ýazgylar ýüklenişi bozup biler; ilki sorag mysallaryny
       saýlaň.
+  flags/0/meaning:
+    src: 936dee85dc1c
+    text: Ähli sazlamalary sanawla.
+  flags/1/meaning:
+    src: d8fac1860ccf
+    text: Diňe baha.
+  examples/0/title:
+    src: d4920578af6b
+    text: Bahany oka
+  examples/0/explanation:
+    src: 0fdf30942298
+    text: rc.conf-daky sshd_enable bahasyny çykarýar.
+  examples/1/title:
+    src: 146823c4b67d
+    text: Hemmesini sanawla (gysgaça)
+  examples/1/explanation:
+    src: e10b243983f0
+    text: rc.conf üýtgeýänleriniň başyny sanawlaýar.

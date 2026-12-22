@@ -12,3 +12,85 @@ strings:
     src: f42279d17f91
     text: Запускает, останавливает и опрашивает юниты systemd. Это **не** эквивалент OpenRC в Alpine/Gentoo
       (rc-service/rc-status) или runit в Void (sv) — основной инструмент только на хостах с systemd.
+  flags/0/meaning:
+    src: a432236612a2
+    text: Показать статус юнита.
+  flags/1/meaning:
+    src: e3b0b9957936
+    text: Запустить юнит.
+  flags/2/meaning:
+    src: 2838819a4a6a
+    text: Остановить юнит.
+  flags/3/meaning:
+    src: 56d161d76d08
+    text: Перезапустить юнит.
+  flags/4/meaning:
+    src: 4546a216aad8
+    text: Проверить, активен ли.
+  flags/5/meaning:
+    src: e2dfa842b2fb
+    text: Проверить, включён ли при загрузке.
+  flags/6/meaning:
+    src: ca41c087411d
+    text: Список юнитов в памяти.
+  flags/7/meaning:
+    src: 756dc66b0eb9
+    text: Работать с пользовательским менеджером сервисов.
+  flags/8/meaning:
+    src: bb6f129eed05
+    text: 'list-units: сбойные юниты.'
+  examples/0/title:
+    src: 726ab87adeef
+    text: Статус
+  examples/0/explanation:
+    src: 88a281e7351f
+    text: Статус юнита sshd (имя может быть ssh/sshd).
+  examples/1/title:
+    src: 14705db47d55
+    text: Сбойные
+  examples/1/explanation:
+    src: 0a294c9d8db8
+    text: Сбойные юниты.
+  examples/2/title:
+    src: 718b6a17ff20
+    text: Включён?
+  examples/2/explanation:
+    src: 29aa6b5c72f3
+    text: enabled/disabled/static…
+  examples/3/title:
+    src: 84631ecebe4b
+    text: Перезапуск
+  examples/3/output_note:
+    src: a2e80e29756c
+    text: 'Нет вывода: при успехе команда ничего не выводит. Сервис перезапускается; проверьте его через
+      systemctl status.'
+  examples/3/explanation:
+    src: 593d918ce613
+    text: Перезапускает nginx (кратковременный простой).
+  examples/4/title:
+    src: 6d541c765066
+    text: Включить и сразу запустить свой сервис
+  examples/4/explanation:
+    src: 2157c6d8d34d
+    text: Включает сервис при загрузке и сразу его запускает.
+  examples/5/title:
+    src: 5090f01b4953
+    text: Переопределить unit-файл
+  examples/5/output_note:
+    src: ee2aea7065f9
+    text: Открывается редактор; при сохранении применяется drop-in (может потребоваться перезапуск).
+  examples/5/explanation:
+    src: ae5c0033542e
+    text: Открывает override.conf, не трогая оригинал; при сохранении systemd перезагружает конфигурацию.
+  examples/6/title:
+    src: ba8ea96ce9bf
+    text: Список таймеров
+  examples/6/explanation:
+    src: 3a0fc43fdc35
+    text: Показывает задания, запланированные systemd вместо cron, и время их следующего запуска.
+  examples/7/title:
+    src: 8561449bcf61
+    text: В Windows (PowerShell)
+  examples/7/explanation:
+    src: f70bd81a0d78
+    text: Запущенные службы Windows.

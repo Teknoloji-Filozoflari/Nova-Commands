@@ -12,3 +12,21 @@ strings:
     src: 8f13977765e9
     text: Əmrin və ya işləyən prosesin hansı nüvələrdə işləyə biləcəyini göstərir və ya təyin edir (CPU
       affinity).
+  flags/0/meaning:
+    src: 10ed07d02f69
+    text: Nüvələri siyahı kimi ver (məs. 0,2-3).
+  flags/1/meaning:
+    src: 2f74bf49f6e4
+    text: İşləyən PID üzərində işlə.
+  examples/0/title:
+    src: f293ff18be1e
+    text: İki nüvədə işlət
+  examples/0/explanation:
+    src: 402fa29b1b2f
+    text: app yalnız 0 və 1 nüvələrindən istifadə edir.
+  examples/1/title:
+    src: 4fbd02a12509
+    text: Cari bağlılığı göstər
+  examples/1/explanation:
+    src: e042a402dd83
+    text: PID 1234-ün icazəli nüvələrini göstərir.

@@ -12,3 +12,24 @@ strings:
     src: f5c70e2ed89f
     text: Интерфейстегі пакеттерді ұстайды/сүзеді. Пайдалы қолданыстың көбі root талап етеді. Сезімтал
       трафик болуы мүмкін — шығысты абайлап сақтаңыз.
+  flags/0/meaning:
+    src: 9f768e09050a
+    text: Интерфейсті таңдау.
+  flags/1/meaning:
+    src: 7d5251621c18
+    text: Хост атауларын шешпеу (resolve).
+  flags/2/meaning:
+    src: 2a49029f7860
+    text: Пакеттер санының шегі.
+  examples/0/title:
+    src: 1679a17c9e2f
+    text: Интерфейстерді тізімдеу
+  examples/0/explanation:
+    src: e4fb94857c3f
+    text: Ұстап алуға (capture) қолжетімді интерфейстерді тізімдейді.
+  examples/1/title:
+    src: 8e33be73f7a2
+    text: Қысқа ұстап алу
+  examples/1/explanation:
+    src: 2478db6af15e
+    text: Кез келген интерфейстен 20 пакет (жоғары құқықпен). Құпия деректерді қамтуы мүмкін.

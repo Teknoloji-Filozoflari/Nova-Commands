@@ -13,3 +13,21 @@ strings:
     text: sysrc FreeBSD /etc/rc.conf dəyərlərini oxuyur/yazır. service ilə birlikdə rc əsaslı xidmət modelinin
       hissəsidir — **systemd deyil**. Səhv yazmalar yüklənməni poza bilər; əvvəlcə sorğu nümunələrinə
       üstünlük verin.
+  flags/0/meaning:
+    src: 936dee85dc1c
+    text: Bütün parametrləri sırala.
+  flags/1/meaning:
+    src: d8fac1860ccf
+    text: Yalnız dəyər.
+  examples/0/title:
+    src: d4920578af6b
+    text: Dəyəri oxu
+  examples/0/explanation:
+    src: 0fdf30942298
+    text: rc.conf-dakı sshd_enable dəyərini çap edir.
+  examples/1/title:
+    src: 146823c4b67d
+    text: Hamısını sırala (xülasə)
+  examples/1/explanation:
+    src: e10b243983f0
+    text: rc.conf dəyişənlərinin əvvəlini sıralayır.

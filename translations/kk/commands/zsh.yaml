@@ -12,3 +12,24 @@ strings:
     src: c057debd708b
     text: macOS-тағы әдепкі интерактивті shell (Catalina+). Linux-ке pacman/apt/dnf арқылы орнатуға болады.
       Синтаксисі Bash-қа ұқсас, бірақ толықтыру/конфигурация ерекшеленеді — скрипттерді ойланбай араластырмаңыз.
+  flags/0/meaning:
+    src: 8295b934a6c8
+    text: Кіру shell-і.
+  flags/1/meaning:
+    src: 60cbf2a235bf
+    text: Командаларды жолдан іске қосу.
+  flags/2/meaning:
+    src: 69acbd1defd3
+    text: Интерактивті shell-ді мәжбүрлеу.
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Нұсқа
+  examples/0/explanation:
+    src: 29ccba160d2c
+    text: Орнатылған zsh нұсқасы.
+  examples/1/title:
+    src: 204d36c35627
+    text: Команда жолы
+  examples/1/explanation:
+    src: d902512ed391
+    text: Нұсқа айнымалысын шығарады.

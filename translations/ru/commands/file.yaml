@@ -12,3 +12,30 @@ strings:
     src: 6c2c78a6a02c
     text: Определяет тип/MIME по содержимому, а не по расширению. Помогает выявить файлы с неверной меткой
       при проверке.
+  flags/0/meaning:
+    src: bb0aa2fc56d0
+    text: Не выводить имена файлов.
+  flags/1/meaning:
+    src: 183964cd39f3
+    text: Выводить MIME-типы.
+  flags/2/meaning:
+    src: 23add87605de
+    text: Заглядывать внутрь сжатых файлов.
+  examples/0/title:
+    src: dcc45b185ca2
+    text: Тип
+  examples/0/explanation:
+    src: eacf7191e4f6
+    text: Показывает ELF/исполняемый файл и т. п.
+  examples/1/title:
+    src: 3df396cebf0e
+    text: MIME
+  examples/1/explanation:
+    src: 06649d4c6c59
+    text: Выводит MIME-тип.
+  examples/2/title:
+    src: f3a82fe7e1db
+    text: Кратко
+  examples/2/explanation:
+    src: c75c6c67d5b2
+    text: Только строка с типом.

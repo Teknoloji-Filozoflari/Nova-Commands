@@ -12,3 +12,9 @@ strings:
     src: 6bac8d2021a4
     text: takeown eýeçiligi häzirki ulanyja berýär; icacls henizem gerek bolup biler. Ulgam faýllarynda
       howply — Administrator (UAC) talap edýär.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Kömek
+  examples/0/explanation:
+    src: d1df0cf79f6d
+    text: Sintaksisi görkezýär; eýeçiligi üýtgetmeýär.

@@ -13,3 +13,9 @@ strings:
     text: Get-ScheduledTask выводит задачи Планировщика заданий Windows. schtasks.exe — отдельная запись
       исполняемого файла. Создание и удаление задач может требовать прав администратора; эта запись посвящена
       запросам.
+  examples/0/title:
+    src: afaf40b4abbf
+    text: Список задач
+  examples/0/explanation:
+    src: 1b31acfcded7
+    text: Выводит имена задач и их состояние.

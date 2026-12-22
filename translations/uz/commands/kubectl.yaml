@@ -12,3 +12,30 @@ strings:
     src: 7588e2053551
     text: Resurslarni Kubernetes API orqali boshqaradi. kubeconfig kontekstiga bogʻliq; notoʻgʻri kontekst
       production muhitiga taʼsir qilishi mumkin. Misollarda faqat oʻqish amallariga ustunlik berilgan.
+  flags/0/meaning:
+    src: 6b2cd6176cf4
+    text: Resurslarni roʻyxatlash.
+  flags/1/meaning:
+    src: f680de55cf35
+    text: Batafsil holat.
+  flags/2/meaning:
+    src: fcd0fbb6c04c
+    text: Nomlar fazosi (namespace).
+  examples/0/title:
+    src: 38cbdbab3b5a
+    text: Versiya
+  examples/0/explanation:
+    src: ab8be65a8125
+    text: Mijoz versiyasi (klaster talab qilinmaydi).
+  examples/1/title:
+    src: 066ee36f95cc
+    text: Podlar
+  examples/1/explanation:
+    src: bbd908acebf9
+    text: Barcha namespacelardagi podlar (klasterga kirish kerak).
+  examples/2/title:
+    src: 1d0f219ea150
+    text: Kontekstlar
+  examples/2/explanation:
+    src: 59aaba6c4a76
+    text: kubeconfig kontekstlarini roʻyxatlaydi.

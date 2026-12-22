@@ -12,3 +12,27 @@ strings:
     src: 4ae76357fc3c
     text: Доменнің IP мекенжайын немесе IP-дің атауын табады. Windows-та да бар; толық сұраулар үшін dig
       жақсырақ.
+  examples/0/title:
+    src: ebb588df8620
+    text: IP адресін табу
+  examples/0/explanation:
+    src: 52b086b2a646
+    text: Доменнің IP адрестерін шығарады.
+  examples/1/title:
+    src: 9fc22d176112
+    text: Басқа серверден сұрау
+  examples/1/explanation:
+    src: d8b0043f38ff
+    text: Сұрауды 1.1.1.1 DNS серверіне жібереді.
+  examples/2/title:
+    src: eedb4e73cd49
+    text: MX жазбасы
+  examples/2/explanation:
+    src: c18cafc4c13d
+    text: Пошта серверлерін көрсетеді.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows жүйесінде (PowerShell)
+  examples/3/explanation:
+    src: 4cb4cd974a8d
+    text: PowerShell ішінде DNS сұрайды (nslookup та бар).

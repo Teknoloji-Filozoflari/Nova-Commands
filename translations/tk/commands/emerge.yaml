@@ -12,3 +12,45 @@ strings:
     src: f07cfe088524
     text: emerge Gentoo-nyň Portage ulgamynyň esasy CLI-ydyr. Çeşmeden ýygnamak, USE baýdaklary we `@world`
       täzelemeleri möhümdir. `ebuild` pes derejeli kömekçidir; gündelik işde emerge ulanylýar.
+  flags/0/meaning:
+    src: e3663e500e11
+    text: ebuild agajyny sinhronlamak.
+  flags/1/meaning:
+    src: 97f8e9bcb461
+    text: Hereketleri ýerine ýetirmezden öň soramak.
+  flags/2/meaning:
+    src: 5b69166e061f
+    text: Jikme-jik çykyş.
+  flags/3/meaning:
+    src: 37761771b4dc
+    text: Paketleri gözlemek.
+  flags/4/meaning:
+    src: 47ac9ed9efa4
+    text: Unmerge/aýyrmak (seresap boluň).
+  flags/5/meaning:
+    src: b496bb211597
+    text: '@world-i täze wersiýa geçirmek (ýygy ulanylýan utgaşma).'
+  examples/0/title:
+    src: 81a52681db60
+    text: Agajy sinhronlamak
+  examples/0/explanation:
+    src: 77fca2495455
+    text: Portage agajyny täzeleýär.
+  examples/1/title:
+    src: 6706fcec067b
+    text: Gurnamak (sorap)
+  examples/1/explanation:
+    src: b9a7afea8231
+    text: curl-y kompilirlemezden/gurnamazdan öň soraýar.
+  examples/2/title:
+    src: c4a45554fb10
+    text: world-y täze wersiýa geçirmek
+  examples/2/explanation:
+    src: 735ad0b95718
+    text: Gurnalan @world toplumyny täze wersiýa geçirýär — uzak wagt alyp biler.
+  examples/3/title:
+    src: c7f3499a06ac
+    text: Gözleg
+  examples/3/explanation:
+    src: b92fed9d717d
+    text: Paket ady boýunça gözleýär.

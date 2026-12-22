@@ -12,3 +12,27 @@ strings:
     src: 9cfc1c013721
     text: Cron takrorlanuvchi vazifalar uchun; at esa vazifani belgilangan vaqtda bir marta bajaradi.
       atd xizmati ishlab turishi kerak.
+  flags/0/meaning:
+    src: 6f8fdbbc69bf
+    text: Kutilayotgan vazifalar roʻyxati (atq).
+  flags/1/meaning:
+    src: 979a21567290
+    text: Vazifani oʻchirish (atrm).
+  examples/0/title:
+    src: 9a4d137e76f7
+    text: Belgilangan vaqtda ishga tushirish
+  examples/0/explanation:
+    src: 08c6b0011f84
+    text: Skriptni bugun kechqurun soat 23:00 da bir marta ishga tushiradi.
+  examples/1/title:
+    src: 9074adf94fd9
+    text: Bir soatdan keyin
+  examples/1/explanation:
+    src: 144eee17f72e
+    text: Bir soatdan keyin bildirishnoma koʻrsatadi.
+  examples/2/title:
+    src: cf8c3bf3f1bc
+    text: Kutilayotgan vazifalar
+  examples/2/explanation:
+    src: 087346402f49
+    text: Navbatdagi vazifalarni roʻyxatlaydi.

@@ -12,3 +12,33 @@ strings:
     src: f601c346f4f2
     text: Ýüklenen faýly neşir edijiniň barlag jemi bilen deňeşdirip, onuň bitewidigini we üýtgedilmändigini
       tassyklamaga mümkinçilik berýär.
+  flags/0/meaning:
+    src: b7e1ceb627b8
+    text: Faýlda sanawlanan barlag jemlerini barla.
+  examples/0/title:
+    src: 8f58ed2cdf2e
+    text: Barlag jemini hasapla
+  examples/0/output_note:
+    src: 1bb8862dc8ee
+    text: 64 nyşanly hex digest we faýlyň adyny görkezýär. Ol neşir edijiniň barlag jemi bilen gabat gelmeli.
+  examples/0/explanation:
+    src: 2f80d3133f9d
+    text: Faýlyň SHA-256 barlag jemini görkezýär.
+  examples/1/title:
+    src: b399ad2d772d
+    text: Sanawy barla
+  examples/1/explanation:
+    src: 85b1c5a01712
+    text: Sanawdaky her faýl üçin OK ýa-da FAILED görkezýär.
+  examples/2/title:
+    src: eac0d7116642
+    text: Sanaw döret
+  examples/2/explanation:
+    src: d83dc42d372c
+    text: Birnäçe faýlyň barlag jemlerini ýatda saklaýar.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: c9421f6ab13f
+    text: Windows-da faýlyň hash-ini hasaplaýar.

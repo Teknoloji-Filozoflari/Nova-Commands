@@ -12,3 +12,9 @@ strings:
     src: 9cf8126dfd9c
     text: jexec таңдалған jail ішінде команданы/shell-ді іске қосады. Бұл docker exec емес. Қате jail
       id зиян келтіруі мүмкін; алдымен jls арқылы тексеріңіз. Мысалдар анықтама/сәйкестендіруге бағытталған.
+  examples/0/title:
+    src: 6be22f49b913
+    text: Анықтама
+  examples/0/explanation:
+    src: c2bc41467fb9
+    text: Қолданылу қорытындысын шығаруға тырысады (jail таңдамай).

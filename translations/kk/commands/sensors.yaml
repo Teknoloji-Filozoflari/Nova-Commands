@@ -12,3 +12,21 @@ strings:
     src: 60a793149746
     text: CPU, GPU және дисктердегі температура, желдеткіш және кернеу датчиктерін оқиды. Алғашқы рет
       sudo sensors-detect іске қосу қажет болуы мүмкін.
+  examples/0/title:
+    src: 9b79879f60ad
+    text: Температураларды көрсету
+  examples/0/explanation:
+    src: def016369558
+    text: Барлық сенсор көрсеткіштерін шығарады.
+  examples/1/title:
+    src: ea53e84a5c25
+    text: Тікелей бақылау
+  examples/1/explanation:
+    src: 9c684c816d1f
+    text: Әр екі секунд сайын жаңартады.
+  examples/2/title:
+    src: 77fc4b042a3e
+    text: Сенсорларды анықтау
+  examples/2/explanation:
+    src: 2a0a0877ee58
+    text: Чиптерді сканерлеп, модульдерді ұсынады; әдепкі жауаптар жарайды.

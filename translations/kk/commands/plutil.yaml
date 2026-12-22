@@ -12,3 +12,9 @@ strings:
     src: 610b3670cc21
     text: plutil plist-терді тексереді және xml1/binary1/json арасында түрлендіреді. defaults баптауларды
       жазуға арналған — оларды шатастырмаңыз.
+  examples/0/title:
+    src: fe6672693616
+    text: Тексеру (lint)
+  examples/0/explanation:
+    src: 50539ee3b638
+    text: plist синтаксисін тексереді.

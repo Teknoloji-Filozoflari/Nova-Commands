@@ -12,3 +12,33 @@ strings:
     src: '884347748456'
     text: DNS qeydlərini (A, AAAA, MX, TXT və s.) sorğulayır. Şəbəkə problemlərinin aradan qaldırılması
       üçün əsas alətdir.
+  flags/0/meaning:
+    src: ffa085eb1fd6
+    text: Qısa formada cavablar.
+  flags/1/meaning:
+    src: 021a981bbf19
+    text: Sorğu növü.
+  examples/0/title:
+    src: c541de2a910d
+    text: A qeydi
+  examples/0/explanation:
+    src: 319c0cee8534
+    text: A cavablarını qısa göstərir.
+  examples/1/title:
+    src: dbdc6cc80240
+    text: MX
+  examples/1/explanation:
+    src: 93f60673e2b4
+    text: Poçt serveri (mail exchanger) qeydləri.
+  examples/2/title:
+    src: a873a9ceb8f2
+    text: Xüsusi resolver
+  examples/2/explanation:
+    src: e64d37219f1e
+    text: Cloudflare DNS vasitəsilə sorğu.
+  examples/3/title:
+    src: 8561449bcf61
+    text: Windows-da (PowerShell)
+  examples/3/explanation:
+    src: fe547abbd930
+    text: Domenin DNS qeydlərini sorğulayır.
