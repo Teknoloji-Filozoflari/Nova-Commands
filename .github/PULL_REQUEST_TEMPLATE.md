@@ -11,6 +11,7 @@
 - [ ] `python scripts/validate_catalog.py` geçti
 - [ ] `python scripts/build_catalog.py` çalıştırıldı; `metadata/` commit’lendi
 - [ ] Snapshot docs (README / PLATFORM_SUPPORT / ROADMAP / COVERAGE_MATRIX) counts + `content_sha256` bank ile eşleşiyor
+- [ ] `python scripts/review_board.py` çalıştırıldı; `docs/REVIEW_BOARD.md` güncel
 - [ ] `python -m pytest tests/` geçti
 - [ ] Yeni/değişen komutlarda **tr + en** dolu
 - [ ] `verification.status: verified` **yalnız** insan incelemesi sonrası (AI taslağı `draft` / `reviewed`)

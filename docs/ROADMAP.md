@@ -62,7 +62,7 @@ Do not treat registry rows or `draft` YAML as “full platform support.”
 
 ## Near-term priorities
 
-1. Human review of high-traffic `draft` Windows/macOS/BSD/PM rows → `reviewed` / selective `verified`
+1. Human review of high-traffic `draft` Windows/macOS/BSD/PM rows → `reviewed` / selective `verified` (queue: [REVIEW_BOARD.md](REVIEW_BOARD.md), checklist: [REVIEWING.md](REVIEWING.md))
 2. Deepen task implementations where a platform still falls back to notes
 3. Nova client consume PR for schema v2 + tasks/profiles kinds (if not already)
 4. First signed `catalog-v*` Release when secret is configured

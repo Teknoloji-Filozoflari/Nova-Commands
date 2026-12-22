@@ -304,6 +304,8 @@ katalogu değildir ([docs/dual-concept.md](docs/dual-concept.md)).
 ## Katkı
 
 - [CONTRIBUTING.md](CONTRIBUTING.md) · [docs/ROADMAP.md](docs/ROADMAP.md)
+- Taslak inceleme: [docs/REVIEW_BOARD.md](docs/REVIEW_BOARD.md) (taslak oranı + sıra) ·
+  [docs/REVIEWING.md](docs/REVIEWING.md#türkçe-özet) (kontrol listesi)
 - Göç: [docs/SCHEMA_MIGRATION_V2.md](docs/SCHEMA_MIGRATION_V2.md)
 - Issue formları: bug · yeni komut · kategori · çeviri (`.github/ISSUE_TEMPLATE/`)
 - CI: validate → güvenlik kapıları → build → pytest → committed `content_sha256`

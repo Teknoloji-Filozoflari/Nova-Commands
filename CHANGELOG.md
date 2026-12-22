@@ -6,6 +6,16 @@ Dates are UTC merge days when known. Digests are `metadata/manifest.json`
 
 ## Unreleased
 
+- Review board and reviewer guide for the draft backlog: `scripts/review_board.py`
+  writes `docs/REVIEW_BOARD.md` (draft share per kind and category, plus a
+  review queue that puts destructive/dangerous drafts first, then beginner
+  ones), and a test fails when the committed board is stale.
+  `docs/REVIEWING.md` is the per-command checklist (EN + TR), and
+  `scripts/mark_reviewed.py` records a human review by editing only the
+  `verification` block and, with `--flags`, the flags' `verified` marks; it
+  needs a reviewer name and refuses notes that still say "draft". No entry
+  changed status; digest unchanged.
+
 - Bank translations, third batch: command flag meanings and examples
   (`flags[].meaning`, `examples[].title`, `explanation`, `output_note`,
   `warnings`) in **ru, az, uz, kk and tk** (3129 strings each), all

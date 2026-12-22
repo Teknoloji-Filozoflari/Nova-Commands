@@ -304,6 +304,8 @@ Nova-Store app catalog ([docs/dual-concept.md](docs/dual-concept.md)).
 ## Contributing
 
 - [CONTRIBUTING.md](CONTRIBUTING.md) · [docs/ROADMAP.md](docs/ROADMAP.md)
+- Review drafts: [docs/REVIEW_BOARD.md](docs/REVIEW_BOARD.md) (draft share + queue) ·
+  [docs/REVIEWING.md](docs/REVIEWING.md) (checklist)
 - Issue forms: bug · new command · category · translation (`.github/ISSUE_TEMPLATE/`)
 - PR template: `.github/PULL_REQUEST_TEMPLATE.md`
 - CI: validate → security gates → build → pytest → committed `content_sha256`
